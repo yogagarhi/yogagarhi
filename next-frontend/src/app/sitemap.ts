@@ -65,6 +65,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-cost-bali',
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/yoga-teacher-training-cost-bali-poster.png']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/how-to-become-a-yoga-instructor',
             lastModified: new Date(),
             changeFrequency: 'weekly',

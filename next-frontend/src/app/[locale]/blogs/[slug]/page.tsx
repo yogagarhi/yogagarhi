@@ -9,6 +9,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
     const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+        "yoga-teacher-training-cost-bali": {
+            title: "Yoga Teacher Training Cost in Bali (2027): Full Price Guide",
+            description: "What does yoga teacher training in Bali cost in 2027? Real prices, what's included, a full trip budget and how to compare schools before you pay.",
+            image: "https://www.yogagarhi.com/images/blogs/yoga-teacher-training-cost-bali-poster.png",
+            imageAlt: "Yoga teacher training cost in Bali 2027 price guide by Yogagarhi, with a teacher training group in Bali",
+        },
         "how-to-become-a-yoga-instructor": {
             title: "Become a Yoga Instructor: 2027 Step-by-Step Guide | YogaGarhi",
             description: "Learn how to become a yoga instructor with this step-by-step guide for 2027: training, skills, Yoga Alliance credential updates and your first class.",
@@ -44,7 +50,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`;
+    const finalTitle = slug === "yoga-teacher-training-cost-bali"
+        ? meta.title
+        : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
     return {
         metadataBase: new URL("https://www.yogagarhi.com"),
@@ -52,6 +60,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             absolute: finalTitle,
         },
         description: meta.description,
+        robots: {
+            index: true,
+            follow: true,
+        },
         alternates: {
             canonical: `https://www.yogagarhi.com/blogs/${slug}`,
         },
@@ -65,8 +77,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             images: [
                 {
                     url: meta.image || "https://www.yogagarhi.com/og-image.jpg",
-                    width: 1200,
-                    height: 630,
+                    width: slug === "yoga-teacher-training-cost-bali" ? 1024 : 1200,
+                    height: slug === "yoga-teacher-training-cost-bali" ? 537 : 630,
                     alt: meta.imageAlt || meta.title,
                 },
             ],

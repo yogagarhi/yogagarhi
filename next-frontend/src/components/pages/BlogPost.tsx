@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import ReactMarkdown from "react-markdown";
@@ -13,6 +13,81 @@ import { getCloudinaryImage } from "@/utils/cloudinary";
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
+  {
+    title: "Yoga Teacher Training Cost in Bali (2027): Full Price Guide",
+    h1Title: "Yoga Teacher Training Cost in Bali (2027): Real Prices and a Full Budget",
+    breadcrumbTitle: "Yoga Teacher Training Cost in Bali",
+    excerpt: "What does yoga teacher training in Bali cost in 2027? Real prices, what's included, a full trip budget and how to compare schools before you pay.",
+    date: "March 15, 2027",
+    datePublished: "2027-03-15",
+    dateModified: "2027-03-15T00:00:00+00:00",
+    image: "/images/blogs/yoga-teacher-training-cost-bali-poster.png",
+    imageAlt: "Yoga teacher training cost in Bali 2027 price guide by Yogagarhi, with a teacher training group in Bali",
+    slug: "yoga-teacher-training-cost-bali",
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "How much is a 200-hour yoga teacher training in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Published 2027 offers for a 200-hour course in Bali start from about US$1,300 in a shared room and go above US$3,000 for fully residential courses with more private rooms. Yogagarhi's 200-hour course in Bali starts from €999."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is yoga teacher training cheaper in Bali or India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "India is usually cheaper. Course fees, rooms and food cost less, so the same 200-hour level often costs less in Rishikesh than in Bali. Bali is often chosen for its setting and easier travel from Australia and Asia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is usually included in the price?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the school. Many Bali packages include tuition, accommodation and some or all meals. Flights, visa fees, insurance and personal spending are almost never included."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to pay extra for Yoga Alliance?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Registering with Yoga Alliance is separate from the course fee. It currently lists a US$50 application fee and US$65 yearly membership, and it has announced changes for 2027, so check the current fees when you apply."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I make yoga teacher training in Bali cheaper?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Choose a shared room, compare more than one intake date, book flights early and keep optional trips separate from your training budget. Always compare full written quotes, not headline prices."
+        }
+      }
+    ],
+    htmlContent: `<p>Yoga teacher training cost in Bali for 2027 depends on the course format, room arrangement, and what the package includes. Published examples include a US$1,274 shared-room residential offer, a US$2,490 yoga-and-meditation package, and a US$3,150 in-person 200-hour course; these are individual offers, not a market average. This guide explains how to compare teacher training fees and build a complete budget before paying a deposit, whether you choose another school or our <a href="https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</a>.</p><div class="quick-answer"><h2>Quick answer</h2><ul>
+<li><strong>Training package:</strong> most published 2027 offers for a 200-hour course in Bali fall roughly between US$1,300 and US$3,200.</li>
+<li><strong>Full trip:</strong> add flights, insurance, visa costs and spending money. That often adds US$1,500–2,500.</li>
+<li><strong>Biggest price driver:</strong> your room type (shared vs private) can change the same course by US$500–750.</li>
+<li><strong>Before you pay:</strong> get a written, itemized quote for your exact dates.</li>
+</ul></div>
+<nav class="toc"><p><strong>In this guide</strong></p><ol>
+<li><a href="#cost-2027">How much it costs in 2027</a></li>
+<li><a href="#included">What the fee includes</a></li>
+<li><a href="#price-choices">Choices that change the price</a></li>
+<li><a href="#budget">Your full trip budget</a></li>
+<li><a href="#entry-costs">Visa, levy and Yoga Alliance fees</a></li>
+<li><a href="#save">How to save money</a></li>
+<li><a href="#faq">FAQs</a></li>
+</ol></nav><h2 id="cost-2027">How much does yoga teacher training in Bali cost in 2027?</h2><p>Published 2027 examples suggest setting aside roughly US$1,300–US$3,200 for the advertised training package when comparing the options below. That is a planning range drawn from selected offers, not a guaranteed price range for every school. Your total trip budget must also cover anything excluded, including flights, entry requirements, insurance, and personal spending.</p><p>The clearest way to compare prices is to look at actual packages rather than a single island-wide average:</p><div class="table-wrapper"><table style="width: 100%;"><tbody><tr><th><p>Published example</p></th><th><p>Advertised price in USD</p></th><th><p>Important qualification</p></th></tr><tr><td><p>Bali Yoga Retreats, April 2027, 200 hours</p></td><td><p>From $1,274</p></td><td><p>Six-person shared room, female students only; accommodation and meals included</p></td></tr><tr><td><p>Bali Yoga Retreats, April 2027, twin room</p></td><td><p>From $1,574</p></td><td><p>Two-person room; confirm meal coverage on days off</p></td></tr><tr><td><p>Blooming Lotus Yoga, 2027 dates, 225 hours</p></td><td><p>From $2,490</p></td><td><p>Four-person shared villa; tuition, accommodation, and meals included</p></td></tr><tr><td><p>All Yoga Training, February 1–23, 2027, 200 hours</p></td><td><p>From $3,150</p></td><td><p>Nusa Lembongan; calendar advertises accommodation included</p></td></tr></tbody></table></div><p>These are published starting offers checked for this article, not binding quotations. Confirm the exact intake, room availability, payment charges, and inclusions directly with each provider. The programs also differ in curriculum and duration, so the table is a budgeting reference rather than a quality ranking.</p><p>For comparison, Yogagarhi's <a href="https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali">200-hour Bali program</a> runs for 24 days and starts from €999, including accommodation, meals and course manuals. The course page lists the full curriculum, upcoming 2027 dates and room options, so you can run it through the same checks as any other school.</p><p>When researching yoga teacher training cost in Bali for 2027, keep two totals: the school's payable price and your complete trip cost. The second number is the one to use when deciding whether a course is affordable.</p><h2 id="included">What do teacher training fees actually include?</h2><p>Teacher training fees can cover tuition alone or combine tuition with accommodation, meals, materials, and selected transfers. The package description—not the phrase “all-inclusive”—should determine your budget. For example, Blooming Lotus lists airport pickup among its inclusions, while Bali Yoga Retreats specifies that Sundays include breakfast only.</p><p>Ask for a written breakdown with these details. (You can see how we list inclusions on our <a href="https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali">200hr YTT in Bali</a> page.)</p><ul><li><p><strong>Tuition and assessment:</strong> Confirm whether manuals, examinations, graduation documents, and any reassessment are included.</p></li><li><p><strong>Accommodation:</strong> Check the room occupancy, bathroom arrangement, cooling, and exact check-in and checkout dates.</p></li><li><p><strong>Meals:</strong> Request the number of meals provided on teaching days, rest days, and arrival and departure days.</p></li><li><p><strong>Transfers:</strong> Establish whether airport pickup, return transport, or any additional connections are covered.</p></li><li><p><strong>Equipment:</strong> Ask whether mats and props are supplied and whether required books cost extra.</p></li><li><p><strong>Payment charges:</strong> Request the final amount after any taxes, booking fees, or payment-processing charges.</p></li></ul><p>Make the questions specific. Instead of asking whether food is included, ask, “Which meals will I need to buy myself during this intake?” Instead of accepting “shared accommodation,” ask how many people share the bedroom and bathroom.</p><p>Keep the written reply with your booking documents. If the website, invoice, and email describe different inclusions, resolve the difference before sending money. A clear answer now is more useful than an assumption you have to challenge after arrival.</p><figure class="is-portrait"><div class="img-wrapper"><img src="/images/blogs/sattvic-vegan-nourish-meal-bali.jpg" alt="Wholesome plant-based sattvic meal served during yoga teacher training in Bali" loading="lazy" width="825" height="983" /></div><figcaption>Wholesome, plant-based sattvic meals included during residential yoga teacher training in Bali.</figcaption></figure><h2 id="price-choices">The choices that change your package price</h2><p>Before comparing schools, decide which features matter to your learning and comfort. Otherwise, you may compare a basic shared-room package with a private-room package and mistake the difference for a tuition premium.</p><h3>Shared accommodation versus a private room</h3><p>Room choice can change the price substantially within the same course. Bali Yoga Retreats advertises its April 2027 six-person room from US$1,274 and its private room from US$2,024, a difference of US$750. Blooming Lotus lists its four-person shared villa at US$2,490 and shared twin accommodation at US$2,990.</p><p>Treat privacy as a personal priority rather than an automatic upgrade. Ask yourself whether sharing would affect your sleep, study time, or ability to recharge. If you choose a shared room, clarify roommate arrangements and whether changing rooms later would incur an additional charge.</p><figure><div class="img-wrapper"><img src="/images/blogs/private-villa-room-accommodation-bali.jpg" alt="Private canopy bed villa room with tropical jungle terrace view during Bali yoga teacher training" loading="lazy" width="1024" height="682" /></div><figcaption>Private villa accommodation with jungle views — room choice is one of the largest variables in course package pricing.</figcaption></figure><h3>Fully in-person versus hybrid training</h3><p>Hybrid and fully residential courses need separate comparisons. All Yoga's calendar lists a February 24–March 7, 2027 hybrid course from US$1,850, compared with its February 1–23 fully in-person course from US$3,150. Its website describes the hybrid format as online study followed by a shorter Bali immersion.</p><p>Compare the complete workload, not just the days overseas. Ask when online modules must be finished, how questions are answered, and what happens if you arrive without completing the prerequisites. Include any time away from paid work in your personal comparison, even if it is not part of the school's invoice.</p><h3>Course scope and teaching support</h3><p>Check whether you are comparing equivalent qualifications. Blooming Lotus, for example, describes its package as a 200-hour yoga teacher training plus an additional 25-hour meditation certificate. That is not identical to comparing two standalone 200-hour courses. The same applies across levels: a <a href="https://www.yogagarhi.com/100-hour-yoga-teacher-training-in-bali">100-hour foundation course in Bali</a> costs less but is a shorter first step, while a <a href="https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-bali">300-hour advanced training in Bali</a> is designed for teachers who have already completed 200 hours.</p><p>Request a sample timetable and assessment outline. Look for opportunities to practice teaching, receive individual feedback, and ask questions about material you find difficult. If a higher-priced option interests you, ask the school to explain exactly what the additional fee provides.</p><figure class="is-portrait"><div class="img-wrapper"><img src="/images/blogs/functional-anatomy-shoulder-biomechanics-bali.jpg" alt="Hands-on functional shoulder anatomy and biomechanics session in Bali yoga teacher training studio" loading="lazy" width="768" height="1024" /></div><figcaption>Hands-on functional anatomy and biomechanics session — individual feedback and practical teaching ensure safe adjustments.</figcaption></figure><h2 id="budget">Build a complete trip budget</h2><p>Start with the school's written quotation, then add every expense you will pay elsewhere. Use actual travel and insurance quotes for your dates rather than a generic travel allowance. Keep discretionary spending separate so you can see what is essential and what you could reduce.</p><p>The following worksheet is <strong>illustrative only</strong>. These figures demonstrate the calculation; they are not Bali market averages or supplier quotations.</p><div class="table-wrapper"><table style="width: 100%;"><tbody><tr><th><p>Budget item</p></th><th><p>Example allowance in USD</p></th></tr><tr><td><p>Training package with room and specified meals</p></td><td><p>$2,500</p></td></tr><tr><td><p>Return flights</p></td><td><p>$1,100</p></td></tr><tr><td><p>Entry-related costs and applicable levy</p></td><td><p>$175</p></td></tr><tr><td><p>Travel insurance</p></td><td><p>$150</p></td></tr><tr><td><p>Transfers and local transport</p></td><td><p>$125</p></td></tr><tr><td><p>Extra meals, laundry, and personal essentials</p></td><td><p>$250</p></td></tr><tr><td><p>Additional nights outside the package</p></td><td><p>$150</p></td></tr><tr><td><p>Contingency</p></td><td><p>$350</p></td></tr><tr><td><p><strong>Illustrative total</strong></p></td><td><p><strong>$4,800</strong></p></td></tr></tbody></table></div><p>In this example, the trip total is US$2,300 above the training package. Replace every allowance with your own quote or spending limit before treating the total as a savings target.</p><p>Check the accommodation dates against your flights. If your booking begins the evening before classes, arriving earlier creates an additional lodging expense. Likewise, a late flight after checkout may require somewhere to store luggage or rest.</p><p>For savings, divide your remaining funding gap by the number of months before the final payment deadline. Saving US$3,600 over nine months, for example, means setting aside US$400 monthly. Work backward from the balance deadline, not only your departure date.</p><figure class="is-portrait"><div class="img-wrapper"><img src="/images/blogs/yoga-students-waterfall-excursion-bali.jpg" alt="Yoga teacher training students on a group nature excursion at a Bali waterfall" loading="lazy" width="683" height="1024" /></div><figcaption>Yoga students on a weekend nature excursion to a Bali waterfall — budget for extra personal travel and group adventures outside course hours.</figcaption></figure><h2 id="entry-costs">Entry costs, registration, and payment details</h2><p>Some expenses require checks beyond the school website. Verify immigration requirements through Indonesian authorities, and confirm professional registration costs with the organization you intend to join. Do this before making nonrefundable travel arrangements.</p><h3>Immigration requirements and Bali's tourist levy</h3><p>Indonesia's official visa classification includes the C9 category for short courses and short training activities. Ask Indonesian immigration which permission fits your nationality, course, and total stay; do not assume that advice for an ordinary holiday applies to your training. Request any supporting documents from the school early. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://kemenimipas.go.id/attachments/2025/peraturan/20250813_09_Kepmen_No_M.IP-08.GR.01.01_Th_2025_Tentang_Klasifikasi_Visa.pdf">kemenimipas.go.id</a>)</p><p>Bali's provincial rules currently set the foreign tourist levy at IDR150,000, subject to applicable exemptions. Recheck the amount and your eligibility before traveling in 2027, and keep this cost separate from immigration fees in your budget. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://jdih.baliprov.go.id/uploads/produk-hukum/peraturan/2025/perda/2025pd0051003.pdf">jdih.baliprov.go.id</a>)</p><figure class="is-portrait"><div class="img-wrapper"><img src="/images/blogs/traditional-balinese-blessing-ceremony-student.jpg" alt="Student receiving a traditional Balinese blessing ceremony with marigold garland and incense" loading="lazy" width="682" height="1024" /></div><figcaption>Student participating in a traditional Balinese opening blessing ceremony, connecting to local cultural customs and heritage.</figcaption></figure><h3>School certificates and Yoga Alliance registration</h3><p>A course completion certificate and Yoga Alliance registration are separate steps. Yoga Alliance describes completing training at a Registered Yoga School and then applying with the training certificate. Verify the school's directory listing and the relevant training pathway if registration is important to your plans. Our guide to <a href="https://www.yogagarhi.com/blogs/yoga-instructor-certification-bali">yoga instructor certification in Bali</a> explains this step in more detail. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.org/explore-training-options/">yogaalliance.org</a>)</p><p>Yoga Alliance currently lists a US$50 application fee and US$65 annual teacher membership dues. It has also announced membership and credential changes for 2027, so confirm the applicable process and charges when you apply rather than assuming today's terms will remain unchanged. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.org/explore-training-options/">yogaalliance.org</a>)</p><h3>Currency and payment method</h3><p>Ask which currency governs your invoice and whether the quoted amount stays fixed until payment. Compare the amount your bank or payment provider says you will actually pay, rather than relying only on a currency-converter estimate. Also check whether an installment arrangement changes the total payable.</p><p>Request confirmation that your deposit is deducted from the course balance. Record the due dates and accepted payment methods, then leave enough time for the school to acknowledge receipt. Avoid sending the balance until you understand the cancellation terms.</p><h2 id="save">How can you reduce costs without compromising your training?</h2><p>The most useful savings come from choosing a suitable format, removing unnecessary extras, and comparing complete written quotes. Start with your essential learning requirements, then economize on preferences that matter less to you. Do not let a discount replace basic checks on the curriculum, faculty, or booking terms.</p><p>Use this order when narrowing your shortlist:</p><ol><li><p><strong>Choose your learning priorities.</strong> Identify the yoga style, teaching skills, and support you want before comparing prices. If you are still deciding whether to teach at all, start with our <a href="https://www.yogagarhi.com/blogs/how-to-become-a-yoga-instructor">step-by-step guide to becoming a yoga instructor</a>.</p></li><li><p><strong>Set your room requirements.</strong> Decide whether shared accommodation is workable and what facilities are essential.</p></li><li><p><strong>Compare complete packages.</strong> Add excluded meals, transport, lodging, and materials to each quote.</p></li><li><p><strong>Price more than one intake.</strong> Compare the combined flight-and-course total for dates you can realistically attend. If Bali is above your budget, a <a href="https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh">200-hour yoga teacher training in Rishikesh, India</a> is often a lower-cost alternative for the same level of certification.</p></li><li><p><strong>Ask about assistance.</strong> Inquire about scholarships, payment plans, or early-booking terms without assuming they are available.</p></li><li><p><strong>Keep a contingency.</strong> Do not commit every available dollar to the advertised package.</p></li></ol><p>Treat promotional deadlines as a reason to request clarification promptly, not to skip it. Ask whether the offer applies to your room category and whether changing dates would cancel the discount. If the school cannot provide clear terms before payment, pause the booking.</p><p>Consider optional activities separately. Decide in advance how much you want to spend on excursions, treatments, or extra nights. That keeps a discretionary travel choice from quietly becoming part of your essential training budget.</p><figure><div class="img-wrapper"><img src="/images/blogs/balinese-flower-bath-spa-relaxation.jpg" alt="Traditional Balinese stone bathtub filled with colorful flower petals and spa oils" loading="lazy" width="1024" height="576" /></div><figcaption>Balinese floral bath and holistic spa treatments — keeping optional relaxation outings separate from core course tuition prevents budget overruns.</figcaption></figure><h2>Check the booking terms before paying</h2><p>A low price is only useful if you understand what happens when plans change. Ask the school to explain cancellation, postponement, withdrawal, and school-initiated changes in writing. Read the actual policy rather than relying on a short booking-page summary.</p><p>Before paying, confirm:</p><ul><li><p>The deposit amount, refundability, and balance deadline.</p></li><li><p>Any date-transfer fee and deadline for requesting a change.</p></li><li><p>What happens if the provider cancels or changes the venue.</p></li><li><p>Whether missed sessions or assessments create extra charges.</p></li><li><p>The process if you need to leave the course early.</p></li></ul><p>Save a dated copy of the offer and terms. Where insurance matters to your decision, ask the insurer whether the specific cancellation circumstances you are concerned about are covered. Do not assume a school's refund policy and your insurance policy fill each other's gaps.</p><h2 id="faq">Frequently asked questions</h2>
+<h3>How much is a 200-hour yoga teacher training in Bali?</h3><p>Published 2027 offers for a 200-hour course in Bali start from about US$1,300 in a shared room and go above US$3,000 for fully residential courses with more private rooms. Yogagarhi's <a href="https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali">200-hour course in Bali</a> starts from €999.</p>
+<h3>Is yoga teacher training cheaper in Bali or India?</h3><p>India is usually cheaper. Course fees, rooms and food cost less, so the same 200-hour level often costs less in <a href="https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh</a> than in Bali. Bali is often chosen for its setting and easier travel from Australia and Asia.</p>
+<h3>What is usually included in the price?</h3><p>It depends on the school. Many Bali packages include tuition, accommodation and some or all meals. Flights, visa fees, insurance and personal spending are almost never included.</p>
+<h3>Do I need to pay extra for Yoga Alliance?</h3><p>Yes. Registering with Yoga Alliance is separate from the course fee. It currently lists a US$50 application fee and US$65 yearly membership, and it has announced changes for 2027, so check the current fees when you apply.</p>
+<h3>How can I make yoga teacher training in Bali cheaper?</h3><p>Choose a shared room, compare more than one intake date, book flights early and keep optional trips separate from your training budget. Always compare full written quotes, not headline prices.</p>
+<h2>Compare the full investment, not the headline</h2><p>The right budget combines a verified course quote with your own travel costs, entry requirements, and financial buffer. Compare equivalent rooms and course formats, then assess the teaching support behind the price. Before reserving a place, request a dated, itemized quotation for your chosen 2027 intake—and make the decision using that complete total.</p><p>If you would like an itemized quote for our <a href="https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali">200-hour yoga teacher training in Bali</a>, <a href="https://www.yogagarhi.com/apply-now">apply here</a> and we will send the full breakdown for your dates, room type and what is included, in writing.</p>`
+  },
   {
     title: "Become a Yoga Instructor: 2027 Step-by-Step Guide",
     h1Title: "How to Become a Yoga Instructor: Step-by-Step Guide (2027)",
@@ -230,7 +305,7 @@ The certificate is only the start. Most new teachers need a few more months of p
 
 ## How much does it cost to become a yoga teacher?
 
-A 200-hour training usually costs between **$1,500 and $4,000**. Price depends on the country, length, group size, and whether food and accommodation are included. Intensive courses in Bali and India often include your room and meals, which can make them better value than a local course plus living costs.
+A 200-hour training usually costs between **$1,500 and $4,000**. Price depends on the country, length, group size, and whether food and accommodation are included. Intensive courses in Bali and India often include your room and meals, which can make them better value than a local course plus living costs. For real package prices and a full trip budget in Indonesia, read our guide to [yoga teacher training cost in Bali](https://www.yogagarhi.com/blogs/yoga-teacher-training-cost-bali).
 
 ![Fresh, wholesome sattvic plant-based nourish bowl served during residential yoga teacher training](/images/blogs/nourishing-sattvic-yogic-meal-bowl.jpg)
 
@@ -1074,6 +1149,12 @@ export default function BlogPost() {
   }, [post?.content]);
 
   const keyTakeawaysMap: Record<string, string[]> = {
+    "yoga-teacher-training-cost-bali": [
+      "Most published 2027 offers for a 200-hour yoga teacher training in Bali fall roughly between US$1,300 and US$3,200.",
+      "Flights, insurance, visas, and spending money typically add an extra US$1,500–2,500 to your total trip budget.",
+      "Room choice is the largest variable: private rooms often add US$500–750 compared to shared accommodation.",
+      "Always obtain a written, itemized quotation confirming exact meal coverage and amenities before paying a deposit."
+    ],
     "how-to-become-a-yoga-instructor": [
       "The foundational standard is a Yoga Alliance approved 200-Hour Yoga Teacher Training (RYS 200).",
       "Intensive residential courses in Bali or Rishikesh take 3–4 weeks with meals and accommodation included.",
@@ -1119,6 +1200,23 @@ export default function BlogPost() {
     "All-inclusive residential stay with organic Sattvic nutrition and cultural excursions."
   ];
 
+  const router = useRouter();
+  const handleContentClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    const target = (e.target as HTMLElement).closest("a");
+    if (!target) return;
+    const href = target.getAttribute("href");
+    if (!href) return;
+    if (href.startsWith("#")) {
+      return;
+    }
+    const isInternal = href.startsWith("/") || href.includes("yogagarhi.com");
+    if (isInternal) {
+      e.preventDefault();
+      const cleanHref = href.replace(/^https?:\/\/(www\.)?yogagarhi\.com/, "") || "/";
+      router.push(cleanHref);
+    }
+  };
+
   return (
     <Layout>
       {/* Breadcrumb & Article JSON-LD Schema */}
@@ -1128,11 +1226,11 @@ export default function BlogPost() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "BlogPosting",
-            "headline": post.title,
+            "headline": post.h1Title || post.title,
             "description": post.excerpt,
-            "image": post.image,
-            "datePublished": "2025-01-05",
-            "dateModified": "2026-03-01T00:00:00+00:00",
+            "image": typeof post.image === "string" ? (post.image.startsWith("http") ? post.image : `https://www.yogagarhi.com${post.image}`) : ((post.image as any)?.src || "https://www.yogagarhi.com/og-image.jpg"),
+            "datePublished": (post as any).datePublished || "2025-01-05",
+            "dateModified": (post as any).dateModified || "2026-03-01T00:00:00+00:00",
             "author": {
               "@type": "Person",
               "name": "Yogacharya Sachin",
@@ -1185,7 +1283,7 @@ export default function BlogPost() {
               {
                 "@type": "ListItem",
                 "position": 3,
-                "name": post.title,
+                "name": (post as any).breadcrumbTitle || post.title,
                 "item": `https://www.yogagarhi.com/blogs/${post.slug}`
               }
             ]
@@ -1236,7 +1334,7 @@ export default function BlogPost() {
               </li>
               <li>/</li>
               <li className="text-foreground font-semibold line-clamp-1" aria-current="page">
-                {post.title}
+                {(post as any).breadcrumbTitle || post.title}
               </li>
             </ol>
           </nav>
@@ -1278,26 +1376,28 @@ export default function BlogPost() {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
-            <div className="flex items-center gap-2 mb-3">
-              <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
-                <Sparkles className="w-4 h-4" />
-              </span>
-              <span className="text-xs uppercase font-bold tracking-widest text-primary">Key Takeaways & Quick Summary</span>
+          {post.slug !== "yoga-teacher-training-cost-bali" && (
+            <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
+                  <Sparkles className="w-4 h-4" />
+                </span>
+                <span className="text-xs uppercase font-bold tracking-widest text-primary">Key Takeaways & Quick Summary</span>
+              </div>
+              <h2 className="font-heading text-xl md:text-2xl font-bold text-foreground mb-4">Core Insights at a Glance</h2>
+              <ul className="space-y-3">
+                {keyTakeaways.map((point, index) => (
+                  <li key={index} className="flex items-start gap-3 text-sm md:text-base text-foreground/85 leading-relaxed">
+                    <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <h2 className="font-heading text-xl md:text-2xl font-bold text-foreground mb-4">Core Insights at a Glance</h2>
-            <ul className="space-y-3">
-              {keyTakeaways.map((point, index) => (
-                <li key={index} className="flex items-start gap-3 text-sm md:text-base text-foreground/85 leading-relaxed">
-                  <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+          )}
 
           {/* Table of Contents (for long posts) */}
-          {headings.length > 2 && (
+          {post.slug !== "yoga-teacher-training-cost-bali" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>
@@ -1324,9 +1424,16 @@ export default function BlogPost() {
           {/* Article Content */}
           <div className="bg-card rounded-3xl p-8 md:p-12 lg:p-14 shadow-card border border-border/50">
             <div className="prose prose-lg max-w-none text-foreground/80">
-              <ReactMarkdown
-                remarkPlugins={[remarkGfm]}
-                components={{
+              {(post as any).htmlContent ? (
+                <div
+                  className="blog-html-content"
+                  onClick={handleContentClick}
+                  dangerouslySetInnerHTML={{ __html: (post as any).htmlContent }}
+                />
+              ) : (
+                <ReactMarkdown
+                  remarkPlugins={[remarkGfm]}
+                  components={{
                   h2: ({ node, children, ...props }) => {
                     const text = String(children).replace(/[*_~`]/g, '').trim();
                     const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -1445,6 +1552,7 @@ export default function BlogPost() {
               >
                 {post.content}
               </ReactMarkdown>
+              )}
             </div>
 
             {/* Author E-E-A-T Bio Card */}

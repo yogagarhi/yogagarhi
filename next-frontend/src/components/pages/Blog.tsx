@@ -11,6 +11,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Yoga Teacher Training Cost in Bali (2027): Full Price Guide",
+    excerpt: "What does yoga teacher training in Bali cost in 2027? Real prices, what's included, a full trip budget and how to compare schools before you pay.",
+    date: "March 15, 2027",
+    image: "/images/blogs/yoga-teacher-training-cost-bali-poster.png",
+    slug: "yoga-teacher-training-cost-bali",
+    imageAlt: "Yoga teacher training cost in Bali 2027 price guide by Yogagarhi, with a teacher training group in Bali"
+  },
+  {
     title: "How to Become a Yoga Instructor: Step-by-Step Guide (2027)",
     excerpt: "Learn how to become a yoga instructor with this step-by-step guide for 2027: training, skills, Yoga Alliance credential updates and your first class.",
     date: "March 1, 2027",

@@ -2287,6 +2287,19 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       >
                         {tCommon("applyNow")}
                       </Button>
+
+                      {locale === "en" && (
+                        <p className="text-xs text-muted-foreground text-center mt-3 leading-relaxed">
+                          Planning your budget? See our{" "}
+                          <Link
+                            href="/blogs/yoga-teacher-training-cost-bali"
+                            className="text-primary hover:underline font-medium"
+                          >
+                            full cost breakdown for yoga teacher training in Bali
+                          </Link>
+                          .
+                        </p>
+                      )}
                     </div>
                   </div>
                 </div>
