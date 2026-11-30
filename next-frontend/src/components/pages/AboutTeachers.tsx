@@ -16,6 +16,7 @@ const rahulJiImg = getCloudinaryImage("rahul-ji-hd.png");
 const rohitJiImg = getCloudinaryImage("rohit-ji-hd.png");
 const abhishekJiImg = getCloudinaryImage("abhishek-ji-hd.png");
 const ankitJiImg = getCloudinaryImage("ankit-ji-hd.png");
+const gauravJiImg = "/images/teachers/gaurav.webp";
 
 // Lotus SVG decoration
 const LotusDecor = ({ className }: { className?: string }) => (
@@ -193,6 +194,14 @@ export default function AboutTeachers() {
       shortDesc: t("ankitShort"),
       fullDesc: t("ankitFull"),
       specialties: [t("ankitSpec1"), t("ankitSpec2"), t("ankitSpec3")],
+    },
+    {
+      name: "Gaurav",
+      role: t("gauravRole"),
+      image: gauravJiImg,
+      shortDesc: t("gauravShort"),
+      fullDesc: t("gauravFull"),
+      specialties: [t("gauravSpec1"), t("gauravSpec2"), t("gauravSpec3")],
     },
   ];
 

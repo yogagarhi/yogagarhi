@@ -9,6 +9,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
     const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+        "yoga-teacher-training-schedule": {
+            title: "Yoga Teacher Training Schedule: 200-Hour Day, Week & Month",
+            description: "What does a 200-hour yoga teacher training schedule look like? See a sample day, week and month for intensive, weekend and online formats.",
+            image: "https://www.yogagarhi.com/images/blogs/yoga-teacher-training-schedule-poster.png",
+            imageAlt: "Yoga teacher training schedule: a 200-hour day, week and month at Yogagarhi",
+        },
+        "what-is-ryt-200": {
+            title: "What Is RYT 200? Yoga Alliance Certification Explained",
+            description: "What does RYT 200 mean, how is it different from your school certificate, and how do you register with Yoga Alliance? A clear guide, updated for 2027.",
+            image: "https://www.yogagarhi.com/images/blogs/what-is-ryt-200-poster.png",
+            imageAlt: "What Is RYT 200? Yoga Alliance Certification Explained by Yogagarhi",
+        },
         "yoga-teacher-training-cost-bali": {
             title: "Yoga Teacher Training Cost in Bali (2027): Full Price Guide",
             description: "What does yoga teacher training in Bali cost in 2027? Real prices, what's included, a full trip budget and how to compare schools before you pay.",
@@ -50,7 +62,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = slug === "yoga-teacher-training-cost-bali"
+    const finalTitle = (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
@@ -77,8 +89,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             images: [
                 {
                     url: meta.image || "https://www.yogagarhi.com/og-image.jpg",
-                    width: slug === "yoga-teacher-training-cost-bali" ? 1024 : 1200,
-                    height: slug === "yoga-teacher-training-cost-bali" ? 537 : 630,
+                    width: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule") ? 1024 : 1200,
+                    height: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule") ? 537 : 630,
                     alt: meta.imageAlt || meta.title,
                 },
             ],

@@ -65,6 +65,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-schedule',
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/yoga-teacher-training-schedule-poster.png']
+        },
+        {
+            url: 'https://www.yogagarhi.com/blogs/what-is-ryt-200',
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/what-is-ryt-200-poster.png']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-cost-bali',
             lastModified: new Date(),
             changeFrequency: 'weekly',

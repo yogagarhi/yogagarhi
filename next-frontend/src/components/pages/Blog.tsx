@@ -11,6 +11,22 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Yoga Teacher Training Schedule: 200-Hour Day, Week & Month",
+    excerpt: "What does a 200-hour yoga teacher training schedule look like? See a sample day, week and month for intensive, weekend and online formats.",
+    date: "March 20, 2027",
+    image: "/images/blogs/yoga-teacher-training-schedule-poster.png",
+    slug: "yoga-teacher-training-schedule",
+    imageAlt: "Yoga teacher training schedule: a 200-hour day, week and month at Yogagarhi"
+  },
+  {
+    title: "What Is RYT 200? Yoga Alliance Certification Explained",
+    excerpt: "What does RYT 200 mean, how is it different from your school certificate, and how do you register with Yoga Alliance? A clear guide, updated for 2027.",
+    date: "March 18, 2027",
+    image: "/images/blogs/what-is-ryt-200-poster.png",
+    slug: "what-is-ryt-200",
+    imageAlt: "What Is RYT 200? Yoga Alliance Certification Explained by Yogagarhi"
+  },
+  {
     title: "Yoga Teacher Training Cost in Bali (2027): Full Price Guide",
     excerpt: "What does yoga teacher training in Bali cost in 2027? Real prices, what's included, a full trip budget and how to compare schools before you pay.",
     date: "March 15, 2027",

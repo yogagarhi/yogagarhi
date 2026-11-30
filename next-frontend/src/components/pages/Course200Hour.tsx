@@ -2073,6 +2073,19 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                 {t("sunday.note")}
               </p>
 
+              {locale === "en" && (
+                <p className="mt-3 text-center text-sm text-muted-foreground">
+                  Want to explore how classes and study hours are structured across an intensive? Read our guide to{" "}
+                  <Link
+                    href="/blogs/yoga-teacher-training-schedule"
+                    className="text-primary hover:underline font-medium"
+                  >
+                    see a sample yoga teacher training schedule
+                  </Link>
+                  .
+                </p>
+              )}
+
               {/* Sunday Schedule CTA Button */}
               <div className="flex flex-col items-center gap-6 mt-8">
                 <Button
@@ -3225,6 +3238,13 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       className="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-4 transition-colors"
                     >
                       step-by-step guide to becoming a yoga instructor
+                    </Link>
+                    . Want to understand the certification registry? Read our guide on{" "}
+                    <Link
+                      href="/blogs/what-is-ryt-200"
+                      className="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-4 transition-colors"
+                    >
+                      what RYT 200 means
                     </Link>
                     .
                   </p>

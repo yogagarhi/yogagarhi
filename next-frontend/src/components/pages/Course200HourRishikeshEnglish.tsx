@@ -2055,6 +2055,17 @@ export default function Course200HourRishikesh({ initialBatches, syllabusSlot }:
                 Sunday is a full day off for rest, self-study, or optional excursions.
               </p>
 
+              <p className="mt-3 text-center text-sm text-muted-foreground">
+                Wondering how the rhythm unfolds across days and weeks? Explore our complete breakdown of{" "}
+                <Link
+                  href="/blogs/yoga-teacher-training-schedule"
+                  className="text-primary hover:underline font-medium"
+                >
+                  what a typical training day looks like
+                </Link>
+                .
+              </p>
+
               {/* Sunday Schedule CTA Button */}
               <div className="flex flex-col items-center gap-6 mt-8">
                 <Button
@@ -2876,6 +2887,19 @@ export default function Course200HourRishikesh({ initialBatches, syllabusSlot }:
               <div className="flex flex-wrap justify-center items-center gap-6 md:gap-8">
                                 <Image src={yaRys200} alt="RYS 200" width={96} height={96} className="w-auto object-contain hover:scale-110 transition-transform duration-300" />
                 <Image src={yaRyt200} alt="RYT 200" width={96} height={96} className="w-auto object-contain hover:scale-110 transition-transform duration-300" />
+              </div>
+
+              <div className="mt-8 pt-2">
+                <p className="text-white/80 text-sm">
+                  Want to know how school certificates differ from registration? Read our complete guide with{" "}
+                  <Link
+                    href="/blogs/what-is-ryt-200"
+                    className="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-4 transition-colors"
+                  >
+                    RYT 200 explained
+                  </Link>
+                  .
+                </p>
               </div>
             </div>
           </div>
