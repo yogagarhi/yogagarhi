@@ -45,14 +45,14 @@ export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSe
         <div className="max-w-5xl mx-auto">
           {/* Section Header */}
           <div className="text-center mb-10">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider mb-2">
               <Video className="w-3.5 h-3.5" />
               <span>{t("videoStoriesBadge")}</span>
             </span>
-            <h2 className="font-heading text-2xl md:text-3xl lg:text-4xl font-bold text-foreground">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground">
               {t("videoStoriesHeading")}
             </h2>
-            <p className="text-xs md:text-sm text-muted-foreground mt-2 max-w-xl mx-auto">
+            <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground mt-2 max-w-[70ch] mx-auto">
               {t("videoStoriesSub")}
             </p>
           </div>
@@ -80,21 +80,21 @@ export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSe
                         <Star key={i} className="w-4 h-4 text-amber-500 fill-amber-500" />
                       ))}
                     </div>
-                    <p className="text-xs md:text-sm text-muted-foreground italic leading-relaxed">
+                    <p className="text-base md:text-[17px] text-muted-foreground italic leading-[1.65] max-w-[70ch]">
                       &ldquo;{rev.quote}&rdquo;
                     </p>
                   </div>
 
                   <div className="mt-4 pt-4 border-t border-border/50 flex items-center justify-between">
                     <div>
-                      <h3 className="font-heading font-bold text-sm text-foreground">
+                      <h3 className="font-heading font-bold text-[20px] md:text-[22px] text-foreground">
                         {rev.name}
                       </h3>
-                      <p className="text-[11px] text-muted-foreground">
+                      <p className="text-sm text-muted-foreground">
                         {rev.country} • {rev.role}
                       </p>
                     </div>
-                    <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-green-500/10 text-green-600 border border-green-500/20">
+                    <span className="text-sm uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-full bg-green-500/10 text-green-800 border border-green-600/20">
                       {t("verifiedGraduate")}
                     </span>
                   </div>
@@ -106,17 +106,17 @@ export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSe
           {/* Book a Free Video Call Banner */}
           <div className="rounded-2xl bg-secondary/50 border border-primary/20 p-6 text-center max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="text-left">
-              <h3 className="font-heading text-base md:text-lg font-bold text-foreground">
+              <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground">
                 {t("speakTeacherTitle")}
               </h3>
-              <p className="text-xs text-muted-foreground mt-0.5">
+              <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground mt-0.5 max-w-[70ch]">
                 {t("speakTeacherDesc")}
               </p>
             </div>
             <Button
               size="lg"
               onClick={onBookCall}
-              className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-xs md:text-sm flex-shrink-0 shadow-md"
+              className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-sm flex-shrink-0 shadow-md"
             >
               <Calendar className="w-4 h-4 mr-2" />
               {t("whyYogaGarhiBox.bookFreeCall")}

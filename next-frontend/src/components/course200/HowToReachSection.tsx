@@ -29,14 +29,14 @@ export default function HowToReachSection({ locale }: HowToReachSectionProps = {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-14">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider mb-2">
               <MapPin className="w-3.5 h-3.5" />
               <span>{ui.badge}</span>
             </span>
-            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-4">
               {ui.titleBali}
             </h2>
-            <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
+            <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
               {ui.subtitleBali}
             </p>
           </div>
@@ -48,15 +48,15 @@ export default function HowToReachSection({ locale }: HowToReachSectionProps = {
                   <Plane className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-heading text-lg font-bold text-foreground">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground">
                     {ui.airportTransfers}
                   </h3>
-                  <p className="text-xs text-primary font-semibold uppercase tracking-wider mt-0.5">
+                  <p className="text-sm text-primary font-semibold uppercase tracking-wider mt-0.5">
                     {HOW_TO_REACH.nearestAirport}
                     {HOW_TO_REACH.airportDistanceKm && ` • approx ${HOW_TO_REACH.airportDistanceKm} km`}
                   </p>
                   {HOW_TO_REACH.airportPickupDetails && (
-                    <p className="text-xs md:text-sm text-muted-foreground mt-2 leading-relaxed">
+                    <p className="text-base md:text-[17px] text-muted-foreground mt-2 leading-[1.65] max-w-[70ch]">
                       {HOW_TO_REACH.airportPickupDetails}
                     </p>
                   )}
@@ -70,16 +70,16 @@ export default function HowToReachSection({ locale }: HowToReachSectionProps = {
                   <Clock className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-heading text-lg font-bold text-foreground">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground">
                     {ui.checkInOut}
                   </h3>
-                  <p className="text-xs text-muted-foreground mt-2 leading-relaxed">
+                  <p className="text-base md:text-[17px] text-muted-foreground mt-2 leading-[1.65] max-w-[70ch]">
                     {HOW_TO_REACH.checkInTime && `Check-in: ${HOW_TO_REACH.checkInTime}`}
                     {HOW_TO_REACH.checkInTime && HOW_TO_REACH.checkOutTime && " • "}
                     {HOW_TO_REACH.checkOutTime && `Check-out: ${HOW_TO_REACH.checkOutTime}`}
                   </p>
                   {HOW_TO_REACH.arrivalDayDetails && (
-                    <p className="text-xs md:text-sm text-muted-foreground mt-2 leading-relaxed">
+                    <p className="text-base md:text-[17px] text-muted-foreground mt-2 leading-[1.65] max-w-[70ch]">
                       {HOW_TO_REACH.arrivalDayDetails}
                     </p>
                   )}

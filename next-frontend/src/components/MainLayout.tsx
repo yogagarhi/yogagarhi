@@ -87,9 +87,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
     ].includes(normalizedPathname);
 
     const mainPadding = !hideHeader
-        ? PROMO_OFFER.enabled
-            ? ' pt-[144px] min-[375px]:pt-[154px] sm:pt-[104px]'
-            : ' pt-[64px] min-[375px]:pt-[72px] sm:pt-[80px]'
+        ? ' pt-[140px] min-[375px]:pt-[134px] min-[1200px]:pt-[112px]'
         : '';
 
     return (

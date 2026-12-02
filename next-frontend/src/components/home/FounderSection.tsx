@@ -43,7 +43,7 @@ export default function FounderSection({
               {t("meetTeacher")}
             </span>
 
-            <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-2">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-2">
               Yogacharya Sachin
             </h2>
             <p className="text-primary font-medium text-lg">{t("role")}</p>
@@ -97,12 +97,12 @@ export default function FounderSection({
                     className="flex items-center gap-2 bg-secondary/50 px-3 py-1.5 md:px-4 md:py-2 rounded-full"
                   >
                     <item.icon className="w-3.5 h-3.5 md:w-4 md:h-4 text-primary" />
-                    <span className="text-xs md:text-sm font-medium text-foreground">{item.label}</span>
+                    <span className="text-sm font-medium text-foreground">{item.label}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="space-y-5 text-muted-foreground leading-relaxed mb-8">
+              <div className="space-y-5 text-base md:text-[17px] text-muted-foreground leading-[1.65] max-w-[70ch] mb-8">
                 <p>
                   {t("bio.p1Part1")}<em className="text-foreground font-medium">{t("bio.p1Em")}</em>{t("bio.p1Part2")}
                 </p>

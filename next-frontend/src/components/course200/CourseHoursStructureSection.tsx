@@ -17,14 +17,14 @@ export default function CourseHoursStructureSection({ namespace = "course200" }:
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider mb-2">
               <Clock className="w-3.5 h-3.5" />
               <span>{t("badge")}</span>
             </span>
-            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-4">
               {t("heading")}
             </h2>
-            <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
+            <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
               {t("sub")}
             </p>
           </div>
@@ -35,13 +35,13 @@ export default function CourseHoursStructureSection({ namespace = "course200" }:
                 <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mx-auto mb-4">
                   <UserCheck className="w-6 h-6" />
                 </div>
-                <h3 className="font-heading text-2xl font-bold text-foreground">
+                <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground">
                   {HOURS_BREAKDOWN.contactHours} {t("hoursUnit")}
                 </h3>
-                <p className="text-xs uppercase tracking-wider font-semibold text-primary mt-1">
+                <p className="text-sm uppercase tracking-wider font-semibold text-primary mt-1">
                   {t("contactHours")}
                 </p>
-                <p className="text-xs text-muted-foreground mt-2">
+                <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground mt-2">
                   {t("contactHoursDesc")}
                 </p>
               </div>
@@ -52,13 +52,13 @@ export default function CourseHoursStructureSection({ namespace = "course200" }:
                 <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mx-auto mb-4">
                   <BookOpen className="w-6 h-6" />
                 </div>
-                <h3 className="font-heading text-2xl font-bold text-foreground">
+                <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground">
                   {HOURS_BREAKDOWN.selfStudyHours} {t("hoursUnit")}
                 </h3>
-                <p className="text-xs uppercase tracking-wider font-semibold text-primary mt-1">
+                <p className="text-sm uppercase tracking-wider font-semibold text-primary mt-1">
                   {t("selfStudy")}
                 </p>
-                <p className="text-xs text-muted-foreground mt-2">
+                <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground mt-2">
                   {t("selfStudyDesc")}
                 </p>
               </div>
@@ -68,13 +68,13 @@ export default function CourseHoursStructureSection({ namespace = "course200" }:
               <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mx-auto mb-4">
                 <Layers className="w-6 h-6" />
               </div>
-              <h3 className="font-heading text-2xl font-bold text-foreground">
+              <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground">
                 {HOURS_BREAKDOWN.totalHours || 200} {t("hoursUnit")}
               </h3>
-              <p className="text-xs uppercase tracking-wider font-semibold text-primary mt-1">
+              <p className="text-sm uppercase tracking-wider font-semibold text-primary mt-1">
                 {t("totalCert")}
               </p>
-              <p className="text-xs text-muted-foreground mt-2">
+              <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground mt-2">
                 {t("totalCertDesc")}
               </p>
             </div>

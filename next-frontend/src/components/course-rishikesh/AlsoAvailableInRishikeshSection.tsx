@@ -38,14 +38,14 @@ export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailabl
         <div className="max-w-6xl mx-auto">
           {/* Header */}
           <div className="text-center mb-14">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-3">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider mb-3">
               <Mountain className="w-3.5 h-3.5" />
               <span>{data.badge}</span>
             </span>
-            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-4">
               {data.title}
             </h2>
-            <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
+            <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
               {data.subtitle}
             </p>
             <div className="w-20 h-1 bg-primary mx-auto rounded-full mt-4" />
@@ -72,17 +72,17 @@ export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailabl
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
                       />
-                      <div className="absolute top-3 right-3 px-3 py-1 rounded-full bg-black/70 backdrop-blur-md text-white text-xs font-bold">
+                      <div className="absolute top-3 right-3 px-3 py-1 rounded-full bg-black/70 backdrop-blur-md text-white text-sm font-bold">
                         {data.fromText} {course.price}
                       </div>
-                      <div className="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-primary/90 text-primary-foreground text-[11px] font-bold flex items-center gap-1">
+                      <div className="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-primary/90 text-primary-foreground text-sm font-bold flex items-center gap-1">
                         <MapPin className="w-3 h-3" />
                         <span>{data.location}</span>
                       </div>
                     </div>
 
                     <div className="p-6">
-                      <div className="flex items-center gap-4 text-xs text-muted-foreground mb-2">
+                      <div className="flex items-center gap-4 text-sm text-muted-foreground mb-2">
                         <span className="flex items-center gap-1">
                           <Clock className="w-3.5 h-3.5 text-primary" />
                           {course.duration}
@@ -93,11 +93,11 @@ export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailabl
                         </span>
                       </div>
 
-                      <h3 className="font-heading text-lg font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                      <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                         {course.title}
                       </h3>
 
-                      <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
+                      <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65]">
                         {course.description}
                       </p>
                     </div>
@@ -106,7 +106,7 @@ export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailabl
                   <div className="p-6 pt-0">
                     <Link
                       href={href}
-                      className="w-full py-3 px-4 rounded-xl bg-secondary hover:bg-primary hover:text-primary-foreground text-foreground text-xs md:text-sm font-bold flex items-center justify-center gap-2 transition-all"
+                      className="w-full py-3 px-4 rounded-xl bg-secondary hover:bg-primary hover:text-primary-foreground text-foreground text-sm font-bold flex items-center justify-center gap-2 transition-all"
                     >
                       <span>{data.exploreBtn}</span>
                       <ArrowRight className="w-4 h-4" />

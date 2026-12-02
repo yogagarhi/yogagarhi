@@ -81,7 +81,7 @@ export default function RoomCard({ room, onBookNow }: { room: any, onBookNow: ()
                 {/* Badge */}
                 {room.badge && (
                     <div className="absolute top-3 left-3 z-10">
-                        <span className={`px-3 py-1 text-xs font-semibold rounded-full ${room.isPopular
+                        <span className={`px-3 py-1 text-sm font-semibold rounded-full ${room.isPopular
                             ? 'bg-primary text-primary-foreground'
                             : 'bg-foreground/80 text-background'
                             }`}>
@@ -130,10 +130,10 @@ export default function RoomCard({ room, onBookNow }: { room: any, onBookNow: ()
             <div className="p-5">
                 {/* Header */}
                 <div className="flex items-center justify-between mb-3">
-                    <h3 className="font-heading text-lg font-bold text-foreground">{room.title}</h3>
+                    <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground">{room.title}</h3>
                     <div className="flex items-center gap-1 text-muted-foreground">
                         <Users className="w-4 h-4" />
-                        <span className="text-xs">
+                        <span className="text-sm">
                             {typeof room.beds === 'number'
                                 ? `${room.beds} ${room.beds === 1 ? (tAcc?.("bed1") || 'bed') : (tAcc?.("bedsMore") || 'beds')}`
                                 : room.beds}
@@ -142,7 +142,7 @@ export default function RoomCard({ room, onBookNow }: { room: any, onBookNow: ()
                 </div>
 
                 {/* Description */}
-                <p className="text-muted-foreground text-sm mb-4 leading-relaxed">
+                <p className="text-muted-foreground text-base md:text-[17px] mb-4 leading-[1.65] max-w-[70ch]">
                     {room.description}
                 </p>
 
@@ -151,7 +151,7 @@ export default function RoomCard({ room, onBookNow }: { room: any, onBookNow: ()
                     {room.features.map((feature: string) => (
                         <span
                             key={feature}
-                            className="px-2.5 py-1 bg-secondary text-secondary-foreground text-xs rounded-md"
+                            className="px-2.5 py-1 bg-secondary text-secondary-foreground text-sm rounded-md"
                         >
                             {feature}
                         </span>
@@ -167,7 +167,7 @@ export default function RoomCard({ room, onBookNow }: { room: any, onBookNow: ()
                         <p className="font-heading text-3xl md:text-4xl font-bold text-primary">{room.price}</p>
                     </div>
                     {(room.showComparePrice !== undefined ? room.showComparePrice : SHOW_COMPARE_PRICE) && (
-                        <span className="px-2.5 py-1 bg-primary/10 text-primary text-xs font-medium rounded-md">
+                        <span className="px-2.5 py-1 bg-primary/10 text-primary text-sm font-medium rounded-md">
                             {room.discountText || `${tCommon("save")} 20%`}
                         </span>
                     )}

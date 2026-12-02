@@ -125,10 +125,10 @@ export default function StudentStoriesSection({ initialVisibleCount }: StudentSt
             <div className="w-2 h-2 bg-primary rounded-full animate-pulse" />
             <span className="text-primary font-medium text-sm">{t("badge")}</span>
           </div>
-          <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+          <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-4">
             {t("title")}
           </h2>
-          <p className="text-muted-foreground leading-relaxed">
+          <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] max-w-[70ch]">
             {t("sub")}
           </p>
         </div>

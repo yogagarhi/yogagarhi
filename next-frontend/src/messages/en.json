@@ -718,7 +718,7 @@
       "time8": "04:30 PM",
       "act8": "Teaching Methodology & Alignment Clinic",
       "time9": "06:00 PM",
-      "act9": "Evening Practice (Ashtanga / Yin / Restorative)",
+      "act9": "Ashtanga & Iyengar with Yoga Therapy",
       "time10": "07:30 PM",
       "act10": "Sattvic Dinner",
       "time11": "09:00 PM",
@@ -733,7 +733,7 @@
       "lunch": "Sattvic Lunch & Personal Rest",
       "anatomyClass": "Applied Anatomy & Biomechanics",
       "methodologyClass": "Alignment, Adjustments & Teaching Practice",
-      "eveningAsana": "Ashtanga & Alignment with Props",
+      "eveningAsana": "Ashtanga & Iyengar with Yoga Therapy",
       "dinner": "Nourishing Dinner",
       "selfStudy": "Self-Study / Silence & Rest"
     },
@@ -794,7 +794,7 @@
     "faqs": [
       {
         "question": "Is this 200-Hour Yoga Teacher Training suitable for beginners?",
-        "answer": "Yes, this course is great for beginners. We build your practice step by step from basic postures to intermediate flows. You also get free access to our online preparation course to build strength and flexibility before you fly to Bali."
+        "answer": "Yes, this course is great for beginners. We build your practice step by step from basic postures to intermediate flows. You also get free access to our online preparation course to build strength and flexibility before you fly to Bali. New to teaching? Start with our step-by-step guide on how to become a yoga instructor."
       },
       {
         "question": "What styles of yoga are taught in this 200-Hour TTC?",
@@ -827,6 +827,18 @@
       {
         "question": "What kind of food is served during the training?",
         "answer": "We serve three fresh, delicious vegetarian and vegan meals each day. Our kitchen uses local organic produce and follows Ayurvedic principles. Every meal is wholesome, balanced, and easy to digest to keep your energy high."
+      },
+      {
+        "question": "How do I get to the ashram from Bali airport?",
+        "answer": "Fly into Ngurah Rai International Airport (DPS) in Denpasar. From the airport it is around 1.5 to 2 hours by car to Gianyar. Airport pickup from DPS is included for residential packages; tuition-only students can arrange a transfer or book an airport taxi directly."
+      },
+      {
+        "question": "What is the best month for yoga teacher training in Bali?",
+        "answer": "April to October offers the driest weather and mild humidity, ideal for outdoor practice and coastal excursions. November to March brings warmer afternoons and short tropical showers, quieter beaches and lush greenery."
+      },
+      {
+        "question": "Do I need a visa for Bali?",
+        "answer": "Most nationalities can get an Indonesian e-VOA (Electronic Visa on Arrival) or visa on arrival for 30 days, which covers our 24-day course. Always check your passport's current entry rules with official Indonesian immigration before travelling."
       }
     ],
     "hero": {

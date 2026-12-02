@@ -30,8 +30,34 @@ import { getCloudinaryImage } from "@/utils/cloudinary";
 import { BATCHES_SOUND_HEALING_RISHIKESH, CourseBatch } from "@/constants/courseDates";
 import { useEnrollment } from "@/components/EnrollmentDialog";
 
-// Reused Cloudinary assets
-const heroImage = getCloudinaryImage("activity-sound-healing.jpg");
+// Hero & Sound Healing gallery assets
+const heroImage = "/images/sound-healing/sound-healing-hero.jpg";
+const shalaGallery = [
+  {
+    src: "/images/sound-healing/group-sound-bath-session.jpg",
+    alt: "Students resting in a group sound bath session around a sacred marigold and singing bowl mandala in Rishikesh",
+    caption: "Group Sound Bath Immersion",
+    objectPos: "object-center",
+  },
+  {
+    src: "/images/sound-healing/head-bowl-sound-therapy.jpg",
+    alt: "Hands-on cranial singing bowl vibration therapy with a partner during Rishikesh training",
+    caption: "Partner Bowl Resonance Practice",
+    objectPos: "object-center",
+  },
+  {
+    src: "/images/sound-healing/singing-bowl-practice-closeup.jpg",
+    alt: "Close-up of traditional hand-hammered Himalayan singing bowl played with mallet and striker",
+    caption: "Precision Acoustic Technique",
+    objectPos: "object-[center_65%]",
+  },
+  {
+    src: "/images/sound-healing/havan-fire-ceremony.jpg",
+    alt: "Sacred Vedic Havan fire ceremony at the Rishikesh ashram",
+    caption: "Sacred Havan & Mantra Ritual",
+    objectPos: "object-center",
+  },
+];
 const bowlDetailImage = getCloudinaryImage("workshop-sound-healing-update.png");
 const himalayanLineage = getCloudinaryImage("himalayan-lineage.jpg");
 const doubleBedroom1 = getCloudinaryImage("double-bedroom-1.png");
@@ -105,7 +131,7 @@ export default function SoundHealingCourseRishikesh() {
   return (
     <div className="bg-background text-foreground min-h-screen">
       {/* 1. HERO SECTION */}
-      <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden pt-28 sm:pt-32 pb-16 bg-gradient-to-b from-primary/5 via-background to-background">
+      <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden pt-28 sm:pt-32 pb-16 bg-[#132124]">
         <div className="absolute inset-0 z-0">
           <Image
             src={heroImage}
@@ -113,30 +139,30 @@ export default function SoundHealingCourseRishikesh() {
             fill
             priority
             sizes="100vw"
-            className="object-cover opacity-20 filter brightness-95"
+            className="object-cover object-center opacity-100"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-black/70" />
         </div>
 
         <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-5xl">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/15 border border-accent/30 text-accent font-semibold text-xs sm:text-sm tracking-wide uppercase mb-6 shadow-sm">
-            <Sparkles className="w-4 h-4 text-accent" />
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-400/20 backdrop-blur-sm border border-amber-300/40 text-amber-200 font-semibold text-xs sm:text-sm tracking-wide uppercase mb-6 shadow-sm">
+            <Sparkles className="w-4 h-4 text-amber-300" />
             <span>50-Hour Residential Certification • Level 1–3</span>
           </div>
 
           {/* H1 */}
-          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.15] mb-6">
+          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-6 drop-shadow-md">
             Sound Healing Course in Rishikesh
           </h1>
 
           {/* 1-Line Promise & First 100 Words Intro */}
-          <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-6 font-medium">
+          <p className="text-base sm:text-lg md:text-xl text-white/95 max-w-3xl mx-auto leading-relaxed mb-6 font-medium drop-shadow-sm">
             Immerse yourself in authentic Himalayan singing bowl therapy, chakra resonance, and nada yoga roots on the banks of the sacred Ganges River. Master professional Level 1–3 sound healing certification from €590 in Rishikesh, India.
           </p>
 
-          <p className="text-xs sm:text-sm text-foreground/80 max-w-2xl mx-auto mb-8 bg-card/60 backdrop-blur-sm border border-border/40 py-2.5 px-4 rounded-xl">
-            <span className="font-semibold text-primary">Next 2027 Cohort:</span> March 24 – March 30, 2027 • Double Sharing: <span className="font-bold text-foreground">€590</span> | Private Room: <span className="font-bold text-foreground">€750</span>
+          <p className="text-xs sm:text-sm text-white/95 max-w-2xl mx-auto mb-8 bg-black/45 backdrop-blur-md border border-white/20 py-2.5 px-4 rounded-xl">
+            <span className="font-semibold text-amber-300">Next 2027 Cohort:</span> March 24 – March 30, 2027 • Double Sharing: <span className="font-bold text-white">€590</span> | Private Room: <span className="font-bold text-white">€750</span>
           </p>
 
           {/* CTA Buttons */}
@@ -150,7 +176,7 @@ export default function SoundHealingCourseRishikesh() {
             </button>
             <button
               onClick={handleWhatsApp}
-              className="w-full sm:w-auto px-8 py-4 rounded-xl bg-card border-2 border-border hover:border-primary/40 text-foreground font-semibold hover:bg-secondary/50 transition-all flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/95 hover:bg-white text-foreground font-semibold shadow-lg transition-all flex items-center justify-center gap-2"
             >
               <MessageCircle className="w-5 h-5 text-green-600" />
               <span>Inquire via WhatsApp</span>
@@ -212,6 +238,40 @@ export default function SoundHealingCourseRishikesh() {
             <p>
               In our <strong>sound healing course in Rishikesh</strong>, we honor both the mystical heritage of traditional Vedic sound and modern psychoacoustic understanding. We approach sound therapy as a non-invasive complementary wellness discipline that may support stress relief, emotional catharsis, enhanced meditative focus, and balanced vital prana without making unsubstantiated curative claims.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* GALLERY: INSIDE THE SOUND HEALING SHALA */}
+      <section className="py-16 bg-secondary/15 border-t border-border/40">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="text-center mb-10">
+            <span className="text-xs font-bold uppercase tracking-widest text-primary">Hands-On Practice & Ceremony</span>
+            <h2 className="font-heading text-2xl sm:text-3xl font-bold text-foreground mt-2">
+              Inside Our Rishikesh Sound Healing Training
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {shalaGallery.map((photo, idx) => (
+              <div
+                key={idx}
+                className="group rounded-2xl overflow-hidden border border-border/70 bg-card shadow-sm hover:shadow-md transition-all"
+              >
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-muted">
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className={`object-cover ${photo.objectPos} group-hover:scale-105 transition-transform duration-500`}
+                  />
+                </div>
+                <p className="px-4 py-3 text-sm font-medium text-foreground text-center">
+                  {photo.caption}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

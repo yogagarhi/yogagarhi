@@ -11,6 +11,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Yoga Teacher Training Retreat Abroad: Bali vs India 2027",
+    excerpt: "Planning a yoga teacher training retreat abroad? Compare Bali vs India, see a sample day, the 10 questions to ask, red flags, costs and how to choose a school.",
+    date: "December 1, 2026",
+    image: "/images/blogs/yoga-teacher-training-retreat-abroad-poster.jpg",
+    slug: "yoga-teacher-training-retreat-abroad",
+    imageAlt: "Yoga teacher training retreat abroad guide comparing Bali vs India by Yogagarhi"
+  },
+  {
     title: "Yoga Teacher Training Schedule: 200-Hour Day, Week & Month",
     excerpt: "What does a 200-hour yoga teacher training schedule look like? See a sample day, week and month for intensive, weekend and online formats.",
     date: "March 20, 2027",

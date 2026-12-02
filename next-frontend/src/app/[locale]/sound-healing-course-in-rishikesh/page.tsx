@@ -40,9 +40,9 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: "https://res.cloudinary.com/dphocpt generic/image/upload/activity-sound-healing.jpg",
-          width: 1200,
-          height: 630,
+          url: "https://www.yogagarhi.com/images/sound-healing/sound-healing-hero.jpg",
+          width: 1024,
+          height: 738,
           alt: "Sound Healing Course in Rishikesh - Singing Bowls Training at YogaGarhi",
         },
       ],

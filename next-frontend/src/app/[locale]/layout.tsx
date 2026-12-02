@@ -1,7 +1,6 @@
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "../globals.css";
 import type { Metadata } from "next";
-import { headers } from "next/headers";
 import MainLayout from "@/components/MainLayout";
 import { Providers } from "@/components/Providers";
 import UtmTracker from "@/components/UtmTracker";
@@ -158,8 +157,6 @@ export default async function LocaleLayout({
   }
 
   const messages: any = await getMessages();
-  const headerList = await headers();
-  const currentPath = headerList.get("x-pathname") || headerList.get("x-invoke-path") || "";
   const docLang = locale;
 
   // Pick only layout messages for root client provider to keep First Load JS & HTML payload tiny

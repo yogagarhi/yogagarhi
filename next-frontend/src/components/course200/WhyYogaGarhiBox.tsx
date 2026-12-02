@@ -2,6 +2,7 @@
 import React from "react";
 import { Users, GraduationCap, Video, RefreshCw, Sparkles, CheckCircle2 } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { isSaleLive } from "@/config/bali200";
 
 interface WhyYogaGarhiBoxProps {
   onCheckAvailability?: () => void;
@@ -45,14 +46,14 @@ export default function WhyYogaGarhiBox({ onCheckAvailability, onBookCall, names
         <div className="max-w-5xl mx-auto">
           {/* Section Header */}
           <div className="text-center mb-10">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-bold uppercase tracking-wider mb-3">
               <Sparkles className="w-3.5 h-3.5" />
               <span>{t("badge")}</span>
             </div>
-            <h2 className="font-heading text-2xl md:text-3xl lg:text-4xl font-bold text-foreground">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground">
               {t("heading")}
             </h2>
-            <p className="mt-2 text-sm md:text-base text-muted-foreground max-w-2xl mx-auto">
+            <p className="mt-2 text-base md:text-[17px] leading-[1.65] text-muted-foreground max-w-[70ch] mx-auto">
               {t("sub")}
             </p>
           </div>
@@ -71,14 +72,14 @@ export default function WhyYogaGarhiBox({ onCheckAvailability, onBookCall, names
                   </div>
                   <div>
                     <div className="flex items-center gap-2 mb-1">
-                      <span className="text-[10px] font-extrabold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full">
+                      <span className="text-sm font-extrabold uppercase tracking-wider text-primary bg-primary/10 px-2.5 py-0.5 rounded-full">
                         {pillar.highlight}
                       </span>
                     </div>
-                    <h3 className="font-heading text-base md:text-lg font-bold text-foreground mb-1">
+                    <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-1">
                       {pillar.title}
                     </h3>
-                    <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
+                    <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] max-w-[70ch]">
                       {pillar.description}
                     </p>
                   </div>
@@ -92,8 +93,8 @@ export default function WhyYogaGarhiBox({ onCheckAvailability, onBookCall, names
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div>
                 <div className="flex items-center gap-2 mb-2">
-                  <CheckCircle2 className="w-4 h-4 text-primary" />
-                  <span className="text-xs font-bold uppercase tracking-wider text-foreground">
+                  <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
+                  <span className="text-base font-bold uppercase tracking-wider text-foreground">
                     {t("pkgBadge")}
                   </span>
                 </div>
@@ -101,12 +102,24 @@ export default function WhyYogaGarhiBox({ onCheckAvailability, onBookCall, names
                   <span className="text-2xl md:text-3xl font-extrabold font-heading text-primary">
                     {t("tuitionFrom")}
                   </span>
-                  <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-green-500/10 text-green-600 border border-green-500/20">
-                    {t("saveEarlyBird")}
-                  </span>
+                  {isSaleLive() && (
+                    <span className="text-sm font-semibold px-2.5 py-0.5 rounded-full bg-green-500/10 text-green-800 border border-green-600/20">
+                      {t("saveEarlyBird")}
+                    </span>
+                  )}
                 </div>
-                <p className="text-xs text-muted-foreground mt-2">
-                  {t("breakdown")}
+                <p className="text-base md:text-[17px] leading-[1.65] text-foreground mt-2 max-w-[70ch]">
+                  {t("breakdown")
+                    .split(/(\$[\d,]+)/g)
+                    .map((part: string, idx: number) =>
+                      part.startsWith("$") ? (
+                        <strong key={idx} className="font-bold text-foreground">
+                          {part}
+                        </strong>
+                      ) : (
+                        part
+                      )
+                    )}
                 </p>
               </div>
 

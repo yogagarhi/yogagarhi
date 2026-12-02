@@ -9,10 +9,108 @@ import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import { Calendar, ArrowLeft, Clock, User, Share2, Sparkles, CheckCircle2 } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
+import YogaTeacherTrainingRetreatAbroadContent from "@/components/blog/YogaTeacherTrainingRetreatAbroadContent";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
+  {
+    title: "Yoga Teacher Training Retreat Abroad: Bali vs India 2027",
+    h1Title: "Yoga Teacher Training Retreat Abroad: How to Choose One (Bali vs India, 2027 Guide)",
+    breadcrumbTitle: "Yoga Teacher Training Retreat Abroad",
+    excerpt: "Planning a yoga teacher training retreat abroad? Compare Bali vs India, see a sample day, the 10 questions to ask, red flags, costs and how to choose a school.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 1, 2026",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    image: "/images/blogs/yoga-teacher-training-retreat-abroad-poster.jpg",
+    imageAlt: "Yoga teacher training retreat abroad guide comparing Bali vs India by Yogagarhi",
+    slug: "yoga-teacher-training-retreat-abroad",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "How long is a yoga teacher training retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A 200-hour retreat usually takes about three to four weeks of full-time study, though schedules vary by school. Our Bali program runs 24 Days and our Rishikesh program runs 22 Days / 21 Nights."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it better to do yoga teacher training in Bali or India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Neither is better for everyone. Bali tends to suit people who want a warm, international, wellness-focused setting, while India tends to suit people drawn to traditional practice, philosophy and meditation. Choose the school and teachers first, then the location."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between a yoga retreat and a yoga teacher training?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A yoga retreat is mainly for rest and practice, usually for a few days to two weeks. A teacher training is a structured course with lectures, practice teaching and assessments that ends with a certificate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to be advanced to join a teacher training retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Most schools ask for a regular practice and willingness to learn, not advanced poses. You should be comfortable attending a few classes a week before you arrive."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a certificate from a retreat abroad valid in the US?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your school's certificate shows you completed its training. Many US studios also look for Yoga Alliance registration, which is a separate step. Ask the school whether its program makes you eligible to register."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is included in the price of a yoga teacher training retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most include tuition, materials, accommodation and meals. Flights, visas, insurance and personal expenses are usually extra. Always get the inclusions in writing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a 300-hour yoga teacher training retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A 300-hour program is an advanced training for people who already hold a 200-hour certificate, and it usually runs for about four weeks or longer. Completing both can lead to the 500-hour level."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I travel alone to a teacher training retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, and most trainees do. You will be part of a group from the first day. Ask the school about airport pickup and arrival arrangements, especially for a late flight."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I work remotely during a teacher training retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not realistically. A full-time residential training fills most of the day, and trying to work as well usually means doing both badly. If you need to keep working, consider a part-time or online format."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I book?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many people book a few months ahead, especially for popular months. Booking early also gives you time to sort out your visa, flights and practice."
+        }
+      }
+    ],
+    content: ""
+  },
   {
     title: "Yoga Teacher Training Schedule: What a 200-Hour Day, Week and Month Look Like",
     h1Title: "Yoga Teacher Training Schedule: What a 200-Hour Day, Week and Month Look Like",
@@ -176,6 +274,7 @@ const blogPosts = [
 <li><strong>&ldquo;How long is yoga teacher training?&rdquo; depends on the format.</strong> The hours are the same, but the calendar time is not.</li>
 <li><strong>Part-time is not &ldquo;easier.&rdquo;</strong> It spreads out the work, but you need steady discipline for many months.</li>
 </ul>
+<p>If you are weighing up a residential immersion overseas against studying closer to home, see our complete guide on how to choose a <a href="https://www.yogagarhi.com/blogs/yoga-teacher-training-retreat-abroad">yoga teacher training retreat</a>.</p>
 <h2 id="curriculum">What fills the 200 hours</h2>
 <p>Here is how a typical registered 200-hour program divides its time, based on the Yoga Alliance standards:</p>
 <div class="table-wrapper"><table style="width: 100%;">
@@ -1622,7 +1721,11 @@ export default function BlogPost() {
             "image": typeof post.image === "string" ? (post.image.startsWith("http") ? post.image : `https://www.yogagarhi.com${post.image}`) : ((post.image as any)?.src || "https://www.yogagarhi.com/og-image.jpg"),
             "datePublished": (post as any).datePublished || "2025-01-05",
             "dateModified": (post as any).dateModified || "2026-03-01T00:00:00+00:00",
-            "author": {
+            "author": (post as any).author ? {
+              "@type": "Person",
+              "name": (post as any).author,
+              "url": "https://www.yogagarhi.com/teachers"
+            } : {
               "@type": "Person",
               "name": "Yogacharya Sachin",
               "jobTitle": "Lead Yoga Master & Founder, E-RYT 500",
@@ -1731,7 +1834,7 @@ export default function BlogPost() {
           </nav>
 
           <div className="flex flex-col gap-3 mb-6">
-            <span className="inline-flex items-center gap-1.5 w-fit px-3.5 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-semibold uppercase tracking-wider">
+            <span className="inline-flex items-center gap-1.5 w-fit px-3.5 py-1 rounded-full bg-primary/10 border border-primary/20 text-foreground text-xs font-semibold uppercase tracking-wider">
               ✦ Yogic Wisdom & Himalayan Lineage
             </span>
             <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
@@ -1747,7 +1850,7 @@ export default function BlogPost() {
               <span className="text-border">•</span>
               <div className="flex items-center gap-1.5 font-medium">
                 <User className="w-4 h-4 text-primary" />
-                By Yogacharya Sachin
+                By {(post as any).author || "Yogacharya Sachin"}
               </div>
             </div>
           </div>
@@ -1760,14 +1863,15 @@ export default function BlogPost() {
             <Image
               src={post.image}
               alt={(post as any).imageAlt || post.title}
-              fill sizes="(max-width: 1024px) 100vw, 896px" 
+              fill sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 92vw, 832px" 
               className="object-cover"
               priority
+              fetchPriority="high"
             />
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && (
+          {post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -1788,7 +1892,7 @@ export default function BlogPost() {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && headings.length > 2 && (
+          {post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>
@@ -1815,7 +1919,11 @@ export default function BlogPost() {
           {/* Article Content */}
           <div className="bg-card rounded-3xl p-8 md:p-12 lg:p-14 shadow-card border border-border/50">
             <div className="prose prose-lg max-w-none text-foreground/80">
-              {(post as any).htmlContent ? (
+              {(post as any).customComponent ? (
+                <div className="blog-html-content">
+                  <YogaTeacherTrainingRetreatAbroadContent />
+                </div>
+              ) : (post as any).htmlContent ? (
                 <div
                   className="blog-html-content"
                   onClick={handleContentClick}
@@ -1948,30 +2056,49 @@ export default function BlogPost() {
 
             {/* Author E-E-A-T Bio Card */}
             <div className="mt-14 p-6 md:p-8 rounded-3xl bg-secondary/70 border border-border/70 flex flex-col sm:flex-row items-center sm:items-start gap-6">
-              <div className="relative w-20 h-20 rounded-full overflow-hidden flex-shrink-0 border-2 border-primary/30 shadow-sm">
-                <Image src={getCloudinaryImage("founder-image.png")} alt="Yogacharya Sachin" fill sizes="80px"  className="object-cover object-top" />
-              </div>
-              <div className="space-y-2 text-center sm:text-left">
-                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                  <h3 className="font-heading font-bold text-xl text-foreground">Yogacharya Sachin</h3>
-                  <span className="text-[11px] bg-primary/10 text-primary font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
-                    Lead Yoga Master & Founder
-                  </span>
+              {(post as any).author === "Rahul Singh Kotiyal" ? (
+                <div className="space-y-2 text-center sm:text-left">
+                  <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                    <h3 className="font-heading font-bold text-xl text-foreground">Rahul Singh Kotiyal</h3>
+                    <span className="text-[11px] bg-primary/10 text-foreground font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+                      Co-founder, Yogagarhi
+                    </span>
+                  </div>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    Co-founder of Yogagarhi, which runs yoga teacher trainings in Bali and Rishikesh.
+                  </p>
+                  <Link href="/teachers" className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline mt-1">
+                    Meet our full teaching faculty →
+                  </Link>
                 </div>
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  Born in the foothills of the Himalayas, Yogacharya Sachin has dedicated over 15 years to authentic Hatha, Ashtanga, and Pranayama sadhana. He leads teacher trainings at YogaGarhi with traditional rigor and compassionate guidance.
-                </p>
-                <Link href="/teachers" className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline mt-1">
-                  Meet our full teaching faculty →
-                </Link>
-              </div>
+              ) : (
+                <>
+                  <div className="relative w-20 h-20 rounded-full overflow-hidden flex-shrink-0 border-2 border-primary/30 shadow-sm">
+                    <Image src={getCloudinaryImage("founder-image.png")} alt="Yogacharya Sachin" fill sizes="80px" className="object-cover object-top" />
+                  </div>
+                  <div className="space-y-2 text-center sm:text-left">
+                    <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                      <h3 className="font-heading font-bold text-xl text-foreground">Yogacharya Sachin</h3>
+                      <span className="text-[11px] bg-primary/10 text-primary font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+                        Lead Yoga Master & Founder
+                      </span>
+                    </div>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      Born in the foothills of the Himalayas, Yogacharya Sachin has dedicated over 15 years to authentic Hatha, Ashtanga, and Pranayama sadhana. He leads teacher trainings at YogaGarhi with traditional rigor and compassionate guidance.
+                    </p>
+                    <Link href="/teachers" className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline mt-1">
+                      Meet our full teaching faculty →
+                    </Link>
+                  </div>
+                </>
+              )}
             </div>
             
             <div className="mt-10 pt-8 border-t border-border flex flex-wrap items-center justify-between gap-4">
               <div className="flex items-center gap-4">
                 <span className="font-semibold text-foreground text-sm">Share this article:</span>
                 <div className="flex gap-2">
-                  <Button variant="outline" size="icon" className="rounded-full w-9 h-9 hover:bg-primary/10 hover:text-primary transition-all">
+                  <Button variant="outline" size="icon" aria-label="Share this article" className="rounded-full w-9 h-9 hover:bg-primary/10 hover:text-primary transition-all">
                     <Share2 className="w-4 h-4" />
                   </Button>
                 </div>

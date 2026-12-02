@@ -45,7 +45,7 @@ export default function WhyChooseUs() {
       <div className="container mx-auto px-4 relative">
         {/* Header */}
         <div className="text-center mb-20">
-          <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-black text-foreground mb-6 tracking-widest uppercase">
+          <h2 className="font-heading text-[28px] md:text-[36px] font-black text-foreground mb-6 tracking-widest uppercase">
             {t("heading")}
           </h2>
           <LotusDecor className="w-16 h-10 mx-auto text-primary/40" />
@@ -56,10 +56,10 @@ export default function WhyChooseUs() {
           {/* ================= STAGE 1: BEFORE & AFTER THE COURSE ================= */}
           <div className="space-y-8">
             <div className="flex items-center gap-4">
-              <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-extrabold uppercase tracking-wider">
+              <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-extrabold uppercase tracking-wider">
                 {t("stage1")}
               </span>
-              <h3 className="text-sm font-bold text-foreground uppercase tracking-widest">
+              <h3 className="text-[20px] md:text-[22px] font-bold text-foreground uppercase tracking-widest">
                 {t("stage1Title")}
               </h3>
               <div className="h-px bg-border flex-1" />
@@ -71,18 +71,18 @@ export default function WhyChooseUs() {
                 {/* Left content */}
                 <div className="flex-1 p-8 lg:p-12 flex flex-col justify-between space-y-6">
                   <div className="space-y-4">
-                    <div className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                    <div className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-semibold">
                       {t("preTtcBadge")}
                     </div>
-                    <h4 className="font-heading text-2xl lg:text-3xl font-bold text-foreground group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground group-hover:text-primary transition-colors">
                       {t("preTtcTitle")}
                     </h4>
                     {/* Desktop full text */}
-                    <p className="hidden md:block text-muted-foreground text-sm leading-relaxed max-w-2xl">
+                    <p className="hidden md:block text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch]">
                       {t("preTtcDesc")}
                     </p>
                     {/* Mobile accordion */}
-                    <div className="md:hidden text-muted-foreground text-xs leading-relaxed">
+                    <div className="md:hidden text-muted-foreground text-base leading-[1.65]">
                       <p>{t("preTtcDesc")}</p>
                     </div>
                   </div>
@@ -91,7 +91,7 @@ export default function WhyChooseUs() {
                       <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
                         <BookOpen className="w-5 h-5 text-primary" />
                       </div>
-                      <span className="text-xs font-bold text-foreground uppercase tracking-wider">{t("preTtcTag")}</span>
+                      <span className="text-sm font-bold text-foreground uppercase tracking-wider">{t("preTtcTag")}</span>
                     </div>
 
                     <a
@@ -123,14 +123,14 @@ export default function WhyChooseUs() {
                 {/* Right content */}
                 <div className="flex-1 p-8 lg:p-12 flex flex-col justify-between space-y-6">
                   <div className="space-y-4">
-                    <div className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                    <div className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-semibold">
                       {t("postTtcBadge")}
                     </div>
-                    <h4 className="font-heading text-2xl lg:text-3xl font-bold text-foreground group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground group-hover:text-primary transition-colors">
                       {t("postTtcTitle")}
                     </h4>
                     {/* Full text on both desktop and mobile */}
-                    <p className="text-muted-foreground text-xs sm:text-sm leading-relaxed max-w-2xl break-words">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] break-words">
                       {t("postTtcDesc")}
                     </p>
                   </div>
@@ -138,7 +138,7 @@ export default function WhyChooseUs() {
                     <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
                       <RefreshCw className="w-5 h-5 text-primary" />
                     </div>
-                    <span className="text-xs font-bold text-foreground uppercase tracking-wider">{t("postTtcTag")}</span>
+                    <span className="text-sm font-bold text-foreground uppercase tracking-wider">{t("postTtcTag")}</span>
                   </div>
                 </div>
                 {/* Left image */}
@@ -159,10 +159,10 @@ export default function WhyChooseUs() {
           {/* ================= STAGE 2: GOING DEEP ================= */}
           <div className="space-y-8">
             <div className="flex items-center gap-4">
-              <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-extrabold uppercase tracking-wider">
+              <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-extrabold uppercase tracking-wider">
                 {t("stage2")}
               </span>
-              <h3 className="text-sm font-bold text-foreground uppercase tracking-widest">
+              <h3 className="text-[20px] md:text-[22px] font-bold text-foreground uppercase tracking-widest">
                 {t("stage2Title")}
               </h3>
               <div className="h-px bg-border flex-1" />
@@ -180,19 +180,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("multiStyleBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <Leaf className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("multiStyleCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("multiStyleCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("multiStyleTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("multiStyleDesc")}
                     </p>
                   </div>
@@ -210,19 +210,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("methodBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <Zap className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("methodCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("methodCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("methodTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("methodDesc")}
                     </p>
                   </div>
@@ -240,19 +240,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("philosophyBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <Award className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("philosophyCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("philosophyCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("philosophyTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("philosophyDesc")}
                     </p>
                   </div>
@@ -270,19 +270,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("traditionBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <BookOpen className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("traditionCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("traditionCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("traditionTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("traditionDesc")}
                     </p>
                   </div>
@@ -300,19 +300,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("smallGroupBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <Users className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("smallGroupCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("smallGroupCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("smallGroupCardTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("smallGroupCardDesc")}
                     </p>
                   </div>
@@ -330,19 +330,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("careerBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <GraduationCap className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("careerCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("careerCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("careerTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("careerDesc")}
                     </p>
                   </div>
@@ -354,10 +354,10 @@ export default function WhyChooseUs() {
           {/* ================= STAGE 3: TEACHING & AFTER ================= */}
           <div className="space-y-8">
             <div className="flex items-center gap-4">
-              <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-extrabold uppercase tracking-wider">
+              <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-extrabold uppercase tracking-wider">
                 {t("stage3")}
               </span>
-              <h3 className="text-sm font-bold text-foreground uppercase tracking-widest">
+              <h3 className="text-[20px] md:text-[22px] font-bold text-foreground uppercase tracking-widest">
                 {t("stage3Title")}
               </h3>
               <div className="h-px bg-border flex-1" />
@@ -375,19 +375,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("seqBookBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <BookOpen className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("seqBookCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("seqBookCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("seqBookTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("seqBookDesc")}
                     </p>
                   </div>
@@ -405,19 +405,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("assistantBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <GraduationCap className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("assistantCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("assistantCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("assistantTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("assistantDesc")}
                     </p>
                   </div>
@@ -435,19 +435,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("repeatBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <RefreshCw className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("repeatCategory")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("repeatCategory")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("repeatCardTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("repeatCardDesc")}
                     </p>
                   </div>
@@ -465,19 +465,19 @@ export default function WhyChooseUs() {
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-[10px] font-bold z-10 shadow-sm">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-primary/95 text-primary-foreground text-sm font-bold z-10 shadow-sm">
                       {t("communityBadge")}
                     </div>
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <Globe className="w-4 h-4 text-primary" />
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wider">{t("communityBadge")}</span>
+                      <span className="text-sm font-bold text-primary uppercase tracking-wider">{t("communityBadge")}</span>
                     </div>
-                    <h4 className="font-heading text-base font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                       {t("communityTitle")}
                     </h4>
-                    <p className="text-muted-foreground text-xs leading-relaxed">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65]">
                       {t("communityDesc")}
                     </p>
                   </div>

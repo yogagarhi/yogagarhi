@@ -1,4 +1,5 @@
 import type { CourseBatch } from "@/constants/courseDates";
+import { getOfferCycleEnd } from "@/lib/offer";
 
 export const bali200 = {
   sale: {
@@ -6,7 +7,9 @@ export const bali200 = {
     label: "Early Bird Sale",
     headline: "Flat $300 OFF on March to July 2027 batches",
     discount: 300,
-    endsAt: "2027-02-28T23:59:59+08:00", // Bali time (WITA)
+    get endsAt() {
+      return getOfferCycleEnd().toISOString();
+    },
   },
   prices: [
     { name: "Tuition Only",   original: 1299, sale: 999 },

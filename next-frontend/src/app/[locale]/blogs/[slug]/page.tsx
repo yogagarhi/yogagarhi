@@ -9,6 +9,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
     const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+        "yoga-teacher-training-retreat-abroad": {
+            title: "Yoga Teacher Training Retreat Abroad: Bali vs India 2027",
+            description: "Planning a yoga teacher training retreat abroad? Compare Bali vs India, see a sample day, the 10 questions to ask, red flags, costs and how to choose a school.",
+            image: "https://www.yogagarhi.com/images/blogs/yoga-teacher-training-retreat-abroad-poster.jpg",
+            imageAlt: "Yoga teacher training retreat abroad guide comparing Bali vs India by Yogagarhi",
+        },
         "yoga-teacher-training-schedule": {
             title: "Yoga Teacher Training Schedule: 200-Hour Day, Week & Month",
             description: "What does a 200-hour yoga teacher training schedule look like? See a sample day, week and month for intensive, weekend and online formats.",
@@ -62,7 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule")
+    const finalTitle = (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
@@ -89,8 +95,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             images: [
                 {
                     url: meta.image || "https://www.yogagarhi.com/og-image.jpg",
-                    width: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule") ? 1024 : 1200,
-                    height: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule") ? 537 : 630,
+                    width: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad") ? 1024 : 1200,
+                    height: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad") ? 537 : 630,
                     alt: meta.imageAlt || meta.title,
                 },
             ],

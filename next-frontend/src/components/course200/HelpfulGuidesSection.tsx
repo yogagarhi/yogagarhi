@@ -25,14 +25,14 @@ export default function HelpfulGuidesSection() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider mb-2">
               <BookOpen className="w-3.5 h-3.5" />
               <span>{t("helpfulGuidesBadge")}</span>
             </span>
-            <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-3">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-3">
               {t("helpfulGuidesTitle")}
             </h2>
-            <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
+            <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
               {t("helpfulGuidesDesc")}
             </p>
           </div>
@@ -48,15 +48,15 @@ export default function HelpfulGuidesSection() {
                   <div className="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                     <BookOpen className="w-5 h-5" />
                   </div>
-                  <h3 className="font-heading text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-2">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground group-hover:text-primary transition-colors mb-2">
                     {guide.title}
                   </h3>
-                  <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
+                  <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] max-w-[70ch]">
                     {guide.excerpt}
                   </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-border/50 flex items-center gap-2 text-xs font-semibold text-primary group-hover:translate-x-1 transition-transform">
+                <div className="mt-6 pt-4 border-t border-border/50 flex items-center gap-2 text-sm font-semibold text-primary group-hover:translate-x-1 transition-transform">
                   <span>{t("readArticle")}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </div>

@@ -65,6 +65,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-retreat-abroad',
+            lastModified: new Date('2026-12-01'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto,c_limit,w_1200/yogagarhi/assets/hero-yoga-bali-new.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-schedule',
             lastModified: new Date(),
             changeFrequency: 'weekly',

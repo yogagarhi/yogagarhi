@@ -14,14 +14,14 @@ export default function MeetYourTeachersSection() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider mb-2">
               <GraduationCap className="w-3.5 h-3.5" />
               <span>Teaching Faculty</span>
             </span>
-            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+            <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-4">
               Meet Your Teachers
             </h2>
-            <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
+            <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
               Learn directly from experienced practitioners dedicated to traditional yogic wisdom and personalized mentorship.
             </p>
           </div>
@@ -44,14 +44,14 @@ export default function MeetYourTeachersSection() {
                   </div>
                 )}
                 <div className="p-6">
-                  <h3 className="font-heading text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground group-hover:text-primary transition-colors">
                     {teacher.name}
                   </h3>
-                  <p className="text-xs font-semibold text-primary uppercase tracking-wider mt-1">
+                  <p className="text-sm font-semibold text-primary uppercase tracking-wider mt-1">
                     {teacher.role} • {teacher.speciality}
                   </p>
                   {teacher.bio && (
-                    <p className="text-xs md:text-sm text-muted-foreground mt-3 leading-relaxed">
+                    <p className="text-base md:text-[17px] text-muted-foreground mt-3 leading-[1.65] max-w-[70ch]">
                       {teacher.bio}
                     </p>
                   )}

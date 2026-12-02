@@ -244,8 +244,8 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
         {/* Name & Location */}
         <div className="flex-1 min-w-0">
-          <h3 className="font-medium text-foreground text-sm">{review.name}</h3>
-          <p className="text-xs text-muted-foreground">{activeReview.location}</p>
+          <h3 className="font-medium text-foreground text-[20px] md:text-[22px]">{review.name}</h3>
+          <p className="text-sm text-muted-foreground">{activeReview.location}</p>
         </div>
 
         {/* Google Icon */}
@@ -264,11 +264,11 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
             <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
           ))}
         </div>
-        <span className="text-xs text-muted-foreground">{activeReview.date}</span>
+        <span className="text-sm text-muted-foreground">{activeReview.date}</span>
       </div>
 
       {/* Review Text */}
-      <p className="text-sm text-muted-foreground leading-relaxed break-words">
+      <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] max-w-[70ch] break-words">
         {activeReview.text}
       </p>
     </div>
@@ -315,6 +315,7 @@ const dailySchedule = [
   { time: "12:00 PM", activity: "Lunch & Rest" },
   { time: "3:00 PM", activity: "Applied Anatomy & Bio Mechanics" },
   { time: "4:30 PM", activity: "Alignment, Adjustments & Teaching Methodology" },
+  // TODO: Confirm evening session wording with owner ("Ashtanga / Yin / Restorative" vs "Ashtanga & Iyengar with Yoga Therapy").
   { time: "6:00 PM", activity: "Ashtanga & Iyengar with Yoga Therapy" },
   { time: "7:30 PM", activity: "Dinner" },
   { time: "9:00 PM", activity: "Self-Study / Lights Off" },
@@ -1199,8 +1200,9 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
   return (
     <>
       <Layout>
+        <div className="course-200-readable">
         {/* ===== HERO SECTION ===== */}
-        <section className="relative min-h-[85vh] flex items-start justify-center overflow-hidden pt-24 sm:pt-28 md:pt-32 pb-20">
+        <section className="hero-section relative min-h-[85vh] flex items-start justify-center overflow-hidden pt-24 sm:pt-28 md:pt-32 pb-20">
           {/* Background Container: Full-bleed smart crop on mobile (zero cut faces), full cover on desktop */}
           <div className="absolute inset-0 w-full h-full z-0 overflow-hidden bg-[#1c130d]">
             {/* Single Responsive Picture & exactly ONE <img> in DOM (LCP element) */}
@@ -1267,7 +1269,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   {t("hero.quickBatch")} • {t("hero.quickLevel")} • {t("hero.badge")}
                 </p>
                 <div className="w-full max-w-md mx-auto bg-black/30 backdrop-blur-sm rounded-lg px-4 sm:px-6 py-3 border border-white/10 text-center">
-                  <p className="text-white font-semibold text-xs sm:text-sm md:text-base leading-snug break-words">
+                  <p className="text-white font-semibold text-sm md:text-base leading-snug break-words">
                     {t.rich("hero.pricingNotice", {
                       tuitionPrice: `$${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString()}`,
                       residentialPrice: `$${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString()}`,
@@ -1275,7 +1277,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                     })}
                   </p>
                   {firstBatch && formattedDates.startDate && formattedDates.endDate ? (
-                    <p className="text-white/80 text-xs sm:text-sm mt-1.5 leading-snug break-words">
+                    <p className="text-white/95 text-sm mt-1.5 leading-snug break-words">
                       {t("hero.nextAvailableTraining", {
                         startDate: formattedDates.startDate,
                         endDate: formattedDates.endDate,
@@ -1328,40 +1330,40 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-4 sm:gap-6 items-center min-w-0">
                   {/* Course Duration */}
                   <div className="text-center lg:text-left border-b sm:border-b-0 sm:border-r border-border/30 pb-3 sm:pb-0 sm:pr-4 min-w-0 break-words">
-                    <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.course")}</p>
-                    <p className="font-heading font-semibold text-foreground text-sm sm:text-base break-words hyphens-auto">{t("quickInfo.courseVal")}</p>
+                    <p className="text-sm uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.course")}</p>
+                    <p className="font-heading font-semibold text-foreground text-base md:text-[17px] break-words hyphens-auto">{t("quickInfo.courseVal")}</p>
                   </div>
 
                   {/* Course Length */}
                   <div className="text-center lg:text-left border-b sm:border-b-0 sm:border-r border-border/30 pb-3 sm:pb-0 sm:pr-4 min-w-0 break-words">
-                    <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.duration")}</p>
-                    <p data-course-duration className="font-heading font-semibold text-foreground text-sm sm:text-base break-words hyphens-auto">{t("quickInfo.durationVal")}</p>
+                    <p className="text-sm uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.duration")}</p>
+                    <p data-course-duration className="font-heading font-semibold text-foreground text-base md:text-[17px] break-words hyphens-auto">{t("quickInfo.durationVal")}</p>
                   </div>
 
                   {/* Yoga Style */}
                   <div className="text-center lg:text-left border-b sm:border-b-0 sm:border-r border-border/30 pb-3 sm:pb-0 sm:pr-4 min-w-0 break-words">
-                    <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.style")}</p>
-                    <p className="font-heading font-semibold text-foreground text-sm sm:text-base break-words hyphens-auto">{t("quickInfo.styleVal")}</p>
+                    <p className="text-sm uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.style")}</p>
+                    <p className="font-heading font-semibold text-foreground text-base md:text-[17px] break-words hyphens-auto">{t("quickInfo.styleVal")}</p>
                   </div>
 
                   {/* Level */}
                   <div className="text-center lg:text-left border-b sm:border-b-0 sm:border-r border-border/30 pb-3 sm:pb-0 sm:pr-4 min-w-0 break-words">
-                    <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.level")}</p>
-                    <p className="font-heading font-semibold text-foreground text-sm sm:text-base break-words hyphens-auto">{t("quickInfo.levelVal")}</p>
+                    <p className="text-sm uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.level")}</p>
+                    <p className="font-heading font-semibold text-foreground text-base md:text-[17px] break-words hyphens-auto">{t("quickInfo.levelVal")}</p>
                   </div>
 
                   {/* Certification */}
                   <div className="text-center lg:text-left border-b sm:border-b-0 sm:border-r border-border/30 pb-3 sm:pb-0 sm:pr-4 min-w-0 break-words">
-                    <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.certification")}</p>
-                    <p className="font-heading font-semibold text-foreground text-sm sm:text-base break-words hyphens-auto">{t("quickInfo.certificationVal")}</p>
+                    <p className="text-sm uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.certification")}</p>
+                    <p className="font-heading font-semibold text-foreground text-base md:text-[17px] break-words hyphens-auto">{t("quickInfo.certificationVal")}</p>
                   </div>
 
                   {/* Price */}
                   <div className="text-center lg:text-left border-b sm:border-b-0 sm:border-r border-border/30 pb-3 sm:pb-0 sm:pr-4 last:border-0 min-w-0 break-words">
-                    <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.startingFrom")}</p>
+                    <p className="text-sm uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.startingFrom")}</p>
                     <div className="flex flex-col items-center lg:items-start min-w-0">
                       <div className="flex items-baseline gap-2 justify-center lg:justify-start flex-wrap">
-                        {saleLive && (<span className="text-base text-muted-foreground line-through opacity-60">${tuitionPricing.original.toLocaleString()}</span>)}
+                        {saleLive && (<span className="text-base text-muted-foreground line-through">${tuitionPricing.original.toLocaleString()}</span>)}
                         <div className="relative group">
                           <span className="font-heading text-4xl md:text-5xl font-extrabold text-primary drop-shadow-[0_0_15px_rgba(255,140,0,0.3)] animate-pulse inline-block">
                             ${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString()}
@@ -1369,7 +1371,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                           <div className="absolute -inset-1 bg-primary/20 blur-lg rounded-full opacity-0 group-hover:opacity-100 transition-opacity -z-10" />
                         </div>
                       </div>
-                      {saleLive && (<div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 text-sm font-bold bg-green-500 text-white rounded-full shadow-lg shadow-green-500/20 transform hover:scale-105 transition-transform max-w-full break-words">
+                      {saleLive && (<div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 text-sm font-bold bg-green-700 text-white rounded-full shadow-lg shadow-green-700/20 transform hover:scale-105 transition-transform max-w-full break-words">
                         <Zap className="w-3.5 h-3.5 fill-current shrink-0" />
                         <span>{locale === "it" ? `Risparmia $${bali200.sale.discount} ora` : `Save $${bali200.sale.discount} Now`}</span>
                       </div>)}
@@ -1400,7 +1402,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       </div>
                       <div className="min-w-0">
                         <p className="text-sm font-medium text-foreground break-words">{t("highlights.smallGroups")}</p>
-                        <p className="text-xs text-muted-foreground break-words">{t("highlights.smallGroupsSub")}</p>
+                        <p className="text-sm text-muted-foreground break-words">{t("highlights.smallGroupsSub")}</p>
                       </div>
                     </div>
 
@@ -1410,7 +1412,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       </div>
                       <div className="min-w-0">
                         <p className="text-sm font-medium text-foreground break-words">{t("highlights.preYttc")}</p>
-                        <p className="text-xs text-muted-foreground break-words">{t("highlights.preYttcSub")}</p>
+                        <p className="text-sm text-muted-foreground break-words">{t("highlights.preYttcSub")}</p>
                       </div>
                     </div>
 
@@ -1420,7 +1422,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       </div>
                       <div className="min-w-0">
                         <p className="text-sm font-medium text-foreground break-words">{t("highlights.mentorship")}</p>
-                        <p className="text-xs text-muted-foreground break-words">{t("highlights.mentorshipSub")}</p>
+                        <p className="text-sm text-muted-foreground break-words">{t("highlights.mentorshipSub")}</p>
                       </div>
                     </div>
 
@@ -1430,7 +1432,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       </div>
                       <div className="min-w-0">
                         <p className="text-sm font-medium text-foreground break-words">{t("highlights.goodieBag")}</p>
-                        <p className="text-xs text-muted-foreground break-words">{t("highlights.goodieBagSub")}</p>
+                        <p className="text-sm text-muted-foreground break-words">{t("highlights.goodieBagSub")}</p>
                       </div>
                     </div>
                   </div>
@@ -1462,140 +1464,14 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
         <WhyChooseUs />
 
-        {/* ===== STUDENT TESTIMONIALS SECTION ===== */}
-        <section className="py-20 bg-secondary/20 overflow-hidden relative">
-          {/* Subtle background decorative shapes */}
-          <div className="absolute inset-0 pointer-events-none overflow-hidden">
-            <div className="absolute top-1/2 left-10 w-72 h-72 rounded-full bg-primary/5 blur-3xl -translate-y-1/2" />
-            <div className="absolute top-1/2 right-10 w-72 h-72 rounded-full bg-accent/5 blur-3xl -translate-y-1/2" />
-          </div>
-
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="text-center mb-16">
-              <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-extrabold uppercase tracking-widest mb-3">
-                {t("studentStories.badge")}
-              </span>
-              <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-foreground mb-4">
-                {t("studentStories.heading")}
-              </h2>
-              <p className="max-w-2xl mx-auto text-sm md:text-base text-muted-foreground italic">
-                {t("studentStories.sub")}
-              </p>
-            </div>
-
-            {/* Horizontal Scrollable Testimonial Cards */}
-            <div className="relative">
-              {/* Gradient fade edges for scroll visual */}
-              <div className="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-background/10 to-transparent z-10 pointer-events-none" />
-              <div className="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-background/10 to-transparent z-10 pointer-events-none" />
-
-              <div className="w-full max-w-full overflow-x-auto scrollbar-hide pb-6 px-1 flex gap-4 md:gap-6 snap-x snap-mandatory">
-                {((t.raw("studentStories.stories") as any[]) || [
-                  {
-                    name: "Gurpreet Kaur Dhou",
-                    country: "Canada",
-                    quote: "YogaGhari is truly authentic and deeply rooted in the real essence of yoga. From the very beginning, I felt seen and supported as a person, not treated as just another number. The teachers genuinely care about your growth and help you build confidence in your own voice.",
-                    avatarLetter: "G"
-                  },
-                  {
-                    name: "Ilksen Doğan",
-                    country: "Turkey",
-                    quote: "Sachin is hands down one of the most knowledgeable yoga teachers I have been taught by. Despite me being an absolute beginner, he was patient and encouraging. I was able to confidently understand the foundations of asana alignment.",
-                    avatarLetter: "I"
-                  },
-                  {
-                    name: "Aleksandra Dyachenko",
-                    country: "Russia",
-                    quote: "I completed my 200-hour yoga teacher training in Bali, and it was truly magical. 🌺 The knowledge I gained was deep and authentic. The teachers are real mentors who teach from the heart with kindness and wisdom. Felt like being part of a big, warm family.",
-                    avatarLetter: "A"
-                  },
-                  {
-                    name: "Amy Letourneau",
-                    country: "Canada",
-                    quote: "Sachin is such an amazing teacher and human. The training I did here in Bali was the start of a beautiful yoga journey, which has now led me to be confident enough to teach in multiple countries around the world.",
-                    avatarLetter: "A"
-                  },
-                  {
-                    name: "Lisa Beltman",
-                    country: "Germany",
-                    quote: "I really appreciate Sachin Ji’s calm, friendly, and welcoming energy. He is knowledgeable and takes the time to guide each student with care. His classes are structured in such a way that you find yourself doing more than you thought you could.",
-                    avatarLetter: "L"
-                  },
-                  {
-                    name: "Nicole Drake",
-                    country: "Australia",
-                    quote: "Sachin’s instruction helped my practice and asana skills develop beyond what I believed I could achieve. I learned the traditional way to practice yoga, with extensive knowledge in anatomy, traditional practice, and alignment.",
-                    avatarLetter: "N"
-                  }
-                ]).map((story, idx) => (
-                  <div
-                    key={idx}
-                    className="w-[300px] md:w-[380px] bg-card rounded-2xl border border-border/80 p-8 shadow-sm flex flex-col justify-between flex-shrink-0 snap-align-start hover:shadow-md hover:border-primary/30 transition-all duration-300 relative group"
-                  >
-                    {/* Quotation icon overlay */}
-                    <span className="absolute right-6 top-6 text-primary/10 text-6xl font-serif pointer-events-none group-hover:text-primary/20 transition-colors select-none">
-                      “
-                    </span>
-
-                    <div className="space-y-4">
-                      {/* Rating stars */}
-                      <div className="flex items-center gap-1">
-                        {[...Array(5)].map((_, i) => (
-                          <Star key={i} className="w-4 h-4 text-amber-500 fill-amber-500" />
-                        ))}
-                      </div>
-
-                      {/* Quote text */}
-                      <p className="text-muted-foreground text-sm md:text-base leading-relaxed italic relative z-10">
-                        "{story.quote}"
-                      </p>
-                    </div>
-
-                    {/* Student Info */}
-                    <div className="flex items-center gap-4 mt-8 pt-6 border-t border-border/60">
-                      <div className="w-12 h-12 rounded-full bg-primary/10 text-primary font-bold flex items-center justify-center font-heading text-lg flex-shrink-0 border border-primary/20">
-                        {story.avatarLetter}
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <h3 className="font-heading text-sm font-bold text-foreground group-hover:text-primary transition-colors break-words">
-                          {story.name}
-                        </h3>
-                        <div className="flex items-center gap-2">
-                          <p className="text-[10px] text-muted-foreground font-medium uppercase tracking-widest">
-                            {story.country}
-                          </p>
-                          <span className="text-[10px] text-primary/80 font-medium">
-                            • {locale === "it" ? "Recensione Google" : "Google Review"}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Link to Video Testimonials */}
-            <div className="text-center mt-10">
-              <a
-                href="#student-stories"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-secondary hover:bg-secondary/80 text-foreground font-medium text-sm transition-all duration-300 border border-border shadow-sm group"
-              >
-                <span>{t("watchVideoStories")}</span>
-                <ArrowRight className="w-4 h-4 text-primary group-hover:translate-x-1 transition-transform" />
-              </a>
-            </div>
-          </div>
-        </section>
-
         {/* ===== WELCOME SECTION ===== */}
         <section className="py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="flex flex-col lg:grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
               {/* Heading (shows first on mobile, top right on desktop) */}
               <div className="order-1 lg:col-start-2 lg:row-start-1 space-y-4 mb-2 lg:mb-0 text-left">
-                <span className="text-accent font-bold uppercase tracking-widest text-xs">YogaGarhi</span>
-                <h2 className="font-heading text-3xl md:text-4xl font-black text-foreground leading-tight">
+                <span className="text-amber-800 font-bold uppercase tracking-widest text-sm">YogaGarhi</span>
+                <h2 className="font-heading text-[28px] md:text-[36px] font-black text-foreground leading-tight">
                   {t("overview.heading")}
                 </h2>
                 <div className="w-16 h-1 bg-accent rounded-full" />
@@ -1607,9 +1483,9 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               </div>
 
               {/* Text Body & Tour Call (order 3 on mobile, below heading in right column on desktop) */}
-              <div className="order-3 lg:col-start-2 lg:row-start-2 space-y-6 text-muted-foreground leading-relaxed text-left">
+              <div className="order-3 lg:col-start-2 lg:row-start-2 space-y-6 text-foreground leading-[1.65] text-base md:text-[17px] prose-copy text-left">
                 {/* First 2 paragraphs - always visible */}
-                <p className="text-base sm:text-lg text-foreground/80 font-medium">
+                <p className="text-base md:text-[17px] text-foreground font-medium leading-[1.65]">
                   {t("storyP1")}
                 </p>
 
@@ -1641,10 +1517,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                 {/* Consolidated Tour Call Card */}
                 <div className="mt-8 p-6 lg:p-8 rounded-2xl bg-gradient-to-br from-secondary/30 to-background border border-primary/10 shadow-sm text-center md:text-left">
-                  <h3 className="font-heading text-xl lg:text-2xl font-medium text-foreground mb-3 lg:mb-4">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-medium text-foreground mb-3 lg:mb-4">
                     {t("tourCall.heading")}
                   </h3>
-                  <p className="text-muted-foreground text-sm mb-4 lg:mb-6">
+                  <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] mb-4 lg:mb-6">
                     {t("tourCall.sub")}
                   </p>
                   <Button
@@ -1662,6 +1538,25 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </div>
           </div>
         </section>
+
+        {/* ===== WHY TRAIN IN BALI ===== */}
+        {locale === "en" && (
+          <section className="py-16 bg-secondary/20">
+            <div className="container mx-auto px-4 max-w-4xl prose-copy">
+              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
+                Why Train in Bali?
+              </h2>
+              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
+                <p>
+                  Our 200 hour yoga teacher training in Bali gives you the discipline of a traditional Himalayan lineage inside the quiet rhythms of island life. Practicing in Gianyar—away from the tourist rush of Seminyak and Canggu—lets you wake up to temple bells, breathe clean morning air, and stay focused on philosophy, pranayama and teaching practice.
+                </p>
+                <p>
+                  You learn in a small cohort capped at 8 to 10 students, led by Indian teachers alongside senior assistants. Every student teaches real sequences in peer practicums and leaves ready to lead a 60–90 minute class with confidence.
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* ===== COURSE SYLLABUS ===== */}
         <section className="py-20 bg-background overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 979px" }}>
@@ -1714,7 +1609,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                           {/* Slide Counter - Mobile Friendly */}
-                          <div className="absolute top-4 right-4 bg-primary/90 backdrop-blur-md text-primary-foreground rounded-full px-3 py-1 text-xs font-bold shadow-lg flex items-center gap-1">
+                          <div className="absolute top-4 right-4 bg-primary/90 backdrop-blur-md text-primary-foreground rounded-full px-3 py-1 text-sm font-bold shadow-lg flex items-center gap-1">
                             <span className="text-secondary">{index + 1}</span>
                             <span className="opacity-60">/</span>
                             <span>11</span>
@@ -1723,10 +1618,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                         {/* Text Content */}
                         <div className="p-6 flex flex-col flex-1">
-                          <h3 className="font-heading text-xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
+                          <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
                             {card.title}
                           </h3>
-                          <p className="text-sm text-muted-foreground leading-relaxed">
+                          <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65]">
                             {card.content}
                           </p>
                         </div>
@@ -1797,7 +1692,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   </form>
                 </DialogContent>
               </Dialog>
-              <p className="mt-4 text-sm text-muted-foreground italic">
+              <p className="mt-4 text-base md:text-[17px] leading-[1.65] text-muted-foreground italic max-w-[70ch] mx-auto">
                 {syllabusUI.syllabusPrompt || (locale === "it" ? "Vuoi consultare la suddivisione oraria e l'elenco dei testi consigliati?" : "Want to see the hour-by-hour breakdown and reading list?")}
               </p>
 
@@ -1894,14 +1789,14 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                     </div>
 
                     {/* Title on Image */}
-                    <h3 className="absolute bottom-4 left-4 right-4 font-heading text-xl font-bold text-white leading-tight">
+                    <h3 className="absolute bottom-4 left-4 right-4 font-heading text-[20px] md:text-[22px] font-bold text-white leading-tight">
                       {workshop.title}
                     </h3>
                   </div>
 
                   {/* Content */}
                   <div className="p-5">
-                    <p className="text-sm text-muted-foreground leading-relaxed">
+                    <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65]">
                       {workshop.description}
                     </p>
 
@@ -1957,7 +1852,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                     </h3>
 
                     {/* Description */}
-                    <p className="text-muted-foreground text-sm leading-relaxed px-2">
+                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] px-2">
                       {card.description}
                     </p>
                   </div>
@@ -1973,8 +1868,8 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   <div className="mx-auto w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-500">
                     <RefreshCw className="w-6 h-6" />
                   </div>
-                  <h4 className="font-heading font-bold text-foreground mb-2">{tWhy("repeatTitle")}</h4>
-                  <p className="text-xs text-muted-foreground">{tWhy("repeatDesc")}</p>
+                  <h4 className="font-heading text-[18px] font-bold text-foreground mb-2">{tWhy("repeatTitle")}</h4>
+                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">{tWhy("repeatDesc")}</p>
                 </div>
 
                 {/* Assistant Teaching Opportunities */}
@@ -1983,8 +1878,8 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   <div className="mx-auto w-12 h-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center mb-4 shadow-lg group-hover:scale-110 transition-transform">
                     <GraduationCap className="w-6 h-6" />
                   </div>
-                  <h4 className="font-heading font-bold text-foreground mb-2 break-words hyphens-auto min-w-0">{tWhy("assistantTitle")}</h4>
-                  <p className="text-xs text-muted-foreground break-words">{tWhy("assistantDesc")}</p>
+                  <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 break-words hyphens-auto min-w-0">{tWhy("assistantTitle")}</h4>
+                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground break-words">{tWhy("assistantDesc")}</p>
                 </div>
 
                 {/* Global Alumni Network */}
@@ -1992,10 +1887,22 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   <div className="mx-auto w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-500">
                     <Users className="w-6 h-6" />
                   </div>
-                  <h4 className="font-heading font-bold text-foreground mb-2">{tWhy("communityTitle")}</h4>
-                  <p className="text-xs text-muted-foreground">{tWhy("communityDesc")}</p>
+                  <h4 className="font-heading text-[18px] font-bold text-foreground mb-2">{tWhy("communityTitle")}</h4>
+                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">{tWhy("communityDesc")}</p>
                 </div>
               </div>
+              {locale === "en" && (
+                <p className="text-center text-base md:text-[17px] leading-[1.65] text-foreground mt-8 max-w-[70ch] mx-auto">
+                  Ready to go deeper later? See our{" "}
+                  <Link
+                    href="/300-hour-yoga-teacher-training-in-bali"
+                    className="text-primary underline underline-offset-2 font-medium"
+                  >
+                    300 hour yoga teacher training in Bali
+                  </Link>
+                  .
+                </p>
+              )}
             </div>
           </div>
         </section>
@@ -2050,7 +1957,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   >
                     {/* Time */}
                     <div className="w-16 min-[375px]:w-20 sm:w-24 md:w-28 flex-shrink-0 text-right min-w-0">
-                      <span className="font-heading text-xs min-[375px]:text-sm sm:text-lg md:text-xl font-semibold text-primary break-words leading-tight block">{item.time}</span>
+                      <span className="font-heading text-base sm:text-lg md:text-xl font-semibold text-primary break-words leading-tight block">{item.time}</span>
                     </div>
 
                     {/* Timeline dot with pulse animation */}
@@ -2063,26 +1970,26 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                     {/* Activity card */}
                     <div className="flex-1 min-w-0 bg-card border border-border rounded-lg px-3 sm:px-6 py-2.5 sm:py-4 shadow-sm">
-                      <span className="text-foreground font-medium text-xs sm:text-base break-words">{item.activity}</span>
+                      <span className="text-foreground font-medium text-base md:text-[17px] leading-[1.65] break-words">{item.activity}</span>
                     </div>
                   </div>
                 ))}
               </div>
 
-              <p className="mt-12 text-center text-sm text-muted-foreground">
+              <p className="mt-12 text-center text-base md:text-[17px] leading-[1.65] text-muted-foreground max-w-[70ch] mx-auto">
                 {t("sunday.note")}
               </p>
 
               {locale === "en" && (
-                <p className="mt-3 text-center text-sm text-muted-foreground">
-                  Want to explore how classes and study hours are structured across an intensive? Read our guide to{" "}
+                <p className="mt-3 text-center text-base md:text-[17px] leading-[1.65] text-foreground max-w-[70ch] mx-auto">
+                  See a full{" "}
                   <Link
                     href="/blogs/yoga-teacher-training-schedule"
-                    className="text-primary hover:underline font-medium"
+                    className="text-primary underline underline-offset-2 font-medium"
                   >
-                    see a sample yoga teacher training schedule
+                    sample yoga teacher training schedule
                   </Link>
-                  .
+                  , hour by hour.
                 </p>
               )}
 
@@ -2101,7 +2008,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                 {/* Special Offer Box */}
                 <div className="bg-amber-100/95 dark:bg-amber-900/40 border border-amber-200/50 dark:border-amber-800/50 px-6 py-3 rounded-xl shadow-xl animate-bounce-subtle backdrop-blur-md text-center max-w-lg mx-auto">
-                  <p className="text-amber-900 dark:text-amber-100 text-sm font-bold leading-relaxed">
+                  <p className="text-amber-900 dark:text-amber-100 text-base font-bold leading-[1.65]">
                     {locale === "it" ? <>Prenota il tuo corso da marzo a luglio 2027 e ricevi servizio fotografico professionale, tour dei templi sacri, trasferimento dall'aeroporto e attività culturali – <span className="text-amber-600 dark:text-amber-400">tutto incluso gratuitamente.</span></> : <>Book your March to July 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities – <span className="text-amber-600 dark:text-amber-400">all included for free.</span></>}
                   </p>
                 </div>
@@ -2109,6 +2016,28 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </div>
           </div>
         </section >
+
+        {/* ===== BEST TIME FOR YOGA TEACHER TRAINING IN BALI ===== */}
+        {locale === "en" && (
+          <section className="py-16 bg-background">
+            <div className="container mx-auto px-4 max-w-4xl prose-copy">
+              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
+                Best Time for Yoga Teacher Training in Bali
+              </h2>
+              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
+                <p>Bali runs courses year-round across two clear seasons:</p>
+                <ul className="list-disc pl-6 space-y-3">
+                  <li>
+                    <strong>Dry season (April – October):</strong> Sunny mornings, lower humidity, cool evenings and calm seas for weekend excursions. July and August are the busiest months, so book 2–3 months ahead for private rooms.
+                  </li>
+                  <li>
+                    <strong>Green / wet season (November – March):</strong> Lush rice terraces, warmer afternoons, and short tropical showers—usually an hour or two in the afternoon—while morning and evening shala practice stays dry under cover. Cohorts are quieter and flights are often cheaper.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        )}
 
 
 
@@ -2167,7 +2096,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                             <span className="font-medium text-foreground">{formattedBatchDate}</span>
                           </div>
                           {isUrgent && (
-                            <span className="text-xs font-semibold text-amber-600 dark:text-amber-500 flex items-center gap-1 mt-1 animate-pulse">
+                            <span className="text-sm font-semibold text-amber-700 dark:text-amber-400 flex items-center gap-1 mt-1 animate-pulse">
                               {locale === "it" ? "🔥 Affrettati! Posti limitati, in rapido esaurimento. Prenota subito!" : "🔥 Hurry up! Limited seats, fast filling. Book quickly!"}
                             </span>
                           )}
@@ -2243,7 +2172,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                       {/* Tuition Fees */}
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
-                        <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.tuitionFees")}</p>
+                        <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.tuitionFees")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
                           ${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString()}
                         </p>
@@ -2255,7 +2184,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                       {/* Triple Sharing */}
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
-                        <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.tripleSharing")}</p>
+                        <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.tripleSharing")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
                           ${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString()}
                         </p>
@@ -2267,7 +2196,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                       {/* Double Sharing */}
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
-                        <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.doubleSharing")}</p>
+                        <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.doubleSharing")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
                           ${(saleLive ? doublePricing.sale : doublePricing.original).toLocaleString()}
                         </p>
@@ -2279,7 +2208,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
                       {/* Private Room */}
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
-                        <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.privateRoom")}</p>
+                        <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.privateRoom")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
                           ${(saleLive ? privatePricing.sale : privatePricing.original).toLocaleString()}
                         </p>
@@ -2302,7 +2231,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       </Button>
 
                       {locale === "en" && (
-                        <p className="text-xs text-muted-foreground text-center mt-3 leading-relaxed">
+                        <p className="text-sm text-muted-foreground text-center mt-3 leading-[1.65]">
                           Planning your budget? See our{" "}
                           <Link
                             href="/blogs/yoga-teacher-training-cost-bali"
@@ -2444,11 +2373,11 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                           <div className="absolute bottom-0 left-0 right-0 p-5">
-                            <h3 className="font-heading text-lg font-semibold text-white text-center">
+                            <h3 className="font-heading text-[20px] md:text-[22px] font-semibold text-white text-center">
                               {(t.raw("whatYouWillReceiveList") as any[])?.[index]?.title || item.title}
                             </h3>
-                            <p className="text-xs text-white/70 mt-1 text-center md:hidden">{t("tapHover.tap")}</p>
-                            <p className="text-xs text-white/70 mt-1 text-center hidden md:block">{t("tapHover.hover")}</p>
+                            <p className="text-sm text-white/90 mt-1 text-center md:hidden">{t("tapHover.tap")}</p>
+                            <p className="text-sm text-white/90 mt-1 text-center hidden md:block">{t("tapHover.hover")}</p>
                           </div>
                         </div>
 
@@ -2458,10 +2387,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                             <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                               <item.icon className="w-7 h-7 text-primary" />
                             </div>
-                            <h3 className="font-heading text-lg font-semibold text-foreground mb-3">
+                            <h3 className="font-heading text-[20px] md:text-[22px] font-semibold text-foreground mb-3">
                               {(t.raw("whatYouWillReceiveList") as any[])?.[index]?.title || item.title}
                             </h3>
-                            <p className="text-sm text-muted-foreground leading-relaxed">
+                            <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65]">
                               {(t.raw("whatYouWillReceiveList") as any[])?.[index]?.description || item.description}
                             </p>
                           </div>
@@ -2484,7 +2413,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               <div className="lg:w-1/3 lg:sticky lg:top-24">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 mb-4">
                   <Heart className="w-3 h-3 text-primary" fill="currentColor" />
-                  <span className="text-[10px] font-bold tracking-widest uppercase text-primary">{t("takeaway.badge")}</span>
+                  <span className="text-sm font-bold tracking-widest uppercase text-primary">{t("takeaway.badge")}</span>
                 </div>
                 <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4 leading-tight">
                   {t("takeaway.heading")} <br />
@@ -2495,7 +2424,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                 </p>
                 <div className="mt-6 p-4 rounded-xl bg-primary/5 border border-primary/20 relative overflow-hidden group/box">
                   <div className="absolute top-0 left-0 w-1 h-full bg-primary" />
-                  <p className="text-xs md:text-sm text-foreground font-medium leading-relaxed relative z-10">
+                  <p className="text-base md:text-[17px] text-foreground font-medium leading-[1.65] relative z-10 max-w-[70ch]">
                     <span className="text-primary font-bold">{t("takeaway.careerImpactTitle")}</span> {t("takeaway.careerImpactDesc")}
                   </p>
                   <Globe className="absolute -bottom-2 -right-2 w-12 h-12 text-primary/10 group-hover/box:text-primary/20 transition-colors duration-500" />
@@ -2543,11 +2472,23 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                     <div className="w-10 h-10 rounded-lg bg-background border border-border flex items-center justify-center mb-4 group-hover:border-primary/50 group-hover:bg-primary/5 transition-all duration-300">
                       <item.icon className="w-5 h-5 text-primary group-hover:scale-110 transition-transform" />
                     </div>
-                    <h3 className="font-heading text-sm sm:text-base font-bold text-foreground mb-1.5 group-hover:text-primary transition-colors">
+                    <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-1.5 group-hover:text-primary transition-colors">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-muted-foreground leading-relaxed">
+                    <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65]">
                       {item.desc}
+                      {index === 0 && locale === "en" && (
+                        <span className="block mt-2">
+                          Read our guide to{" "}
+                          <Link
+                            href="/blogs/yoga-instructor-certification-bali"
+                            className="text-primary underline underline-offset-2 font-medium"
+                          >
+                            yoga instructor certification in Bali
+                          </Link>
+                          .
+                        </span>
+                      )}
                     </p>
                   </div>
                 ))}
@@ -2566,10 +2507,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
                     <BookOpen className="w-8 h-8 text-primary" />
                   </div>
-                  <h3 className="font-heading text-lg font-bold text-foreground mb-2">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-2">
                     {t("timeline.prepTitle")}
                   </h3>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">
                     {t("timeline.prepDesc")}
                   </p>
                 </div>
@@ -2579,10 +2520,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
                     <Calendar className="w-8 h-8 text-primary" />
                   </div>
-                  <h3 className="font-heading text-lg font-bold text-foreground mb-2">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-2">
                     {t("timeline.datesTitle")}
                   </h3>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">
                     {t("timeline.datesDesc")}
                   </p>
                 </div>
@@ -2592,10 +2533,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
                     <Users className="w-8 h-8 text-primary" />
                   </div>
-                  <h3 className="font-heading text-lg font-bold text-foreground mb-2">
+                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-2">
                     {t("timeline.supportTitle")}
                   </h3>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">
                     {t("timeline.supportDesc")}
                   </p>
                 </div>
@@ -2708,11 +2649,24 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <p className="text-primary uppercase tracking-[0.2em] text-sm mb-3">{t("pricing.choosePackage")}</p>
-              <h3 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">
+              <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-4">
                 {t("accommodation.heading")}
               </h3>
-              <p className="text-muted-foreground max-w-2xl mx-auto">
+              <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground max-w-[70ch] mx-auto">
                 {t("accommodation.sub")}
+                {locale === "en" && (
+                  <>
+                    {" "}
+                    Compare prices with other schools in our{" "}
+                    <Link
+                      href="/blogs/yoga-teacher-training-cost-bali"
+                      className="text-primary underline underline-offset-2 font-medium"
+                    >
+                      Bali yoga teacher training cost guide
+                    </Link>
+                    .
+                  </>
+                )}
               </p>
             </div>
 
@@ -2864,7 +2818,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       <IconComponent className="w-6 h-6 text-primary" />
                     </div>
                     <h3 className="font-heading font-bold text-foreground mb-1">{item.title}</h3>
-                    <p className="text-sm text-muted-foreground">{item.description}</p>
+                    <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">{item.description}</p>
                   </div>
                 );
               })}
@@ -2881,7 +2835,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                     </h3>
                     <ChevronDown className={`w-6 h-6 text-primary transition-transform duration-300 ${isFoodSectionOpen ? 'rotate-180' : ''}`} />
                   </div>
-                  <p className="text-primary/70 text-sm mt-3 group-hover:text-primary transition-colors">
+                  <p className="text-primary text-sm mt-3 font-medium transition-colors">
                     {isFoodSectionOpen ? t('clickToCollapse') : t('clickToExpand')}
                   </p>
                 </button>
@@ -2969,8 +2923,8 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                             <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
                               <DietIcon className="w-5 h-5 text-primary" />
                             </div>
-                            <h4 className="font-heading font-bold text-foreground text-sm mb-1">{diet.name}</h4>
-                            <p className="text-xs text-muted-foreground">{diet.description}</p>
+                            <h4 className="font-heading font-bold text-foreground text-[18px] mb-1">{diet.name}</h4>
+                            <p className="text-sm text-muted-foreground">{diet.description}</p>
                           </div>
                         );
                       })}
@@ -3137,7 +3091,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       <h3 className="font-heading text-xl font-bold text-foreground mb-3">
                         {(t.raw("excursionsList") as any[])?.[index]?.title || excursion.title}
                       </h3>
-                      <p className="text-sm text-muted-foreground leading-relaxed px-2">
+                      <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] px-2">
                         {(t.raw("excursionsList") as any[])?.[index]?.description || excursion.description}
                       </p>
                     </div>
@@ -3184,18 +3138,18 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               {/* RYS vs RYT Explanation */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto mb-8 text-left">
                 <div className="bg-black/40 backdrop-blur-md rounded-xl p-4 border border-white/10">
-                  <span className="text-amber-400 font-bold text-xs uppercase tracking-wider block mb-1">
+                  <span className="text-amber-300 font-bold text-sm uppercase tracking-wider block mb-1">
                     {t("ethics.rysLabel")}
                   </span>
-                  <p className="text-xs text-white/80 leading-relaxed">
+                  <p className="text-base md:text-[17px] text-white/95 leading-[1.65]">
                     {t("ethics.rysDesc")}
                   </p>
                 </div>
                 <div className="bg-black/40 backdrop-blur-md rounded-xl p-4 border border-white/10">
-                  <span className="text-amber-400 font-bold text-xs uppercase tracking-wider block mb-1">
+                  <span className="text-amber-300 font-bold text-sm uppercase tracking-wider block mb-1">
                     {t("ethics.rytLabel")}
                   </span>
-                  <p className="text-xs text-white/80 leading-relaxed">
+                  <p className="text-base md:text-[17px] text-white/95 leading-[1.65]">
                     {t("ethics.rytDesc")}
                   </p>
                 </div>
@@ -3208,7 +3162,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                     href={YOGA_ALLIANCE_PROFILE.publicProfileUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-600 text-black font-semibold text-xs tracking-wider uppercase transition-colors"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-600 text-black font-semibold text-sm tracking-wider uppercase transition-colors"
                   >
                     <span>{t("ethics.viewRegistry")}</span>
                     <ExternalLink className="w-3.5 h-3.5" />
@@ -3224,29 +3178,29 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
               {locale === "en" && (
                 <div className="pt-2">
-                  <p className="text-white/80 text-sm">
+                  <p className="text-white/95 text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
                     Planning to teach internationally? Read{" "}
                     <Link
                       href="/blogs/yoga-instructor-certification-bali"
-                      className="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-4 transition-colors"
+                      className="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 transition-colors"
                     >
                       our complete guide to yoga instructor certification in Bali
                     </Link>
                     , or follow our{" "}
                     <Link
                       href="/blogs/how-to-become-a-yoga-instructor"
-                      className="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-4 transition-colors"
+                      className="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 transition-colors"
                     >
                       step-by-step guide to becoming a yoga instructor
                     </Link>
-                    . Want to understand the certification registry? Read our guide on{" "}
+                    . Learn{" "}
                     <Link
                       href="/blogs/what-is-ryt-200"
-                      className="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-4 transition-colors"
+                      className="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 transition-colors"
                     >
                       what RYT 200 means
-                    </Link>
-                    .
+                    </Link>{" "}
+                    and how to register after you graduate.
                   </p>
                 </div>
               )}
@@ -3677,7 +3631,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                 {isSubmittingWebinar ? (locale === "it" ? "Registrazione in corso..." : "Registering...") : (locale === "it" ? "Registrati ora" : "Register Now")}
               </Button>
 
-              <p className="text-xs text-center text-muted-foreground">
+              <p className="text-sm text-center text-muted-foreground">
                 You'll receive a confirmation email with the webinar link
               </p>
             </form>
@@ -3912,7 +3866,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
             <form onSubmit={handleTourCallSubmit} className="space-y-4">
               <div className="space-y-2">
-                <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
                   {locale === "it" ? "Indirizzo email" : "Email Address"}
                 </label>
                 <Input
@@ -3926,7 +3880,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               </div>
 
               <div className="space-y-2">
-                <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
                   {locale === "it" ? "Data preferita" : "Preferred Date"}
                 </label>
                 <Input
@@ -3939,7 +3893,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               </div>
 
               <div className="space-y-2">
-                <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
                   {locale === "it" ? "Orario preferito" : "Preferred Time"}
                 </label>
                 <Input
@@ -3953,7 +3907,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               </div>
 
               <div className="space-y-2">
-                <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
                   {locale === "it" ? "Fuso orario" : "Time Zone"}
                 </label>
                 <select
@@ -4021,7 +3975,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                 {/* Calendar Grid */}
                 <div className="grid grid-cols-7 gap-1 text-center text-sm">
                   {[0, 1, 2, 3, 4, 5, 6].map(i => new Date(2024, 0, 7 + i).toLocaleDateString(locale, { weekday: "short" }).toUpperCase()).map(day => (
-                    <div key={day} className="py-2 text-xs font-medium text-primary-foreground/60">
+                    <div key={day} className="py-2 text-sm font-medium text-primary-foreground/90">
                       {day}
                     </div>
                   ))}
@@ -4347,12 +4301,12 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                       {card.title}
                     </h3>
 
-                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed px-4 break-words">
+                    <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] px-4 break-words">
                       {card.text}
                     </p>
 
                     {/* Number Badge */}
-                    <div className="absolute top-6 right-10 w-8 h-8 flex items-center justify-center rounded-full bg-secondary text-primary text-xs font-bold border border-primary/20">
+                    <div className="absolute top-6 right-10 w-8 h-8 flex items-center justify-center rounded-full bg-secondary text-primary text-sm font-bold border border-primary/20">
                       {index + 1}
                     </div>
                   </div>
@@ -4415,6 +4369,29 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
         {/* ===== HOW TO REACH SECTION (CONDITIONAL) ===== */}
         <HowToReachSection />
 
+        {/* ===== GETTING TO OUR BALI ASHRAM ===== */}
+        {locale === "en" && (
+          <section className="py-16 bg-background">
+            <div className="container mx-auto px-4 max-w-4xl prose-copy">
+              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
+                Getting to Our Bali Ashram
+              </h2>
+              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
+                <p>
+                  Fly into Ngurah Rai International Airport (DPS) in Denpasar. From the airport it is about 1.5 to 2 hours by car to our shala in Gianyar, depending on traffic.
+                </p>
+                {/* TODO: Confirmed in course200.faqs[6] & inclusionsList that airport pickup from DPS is included for residential packages; please confirm if any special arrival conditions apply. */}
+                <p>
+                  <strong>Airport pickup:</strong> Complimentary airport pickup from DPS is included with residential packages; tuition-only students can arrange a transfer or book an airport taxi directly.
+                </p>
+                <p>
+                  <strong>Visas:</strong> Most nationalities can enter on an Indonesian Visa on Arrival / e-VOA (30 days, extendable once to 60 days), which covers the 24-day course. Check your passport&apos;s current entry rules before booking flights.
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* ===== LOCATION & MAP ===== */}
         <section className="py-20 bg-secondary/30">
           <div className="container mx-auto px-4">
@@ -4462,6 +4439,38 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
         {/* ===== HELPFUL GUIDES SECTION ===== */}
         <HelpfulGuidesSection />
 
+        {/* ===== IS THIS TRAINING RIGHT FOR YOU? ===== */}
+        {locale === "en" && (
+          <section className="py-16 bg-secondary/20">
+            <div className="container mx-auto px-4 max-w-4xl prose-copy">
+              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
+                Is This Training Right for You?
+              </h2>
+              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
+                <p>
+                  Our 200-hour YTTC is built for serious beginners and steady practitioners who want to understand yoga deeply, not just tick a box for a certificate. Join us if you:
+                </p>
+                <ul className="list-disc pl-6 space-y-3">
+                  <li>Can commit to a 6 AM start, two daily asana classes and study sessions six days a week</li>
+                  <li>Want small-group posture feedback (max 8–10 students) rather than a 40-person hall</li>
+                  <li>Value traditional Indian philosophy and breathwork as much as physical flow</li>
+                  <li>Want to graduate ready to teach safely, whether you plan to teach full-time or deepen your own practice</li>
+                </ul>
+                <p>
+                  Still comparing schools or countries? Read our honest guide on{" "}
+                  <Link
+                    href="/blogs/yoga-teacher-training-retreat-abroad"
+                    className="text-primary underline underline-offset-2 font-medium"
+                  >
+                    how to choose a teacher training retreat abroad
+                  </Link>
+                  .
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* ===== FREQUENTLY ASKED QUESTIONS ===== */}
         <CourseFAQSection />
 
@@ -4487,7 +4496,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
           <div className="absolute bottom-0 right-1/4 w-80 h-80 rounded-full bg-primary/10 blur-3xl" />
 
           <div className="container mx-auto px-4 relative z-10">
-            <p className="text-center text-primary-foreground/70 uppercase tracking-widest text-sm mb-4">
+            <p className="text-center text-primary-foreground/95 uppercase tracking-widest text-sm mb-4">
               {tHome("ready.tag")}
             </p>
             <h2 className="font-heading text-3xl md:text-5xl font-bold text-center text-primary-foreground mb-6">
@@ -4672,7 +4681,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                 </a>
               </Button>
             </div>
-            <p className="text-center text-xs text-muted-foreground mt-6">
+            <p className="text-center text-sm text-muted-foreground mt-6">
               {locale === "it" ? "Rispondiamo solitamente entro poche ore per aiutarti a iniziare." : "Typically replies within a few hours to help you get started."}
             </p>
           </DialogContent>
@@ -4850,7 +4859,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               >
                 {isSubmittingEnroll ? (locale === 'en' ? "Submitting..." : tCommon("loading")) : (locale === 'en' ? "Submit Enrollment" : tDialog("submitApplication"))}
               </Button>
-              <p className="text-center text-xs text-muted-foreground mt-2">
+              <p className="text-center text-sm text-muted-foreground mt-2">
                 &#128274; {tDialog("securityNote")}
               </p>
             </div>
@@ -4872,7 +4881,8 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </button>
           )
         }
-      </Layout >
+        </div>
+      </Layout>
     </>
   );
 }
