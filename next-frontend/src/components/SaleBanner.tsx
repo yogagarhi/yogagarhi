@@ -61,6 +61,9 @@ export default function SaleBanner() {
       <div className="w-full max-w-[1920px] mx-auto px-3 sm:px-4 lg:px-6 flex flex-col min-[1200px]:flex-row items-center justify-center gap-1.5 min-[1200px]:gap-5">
         <Link
           href="/200-hour-yoga-teacher-training-in-bali"
+          // The banner is above the fold on every page; a default prefetch pulls
+          // the whole Bali 200hr route (RSC + its JS chunks) during page load.
+          prefetch={false}
           className="inline-flex items-center justify-center text-center min-w-0 max-w-full no-underline hover:opacity-95 transition-opacity"
         >
           <span className="text-sm min-[1200px]:text-[15px] font-bold tracking-wide uppercase leading-snug text-center">

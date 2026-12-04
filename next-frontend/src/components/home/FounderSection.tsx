@@ -125,14 +125,14 @@ export default function FounderSection({
               {/* CTA */}
               <div className="flex flex-wrap gap-4">
                 <Button size="lg" className="group" asChild>
-                  <Link href="/teachers" className="flex items-center gap-2">
+                  <Link href="/teachers" prefetch={false} className="flex items-center gap-2">
                     {t("knowMoreTeam")}
                     <span className="group-hover:translate-x-1 transition-transform">→</span>
                   </Link>
                 </Button>
 
                 <Button size="lg" variant="outline" className="group border-primary text-primary hover:bg-primary/5 px-6" asChild>
-                  <Link href={researchLink} className="flex items-center gap-2">
+                  <Link href={researchLink} prefetch={false} className="flex items-center gap-2">
                     {t("discoverResearch")}
                     <span className="group-hover:translate-x-1 transition-transform">→</span>
                   </Link>
