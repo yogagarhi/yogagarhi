@@ -1,4 +1,3 @@
-"use client";
 import React from "react";
 import { Award, Users, Star, ShieldCheck, GraduationCap } from "lucide-react";
 import { useLocale } from "next-intl";

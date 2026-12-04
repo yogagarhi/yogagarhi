@@ -1,19 +1,266 @@
-"use client";
 import React from "react";
-import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
-import { Calendar, ArrowLeft, Clock, User, Share2, Sparkles, CheckCircle2 } from "lucide-react";
+import { Calendar, Clock, User, Share2, Sparkles, CheckCircle2 } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
-import YogaTeacherTrainingRetreatAbroadContent from "@/components/blog/YogaTeacherTrainingRetreatAbroadContent";
+import BlogHtmlWrapper from "@/components/blog/BlogHtmlWrapper";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
+  {
+    title: "Yoga Retreats for Beginners: A Complete First-Timer Guide",
+    h1Title: "Yoga Retreats for Beginners: Everything to Know Before Your First Retreat",
+    breadcrumbTitle: "Yoga Retreats for Beginners",
+    excerpt: "Thinking about your first yoga retreat? What to expect, how long to go, what it costs, what to pack, and how to choose a beginner-friendly retreat in Bali or India.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 4, 2026",
+    datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
+    image: "/images/blogs/yoga-retreats-for-beginners-banner.webp",
+    imageAlt: "Beginner yoga class on the banks of the Ganges in Rishikesh",
+    slug: "yoga-retreats-for-beginners",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "Are yoga retreats good for beginners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Daily practice with the same teachers helps beginners learn the basics faster than weekly classes at home, and most retreats are designed for all levels."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long should a beginner yoga retreat be?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A week is ideal for most first-timers. Three days is a good taster, and two weeks is best if you want lasting change."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to be flexible to go on a yoga retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Flexibility develops with practice. Teachers offer props and easier versions of poses for every level."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I go on a yoga retreat alone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, and most guests do. Shared meals and classes make it easy to meet people, and you can choose how social to be."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a yoga retreat cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the country, length and room type. Retreats in India usually cost less than in Bali, and both usually cost less than in the US or Europe. Check what is included before comparing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best place for a first yoga retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bali is often the easiest first trip, with warm weather and a gentle culture. Rishikesh suits people drawn to tradition and meditation, and Kerala suits people who want rest, the sea and Ayurveda."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should I wear on a yoga retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Comfortable, breathable yoga clothes, a warm layer for early classes, and modest clothes for temple visits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between a yoga retreat and a yoga teacher training?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A retreat is for rest and practice and needs no experience. A teacher training is a structured course of about 3 to 4 weeks for the 200 hour level that teaches you to teach and ends with a certificate."
+        }
+      }
+    ],
+    content: ""
+  },
+  {
+    title: "Yoga Teacher Training in India: 2027 Guide (Where & Cost)",
+    h1Title: "Yoga Teacher Training in India: The Complete 2027 Guide",
+    breadcrumbTitle: "Yoga Teacher Training in India",
+    excerpt: "Planning a yoga teacher training in India? Compare Rishikesh, Kerala and Goa, see costs, the best time to go, visas, certification and how to choose a school.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 4, 2026",
+    datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
+    image: "/images/blogs/yoga-teacher-training-in-india-banner.webp",
+    imageAlt: "Yoga teacher giving an adjustment by the Ganges in Rishikesh",
+    slug: "yoga-teacher-training-in-india",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "Which is the best place for yoga teacher training in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on what you want. Rishikesh is best for tradition and depth, Kerala (Varkala) for a calm beach setting and Ayurveda, and Goa for a relaxed, social beach experience."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long is a yoga teacher training in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A 200 hour training usually takes about three to four weeks of full-time study. 100 hour courses take about two weeks, and 300 hour advanced trainings about four weeks or more."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a 200 hour yoga teacher training in India cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many residential 200 hour courses with shared rooms and meals cost roughly $1,000 to $2,000, plus flights, visa and insurance. Always check what the price includes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a yoga certificate from India valid in the US?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your school certificate shows you completed the course. If the school is a Yoga Alliance Registered Yoga School, you can register as an RYT 200, which many US studios look for."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best time to visit Rishikesh for yoga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Spring (about February to April) and autumn (about September to November) are usually the most comfortable. Summer is hot, July and August bring the monsoon, and winter mornings are cold."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can beginners do yoga teacher training in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Most schools welcome committed beginners with a regular practice. You do not need advanced poses, but you do need the stamina for full days of study."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it safe to do yoga teacher training in India as a woman travelling alone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many women travel alone to train in Rishikesh and Kerala every year. Choose a school with on-site accommodation, book airport pickup, dress modestly, and use normal travel common sense."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a visa for yoga teacher training in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most visitors do. Many nationalities can apply for an e-Visa online. Check the official portal and ask your school which visa type suits a yoga course."
+        }
+      }
+    ],
+    content: ""
+  },
+  {
+    title: "Bali Weather by Month: Best Time to Visit (2027 Guide)",
+    h1Title: "Bali Weather by Month: The Best Time to Visit (and to Train in Yoga)",
+    breadcrumbTitle: "Bali Weather by Month",
+    excerpt: "Bali weather by month: rainfall, temperature, crowds and the best time to visit Ubud and the coast, plus which month suits a yoga teacher training in Bali.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 4, 2026",
+    datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
+    image: "/images/blogs/bali-weather-by-month-banner.webp",
+    imageAlt: "Kecak fire dance at a clifftop temple in Bali",
+    slug: "bali-weather-by-month",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "What is the best month to go to Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For the best mix of dry weather and fewer crowds, May, June and September are hard to beat. July and August are the driest and sunniest but also the busiest."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the rainy season in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The wet season usually runs from about November to March, with January typically the wettest month. Rain often falls as heavy afternoon or evening showers rather than all day."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it worth going to Bali in the rainy season?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, for many people. It is quieter, greener and often cheaper. Plan outdoor activities for the mornings and keep a flexible schedule."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the driest month in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "August is usually the driest month, with only about 53 mm (2.1 in) of rain on average in Denpasar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Ubud colder than the rest of Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ubud is not cold, but it is usually a little cooler at night than the coast, and it gets more rain. A light layer for the evenings is a good idea."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is Nyepi in 2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nyepi falls in early March 2027; published sources list 8 or 9 March. Confirm the exact date close to your trip, because the whole island, including the airport, closes for 24 hours."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best time for yoga teacher training in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "April to June and September are comfortable and less crowded, while July and August are driest but busiest. Training is possible all year; at Yogagarhi our 200 hour course starts on the 1st of every month."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the best time for a yoga retreat in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any month works. The dry season (about May to September) is best if you want excursions as well, while the wet season is quieter and greener. Yogagarhi runs 3, 7 and 14-day Bali retreats all year."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does rain stop yoga classes in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not usually. Most schools, including ours, practise in a covered shala, so classes continue in the rain. Humidity is the bigger factor in the wet season."
+        }
+      }
+    ],
+    content: ""
+  },
   {
     title: "Yoga Teacher Training Retreat Abroad: Bali vs India 2027",
     h1Title: "Yoga Teacher Training Retreat Abroad: How to Choose One (Bali vs India, 2027 Guide)",
@@ -1584,8 +1831,7 @@ Yes! Both our Bali and Rishikesh 200-Hour foundational programs welcome beginner
   },
 ];
 
-export default function BlogPost() {
-  const { slug } = useParams();
+export default async function BlogPost({ slug }: { slug?: string }) {
   const post = blogPosts.find((p) => p.slug === slug);
 
   if (!post) {
@@ -1604,10 +1850,9 @@ export default function BlogPost() {
     );
   }
 
-  const headings = React.useMemo(() => {
-    if (!post?.content) return [];
+  const headings: { text: string; id: string; level: number; sectionNum?: number }[] = [];
+  if (post?.content) {
     const lines = post.content.split('\n');
-    const items: { text: string; id: string; level: number; sectionNum?: number }[] = [];
     let h2Counter = 0;
     lines.forEach((line) => {
       const h2Match = line.match(/^##\s+(.+)$/);
@@ -1616,15 +1861,32 @@ export default function BlogPost() {
         h2Counter += 1;
         const text = h2Match[1].replace(/[*_~`]/g, '').trim();
         const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-        items.push({ text, id, level: 2, sectionNum: h2Counter });
+        headings.push({ text, id, level: 2, sectionNum: h2Counter });
       } else if (h3Match) {
         const text = h3Match[1].replace(/[*_~`]/g, '').trim();
         const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-        items.push({ text, id, level: 3 });
+        headings.push({ text, id, level: 3 });
       }
     });
-    return items;
-  }, [post?.content]);
+  }
+
+  let CustomPostComponent: React.ComponentType | null = null;
+  let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
+  let remarkGfmPlugin: any = null;
+  if ((post as any).customComponent) {
+    if (post.slug === "yoga-retreats-for-beginners") {
+      CustomPostComponent = (await import("@/components/blog/YogaRetreatsForBeginnersContent")).default;
+    } else if (post.slug === "yoga-teacher-training-in-india") {
+      CustomPostComponent = (await import("@/components/blog/YogaTeacherTrainingInIndiaContent")).default;
+    } else if (post.slug === "bali-weather-by-month") {
+      CustomPostComponent = (await import("@/components/blog/BaliWeatherByMonthContent")).default;
+    } else {
+      CustomPostComponent = (await import("@/components/blog/YogaTeacherTrainingRetreatAbroadContent")).default;
+    }
+  } else if (!(post as any).htmlContent) {
+    ReactMarkdownComp = (await import("react-markdown")).default;
+    remarkGfmPlugin = (await import("remark-gfm")).default;
+  }
 
   const keyTakeawaysMap: Record<string, string[]> = {
     "yoga-teacher-training-schedule": [
@@ -1689,23 +1951,6 @@ export default function BlogPost() {
     "Integrated study of asana, functional anatomy, pranayama, and classical philosophy.",
     "All-inclusive residential stay with organic Sattvic nutrition and cultural excursions."
   ];
-
-  const router = useRouter();
-  const handleContentClick = (e: React.MouseEvent<HTMLDivElement>) => {
-    const target = (e.target as HTMLElement).closest("a");
-    if (!target) return;
-    const href = target.getAttribute("href");
-    if (!href) return;
-    if (href.startsWith("#")) {
-      return;
-    }
-    const isInternal = href.startsWith("/") || href.includes("yogagarhi.com");
-    if (isInternal) {
-      e.preventDefault();
-      const cleanHref = href.replace(/^https?:\/\/(www\.)?yogagarhi\.com/, "") || "/";
-      router.push(cleanHref);
-    }
-  };
 
   return (
     <Layout>
@@ -1871,7 +2116,7 @@ export default function BlogPost() {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -1892,7 +2137,7 @@ export default function BlogPost() {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>
@@ -1919,19 +2164,15 @@ export default function BlogPost() {
           {/* Article Content */}
           <div className="bg-card rounded-3xl p-8 md:p-12 lg:p-14 shadow-card border border-border/50">
             <div className="prose prose-lg max-w-none text-foreground/80">
-              {(post as any).customComponent ? (
+              {(post as any).customComponent && CustomPostComponent ? (
                 <div className="blog-html-content">
-                  <YogaTeacherTrainingRetreatAbroadContent />
+                  <CustomPostComponent />
                 </div>
               ) : (post as any).htmlContent ? (
-                <div
-                  className="blog-html-content"
-                  onClick={handleContentClick}
-                  dangerouslySetInnerHTML={{ __html: (post as any).htmlContent }}
-                />
-              ) : (
-                <ReactMarkdown
-                  remarkPlugins={[remarkGfm]}
+                <BlogHtmlWrapper html={(post as any).htmlContent} />
+              ) : ReactMarkdownComp ? (
+                <ReactMarkdownComp
+                  remarkPlugins={[remarkGfmPlugin]}
                   components={{
                   h2: ({ node, children, ...props }) => {
                     const text = String(children).replace(/[*_~`]/g, '').trim();
@@ -2050,8 +2291,8 @@ export default function BlogPost() {
                 }}
               >
                 {post.content}
-              </ReactMarkdown>
-              )}
+              </ReactMarkdownComp>
+              ) : null}
             </div>
 
             {/* Author E-E-A-T Bio Card */}
@@ -2114,7 +2355,10 @@ export default function BlogPost() {
       </section>
 
       {/* Recommended Reading or CTA */}
-      <section className="py-20 bg-background border-t border-border">
+      <section
+        className="py-20 bg-background border-t border-border"
+        style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 380px' }}
+      >
          <div className="container mx-auto px-4 text-center max-w-2xl">
             <h2 className="font-heading text-3xl font-bold mb-6">Join Our Growing Community</h2>
             <p className="text-muted-foreground mb-8 leading-relaxed">

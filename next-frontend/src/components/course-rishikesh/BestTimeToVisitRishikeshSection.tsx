@@ -1,4 +1,3 @@
-"use client";
 import React from "react";
 import { Calendar, Sun, CloudRain, Sparkles, Thermometer } from "lucide-react";
 import { RISHIKESH_SEASONS } from "@/constants/rishikeshCourseData";

@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Waves, Sparkles, MapPin, Compass, Landmark, Sun } from "lucide-react";
 import { WHY_VARKALA_TRANSLATIONS } from "@/constants/whyLocationTranslations";
 import { useLocale } from "next-intl";
@@ -46,6 +47,15 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
               {data.paragraphs.map((p, idx) => (
                 <p key={idx}>{p}</p>
               ))}
+              {isEn && (
+                <p>
+                  New to training in India? Read our complete{" "}
+                  <Link href="/blogs/yoga-teacher-training-in-india" className="text-primary font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+                    yoga teacher training in India guide
+                  </Link>
+                  .
+                </p>
+              )}
             </div>
 
             {/* Right Column: 3 Authentic Photos */}

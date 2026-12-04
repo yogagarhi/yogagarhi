@@ -4,6 +4,7 @@ import { Plane, Train, Bus, MapPin, Car, PhoneCall, Check, ExternalLink, FileTex
 import { VARKALA_HOW_TO_REACH_INFO } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
 import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
+import MapFacade from "@/components/common/MapFacade";
 
 interface HowToReachVarkalaSectionProps {
   locale?: string;
@@ -270,19 +271,12 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                 <ExternalLink className="w-3 h-3" />
               </a>
             </div>
-            <div className="relative w-full h-72 md:h-80">
-              <iframe
-                title="YogaGarhi Ashram Varkala Kerala Google Map"
-                src="https://maps.google.com/maps?q=8.7333,76.7167&hl=en&z=15&output=embed"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen={false}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="w-full h-full"
-              />
-            </div>
+            <MapFacade
+              title="YogaGarhi Ashram Varkala Kerala Google Map"
+              src="https://maps.google.com/maps?q=8.7333,76.7167&hl=en&z=15&output=embed"
+              heightClass="h-72 md:h-80"
+              addressLabel="YogaGarhi Ashram, Varkala Cliff, Kerala"
+            />
           </div>
         </div>
       </div>

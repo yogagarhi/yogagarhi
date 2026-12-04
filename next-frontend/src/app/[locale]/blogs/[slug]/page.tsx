@@ -1,14 +1,53 @@
 import { Metadata } from "next";
+import { setRequestLocale } from "next-intl/server";
 import BlogPost from "@/components/pages/BlogPost";
 
+const BLOG_SLUGS = [
+    "yoga-retreats-for-beginners",
+    "yoga-teacher-training-in-india",
+    "bali-weather-by-month",
+    "yoga-teacher-training-retreat-abroad",
+    "yoga-teacher-training-schedule",
+    "what-is-ryt-200",
+    "yoga-teacher-training-cost-bali",
+    "how-to-become-a-yoga-instructor",
+    "yoga-instructor-certification-bali",
+    "benefits-yttc-bali",
+    "what-to-expect-200hr",
+    "himalayan-roots-yoga",
+    "bali-vs-rishikesh-yttc-comparison",
+];
+
+export function generateStaticParams() {
+    return BLOG_SLUGS.map((slug) => ({ slug }));
+}
+
 type Props = {
-    params: Promise<{ slug: string }>;
+    params: Promise<{ locale: string; slug: string }>;
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
     const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+        "yoga-retreats-for-beginners": {
+            title: "Yoga Retreats for Beginners: A Complete First-Timer Guide",
+            description: "Thinking about your first yoga retreat? What to expect, how long to go, what it costs, what to pack, and how to choose a beginner-friendly retreat in Bali or India.",
+            image: "https://www.yogagarhi.com/images/blogs/yoga-retreats-for-beginners-banner.jpg",
+            imageAlt: "Beginner yoga class on the banks of the Ganges in Rishikesh",
+        },
+        "yoga-teacher-training-in-india": {
+            title: "Yoga Teacher Training in India: 2027 Guide (Where & Cost)",
+            description: "Planning a yoga teacher training in India? Compare Rishikesh, Kerala and Goa, see costs, the best time to go, visas, certification and how to choose a school.",
+            image: "https://www.yogagarhi.com/images/blogs/yoga-teacher-training-in-india-banner.jpg",
+            imageAlt: "Yoga teacher giving an adjustment by the Ganges in Rishikesh",
+        },
+        "bali-weather-by-month": {
+            title: "Bali Weather by Month: Best Time to Visit (2027 Guide)",
+            description: "Bali weather by month: rainfall, temperature, crowds and the best time to visit Ubud and the coast, plus which month suits a yoga teacher training in Bali.",
+            image: "https://www.yogagarhi.com/images/blogs/bali-weather-by-month-banner.jpg",
+            imageAlt: "Kecak fire dance at a clifftop temple in Bali",
+        },
         "yoga-teacher-training-retreat-abroad": {
             title: "Yoga Teacher Training Retreat Abroad: Bali vs India 2027",
             description: "Planning a yoga teacher training retreat abroad? Compare Bali vs India, see a sample day, the 10 questions to ask, red flags, costs and how to choose a school.",
@@ -68,9 +107,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+    const finalTitle = (slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
+
+    const ogWidth = (slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+        ? 1200
+        : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+            ? 1024
+            : 1200;
+    const ogHeight = (slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+        ? 630
+        : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+            ? 537
+            : 630;
 
     return {
         metadataBase: new URL("https://www.yogagarhi.com"),
@@ -95,8 +145,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             images: [
                 {
                     url: meta.image || "https://www.yogagarhi.com/og-image.jpg",
-                    width: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad") ? 1024 : 1200,
-                    height: (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad") ? 537 : 630,
+                    width: ogWidth,
+                    height: ogHeight,
                     alt: meta.imageAlt || meta.title,
                 },
             ],
@@ -110,6 +160,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
 }
 
-export default function BlogDetailPage() {
-    return <BlogPost />;
+export default async function BlogDetailPage({ params }: Props) {
+    const { locale, slug } = await params;
+    setRequestLocale(locale);
+    return <BlogPost slug={slug} />;
 }

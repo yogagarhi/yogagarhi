@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 1,
             images: ['https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/course-200-hour.jpg']
@@ -65,8 +65,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/yoga-retreats-for-beginners',
+            lastModified: new Date('2026-12-04'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/yoga-retreats-for-beginners-banner.jpg']
+        },
+        {
+            url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-in-india',
+            lastModified: new Date('2026-12-04'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/yoga-teacher-training-in-india-banner.jpg']
+        },
+        {
+            url: 'https://www.yogagarhi.com/blogs/bali-weather-by-month',
+            lastModified: new Date('2026-12-04'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/bali-weather-by-month-banner.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-retreat-abroad',
-            lastModified: new Date('2026-12-01'),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto,c_limit,w_1200/yogagarhi/assets/hero-yoga-bali-new.jpg']
@@ -174,7 +195,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
@@ -192,7 +213,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-varkala',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
@@ -222,19 +243,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali/3-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali/7-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali/14-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
@@ -246,19 +267,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/retreat/rishikesh/3-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/rishikesh/7-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/rishikesh/14-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
@@ -270,19 +291,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/retreat/varkala/3-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/varkala/7-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/varkala/14-days',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },

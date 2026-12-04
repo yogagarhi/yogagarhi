@@ -225,6 +225,7 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [useDesktopHamburger, setUseDesktopHamburger] = useState(false);
   const [isCompactNav, setIsCompactNav] = useState(false);
+  const [isDesktopClient, setIsDesktopClient] = useState(false);
   const headerRowRef = useRef<HTMLDivElement>(null);
   const navRef = useRef<HTMLElement>(null);
   const logoRef = useRef<HTMLAnchorElement>(null);
@@ -267,10 +268,12 @@ export default function Header() {
     const checkNavFit = () => {
       if (typeof window === "undefined") return;
       if (window.innerWidth < 1024) {
+        setIsDesktopClient(false);
         setUseDesktopHamburger(false);
         setIsCompactNav(false);
         return;
       }
+      setIsDesktopClient(true);
       if (headerRowRef.current && logoRef.current) {
         const totalAvail = headerRowRef.current.clientWidth;
         
@@ -376,7 +379,7 @@ export default function Header() {
               <div className="relative shrink-0">
                 <Image
                   src={logo}
-                  alt="YogaGarhi"
+                  alt=""
                   width={128}
                   height={118}
                   unoptimized
@@ -687,6 +690,7 @@ export default function Header() {
                                           <SubLink
                                             key={sub.id || sub.name}
                                             href={sub.href}
+                                            prefetch={false}
                                             onClick={() => setIsOpen(false)}
                                             className={`block py-2 px-4 rounded-lg text-xs transition-all ${pathname === sub.href
                                               ? 'bg-primary/10 text-primary'
@@ -761,7 +765,8 @@ export default function Header() {
           </nav>
         </div>
 
-        {/* Visually hidden measurement scratchpad for dynamic element sizing */}
+        {/* Visually hidden measurement scratchpad for dynamic element sizing (desktop client only) */}
+        {isDesktopClient && (
         <div
           inert={true as any}
           aria-hidden="true"
@@ -778,7 +783,7 @@ export default function Header() {
             <div className="relative shrink-0">
               <Image
                 src={logo}
-                alt="YogaGarhi"
+                alt=""
                 width={128}
                 height={118}
                 unoptimized
@@ -827,6 +832,7 @@ export default function Header() {
             ))}
           </ul>
         </div>
+        )}
       </header>
     </div>
   );

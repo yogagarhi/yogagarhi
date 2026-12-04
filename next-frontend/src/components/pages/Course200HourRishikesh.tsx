@@ -1,4 +1,11 @@
 import { BATCHES_200_HOUR_RISHIKESH, CourseBatch } from "@/constants/courseDates";
+import {
+  RishikeshTopStaticSlot,
+  RishikeshMidWorkshopsSupportScheduleSlot,
+  RishikeshCarryTimelineAccomSlot,
+  RishikeshLowerStaticSlot,
+  RishikeshBottomStaticSlot,
+} from "@/components/course-rishikesh/Rishikesh200StaticSlots";
 
 export default async function Course200HourRishikesh({
   locale = "en",
@@ -15,6 +22,11 @@ export default async function Course200HourRishikesh({
       <Course200HourRishikeshEnglish
         initialBatches={initialBatches}
         syllabusSlot={syllabusSlot}
+        topStaticSlot={<RishikeshTopStaticSlot />}
+        midWorkshopsSupportScheduleSlot={<RishikeshMidWorkshopsSupportScheduleSlot />}
+        midCarryTimelineAccomSlot={<RishikeshCarryTimelineAccomSlot />}
+        lowerStaticSlot={<RishikeshLowerStaticSlot />}
+        bottomStaticSlot={<RishikeshBottomStaticSlot />}
       />
     );
   }

@@ -1,8 +1,8 @@
 import React from "react";
 import Image from "next/image";
 import { getCloudinaryImage } from "@/utils/cloudinary";
-import { useLocale } from "next-intl";
-import { PARTNERSHIPS_UI } from "@/constants/courseSectionsTranslations";
+import { getLocale } from "next-intl/server";
+import { PARTNERSHIPS_UI } from "@/constants/partnershipsUi";
 
 const yogaAllianceLogo = getCloudinaryImage("yoga-alliance-official.png");
 
@@ -55,10 +55,10 @@ const partnerships = [
     // - TripAdvisor
 ];
 
-export default function PartnershipsSection() {
+export default async function PartnershipsSection() {
     let activeLocale = 'en';
     try {
-        const intlLoc = useLocale();
+        const intlLoc = await getLocale();
         if (intlLoc) activeLocale = intlLoc;
     } catch (e) {}
 

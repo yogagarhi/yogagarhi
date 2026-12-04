@@ -1,15 +1,37 @@
-"use client";
-
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
 import { Calendar, ArrowRight } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
-import { useLocale, useTranslations } from "next-intl";
+import { getLocale, getTranslations } from "next-intl/server";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
+  {
+    title: "Yoga Retreats for Beginners: A Complete First-Timer Guide",
+    excerpt: "Thinking about your first yoga retreat? What to expect, how long to go, what it costs, what to pack, and how to choose a beginner-friendly retreat in Bali or India.",
+    date: "December 4, 2026",
+    image: "/images/blogs/yoga-retreats-for-beginners-banner.webp",
+    slug: "yoga-retreats-for-beginners",
+    imageAlt: "Beginner yoga class on the banks of the Ganges in Rishikesh"
+  },
+  {
+    title: "Yoga Teacher Training in India: 2027 Guide (Where & Cost)",
+    excerpt: "Planning a yoga teacher training in India? Compare Rishikesh, Kerala and Goa, see costs, the best time to go, visas, certification and how to choose a school.",
+    date: "December 4, 2026",
+    image: "/images/blogs/yoga-teacher-training-in-india-banner.webp",
+    slug: "yoga-teacher-training-in-india",
+    imageAlt: "Yoga teacher giving an adjustment by the Ganges in Rishikesh"
+  },
+  {
+    title: "Bali Weather by Month: Best Time to Visit (2027 Guide)",
+    excerpt: "Bali weather by month: rainfall, temperature, crowds and the best time to visit Ubud and the coast, plus which month suits a yoga teacher training in Bali.",
+    date: "December 4, 2026",
+    image: "/images/blogs/bali-weather-by-month-banner.webp",
+    slug: "bali-weather-by-month",
+    imageAlt: "Kecak fire dance at a clifftop temple in Bali"
+  },
   {
     title: "Yoga Teacher Training Retreat Abroad: Bali vs India 2027",
     excerpt: "Planning a yoga teacher training retreat abroad? Compare Bali vs India, see a sample day, the 10 questions to ask, red flags, costs and how to choose a school.",
@@ -95,10 +117,10 @@ interface BlogProps {
   locale?: string;
 }
 
-export default function Blog({ locale: propLocale }: BlogProps) {
+export default async function Blog({ locale: propLocale }: BlogProps) {
   let activeLocale = propLocale;
   try {
-    const hookLocale = useLocale();
+    const hookLocale = await getLocale();
     if (!activeLocale) activeLocale = hookLocale;
   } catch {
     if (!activeLocale) activeLocale = "en";
@@ -107,7 +129,7 @@ export default function Blog({ locale: propLocale }: BlogProps) {
   const isEn = activeLocale === "en";
   let t = (key: string, _params?: any) => key;
   try {
-    t = useTranslations("blogsListing");
+    t = await getTranslations("blogsListing");
   } catch {
     // fallback if no provider
   }

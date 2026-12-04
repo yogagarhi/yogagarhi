@@ -2,6 +2,13 @@ import { Metadata } from "next";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import Course200Hour from "@/components/pages/Course200Hour";
 import CourseSyllabusDetails from "@/components/course200/CourseSyllabusDetails";
+import {
+    BaliWhyTrainSlot,
+    BaliMidWorkshopsSupportScheduleSlot,
+    BaliCarryTimelineAccomSlot,
+    BaliLowerStaticSlot,
+    BaliBottomStaticSlot,
+} from "@/components/course200/Bali200StaticSlots";
 import { courseData } from "@/constants/courses";
 import { bali200, getBali200Batches, isSaleLive } from "@/config/bali200";
 import { COURSE_200_FAQS } from "@/constants/course200Data";
@@ -428,6 +435,11 @@ export default async function Page({
                 <Course200Hour
                     initialBatches={initialBatches}
                     syllabusSlot={<CourseSyllabusDetails courseKey="200-hour" />}
+                    whyTrainSlot={<BaliWhyTrainSlot locale={locale} />}
+                    midWorkshopsSupportScheduleSlot={<BaliMidWorkshopsSupportScheduleSlot locale={locale} />}
+                    midCarryTimelineAccomSlot={<BaliCarryTimelineAccomSlot locale={locale} />}
+                    lowerStaticSlot={<BaliLowerStaticSlot locale={locale} />}
+                    bottomStaticSlot={<BaliBottomStaticSlot locale={locale} />}
                 />
             </NextIntlClientProvider>
         </>

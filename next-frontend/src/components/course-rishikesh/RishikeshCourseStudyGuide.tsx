@@ -1,4 +1,3 @@
-"use client";
 import React from "react";
 import { BookOpen, Brain, Activity, HeartHandshake, Compass, CheckCircle2, Clock } from "lucide-react";
 import { useLocale } from "next-intl";

@@ -2,16 +2,14 @@
 import { useState, useEffect } from "react"
 import { usePathname } from "next/navigation"
 import Header from "./layout/Header"
-import Footer from "./layout/Footer"
 import dynamic from "next/dynamic"
 import { PROMO_OFFER } from "@/constants/offers"
 
 const EarlyBirdPopup = dynamic(() => import("./EarlyBirdPopup"), { ssr: false });
 const StickyContactButton = dynamic(() => import("./StickyContactButton"), { ssr: false });
-const PartnershipsSection = dynamic(() => import("./home/PartnershipsSection"), { ssr: true });
 
 
-export default function MainLayout({ children }: { children: React.ReactNode }) {
+export default function MainLayout({ children, footerSlot }: { children: React.ReactNode; footerSlot?: React.ReactNode }) {
     const pathname = usePathname();
     const [mountEarlyBird, setMountEarlyBird] = useState(false);
 
@@ -96,8 +94,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
             <main className={`flex-grow${mainPadding}`}>{children}</main>
             {!hideFooter && (
                 <>
-                    <PartnershipsSection />
-                    <Footer />
+                    {footerSlot}
                     {PROMO_OFFER.enabled && mountEarlyBird && <EarlyBirdPopup />}
                     {!hideHeader && <StickyContactButton />}
                 </>

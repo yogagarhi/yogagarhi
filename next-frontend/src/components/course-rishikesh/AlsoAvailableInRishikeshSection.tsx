@@ -1,4 +1,3 @@
-"use client";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -48,6 +47,15 @@ export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailabl
             <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
               {data.subtitle}
             </p>
+            {isEn && (
+              <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto mt-3">
+                Comparing Bali with India? See our guide to{" "}
+                <Link href="/blogs/yoga-teacher-training-in-india" className="text-primary font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+                  yoga teacher training in India
+                </Link>
+                .
+              </p>
+            )}
             <div className="w-20 h-1 bg-primary mx-auto rounded-full mt-4" />
           </div>
 

@@ -1,6 +1,6 @@
-"use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Mountain, Compass } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { WHY_RISHIKESH_TRANSLATIONS } from "@/constants/whyLocationTranslations";
@@ -50,6 +50,15 @@ export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps
               {data.paragraphs.map((p, idx) => (
                 <p key={idx}>{p}</p>
               ))}
+              {isEn && (
+                <p>
+                  New to training in India? Read our complete guide to{" "}
+                  <Link href="/blogs/yoga-teacher-training-in-india" className="text-primary font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+                    yoga teacher training in India
+                  </Link>
+                  .
+                </p>
+              )}
             </div>
 
             {/* Right Column: 3 Authentic Photos */}

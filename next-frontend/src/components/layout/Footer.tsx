@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import NextLink from "next/link";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { Instagram, Facebook, Youtube, Phone, Mail, MapPin, Sparkles } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { SOUND_HEALING_RISHIKESH_READY, KUNDALINI_RISHIKESH_READY, PRENATAL_RISHIKESH_READY } from "@/config/specialtyCoursesConfig";
@@ -17,11 +17,13 @@ const LotusIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-export default function Footer() {
-  const tFooter = useTranslations("footer");
-  const tNav = useTranslations("nav");
-  const tNavDropdown = useTranslations("navDropdown");
-  const tCommon = useTranslations("common");
+export default async function Footer() {
+  const [tFooter, tNav, tNavDropdown, tCommon] = await Promise.all([
+    getTranslations("footer"),
+    getTranslations("nav"),
+    getTranslations("navDropdown"),
+    getTranslations("common"),
+  ]);
 
   const safeDrop = (key: string, fallback: string) => {
     try {
@@ -61,7 +63,10 @@ export default function Footer() {
     { name: tFooter("refundPolicy") || "Refund Policy", href: "/refund-policy" },
   ];
   return (
-    <footer className="relative bg-gradient-to-b from-primary to-primary/95 text-primary-foreground overflow-hidden">
+    <footer
+      className="relative bg-gradient-to-b from-primary to-primary/95 text-primary-foreground overflow-hidden"
+      style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 520px' }}
+    >
       {/* Top Wave Decoration */}
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary-foreground/30 to-transparent" />
 
@@ -87,9 +92,10 @@ export default function Footer() {
             <div className="relative mb-4">
               <Image
                 src={logo}
-                alt="YogaGarhi"
+                alt=""
                 width={80}
                 height={74}
+                loading="lazy"
                 className="h-20 w-auto aspect-[503/465] object-contain"
               />
               <div className="absolute -inset-4 border border-primary-foreground/10 rounded-full animate-spin-slow" />
@@ -116,6 +122,7 @@ export default function Footer() {
               <LinkComp
                 key={link.name}
                 href={link.href}
+                prefetch={false}
                 className="text-primary-foreground/70 hover:text-primary-foreground transition-colors relative group"
               >
                 {link.name}
@@ -128,6 +135,7 @@ export default function Footer() {
             <Link
               key={link.name}
               href={link.href}
+              prefetch={false}
               className="text-primary-foreground/70 hover:text-primary-foreground transition-colors relative group"
             >
               {link.name}
@@ -222,11 +230,11 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-primary-foreground/40 text-center md:text-left">
             <p>© {new Date().getFullYear()} YogaGarhi. {tFooter("copyright")}</p>
             <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-xs text-center">
-              <Link href="/privacy-policy" className="hover:text-primary-foreground transition-colors">{tFooter("privacyPolicy")}</Link>
+              <Link href="/privacy-policy" prefetch={false} className="hover:text-primary-foreground transition-colors">{tFooter("privacyPolicy")}</Link>
               <span>•</span>
-              <Link href="/terms-and-conditions" className="hover:text-primary-foreground transition-colors">{tFooter("termsConditions")}</Link>
+              <Link href="/terms-and-conditions" prefetch={false} className="hover:text-primary-foreground transition-colors">{tFooter("termsConditions")}</Link>
               <span>•</span>
-              <Link href="/refund-policy" className="hover:text-primary-foreground transition-colors">{tFooter("refundPolicy")}</Link>
+              <Link href="/refund-policy" prefetch={false} className="hover:text-primary-foreground transition-colors">{tFooter("refundPolicy")}</Link>
             </div>
             <div className="flex items-center justify-center gap-1 text-center">
               <Sparkles className="h-3 w-3 shrink-0" />

@@ -1,6 +1,4 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -10,7 +8,6 @@ import {
   Sparkles,
   Check,
   X,
-  ChevronDown,
   ShieldCheck,
   Heart,
   Users,
@@ -31,10 +28,10 @@ import {
   Compass
 } from "lucide-react";
 import Layout from "@/components/layout/Layout";
-import { Button } from "@/components/ui/button";
 import { RetreatPackage, RETREAT_LOCATIONS } from "@/constants/retreats";
-import { useEnrollment } from "@/components/EnrollmentDialog";
-import { useQuickEnquiry } from "@/components/QuickEnquiryDialog";
+import RetreatActionButton from "@/components/retreat/RetreatActionButton";
+import RetreatScheduleTabs from "@/components/retreat/RetreatScheduleTabs";
+import RetreatFAQAccordion from "@/components/retreat/RetreatFAQAccordion";
 import { getCloudinaryUrl } from "@/utils/cloudinary";
 import { RETREAT_EXTRA_UI } from "@/constants/courseSectionsTranslations";
 import { getRetreatUI, getLocalizedRoomFeature, getLocalizedRoomType, getLocalizedScheduleActivity } from "@/constants/retreatUiTranslations";
@@ -144,10 +141,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
   const displayNotIncluded = (isEn || !pkg?.notIncluded) ? retreat.notIncluded : pkg.notIncluded;
   const displayFaqs = (isEn || !pkg?.faqs) ? retreat.faqs : pkg.faqs;
 
-  const { setShowEnrollDialog } = useEnrollment();
-  const { setShowQuickEnquiry } = useQuickEnquiry();
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
-  const [activeDayIndex, setActiveDayIndex] = useState<number>(0);
+
 
   const locationInfo = RETREAT_LOCATIONS[retreat.locationKey];
   const isBali = retreat.locationKey === "bali";
@@ -358,14 +352,14 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
 
           {/* CTA Buttons */}
           <div className="flex flex-wrap items-center gap-3.5 mb-10">
-            <Button
+            <RetreatActionButton
+              action="enroll"
               size="lg"
               className="bg-amber-800 hover:bg-amber-900 text-white font-bold px-7 py-6 text-sm sm:text-base rounded-xl shadow-md transition-transform active:scale-95"
-              onClick={() => setShowEnrollDialog(true)}
             >
               {(retreat.locationKey === "rishikesh" || retreat.locationKey === "varkala") ? "Reserve Your Seat" : (isEn ? "Book Your Retreat Now" : (messages?.bookNow || "Book Your Retreat Now"))}
               <ArrowRight className="w-4 h-4 ml-2" />
-            </Button>
+            </RetreatActionButton>
             <a
               href={whatsappUrl}
               target="_blank"
@@ -375,14 +369,14 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               <Phone className="w-4 h-4" />
               {isEn ? "Book via WhatsApp" : (messages?.whatsappNow || "Book via WhatsApp")}
             </a>
-            <Button
+            <RetreatActionButton
+              action="enquiry"
               variant="outline"
               size="lg"
               className="rounded-xl px-5 py-6 text-sm sm:text-base border-stone-300 text-stone-700 hover:bg-stone-100"
-              onClick={() => setShowQuickEnquiry(true)}
             >
               {isEn ? "Ask a Question" : (messages?.talkCounselor || "Ask a Question")}
-            </Button>
+            </RetreatActionButton>
           </div>
 
           {/* Hero Image Showcase */}
@@ -458,7 +452,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 2: YOGAGARHI OFFERS (Bali Yoga School 6-Card Grid)
           ======================================================== */}
-          <section id="offers" className="p-8 sm:p-10 rounded-3xl bg-[#FAF6F0] border border-amber-900/10">
+          <section id="offers" className="p-8 sm:p-10 rounded-3xl bg-[#FAF6F0] border border-amber-900/10" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="text-center max-w-3xl mx-auto mb-10">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
                 {isEn ? "Signature Experience" : (currentLocale === 'nl' ? "Kenmerkende Ervaring" : "Signature Experience")}
@@ -497,7 +491,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 3: RETREAT FEES & DATES (Bali Yoga School Pricing)
           ======================================================== */}
-          <section id="pricing" className="scroll-mt-20">
+          <section id="pricing" className="scroll-mt-20" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="text-center max-w-3xl mx-auto mb-8">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
                 {isEn ? "Transparent Pricing" : (retreatUI.transparentPricing || "Transparent Pricing")}
@@ -520,7 +514,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                   </h3>
                   <p className="text-stone-700 text-xs sm:text-sm">
                     {isEn
-                      ? "We offer yoga retreats year-round. You can start on any day of the week based on your travel schedule."
+                      ? (<>We offer yoga retreats year-round. You can start on any day of the week based on your travel schedule.{isBali && <>{" "}Planning your dates? Read our{" "}<Link href="/blogs/bali-weather-by-month" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali weather by month</Link>{" "}guide.</>}</>)
                       : retreatUI.datesSub}
                   </p>
                 </div>
@@ -584,16 +578,16 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                     </div>
 
                     <div className="space-y-2 pt-4 border-t border-stone-100">
-                      <Button
+                      <RetreatActionButton
+                        action="enroll"
                         className={`w-full py-5 rounded-xl font-bold text-sm ${
                           card.popular
                             ? "bg-amber-800 hover:bg-amber-900 text-white shadow-md"
                             : "bg-stone-900 hover:bg-stone-800 text-white"
                         }`}
-                        onClick={() => setShowEnrollDialog(true)}
                       >
                         {isEn ? "Enroll in this Room" : (messages?.bookNow || "Enroll in this Room")}
-                      </Button>
+                      </RetreatActionButton>
                       <a
                         href={whatsappUrl}
                         target="_blank"
@@ -617,9 +611,9 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                     <div className="text-2xl font-bold text-amber-900 mb-4">{retreat.priceShared} USD</div>
                     <p className="text-sm text-stone-600">Shared with another retreat participant. Separate beds.</p>
                   </div>
-                  <Button className="mt-6 bg-stone-900 text-white" onClick={() => setShowEnrollDialog(true)}>
+                  <RetreatActionButton action="enroll" className="mt-6 bg-stone-900 text-white">
                     {isEn ? "Book Shared" : (messages?.reserveMat || "Book Shared")}
-                  </Button>
+                  </RetreatActionButton>
                 </div>
                 <div className="p-7 rounded-3xl bg-white border border-amber-800 shadow-md flex flex-col justify-between">
                   <div>
@@ -628,9 +622,9 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                     <div className="text-2xl font-bold text-amber-900 mb-4">{retreat.pricePrivate} USD</div>
                     <p className="text-sm text-stone-600">Complete privacy with king bed and private terrace.</p>
                   </div>
-                  <Button className="mt-6 bg-amber-800 text-white" onClick={() => setShowEnrollDialog(true)}>
+                  <RetreatActionButton action="enroll" className="mt-6 bg-amber-800 text-white">
                     {isEn ? "Book Private" : (messages?.reserveMat || "Book Private")}
-                  </Button>
+                  </RetreatActionButton>
                 </div>
               </div>
             )}
@@ -639,7 +633,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 4: WHAT IS INCLUDED / NOT INCLUDED
           ======================================================== */}
-          <section id="inclusions" className="grid md:grid-cols-2 gap-8">
+          <section id="inclusions" className="grid md:grid-cols-2 gap-8" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             {/* Included */}
             <div className="p-7 sm:p-8 rounded-3xl bg-emerald-50/40 border border-emerald-200/80">
               <div className="flex items-center gap-3 mb-6">
@@ -684,7 +678,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 5: YOGAGARHI DINING (Ahimsa & Meal Timings)
           ======================================================== */}
-          <section id="dining" className="p-8 sm:p-10 rounded-3xl bg-[#FAF6F0] border border-amber-900/10">
+          <section id="dining" className="p-8 sm:p-10 rounded-3xl bg-[#FAF6F0] border border-amber-900/10" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="max-w-4xl">
               <div className="mb-6">
                 <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
@@ -748,7 +742,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 6: DAY-BY-DAY SCHEDULE (Interactive Day Tabs)
           ======================================================== */}
-          <section id="schedule" className="scroll-mt-20">
+          <section id="schedule" className="scroll-mt-20" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="max-w-4xl">
               <div className="mb-6">
                 <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
@@ -763,54 +757,15 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               </div>
 
               {daySchedules.length > 0 ? (
-                <div>
-                  {/* Day Tabs */}
-                  <div className="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar">
-                    {daySchedules.map((day, idx) => (
-                      <button
-                        key={idx}
-                        onClick={() => setActiveDayIndex(idx)}
-                        className={`flex-shrink-0 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all ${
-                          activeDayIndex === idx
-                            ? "bg-amber-800 text-white shadow-sm"
-                            : "bg-stone-100 hover:bg-stone-200 text-stone-700"
-                        }`}
-                      >
-                        {isEn ? day.dayLabel : `${retreatUI.dayTabPrefix} ${idx + 1} ${retreatUI.dayTabSuffix}`.trim()}
-                      </button>
-                    ))}
-                  </div>
-
-                  {/* Active Day Schedule Content */}
-                  <div className="p-6 sm:p-8 rounded-3xl bg-white border border-stone-200/90 shadow-sm">
-                    <div className="flex items-center justify-between border-b border-stone-100 pb-4 mb-6 flex-wrap gap-2">
-                      <h3 className="font-heading font-bold text-xl text-amber-950">
-                        {isEn ? daySchedules[activeDayIndex]?.dayLabel : `${retreatUI.dayTabPrefix} ${activeDayIndex + 1}`}: {daySchedules[activeDayIndex]?.title}
-                      </h3>
-                      <span className="text-xs font-semibold uppercase tracking-wider text-amber-800 bg-amber-50 px-3 py-1 rounded-full">
-                        {isEn ? `Day ${daySchedules[activeDayIndex]?.dayNumber} of ${retreat.durationDays}` : `${retreatUI.dayOfPrefix} ${daySchedules[activeDayIndex]?.dayNumber} ${retreatUI.dayOfConnector} ${retreat.durationDays}`}
-                      </span>
-                    </div>
-
-                    <div className="space-y-4">
-                      {daySchedules[activeDayIndex]?.items.map((item, iIdx) => (
-                        <div
-                          key={iIdx}
-                          className="flex flex-col sm:flex-row sm:items-center gap-3 p-4 rounded-xl bg-stone-50 border border-stone-200/60 hover:border-amber-700/40 transition-colors"
-                        >
-                          <div className="sm:w-48 flex-shrink-0">
-                            <span className="inline-block px-3 py-1 rounded-md bg-white border border-stone-200 text-amber-900 font-mono text-xs font-bold shadow-2xs">
-                              {item.time}
-                            </span>
-                          </div>
-                          <div className="text-stone-800 font-medium text-sm sm:text-base">
-                            {item.activity}
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
+                <RetreatScheduleTabs
+                  daySchedules={daySchedules}
+                  durationDays={retreat.durationDays}
+                  isEn={isEn}
+                  dayTabPrefix={retreatUI.dayTabPrefix}
+                  dayTabSuffix={retreatUI.dayTabSuffix}
+                  dayOfPrefix={retreatUI.dayOfPrefix}
+                  dayOfConnector={retreatUI.dayOfConnector}
+                />
               ) : (
                 // Fallback standard schedule
                 <div className="space-y-3">
@@ -831,7 +786,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 7: ACCOMMODATION & CAMPUS (Campus-I & Campus-II)
           ======================================================== */}
-          <section id="accommodation" className="max-w-4xl">
+          <section id="accommodation" className="max-w-4xl" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="mb-6">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
                 {isBali ? "Peaceful Sanctuary" : "Accommodation & Campus"}
@@ -907,7 +862,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 8: OUR YOGA TEACHERS / GURUS
           ======================================================== */}
-          <section id="teachers" className="scroll-mt-20">
+          <section id="teachers" className="scroll-mt-20" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="text-center max-w-3xl mx-auto mb-10">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
                 {isEn ? "Authentic Mentorship" : (currentLocale === 'nl' ? "Authentieke Begeleiding" : "Authentic Mentorship")}
@@ -979,7 +934,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 9: CAMPUS PHOTO GALLERY
           ======================================================== */}
-          <section id="gallery">
+          <section id="gallery" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="text-center max-w-3xl mx-auto mb-10">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
                 {isEn ? "Visual Tour" : (currentLocale === 'nl' ? "Foto-impressie" : currentLocale === 'fr' ? "Visite Virtuelle" : currentLocale === 'de' ? "Bildergalerie" : currentLocale === 'es' ? "Tour Visual" : currentLocale === 'it' ? "Tour Fotografico" : currentLocale === 'ja' ? "写真ツアー" : currentLocale === 'ko' ? "사진 투어" : currentLocale === 'zh' ? "实景导览" : currentLocale === 'ru' ? "Фотогалерея" : currentLocale === 'id' ? "Tur Visual" : "Visual Tour")}
@@ -1024,7 +979,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 10: COURSE RESCHEDULE POLICY & ARRIVAL GUIDE
           ======================================================== */}
-          <section id="policy" className="grid md:grid-cols-2 gap-8">
+          <section id="policy" className="grid md:grid-cols-2 gap-8" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             {/* Policy */}
             <div className="p-7 sm:p-8 rounded-3xl bg-[#FAF6F0] border border-amber-900/10">
               <div className="flex items-center gap-3 mb-4">
@@ -1067,7 +1022,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 11: FREQUENTLY ASKED QUESTIONS
           ======================================================== */}
-          <section id="faqs" className="max-w-4xl">
+          <section id="faqs" className="max-w-4xl" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="mb-8">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
                 Got Questions?
@@ -1077,41 +1032,25 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               </h2>
             </div>
 
-            <div className="space-y-3">
-              {displayFaqs.map((faq: { question: string; answer: string }, idx: number) => {
-                const isOpen = openFaq === idx;
-                return (
-                  <div
-                    key={idx}
-                    className="border border-stone-200 rounded-2xl overflow-hidden bg-white shadow-2xs"
-                  >
-                    <button
-                      className="w-full text-left p-5 font-heading font-bold text-sm sm:text-base text-amber-950 flex items-center justify-between gap-4 hover:bg-stone-50 transition-colors"
-                      onClick={() => setOpenFaq(isOpen ? null : idx)}
-                      aria-expanded={isOpen}
-                    >
-                      <span>{faq.question}</span>
-                      <ChevronDown
-                        className={`w-5 h-5 text-amber-800 flex-shrink-0 transition-transform duration-200 ${
-                          isOpen ? "rotate-180" : ""
-                        }`}
-                      />
-                    </button>
-                    {isOpen && (
-                      <div className="p-5 pt-0 text-stone-700 text-sm sm:text-base leading-relaxed border-t border-stone-100 bg-[#FAF6F0]/30">
-                        {faq.answer}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
+            {isEn && (
+              <p className="mb-6 text-sm sm:text-base text-stone-700 leading-relaxed">
+                First time on a retreat? Read our guide to{" "}
+                <Link
+                  href="/blogs/yoga-retreats-for-beginners"
+                  className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700"
+                >
+                  yoga retreats for beginners
+                </Link>
+                .
+              </p>
+            )}
+            <RetreatFAQAccordion displayFaqs={displayFaqs} />
           </section>
 
           {/* ========================================================
               SECTION 12: EXPLORE OTHER DURATIONS
           ======================================================== */}
-          <section className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-amber-900 to-amber-950 text-white shadow-xl">
+          <section className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-amber-900 to-amber-950 text-white shadow-xl" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="max-w-3xl">
               <span className="text-amber-300 text-xs uppercase font-bold tracking-widest">
                 {isEn ? "Flexible Durations" : (currentLocale === 'nl' ? "Flexibele Verblijfsduur" : currentLocale === 'de' ? "Flexible Reisedauer" : currentLocale === 'fr' ? "Durées Flexibles" : currentLocale === 'es' ? "Duraciones Flexibles" : currentLocale === 'it' ? "Durate Flessibili" : currentLocale === 'ja' ? "選べる滞在期間" : currentLocale === 'ko' ? "유연한 일정 선택" : currentLocale === 'zh' ? "灵活行程选择" : currentLocale === 'ru' ? "Гибкие сроки" : currentLocale === 'id' ? "Durasi Fleksibel" : "Flexible Durations")}
@@ -1182,7 +1121,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               CROSS-LINK: YOGA TEACHER TRAINING IN THIS LOCATION
           ======================================================== */}
-          <section className="py-16 bg-stone-100 dark:bg-stone-900 border-t border-border">
+          <section className="py-16 bg-stone-100 dark:bg-stone-900 border-t border-border" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="container mx-auto px-4 max-w-5xl text-center">
               <span className="text-xs font-bold uppercase tracking-wider text-primary block mb-2">
                 {isEn ? "Yoga Alliance Certified Programs" : (currentLocale === 'nl' ? "Yoga Alliance Gecertificeerde Opleidingen" : "Yoga Alliance Certified Programs")}
@@ -1253,7 +1192,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                           <p className="text-xs text-muted-foreground mb-4">{isEn ? "Comprehensive foundation training for dedicated practitioners." : cl.desc100}</p>
                         </div>
                         <Link href={`${linkPrefix}/100-hour-yoga-teacher-training-in-${retreat.locationKey}`} className="text-xs font-bold text-primary flex items-center gap-1 hover:underline">
-                          <span>{isEn ? "Learn More" : cl.learnMore}</span>
+                          <span>{isEn ? "Learn More" : cl.learnMore}<span className="sr-only"> about 100-Hour YTT in {retreat.locationName}</span></span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>
@@ -1265,7 +1204,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                           <p className="text-xs text-muted-foreground mb-4">{isEn ? "Our flagship Yoga Alliance accredited teacher training." : cl.desc200}</p>
                         </div>
                         <Link href={`${linkPrefix}/200-hour-yoga-teacher-training-in-${retreat.locationKey}`} className="text-xs font-bold text-primary flex items-center gap-1 hover:underline">
-                          <span>{isEn ? "Learn More" : cl.learnMore}</span>
+                          <span>{isEn ? "Learn More" : cl.learnMore}<span className="sr-only"> about 200-Hour YTT in {retreat.locationName}</span></span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>
@@ -1277,7 +1216,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                           <p className="text-xs text-muted-foreground mb-4">{isEn ? "Advanced teacher training pathway to RYT 500 credential." : cl.desc300}</p>
                         </div>
                         <Link href={`${linkPrefix}/300-hour-yoga-teacher-training-in-${retreat.locationKey}`} className="text-xs font-bold text-primary flex items-center gap-1 hover:underline">
-                          <span>{isEn ? "Learn More" : cl.learnMore}</span>
+                          <span>{isEn ? "Learn More" : cl.learnMore}<span className="sr-only"> about 300-Hour YTT in {retreat.locationName}</span></span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>

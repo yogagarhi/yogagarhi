@@ -1,4 +1,3 @@
-"use client";
 import React from "react";
 import { Users, Sparkles, GraduationCap, BookOpen, RefreshCw, CheckCircle2 } from "lucide-react";
 import { useLocale } from "next-intl";

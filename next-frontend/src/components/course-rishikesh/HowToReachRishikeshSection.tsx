@@ -4,6 +4,7 @@ import { Plane, Train, Bus, MapPin, Car, PhoneCall, Check, ExternalLink, ShieldC
 import { RISHIKESH_HOW_TO_REACH_INFO } from "@/constants/rishikeshCourseData";
 import { useLocale } from "next-intl";
 import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
+import MapFacade from "@/components/common/MapFacade";
 
 interface HowToReachRishikeshSectionProps {
   locale?: string;
@@ -261,19 +262,12 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
                 <ExternalLink className="w-3 h-3" />
               </a>
             </div>
-            <div className="relative w-full h-72 md:h-80">
-              <iframe
-                title="YogaGarhi Ashram Tapovan Rishikesh Google Map"
-                src="https://maps.google.com/maps?q=30.1312,78.3245&hl=en&z=15&output=embed"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen={false}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="w-full h-full"
-              />
-            </div>
+            <MapFacade
+              title="YogaGarhi Ashram Tapovan Rishikesh Google Map"
+              src="https://maps.google.com/maps?q=30.1312,78.3245&hl=en&z=15&output=embed"
+              heightClass="h-72 md:h-80"
+              addressLabel="YogaGarhi Ashram, Tapovan, Rishikesh"
+            />
           </div>
         </div>
       </div>

@@ -131,7 +131,8 @@ export default function YogaTeacherTrainingRetreatAbroadContent() {
         </table>
       </div>
       <p>
-        If what you really want is a break, a retreat is the kinder choice. If you want to understand yoga deeply or teach one day, a teacher training is the right one, even if you never end up teaching.
+        If what you really want is a break, a retreat is the kinder choice—see our guide to{" "}
+        <Link href="/blogs/yoga-retreats-for-beginners">yoga retreats for beginners</Link>. If you want to understand yoga deeply or teach one day, a teacher training is the right one, even if you never end up teaching.
       </p>
 
       <h2 id="why-abroad">Why train abroad, and why not</h2>
@@ -261,7 +262,8 @@ export default function YogaTeacherTrainingRetreatAbroadContent() {
         <Link href="/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh teacher training</Link>{" "}
         is built around that traditional approach. We also run a training in Kerala; see our{" "}
         <Link href="/200-hour-yoga-teacher-training-in-varkala">200 hour yoga teacher training in Varkala</Link>{" "}
-        for a beach-side setting in South India.
+        for a beach-side setting in South India. For a full breakdown of regions, seasons and costs, see our guide to{" "}
+        <Link href="/blogs/yoga-teacher-training-in-india">yoga teacher training in India</Link>.
       </p>
 
       <h3>So which is better?</h3>
@@ -289,7 +291,8 @@ export default function YogaTeacherTrainingRetreatAbroadContent() {
       </p>
       <h3>Bali</h3>
       <p>
-        The drier months are usually roughly April to October, and the wetter months roughly November to March. Rain does not stop a training, and wet-season showers are often short, but humidity can make long practices harder. The dry season and European summer holidays tend to be the busiest times, so book earlier if you want those months.
+        The drier months are usually roughly April to October, and the wetter months roughly November to March. Rain does not stop a training, and wet-season showers are often short, but humidity can make long practices harder. The dry season and European summer holidays tend to be the busiest times, so book earlier if you want those months. For monthly rainfall, temperatures and crowd patterns, see our guide to{" "}
+        <Link href="/blogs/bali-weather-by-month">Bali weather by month</Link>.
       </p>
       <h3>Rishikesh</h3>
       <p>

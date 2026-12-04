@@ -2,6 +2,8 @@ import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "../globals.css";
 import type { Metadata } from "next";
 import MainLayout from "@/components/MainLayout";
+import Footer from "@/components/layout/Footer";
+import PartnershipsSection from "@/components/home/PartnershipsSection";
 import { Providers } from "@/components/Providers";
 import UtmTracker from "@/components/UtmTracker";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -18,7 +20,7 @@ const cormorant = Cormorant_Garamond({
   style: ["normal"],
   variable: "--font-heading",
   display: "swap",
-  preload: false,
+  preload: true,
 });
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -156,6 +158,7 @@ export default async function LocaleLayout({
     notFound();
   }
 
+  setRequestLocale(locale);
   const messages: any = await getMessages();
   const docLang = locale;
 
@@ -166,25 +169,18 @@ export default async function LocaleLayout({
     promo: messages.promo,
     switcher: messages.switcher,
     common: messages.common,
-    footer: messages.footer,
     dialogs: messages.dialogs,
     stickyContact: messages.stickyContact,
     home: {
       ready: messages.home?.ready,
-      dosha: messages.home?.dosha,
-      webinar: messages.home?.webinar,
-      support: messages.home?.support,
-      whyChoose: messages.home?.whyChoose,
-      founder: messages.home?.founder,
-      gallery: messages.home?.gallery,
-      videoGallery: messages.home?.videoGallery,
-      studentStories: messages.home?.studentStories,
     },
   };
 
   return (
     <html lang={docLang} className={`${cormorant.variable} ${plusJakarta.variable}`} suppressHydrationWarning>
       <head>
+        <link rel="preconnect" href="https://res.cloudinary.com" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://res.cloudinary.com" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
         <meta name="theme-color" content="#0f766e" />
         <meta name="naver-site-verification" content="818943e1707585bd047312aadb3877ff0cd37f1f" />
@@ -403,7 +399,7 @@ export default async function LocaleLayout({
         />
         <NextIntlClientProvider locale={docLang} messages={layoutMessages}>
           <Providers>
-            <MainLayout>
+            <MainLayout footerSlot={<><PartnershipsSection /><Footer /></>}>
               {children}
             </MainLayout>
             <WhatsAppButton />

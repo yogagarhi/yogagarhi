@@ -111,17 +111,22 @@ export default function RoomCard({ room, onBookNow }: { room: any, onBookNow: ()
                 </button>
 
                 {/* Dot Indicators */}
-                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5 bg-black/40 backdrop-blur-sm px-2.5 py-1.5 rounded-full">
+                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 flex items-center gap-0.5 bg-black/40 backdrop-blur-sm px-1.5 py-0.5 rounded-full">
                     {room.images.map((_: any, idx: number) => (
                         <button
                             key={idx}
+                            type="button"
                             onClick={(e) => {
                                 e.preventDefault();
                                 scrollToIndex(idx);
                             }}
-                            className={`w-1.5 h-1.5 rounded-full transition-all ${idx === currentImageIndex ? 'bg-white w-3' : 'bg-white/60 hover:bg-white'}`}
+                            className="min-w-[24px] min-h-[24px] flex items-center justify-center p-0"
                             aria-label={locale === "it" ? `Vai all'immagine ${idx + 1}` : `Go to image ${idx + 1}`}
-                        />
+                        >
+                            <span
+                                className={`block h-1.5 rounded-full transition-all ${idx === currentImageIndex ? 'bg-white w-3' : 'bg-white/60 hover:bg-white w-1.5'}`}
+                            />
+                        </button>
                     ))}
                 </div>
             </div>

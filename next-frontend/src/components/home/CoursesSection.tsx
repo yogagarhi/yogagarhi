@@ -185,7 +185,7 @@ export default async function CoursesSection() {
                         }`}
                       asChild
                     >
-                      <Link href={course.href} className="flex items-center justify-center gap-2">
+                      <Link href={course.href} prefetch={false} className="flex items-center justify-center gap-2">
                         {t("exploreCourse")}
                         <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
                       </Link>
@@ -204,13 +204,13 @@ export default async function CoursesSection() {
             <p className="text-xs text-muted-foreground">{campusUI.campusSubtitle}</p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <Link href="/200-hour-yoga-teacher-training-in-bali" className="px-3.5 py-1.5 rounded-lg bg-background border border-border text-xs font-semibold hover:border-primary transition-colors">
+            <Link href="/200-hour-yoga-teacher-training-in-bali" prefetch={false} className="px-3.5 py-1.5 rounded-lg bg-background border border-border text-xs font-semibold hover:border-primary transition-colors">
               {campusUI.baliCampus}
             </Link>
-            <Link href="/200-hour-yoga-teacher-training-in-rishikesh" className="px-3.5 py-1.5 rounded-lg bg-background border border-border text-xs font-semibold hover:border-primary transition-colors">
+            <Link href="/200-hour-yoga-teacher-training-in-rishikesh" prefetch={false} className="px-3.5 py-1.5 rounded-lg bg-background border border-border text-xs font-semibold hover:border-primary transition-colors">
               {campusUI.rishikeshCampus}
             </Link>
-            <Link href="/200-hour-yoga-teacher-training-in-varkala" className="px-3.5 py-1.5 rounded-lg bg-primary text-primary-foreground text-xs font-semibold hover:opacity-90 transition-opacity">
+            <Link href="/200-hour-yoga-teacher-training-in-varkala" prefetch={false} className="px-3.5 py-1.5 rounded-lg bg-primary text-primary-foreground text-xs font-semibold hover:opacity-90 transition-opacity">
               {campusUI.varkalaCampus}
             </Link>
           </div>

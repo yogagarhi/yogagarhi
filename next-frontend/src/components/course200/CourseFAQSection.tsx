@@ -59,7 +59,15 @@ export default function CourseFAQSection({
                         >
                           how to become a yoga instructor
                         </Link>
-                        {faq.answer.split("how to become a yoga instructor")[1]}
+                        {faq.answer.split("how to become a yoga instructor")[1]}{" "}
+                        Not ready for a full training? Start with our guide to{" "}
+                        <Link
+                          href="/blogs/yoga-retreats-for-beginners"
+                          className="text-primary underline underline-offset-2 font-medium"
+                        >
+                          yoga retreats for beginners
+                        </Link>
+                        .
                       </>
                     ) : (
                       faq.answer

@@ -10,11 +10,24 @@ interface ImageLoaderProps {
  * Custom Cloudinary Image Loader for Next.js
  * Generates URLs in format: https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto,c_limit,w_{width}/<public_id>
  */
-export default function cloudinaryLoader({ src, width }: ImageLoaderProps): string {
+export default function cloudinaryLoader({ src, width, quality }: ImageLoaderProps): string {
   if (!src) return '';
+  const q = quality || 75;
 
-  // 1. External non-Cloudinary URLs returned as-is
+  // 1. Optimize Unsplash responsive width & WebP format, pass through other non-Cloudinary external URLs
   if (src.startsWith('http://') || src.startsWith('https://')) {
+    if (src.includes('images.unsplash.com')) {
+      try {
+        const u = new URL(src);
+        u.searchParams.set('w', String(width));
+        u.searchParams.set('q', String(q));
+        u.searchParams.set('fm', 'webp');
+        u.searchParams.set('auto', 'format');
+        return u.toString();
+      } catch {
+        return src;
+      }
+    }
     if (!src.includes('res.cloudinary.com')) {
       return src;
     }
@@ -38,14 +51,14 @@ export default function cloudinaryLoader({ src, width }: ImageLoaderProps): stri
       }
 
       const cleanPublicId = segments.join('/');
-      return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/f_auto,q_auto,c_limit,w_${width}/${cleanPublicId}`;
+      return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/f_auto,q_${q},c_limit,w_${width}/${cleanPublicId}`;
     }
   }
 
   // 3. Direct Cloudinary path (e.g. yogagarhi/public/...)
   const cleanPath = src.replace(/^\/+/, '');
   if (cleanPath.startsWith('yogagarhi/')) {
-    return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/f_auto,q_auto,c_limit,w_${width}/${cleanPath}`;
+    return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/f_auto,q_${q},c_limit,w_${width}/${cleanPath}`;
   }
 
   // 4. Local fallback: unmapped files served from /public

@@ -80,7 +80,7 @@ export default function StudentStoriesSection({ initialVisibleCount }: StudentSt
           href="https://wa.me/917895350563"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex-1 min-w-[180px] flex items-center justify-center gap-3 px-6 py-4 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+          className="flex-1 min-w-[180px] flex items-center justify-center gap-3 px-6 py-4 bg-[#15803d] hover:bg-[#166534] text-white rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
         >
           <svg className="w-6 h-6" viewBox="0 0 24 24">
             <use href="#icon-whatsapp" />

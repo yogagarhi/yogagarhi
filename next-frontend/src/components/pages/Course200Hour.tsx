@@ -1,7 +1,6 @@
 "use client";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
 import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
-import { LOCALIZED_POST_SUPPORT } from "@/constants/courseCardTranslations";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { useState, useEffect, useRef, useMemo } from "react";
@@ -43,23 +42,14 @@ import {
   Wifi, Droplets, Wind, Activity, ShieldCheck, ArrowRight, Globe, Video, ExternalLink
 } from "lucide-react";
 import { timezones, countryCodes } from "@/constants/formOptions";
-import WhyChooseUs from "@/components/home/WhyChooseUs";
+import dynamic from "next/dynamic";
+const WhyChooseUs = dynamic(() => import("@/components/home/WhyChooseUs"));
 import CourseVideoFacade from "@/components/common/CourseVideoFacade";
-import FounderSection from "@/components/home/FounderSection";
-import HomeGallerySection from "@/components/home/HomeGallerySection";
 import RoomCard from "./RoomCard";
 import WhyYogaGarhiBox from "@/components/course200/WhyYogaGarhiBox";
-import CourseFAQSection from "@/components/course200/CourseFAQSection";
-import MeetYourTeachersSection from "@/components/course200/MeetYourTeachersSection";
-import CourseHoursStructureSection from "@/components/course200/CourseHoursStructureSection";
-import HowToReachSection from "@/components/course200/HowToReachSection";
-import HelpfulGuidesSection from "@/components/course200/HelpfulGuidesSection";
-import TopVideoReviewsSection from "@/components/course200/TopVideoReviewsSection";
-import { YOGA_ALLIANCE_PROFILE } from "@/constants/course200Data";
+const TopVideoReviewsSection = dynamic(() => import("@/components/course200/TopVideoReviewsSection"));
 import { trackEvent } from "@/utils/analytics";
 import { getCloudinaryImage } from "@/utils/cloudinary";
-import AlsoAvailableInRishikeshSection from "@/components/course-rishikesh/AlsoAvailableInRishikeshSection";
-import AlsoAvailableInVarkalaSection from "@/components/course-varkala/AlsoAvailableInVarkalaSection";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 const preYttcOnline = getCloudinaryImage("pre-yttc-online.png");
@@ -83,10 +73,7 @@ const healthyMeals = getCloudinaryImage("healthy-meals.jpg");
 const yaRyt200 = getCloudinaryImage("ya-ryt-200.png");
 const yaRys200 = getCloudinaryImage("ya-rys-200.jpg");
 import WhyFeatureItem from "@/components/home/WhyFeatureItem";
-import StudentStoriesSection from "@/components/home/StudentStoriesSection";
-import HomeVideoGallerySection from "@/components/home/HomeVideoGallerySection";
-import { googleReviews } from "@/constants/googleReviews";
-import { GOOGLE_REVIEWS_CONFIG } from "@/constants/reviews";
+const HomeVideoGallerySection = dynamic(() => import("@/components/home/HomeVideoGallerySection"));
 
 // User-provided photos for different sections
 const apartHammock = getCloudinaryImage("hammock.png");
@@ -643,7 +630,23 @@ const quizQuestions = [
   },
 ];
 
-export default function Course200Hour({ initialBatches, syllabusSlot }: { initialBatches?: CourseBatch[]; syllabusSlot?: React.ReactNode } = {}) {
+export default function Course200Hour({
+  initialBatches,
+  syllabusSlot,
+  whyTrainSlot,
+  midWorkshopsSupportScheduleSlot,
+  midCarryTimelineAccomSlot,
+  lowerStaticSlot,
+  bottomStaticSlot,
+}: {
+  initialBatches?: CourseBatch[];
+  syllabusSlot?: React.ReactNode;
+  whyTrainSlot?: React.ReactNode;
+  midWorkshopsSupportScheduleSlot?: React.ReactNode;
+  midCarryTimelineAccomSlot?: React.ReactNode;
+  lowerStaticSlot?: React.ReactNode;
+  bottomStaticSlot?: React.ReactNode;
+} = {}) {
   const t = useTranslations("course200");
   const tDialog = useTranslations("dialogs");
   const tCommon = useTranslations("common");
@@ -1253,18 +1256,18 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
           {/* Content */}
           <div className="relative z-10 container mx-auto px-4 sm:px-6 text-center text-primary-foreground max-w-full">
             <div className="max-w-4xl mx-auto flex flex-col items-center w-full px-2 sm:px-4">
-              <h1 className="text-[clamp(1.75rem,7vw,2.5rem)] sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight opacity-0 animate-fade-in text-white leading-tight mb-6 sm:mb-8 max-w-full break-words" style={{ animationDelay: '0.2s', animationFillMode: 'forwards' }}>
+              <h1 className="text-[clamp(1.75rem,7vw,2.5rem)] sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight text-white leading-tight mb-6 sm:mb-8 max-w-full break-words">
                 {t("hero.h1")}
               </h1>
 
-              <div className="space-y-4 sm:space-y-6 opacity-0 animate-fade-in mb-6 sm:mb-8 w-full max-w-3xl" style={{ animationDelay: '0.4s', animationFillMode: 'forwards' }}>
+              <div className="space-y-4 sm:space-y-6 mb-6 sm:mb-8 w-full max-w-3xl">
                 <p className="text-base sm:text-xl md:text-2xl font-medium mx-auto leading-relaxed text-white/90 break-words">
                   {t("hero.sub")}
                 </p>
               </div>
 
               {/* Trust Line & Pricing */}
-              <div className="space-y-4 opacity-0 animate-fade-in mb-6 sm:mb-8 w-full max-w-xl" style={{ animationDelay: '0.6s', animationFillMode: 'forwards' }}>
+              <div className="space-y-4 mb-6 sm:mb-8 w-full max-w-xl">
                 <p className="text-sm sm:text-base md:text-lg font-medium text-white/90 break-words px-2 leading-relaxed">
                   {t("hero.quickBatch")} • {t("hero.quickLevel")} • {t("hero.badge")}
                 </p>
@@ -1288,7 +1291,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               </div>
 
               {/* CTA Buttons */}
-              <div className="flex flex-col items-center justify-center pt-2 sm:pt-4 space-y-4 opacity-0 animate-fade-in w-full" style={{ animationDelay: '0.8s', animationFillMode: 'forwards' }}>
+              <div className="flex flex-col items-center justify-center pt-2 sm:pt-4 space-y-4 w-full">
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full">
                   <Button
                     variant="hero"
@@ -1465,7 +1468,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
         <WhyChooseUs />
 
         {/* ===== WELCOME SECTION ===== */}
-        <section className="py-20 bg-background">
+        <section className="py-20 bg-background" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 750px" }}>
           <div className="container mx-auto px-4">
             <div className="flex flex-col lg:grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
               {/* Heading (shows first on mobile, top right on desktop) */}
@@ -1539,24 +1542,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
           </div>
         </section>
 
-        {/* ===== WHY TRAIN IN BALI ===== */}
-        {locale === "en" && (
-          <section className="py-16 bg-secondary/20">
-            <div className="container mx-auto px-4 max-w-4xl prose-copy">
-              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
-                Why Train in Bali?
-              </h2>
-              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
-                <p>
-                  Our 200 hour yoga teacher training in Bali gives you the discipline of a traditional Himalayan lineage inside the quiet rhythms of island life. Practicing in Gianyar—away from the tourist rush of Seminyak and Canggu—lets you wake up to temple bells, breathe clean morning air, and stay focused on philosophy, pranayama and teaching practice.
-                </p>
-                <p>
-                  You learn in a small cohort capped at 8 to 10 students, led by Indian teachers alongside senior assistants. Every student teaches real sequences in peer practicums and leaves ready to lead a 60–90 minute class with confidence.
-                </p>
-              </div>
-            </div>
-          </section>
-        )}
+        {whyTrainSlot}
 
         {/* ===== COURSE SYLLABUS ===== */}
         <section className="py-20 bg-background overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 979px" }}>
@@ -1697,6 +1683,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
               </p>
 
               {/* Syllabus Thank You Dialog */}
+              {showSyllabusThankYou && (
               <Dialog open={showSyllabusThankYou} onOpenChange={(open) => {
                 setShowSyllabusThankYou(open);
                 if (!open) {
@@ -1735,312 +1722,12 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   </div>
                 </DialogContent>
               </Dialog>
-            </div>
-          </div>
-        </section>
-
-        {/* ===== HOURS STRUCTURE (CONDITIONAL) ===== */}
-        <CourseHoursStructureSection />
-
-        {/* ===== MEET YOUR TEACHERS (CONDITIONAL) ===== */}
-        <MeetYourTeachersSection />
-
-        {/* ===== SPECIAL WORKSHOPS ===== */}
-        <section className="py-20 bg-secondary/30" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2426px" }}>
-          <div className="container mx-auto px-4">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-4">
-              {locale === "it" ? "Seminari speciali inclusi" : "Special Workshops Included"}
-            </h2>
-            {/* Decorative Hands/Mudra Icon */}
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="h-px w-12 bg-gradient-to-r from-transparent to-primary/60" />
-              <svg className="w-12 h-8 text-primary" viewBox="0 0 48 32" fill="none" stroke="currentColor" strokeWidth="1.5">
-                <path d="M12 28 L12 16 C12 12 16 10 20 14 L20 8 C20 4 24 4 24 8 L24 14 C24 10 28 10 28 14 L28 20 C28 18 32 18 32 22 L32 28" strokeLinecap="round" strokeLinejoin="round" />
-                <circle cx="24" cy="20" r="6" fill="none" />
-              </svg>
-              <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
-            </div>
-            <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-              {locale === "it" ? "Arricchisci la tua formazione con questi seminari intensivi inclusi gratuitamente" : "Enhance your training with these exclusive bonus workshops — all included free"}
-            </p>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-              {localizedWorkshops.map((workshop, index) => (
-                <div
-                  key={index}
-                  className="group relative overflow-hidden rounded-2xl bg-card shadow-card hover:shadow-elevated transition-all duration-500"
-                >
-                  {/* Image Container with Overlay */}
-                  <div className="relative h-48 overflow-hidden">
-                    <Image
-                      src={workshop.image}
-                      alt={workshop.title}
-                      fill sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover transition-transform duration-700 group-hover:scale-110"
-                    />
-                    {/* Gradient Overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/20 to-transparent" />
-
-                    {/* Workshop Number Badge */}
-                    <div className="absolute top-4 left-4 w-10 h-10 rounded-full bg-primary/90 backdrop-blur-sm flex items-center justify-center">
-                      <span className="font-heading font-bold text-primary-foreground text-sm">
-                        {String(index + 1).padStart(2, '0')}
-                      </span>
-                    </div>
-
-                    {/* Title on Image */}
-                    <h3 className="absolute bottom-4 left-4 right-4 font-heading text-[20px] md:text-[22px] font-bold text-white leading-tight">
-                      {workshop.title}
-                    </h3>
-                  </div>
-
-                  {/* Content */}
-                  <div className="p-5">
-                    <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65]">
-                      {workshop.description}
-                    </p>
-
-                    {/* Decorative Line */}
-                    <div className="mt-4 h-0.5 w-12 bg-primary/50 group-hover:w-full transition-all duration-500" />
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ===== POST-PROGRAM SUPPORT ===== */}
-        <section className="py-24 bg-background" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2248px" }}>
-          <div className="container mx-auto px-4">
-            {/* Section Header */}
-            <div className="text-center mb-16">
-              <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
-                {locale === "it" ? "Supporto post-formazione" : "Post-Program Support"}
-              </h2>
-              {/* Decorative Flourish */}
-              <div className="flex items-center justify-center gap-2">
-                <div className="h-px w-16 bg-gradient-to-r from-transparent to-primary/60" />
-                <svg className="w-12 h-6 text-primary" viewBox="0 0 48 24" fill="none">
-                  <path d="M24 12C24 12 20 4 12 4C4 4 0 12 0 12C0 12 4 20 12 20C20 20 24 12 24 12Z" stroke="currentColor" strokeWidth="1.5" fill="none" />
-                  <path d="M24 12C24 12 28 4 36 4C44 4 48 12 48 12C48 12 44 20 36 20C28 20 24 12 24 12Z" stroke="currentColor" strokeWidth="1.5" fill="none" />
-                  <circle cx="12" cy="12" r="2" fill="currentColor" />
-                  <circle cx="36" cy="12" r="2" fill="currentColor" />
-                </svg>
-                <div className="h-px w-16 bg-gradient-to-l from-transparent to-primary/60" />
-              </div>
-            </div>
-
-            {/* Support Cards Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
-              {[postSupport1, postSupport2, postSupport3, postSupport4].map((img, index) => {
-                const card = LOCALIZED_POST_SUPPORT[locale]?.[index] || LOCALIZED_POST_SUPPORT.en[index];
-                return (
-                  <div key={index} className="text-center group">
-                    {/* Circular Image */}
-                    <div className="relative mx-auto mb-6 w-48 h-48 rounded-full overflow-hidden border-4 border-secondary group-hover:border-primary/30 transition-all duration-300 shadow-card group-hover:shadow-elevated flex-shrink-0">
-                      <Image
-                        src={img}
-                        alt={card.title}
-                        fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-cover transition-transform duration-500 group-hover:scale-110"
-                      />
-                    </div>
-
-                    {/* Title */}
-                    <h3 className="font-heading text-lg font-bold text-foreground mb-3">
-                      {card.title}
-                    </h3>
-
-                    {/* Description */}
-                    <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] px-2">
-                      {card.description}
-                    </p>
-                  </div>
-                );
-              })}
-            </div>
-
-            {/* Bottom Highlights - Important Support Pillars */}
-            <div className="mt-20">
-              <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-                {/* Lifetime Course Repetition */}
-                <div className="group relative p-6 rounded-2xl bg-white dark:bg-card border border-primary/10 hover:border-primary/30 hover:shadow-xl transition-all duration-500 text-center">
-                  <div className="mx-auto w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-500">
-                    <RefreshCw className="w-6 h-6" />
-                  </div>
-                  <h4 className="font-heading text-[18px] font-bold text-foreground mb-2">{tWhy("repeatTitle")}</h4>
-                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">{tWhy("repeatDesc")}</p>
-                </div>
-
-                {/* Assistant Teaching Opportunities */}
-                <div className="group relative p-6 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/20 hover:border-primary/40 hover:shadow-xl transition-all duration-500 text-center overflow-hidden">
-                  <div className="absolute top-0 right-0 w-16 h-16 bg-primary/10 rounded-bl-full opacity-60 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
-                  <div className="mx-auto w-12 h-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center mb-4 shadow-lg group-hover:scale-110 transition-transform">
-                    <GraduationCap className="w-6 h-6" />
-                  </div>
-                  <h4 className="font-heading text-[18px] font-bold text-foreground mb-2 break-words hyphens-auto min-w-0">{tWhy("assistantTitle")}</h4>
-                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground break-words">{tWhy("assistantDesc")}</p>
-                </div>
-
-                {/* Global Alumni Network */}
-                <div className="group relative p-6 rounded-2xl bg-white dark:bg-card border border-primary/10 hover:border-primary/30 hover:shadow-xl transition-all duration-500 text-center">
-                  <div className="mx-auto w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-500">
-                    <Users className="w-6 h-6" />
-                  </div>
-                  <h4 className="font-heading text-[18px] font-bold text-foreground mb-2">{tWhy("communityTitle")}</h4>
-                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">{tWhy("communityDesc")}</p>
-                </div>
-              </div>
-              {locale === "en" && (
-                <p className="text-center text-base md:text-[17px] leading-[1.65] text-foreground mt-8 max-w-[70ch] mx-auto">
-                  Ready to go deeper later? See our{" "}
-                  <Link
-                    href="/300-hour-yoga-teacher-training-in-bali"
-                    className="text-primary underline underline-offset-2 font-medium"
-                  >
-                    300 hour yoga teacher training in Bali
-                  </Link>
-                  .
-                </p>
               )}
             </div>
           </div>
         </section>
 
-        <FounderSection researchLink="#sachinji-research" />
-
-        <StudentStoriesSection />
-
-        {/* ===== DAILY SCHEDULE ===== */}
-        <section className="py-20 bg-secondary/30">
-          <div className="container mx-auto px-4">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-primary mb-4">
-              {t("schedule.heading")}
-            </h2>
-            {/* Decorative Sun Icon */}
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="h-px w-12 bg-gradient-to-r from-transparent to-primary/60" />
-              <svg className="w-10 h-10 text-primary" viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.5">
-                <circle cx="20" cy="20" r="9" />
-                {/* Sun rays */}
-                {isMounted && [0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                  <line key={i} x1={20 + 11 * Math.cos(angle * Math.PI / 180)} y1={20 + 11 * Math.sin(angle * Math.PI / 180)} x2={20 + 16 * Math.cos(angle * Math.PI / 180)} y2={20 + 16 * Math.sin(angle * Math.PI / 180)} />
-                ))}
-              </svg>
-              <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
-            </div>
-            <p className="text-center text-muted-foreground mb-16 max-w-2xl mx-auto">
-              {t("schedule.sub")}
-            </p>
-
-            <div className="max-w-3xl mx-auto">
-              <div className="relative space-y-4">
-                {/* Vertical connecting line */}
-                <div className="absolute left-[calc(6rem+1.5rem+0.5rem-1px)] md:left-[calc(7rem+1.5rem+0.5rem-1px)] top-2 bottom-2 w-0.5 bg-primary/30" />
-
-                {[
-                  { time: t("schedule.time1"), activity: t("schedule.act1") },
-                  { time: t("schedule.time2"), activity: t("schedule.act2") },
-                  { time: t("schedule.time3"), activity: t("schedule.act3") },
-                  { time: t("schedule.time4"), activity: t("schedule.act4") },
-                  { time: t("schedule.time5"), activity: t("schedule.act5") },
-                  { time: t("schedule.time6"), activity: t("schedule.act6") },
-                  { time: t("schedule.time7"), activity: t("schedule.act7") },
-                  { time: t("schedule.time8"), activity: t("schedule.act8") },
-                  { time: t("schedule.time9"), activity: t("schedule.act9") },
-                  { time: t("schedule.time10"), activity: t("schedule.act10") },
-                  { time: t("schedule.time11"), activity: t("schedule.act11") },
-                ].map((item, index) => (
-                  <div
-                    key={index}
-                    className="relative flex items-center gap-2 sm:gap-6 min-w-0"
-                  >
-                    {/* Time */}
-                    <div className="w-16 min-[375px]:w-20 sm:w-24 md:w-28 flex-shrink-0 text-right min-w-0">
-                      <span className="font-heading text-base sm:text-lg md:text-xl font-semibold text-primary break-words leading-tight block">{item.time}</span>
-                    </div>
-
-                    {/* Timeline dot with pulse animation */}
-                    <div className="flex-shrink-0 z-10">
-                      <div
-                        className="w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-primary animate-pulse-dot"
-                        style={{ animationDelay: `${index * 0.5}s` }}
-                      />
-                    </div>
-
-                    {/* Activity card */}
-                    <div className="flex-1 min-w-0 bg-card border border-border rounded-lg px-3 sm:px-6 py-2.5 sm:py-4 shadow-sm">
-                      <span className="text-foreground font-medium text-base md:text-[17px] leading-[1.65] break-words">{item.activity}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              <p className="mt-12 text-center text-base md:text-[17px] leading-[1.65] text-muted-foreground max-w-[70ch] mx-auto">
-                {t("sunday.note")}
-              </p>
-
-              {locale === "en" && (
-                <p className="mt-3 text-center text-base md:text-[17px] leading-[1.65] text-foreground max-w-[70ch] mx-auto">
-                  See a full{" "}
-                  <Link
-                    href="/blogs/yoga-teacher-training-schedule"
-                    className="text-primary underline underline-offset-2 font-medium"
-                  >
-                    sample yoga teacher training schedule
-                  </Link>
-                  , hour by hour.
-                </p>
-              )}
-
-              {/* Sunday Schedule CTA Button */}
-              <div className="flex flex-col items-center gap-6 mt-8">
-                <Button
-                  variant="default"
-                  size="lg"
-                  className="bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-semibold shadow-lg"
-                  asChild
-                >
-                  <Link href="/sunday-schedule">
-                    {t("sunday.cta")}
-                  </Link>
-                </Button>
-
-                {/* Special Offer Box */}
-                <div className="bg-amber-100/95 dark:bg-amber-900/40 border border-amber-200/50 dark:border-amber-800/50 px-6 py-3 rounded-xl shadow-xl animate-bounce-subtle backdrop-blur-md text-center max-w-lg mx-auto">
-                  <p className="text-amber-900 dark:text-amber-100 text-base font-bold leading-[1.65]">
-                    {locale === "it" ? <>Prenota il tuo corso da marzo a luglio 2027 e ricevi servizio fotografico professionale, tour dei templi sacri, trasferimento dall'aeroporto e attività culturali – <span className="text-amber-600 dark:text-amber-400">tutto incluso gratuitamente.</span></> : <>Book your March to July 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities – <span className="text-amber-600 dark:text-amber-400">all included for free.</span></>}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section >
-
-        {/* ===== BEST TIME FOR YOGA TEACHER TRAINING IN BALI ===== */}
-        {locale === "en" && (
-          <section className="py-16 bg-background">
-            <div className="container mx-auto px-4 max-w-4xl prose-copy">
-              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
-                Best Time for Yoga Teacher Training in Bali
-              </h2>
-              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
-                <p>Bali runs courses year-round across two clear seasons:</p>
-                <ul className="list-disc pl-6 space-y-3">
-                  <li>
-                    <strong>Dry season (April – October):</strong> Sunny mornings, lower humidity, cool evenings and calm seas for weekend excursions. July and August are the busiest months, so book 2–3 months ahead for private rooms.
-                  </li>
-                  <li>
-                    <strong>Green / wet season (November – March):</strong> Lush rice terraces, warmer afternoons, and short tropical showers—usually an hour or two in the afternoon—while morning and evening shala practice stays dry under cover. Cohorts are quieter and flights are often cheaper.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </section>
-        )}
-
-
-
+        {midWorkshopsSupportScheduleSlot}
 
         {/* ===== UPCOMING DATES ===== */}
         <section id="book-now" className="py-20 bg-background scroll-mt-24" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2932px" }}>
@@ -2323,7 +2010,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
 
         {/* ===== WHAT YOU WILL RECEIVE ===== */}
-        <section className="py-20 bg-background overflow-hidden">
+        <section className="py-20 bg-background overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 750px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-primary mb-4">
               {t("whatYouWillReceiveHeading") || "What You Will Receive in This Training"}
@@ -2405,215 +2092,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
         </section>
 
 
-        {/* ===== WHAT YOU'LL CARRY HOME - UNIQUE COMPACT DESIGN ===== */}
-        <section className="py-16 bg-muted/30 relative overflow-hidden">
-          <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto flex flex-col lg:flex-row gap-12 lg:gap-20 items-start">
-              {/* Left Column: Heading */}
-              <div className="lg:w-1/3 lg:sticky lg:top-24">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 mb-4">
-                  <Heart className="w-3 h-3 text-primary" fill="currentColor" />
-                  <span className="text-sm font-bold tracking-widest uppercase text-primary">{t("takeaway.badge")}</span>
-                </div>
-                <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4 leading-tight">
-                  {t("takeaway.heading")} <br />
-                  <span className="text-primary italic">{t("takeaway.headingItalic")}</span>
-                </h2>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  {t("takeaway.sub")}
-                </p>
-                <div className="mt-6 p-4 rounded-xl bg-primary/5 border border-primary/20 relative overflow-hidden group/box">
-                  <div className="absolute top-0 left-0 w-1 h-full bg-primary" />
-                  <p className="text-base md:text-[17px] text-foreground font-medium leading-[1.65] relative z-10 max-w-[70ch]">
-                    <span className="text-primary font-bold">{t("takeaway.careerImpactTitle")}</span> {t("takeaway.careerImpactDesc")}
-                  </p>
-                  <Globe className="absolute -bottom-2 -right-2 w-12 h-12 text-primary/10 group-hover/box:text-primary/20 transition-colors duration-500" />
-                </div>
-                <div className="mt-8 hidden lg:block">
-                  <div className="w-12 h-1 bg-primary/30 rounded-full" />
-                </div>
-              </div>
-
-              {/* Right Column: Compact Grid */}
-              <div className="lg:w-2/3 grid grid-cols-2 gap-x-6 gap-y-10 md:gap-x-12">
-                {[
-                  {
-                    title: t("takeaway.card1Title"),
-                    desc: t("takeaway.card1Desc"),
-                    icon: Award
-                  },
-                  {
-                    title: t("takeaway.card2Title"),
-                    desc: t("takeaway.card2Desc"),
-                    icon: Activity
-                  },
-                  {
-                    title: t("takeaway.card3Title"),
-                    desc: t("takeaway.card3Desc"),
-                    icon: ShieldCheck
-                  },
-                  {
-                    title: t("takeaway.card4Title"),
-                    desc: t("takeaway.card4Desc"),
-                    icon: Sparkles
-                  },
-                  {
-                    title: t("takeaway.card5Title"),
-                    desc: t("takeaway.card5Desc"),
-                    icon: GraduationCap
-                  },
-                  {
-                    title: t("takeaway.card6Title"),
-                    desc: t("takeaway.card6Desc"),
-                    icon: Users
-                  }
-                ].map((item, index) => (
-                  <div key={index} className="group flex flex-col items-start">
-                    <div className="w-10 h-10 rounded-lg bg-background border border-border flex items-center justify-center mb-4 group-hover:border-primary/50 group-hover:bg-primary/5 transition-all duration-300">
-                      <item.icon className="w-5 h-5 text-primary group-hover:scale-110 transition-transform" />
-                    </div>
-                    <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-1.5 group-hover:text-primary transition-colors">
-                      {item.title}
-                    </h3>
-                    <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65]">
-                      {item.desc}
-                      {index === 0 && locale === "en" && (
-                        <span className="block mt-2">
-                          Read our guide to{" "}
-                          <Link
-                            href="/blogs/yoga-instructor-certification-bali"
-                            className="text-primary underline underline-offset-2 font-medium"
-                          >
-                            yoga instructor certification in Bali
-                          </Link>
-                          .
-                        </span>
-                      )}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ===== PROGRAM TIMELINE HIGHLIGHTS ===== */}
-        <section className="py-16 bg-background">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className="grid md:grid-cols-3 gap-8">
-                {/* Preparation */}
-                <div className="text-center group">
-                  <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                    <BookOpen className="w-8 h-8 text-primary" />
-                  </div>
-                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-2">
-                    {t("timeline.prepTitle")}
-                  </h3>
-                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">
-                    {t("timeline.prepDesc")}
-                  </p>
-                </div>
-
-                {/* Training Dates */}
-                <div className="text-center group">
-                  <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                    <Calendar className="w-8 h-8 text-primary" />
-                  </div>
-                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-2">
-                    {t("timeline.datesTitle")}
-                  </h3>
-                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">
-                    {t("timeline.datesDesc")}
-                  </p>
-                </div>
-
-                {/* Lifetime Support */}
-                <div className="text-center group">
-                  <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                    <Users className="w-8 h-8 text-primary" />
-                  </div>
-                  <h3 className="font-heading text-[20px] md:text-[22px] font-bold text-foreground mb-2">
-                    {t("timeline.supportTitle")}
-                  </h3>
-                  <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">
-                    {t("timeline.supportDesc")}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ===== ACCOMMODATION ===== */}
-        {/* Hero Banner with Background */}
-        <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden">
-          {/* Background Image */}
-          <div className="absolute inset-0 -z-10">
-            <Image src={apartPoolVilla} alt="Bali yoga retreat accommodation" fill sizes="100vw" className="object-cover" loading="lazy" />
-            <div className="absolute inset-0 bg-foreground/60" />
-          </div>
-
-          {/* Content */}
-          <div className="container mx-auto px-4 text-center relative z-10">
-            {/* Main Title */}
-            <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-[0.15em] uppercase mb-8">
-              {t("accommodationExtra.featuresTitle")}
-            </h2>
-
-            {/* Subtitle */}
-            <p className="font-heading text-xl md:text-2xl text-white/90 max-w-2xl mx-auto mb-16 leading-relaxed">
-              {t("accommodationExtra.featuresSub")}
-            </p>
-
-            {/* Location Features */}
-            <div className="max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {/* Feature 1 - Waterfalls */}
-              <div className="flex items-center gap-4 bg-white/10 backdrop-blur-sm rounded-xl px-5 py-4">
-                <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0">
-                  <Droplets className="w-6 h-6 text-white" />
-                </div>
-                <p className="font-heading text-base md:text-lg text-white text-left">
-                  {t("accommodationExtra.feat1")}
-                </p>
-              </div>
-
-              {/* Feature 2 - Private Forest */}
-              <div className="flex items-center gap-4 bg-white/10 backdrop-blur-sm rounded-xl px-5 py-4">
-                <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0">
-                  <Mountain className="w-6 h-6 text-white" />
-                </div>
-                <p className="font-heading text-base md:text-lg text-white text-left">
-                  {t("accommodationExtra.feat2")}
-                </p>
-              </div>
-
-              {/* Feature 3 - Rice-field Trekking */}
-              <div className="flex items-center gap-4 bg-white/10 backdrop-blur-sm rounded-xl px-5 py-4">
-                <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0">
-                  <Leaf className="w-6 h-6 text-white" />
-                </div>
-                <p className="font-heading text-base md:text-lg text-white text-left">
-                  {t("accommodationExtra.feat3")}
-                </p>
-              </div>
-
-              {/* Feature 4 - Distance to Ubud */}
-              <div className="flex items-center gap-4 bg-white/10 backdrop-blur-sm rounded-xl px-5 py-4">
-                <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0">
-                  <MapPin className="w-6 h-6 text-white" />
-                </div>
-                <p className="font-heading text-base md:text-lg text-white text-left">
-                  {t("accommodationExtra.feat4")}
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
+        {midCarryTimelineAccomSlot}
 
         {/* ===== ACCOMMODATION GALLERY ===== */}
-        <section className="py-12 bg-background border-t border-border/50">
+        <section className="py-12 bg-background border-t border-border/50" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 750px" }}>
           <div className="container mx-auto px-4">
             <h3 className="font-heading text-2xl font-bold text-center text-foreground mb-8">
               {t("accommodationExtra.glimpses")}
@@ -2645,7 +2127,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
         </section>
 
         {/* Room Types Section */}
-        <section className="py-20 bg-background">
+        <section className="py-20 bg-background" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 750px" }}>
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <p className="text-primary uppercase tracking-[0.2em] text-sm mb-3">{t("pricing.choosePackage")}</p>
@@ -2954,443 +2436,9 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
           </div>
         </section>
 
-        {/* ===== INSTAGRAM FOLLOW ===== */}
-        <section className="py-20 bg-background overflow-hidden">
-          <div className="container mx-auto px-4">
-            {/* Header */}
-            <div className="text-center mb-12">
-              <p className="text-primary font-medium tracking-widest uppercase text-sm mb-3">
-                {tCommon("instagram.badge")}
-              </p>
-              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">
-                {tCommon("instagram.heading")}
-              </h2>
-              <p className="text-muted-foreground max-w-xl mx-auto">
-                {tCommon("instagram.sub")}
-              </p>
-            </div>
+        {lowerStaticSlot}
 
-            {/* Instagram Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 md:gap-4 max-w-6xl mx-auto mb-12">
-              {[
-                { img: insta1, likes: "16", type: "image", url: "https://www.instagram.com/p/DQndCYAkrtF/" },
-                { img: insta2, likes: "81", type: "reel", url: "https://www.instagram.com/reel/DP1YgMtCc5z/" },
-                { img: insta3, likes: "37", type: "image", url: "https://www.instagram.com/p/DO-sSZACYSg/" },
-                { img: insta4, likes: "35", type: "image", url: "https://www.instagram.com/p/DO25IFjCTbB/" },
-                { img: insta5, likes: "92", type: "reel", url: "https://www.instagram.com/reel/DPl0yZCCVa6/" },
-              ].map((post, index) => (
-                <a
-                  key={index}
-                  href={post.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group relative aspect-square rounded-xl overflow-hidden bg-muted"
-                >
-                  <Image
-                    src={post.img}
-                    alt={`Instagram post ${index + 1}`}
-                    fill sizes="(max-width: 640px) 50vw, 250px"
-                    className="object-cover group-hover:scale-110 transition-transform duration-500"
-                  />
-                  {/* Overlay on hover */}
-                  <div className="absolute inset-0 bg-foreground/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                    <div className="flex items-center gap-3 text-primary-foreground">
-                      <div className="flex items-center gap-1">
-                        <Heart className="w-5 h-5 fill-primary-foreground" />
-                        <span className="font-medium">{post.likes}</span>
-                      </div>
-                    </div>
-                  </div>
-                  {/* Reel indicator */}
-                  {post.type === "reel" && (
-                    <div className="absolute top-2 right-2">
-                      <Play className="w-5 h-5 text-primary-foreground drop-shadow-lg" />
-                    </div>
-                  )}
-                </a>
-              ))}
-            </div>
-
-            {/* Follow CTA */}
-            <div className="text-center">
-              <a
-                href="https://www.instagram.com/yogagarhi"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-4 bg-gradient-to-r from-[#833AB4] via-[#FD1D1D] to-[#F77737] p-[2px] rounded-full group"
-              >
-                <div className="flex items-center gap-3 bg-background rounded-full px-6 py-3 group-hover:bg-transparent transition-colors duration-300">
-                  <Instagram className="w-6 h-6 text-foreground group-hover:text-primary-foreground transition-colors" />
-                  <span className="font-heading font-semibold text-foreground group-hover:text-primary-foreground transition-colors">
-                    @yogagarhi
-                  </span>
-                  <span className="text-muted-foreground group-hover:text-primary-foreground/80 transition-colors text-sm">
-                    {tCommon("instagram.followUs")}
-                  </span>
-                </div>
-              </a>
-            </div>
-          </div>
-        </section>
-
-        {/* ===== EXCURSIONS ===== */}
-        < section className="py-24 bg-background relative overflow-hidden" >
-          {/* Decorative Elements */}
-          < div className="absolute top-0 left-0 w-64 h-64 bg-primary/5 rounded-full -translate-x-1/2 -translate-y-1/2" />
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-secondary/50 rounded-full translate-x-1/3 translate-y-1/3" />
-
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="text-center mb-16">
-              <p className="text-primary uppercase tracking-[0.2em] text-sm mb-3">{t("excursionsSection.badge")}</p>
-              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">
-                {t("excursionsSection.heading")}
-              </h2>
-              {/* Decorative Mountain/Nature Icon */}
-              <div className="flex items-center justify-center gap-2 mb-4">
-                <div className="h-px w-12 bg-gradient-to-r from-transparent to-primary/60" />
-                <svg className="w-12 h-8 text-primary" viewBox="0 0 48 32" fill="none" stroke="currentColor" strokeWidth="1.5">
-                  <path d="M4 28 L16 8 L24 18 L32 10 L44 28 Z" strokeLinejoin="round" />
-                  <circle cx="38" cy="8" r="4" />
-                </svg>
-                <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
-              </div>
-              <p className="text-muted-foreground max-w-xl mx-auto">
-                {t("excursionsSection.sub")}
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
-              {localizedExcursions.map((excursion, index) => {
-                const IconComponent = excursion.icon;
-                return (
-                  <div
-                    key={index}
-                    className="group relative"
-                  >
-                    {/* Hexagonal Image Container */}
-                    <div className="relative mb-6">
-                      <div className="relative aspect-square max-w-[280px] mx-auto overflow-hidden rounded-[2.5rem] shadow-card group-hover:shadow-elevated transition-shadow duration-500">
-                        <Image
-                          src={excursion.image}
-                          alt={excursion.title}
-                          fill sizes="(max-width: 640px) 100vw, 280px"
-                          className="object-cover transition-transform duration-700 group-hover:scale-110"
-                        />
-                        {/* Overlay */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                      </div>
-
-                      {/* Floating Icon Badge */}
-                      <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-14 h-14 rounded-full bg-primary shadow-lg flex items-center justify-center transform group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-300">
-                        <IconComponent className="w-6 h-6 text-primary-foreground" />
-                      </div>
-                    </div>
-
-                    {/* Content */}
-                    <div className="text-center pt-4">
-                      <h3 className="font-heading text-xl font-bold text-foreground mb-3">
-                        {(t.raw("excursionsList") as any[])?.[index]?.title || excursion.title}
-                      </h3>
-                      <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] px-2">
-                        {(t.raw("excursionsList") as any[])?.[index]?.description || excursion.description}
-                      </p>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        {/* ===== YOGA ALLIANCE CERTIFICATION ===== */}
-        <section
-          className="py-24 relative overflow-hidden"
-          style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 773px' }}
-        >
-          <Image
-            src={apartYogaAllianceGraduates}
-            alt="Yoga Alliance USA Certified School in Bali"
-            fill
-            sizes="100vw"
-            loading="lazy"
-            className="object-cover object-center -z-10"
-          />
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/50 -z-10" />
-
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-4xl mx-auto text-center">
-              {/* Subtitle */}
-              <p className="text-white/90 text-lg mb-2 font-medium">
-                {locale === "it" ? '"YOGAGARHI – YTTC 200 ORE"' : '"YOGAGARHI – 200 Hour YTTC"'}
-              </p>
-
-              {/* Main Title */}
-              <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-amber-500 mb-6">
-                {t("ethics.yaRegisteredSchoolTitle")}
-              </h2>
-
-              {/* Description */}
-              <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-8 leading-relaxed">
-                {t("ethics.yaRegisteredSchoolDesc")}
-              </p>
-
-              {/* RYS vs RYT Explanation */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto mb-8 text-left">
-                <div className="bg-black/40 backdrop-blur-md rounded-xl p-4 border border-white/10">
-                  <span className="text-amber-300 font-bold text-sm uppercase tracking-wider block mb-1">
-                    {t("ethics.rysLabel")}
-                  </span>
-                  <p className="text-base md:text-[17px] text-white/95 leading-[1.65]">
-                    {t("ethics.rysDesc")}
-                  </p>
-                </div>
-                <div className="bg-black/40 backdrop-blur-md rounded-xl p-4 border border-white/10">
-                  <span className="text-amber-300 font-bold text-sm uppercase tracking-wider block mb-1">
-                    {t("ethics.rytLabel")}
-                  </span>
-                  <p className="text-base md:text-[17px] text-white/95 leading-[1.65]">
-                    {t("ethics.rytDesc")}
-                  </p>
-                </div>
-              </div>
-
-              {/* Public Profile Link (Conditional) */}
-              {YOGA_ALLIANCE_PROFILE.publicProfileUrl && !YOGA_ALLIANCE_PROFILE.publicProfileUrl.includes("[CONFIRM]") && (
-                <div className="mb-8">
-                  <a
-                    href={YOGA_ALLIANCE_PROFILE.publicProfileUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-600 text-black font-semibold text-sm tracking-wider uppercase transition-colors"
-                  >
-                    <span>{t("ethics.viewRegistry")}</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
-              )}
-
-              {/* Certification Badges - Real Images */}
-              <div className="flex flex-wrap justify-center items-center gap-6 md:gap-8 mb-8">
-                <Image src={yaRys200} alt="RYS 200" width={96} height={96} className="w-auto object-contain hover:scale-110 transition-transform duration-300" />
-                <Image src={yaRyt200} alt="RYT 200" width={96} height={96} className="w-auto object-contain hover:scale-110 transition-transform duration-300" />
-              </div>
-
-              {locale === "en" && (
-                <div className="pt-2">
-                  <p className="text-white/95 text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto">
-                    Planning to teach internationally? Read{" "}
-                    <Link
-                      href="/blogs/yoga-instructor-certification-bali"
-                      className="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 transition-colors"
-                    >
-                      our complete guide to yoga instructor certification in Bali
-                    </Link>
-                    , or follow our{" "}
-                    <Link
-                      href="/blogs/how-to-become-a-yoga-instructor"
-                      className="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 transition-colors"
-                    >
-                      step-by-step guide to becoming a yoga instructor
-                    </Link>
-                    . Learn{" "}
-                    <Link
-                      href="/blogs/what-is-ryt-200"
-                      className="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 transition-colors"
-                    >
-                      what RYT 200 means
-                    </Link>{" "}
-                    and how to register after you graduate.
-                  </p>
-                </div>
-              )}
-            </div>
-          </div>
-        </section>
-
-
-
-
-
-
-
-
-
-        <HomeGallerySection />
-
-
-
-
-
-        {/* ===== GOOGLE REVIEWS ===== */}
-        <section className="py-20 bg-secondary/30 relative overflow-hidden">
-          {/* Yoga-themed Background Art */}
-          <div className="absolute inset-0 pointer-events-none">
-            {/* Sri Yantra Pattern - Top Left */}
-            <svg className="absolute top-10 left-10 w-48 h-48 text-primary/[0.04] animate-float" viewBox="0 0 100 100" fill="currentColor">
-              <polygon points="50,5 95,95 5,95" fill="none" stroke="currentColor" strokeWidth="0.5" />
-              <polygon points="50,95 5,5 95,5" fill="none" stroke="currentColor" strokeWidth="0.5" />
-              <polygon points="50,20 80,80 20,80" fill="none" stroke="currentColor" strokeWidth="0.5" />
-              <polygon points="50,80 20,20 80,20" fill="none" stroke="currentColor" strokeWidth="0.5" />
-              <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" strokeWidth="0.5" />
-              <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" strokeWidth="0.5" />
-            </svg>
-
-            {/* Lotus Pattern - Bottom Right */}
-            <svg className="absolute bottom-10 right-10 w-64 h-64 text-primary/[0.03] animate-float-slow" style={{ animationDelay: '2s' }} viewBox="0 0 100 100" fill="currentColor">
-              {/* Lotus petals */}
-              <ellipse cx="50" cy="50" rx="8" ry="25" fill="none" stroke="currentColor" strokeWidth="0.4" />
-              <ellipse cx="50" cy="50" rx="8" ry="25" fill="none" stroke="currentColor" strokeWidth="0.4" transform="rotate(30 50 50)" />
-              <ellipse cx="50" cy="50" rx="8" ry="25" fill="none" stroke="currentColor" strokeWidth="0.4" transform="rotate(60 50 50)" />
-              <ellipse cx="50" cy="50" rx="8" ry="25" fill="none" stroke="currentColor" strokeWidth="0.4" transform="rotate(90 50 50)" />
-              <ellipse cx="50" cy="50" rx="8" ry="25" fill="none" stroke="currentColor" strokeWidth="0.4" transform="rotate(120 50 50)" />
-              <ellipse cx="50" cy="50" rx="8" ry="25" fill="none" stroke="currentColor" strokeWidth="0.4" transform="rotate(150 50 50)" />
-              <circle cx="50" cy="50" r="8" fill="none" stroke="currentColor" strokeWidth="0.5" />
-            </svg>
-
-            {/* Om Symbol - Top Right */}
-            <svg className="absolute top-20 right-24 w-32 h-32 text-primary/[0.05] animate-float-gentle" style={{ animationDelay: '1s' }} viewBox="0 0 100 100" fill="currentColor">
-              <path d="M30,70 C20,70 15,60 15,50 C15,35 25,25 40,25 C55,25 60,35 60,45 C60,55 50,60 45,60 C40,60 35,55 35,50 C35,45 40,42 45,42" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-              <path d="M60,45 C60,35 70,30 75,35 C80,40 75,50 70,55 L65,70" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-              <path d="M70,20 C75,20 78,25 78,30" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-              <circle cx="80" cy="18" r="3" fill="currentColor" />
-            </svg>
-
-            {/* Mandala Circle - Bottom Left */}
-            <svg className="absolute bottom-20 left-20 w-40 h-40 text-primary/[0.03] animate-float" style={{ animationDelay: '3s' }} viewBox="0 0 100 100" fill="currentColor">
-              <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" strokeWidth="0.3" />
-              <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" strokeWidth="0.3" />
-              <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" strokeWidth="0.3" />
-              <circle cx="50" cy="50" r="30" strokeDasharray="2 4" />
-              {/* Outer dots */}
-              {isMounted && [0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                <circle key={i} cx={50 + 40 * Math.cos(angle * Math.PI / 180)} cy={50 + 40 * Math.sin(angle * Math.PI / 180)} r="2" fill="currentColor" opacity="0.5" />
-              ))}
-            </svg>
-
-            {/* Chakra Symbol - Center Faded */}
-            <svg className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] text-primary/[0.02] animate-float-gentle" style={{ animationDelay: '4s' }} viewBox="0 0 100 100" fill="currentColor">
-              <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" strokeWidth="0.2" />
-              <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" strokeWidth="0.2" />
-              <circle cx="50" cy="50" r="18" />
-              <circle cx="50" cy="50" r="9" />
-              {/* Radial lines */}
-              {isMounted && [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => (
-                <line key={i} x1="50" y1="50" x2={50 + 48 * Math.cos(angle * Math.PI / 180)} y2={50 + 48 * Math.sin(angle * Math.PI / 180)} stroke="currentColor" strokeWidth="0.15" />
-              ))}
-            </svg>
-          </div>
-
-          <div className="container mx-auto px-4 relative z-10">
-            {/* Header with Google Branding */}
-            <div className="text-center mb-12">
-              <div className="flex items-center justify-center gap-3 mb-4">
-                <svg className="w-8 h-8" viewBox="0 0 24 24">
-                  <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
-                  <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
-                  <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
-                  <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
-                </svg>
-                <span className="font-heading text-xl font-semibold text-foreground">
-                  {locale === "it" ? "Recensioni Google" : "Google Reviews"}
-                </span>
-              </div>
-              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">
-                {t("ethicsExtra.reviewsHeading")}
-              </h2>
-
-              {/* Overall Rating */}
-              <div className="flex items-center justify-center gap-4 mb-2">
-                <span className="font-heading text-5xl font-bold text-foreground">{GOOGLE_REVIEWS_CONFIG.rating}</span>
-                <div className="text-left">
-                  <div className="flex gap-0.5 mb-1">
-                    {[1, 2, 3, 4, 5].map((i) => (
-                      <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                  {GOOGLE_REVIEWS_CONFIG.displayCount && !GOOGLE_REVIEWS_CONFIG.displayCount.includes("[CONFIRM]") && (
-                    <p className="text-sm text-muted-foreground">{t("ethicsExtra.basedOnReviews")} {GOOGLE_REVIEWS_CONFIG.displayCount}</p>
-                  )}
-                </div>
-              </div>
-            </div>
-
-            {/* Reviews Grid */}
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-              {googleReviews.map((review, index) => (
-                <ReviewCard key={index} review={review} />
-              ))}
-            </div>
-
-            {/* View All Reviews Link */}
-            <div className="text-center mt-10">
-              <a
-                href={GOOGLE_REVIEWS_CONFIG.mapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium transition-colors"
-              >
-                {t("ethicsExtra.viewAllGoogle")}
-                <ChevronDown className="w-4 h-4 -rotate-90" />
-              </a>
-            </div>
-          </div>
-        </section>
-
-
-
-        {/* ===== CODE OF CONDUCT & REFUND ===== */}
-        <section className="py-20 bg-background">
-          <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-              {/* Code of Conduct */}
-              <div className="bg-card rounded-2xl p-8 border border-border shadow-sm hover:shadow-md transition-all duration-300">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                    <BookOpen className="w-6 h-6 text-primary" />
-                  </div>
-                  <h3 className="font-heading text-2xl font-bold text-foreground">{t("ethics.codeOfConduct")}</h3>
-                </div>
-                <div className="flex flex-wrap gap-3">
-                  {[
-                    t("ethicsExtra.code1"), t("ethicsExtra.code2"), t("ethicsExtra.code3"),
-                    t("ethicsExtra.code4"), t("ethicsExtra.code5"), t("ethicsExtra.code6"),
-                    t("ethicsExtra.code7"), t("ethicsExtra.code8")
-                  ].map((item, i) => (
-                    <span key={i} className="px-3 py-1.5 bg-secondary/50 rounded-full text-sm font-medium text-foreground border border-border flex items-center gap-2">
-                      <Check className="w-3 h-3 text-primary" />
-                      {item}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              {/* Refund & Cancellation */}
-              <div className="bg-card rounded-2xl p-8 border border-border shadow-sm hover:shadow-md transition-all duration-300">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                    <RefreshCw className="w-6 h-6 text-primary" />
-                  </div>
-                  <h3 className="font-heading text-2xl font-bold text-foreground">{t("ethics.refundCancellation")}</h3>
-                </div>
-                <div className="flex flex-wrap gap-3">
-                  {[
-                    t("ethicsExtra.refund1"), t("ethicsExtra.refund2"),
-                    t("ethicsExtra.refund3"), t("ethicsExtra.refund4"),
-                    t("ethicsExtra.refund5")
-                  ].map((item, i) => (
-                    <span key={i} className="px-3 py-1.5 bg-secondary/50 rounded-full text-sm font-medium text-foreground border border-border flex items-center gap-2">
-                      <Check className="w-3 h-3 text-primary" />
-                      {item}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-
+        {showQuizDialog && (
         <Dialog open={showQuizDialog} onOpenChange={(open) => {
           setShowQuizDialog(open);
           if (!open) resetQuiz();
@@ -3460,8 +2508,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </div>
           </DialogContent>
         </Dialog>
+        )}
 
         {/* Quiz Thank You Dialog */}
+        {showQuizThankYou && (
         <Dialog open={showQuizThankYou} onOpenChange={(open) => {
           setShowQuizThankYou(open);
           if (!open) resetQuiz();
@@ -3496,10 +2546,12 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </div>
           </DialogContent>
         </Dialog>
+        )}
 
 
 
 
+        {showWebinarDialog && (
         <Dialog open={showWebinarDialog} onOpenChange={setShowWebinarDialog}>
 
           <DialogContent className="sm:max-w-md">
@@ -3637,8 +2689,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </form>
           </DialogContent>
         </Dialog>
+        )}
 
         {/* Webinar Thank You Dialog */}
+        {showWebinarThankYou && (
         <Dialog open={showWebinarThankYou} onOpenChange={(open) => {
           setShowWebinarThankYou(open);
           if (!open) {
@@ -3676,8 +2730,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </div>
           </DialogContent>
         </Dialog>
+        )}
 
         {/* Pre-YTTC Detail Dialog */}
+        {showPreYTTCDialog && (
         <Dialog open={showPreYTTCDialog} onOpenChange={setShowPreYTTCDialog}>
           <DialogContent className="sm:max-w-md">
             <DialogHeader>
@@ -3730,8 +2786,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </form>
           </DialogContent>
         </Dialog>
+        )}
 
         {/* Pre-YTTC Thank You Dialog */}
+        {showPreYTTCThankYou && (
         <Dialog open={showPreYTTCThankYou} onOpenChange={(open) => {
           setShowPreYTTCThankYou(open);
           if (!open) setPreYTTCForm({ name: '', email: '' });
@@ -3766,8 +2824,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </div>
           </DialogContent>
         </Dialog>
+        )}
 
         {/* Manual Download Dialog */}
+        {showManualDialog && (
         <Dialog open={showManualDialog} onOpenChange={setShowManualDialog}>
           <DialogContent className="sm:max-w-md">
             <DialogHeader>
@@ -3817,8 +2877,10 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </form>
           </DialogContent>
         </Dialog>
+        )}
 
         {/* Manual Thank You Dialog */}
+        {showManualThankYou && (
         <Dialog open={showManualThankYou} onOpenChange={setShowManualThankYou}>
           <DialogContent className="sm:max-w-md text-center">
             <div className="py-6 space-y-6">
@@ -3844,6 +2906,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
             </div>
           </DialogContent>
         </Dialog>
+        )}
 
 
 
@@ -4252,7 +3315,7 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
                   title: t("prakritiResearch.card1Title"),
                   text: t("prakritiResearch.card1Text"),
                   icon: Brain,
-                  color: "bg-amber-500/10 text-amber-600 border-amber-500/20"
+                  color: "bg-amber-500/10 text-amber-700 border-amber-500/20"
                 },
                 {
                   title: t("prakritiResearch.card2Title"),
@@ -4366,126 +3429,17 @@ export default function Course200Hour({ initialBatches, syllabusSlot }: { initia
 
 
 
-        {/* ===== HOW TO REACH SECTION (CONDITIONAL) ===== */}
-        <HowToReachSection />
-
-        {/* ===== GETTING TO OUR BALI ASHRAM ===== */}
-        {locale === "en" && (
-          <section className="py-16 bg-background">
-            <div className="container mx-auto px-4 max-w-4xl prose-copy">
-              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
-                Getting to Our Bali Ashram
-              </h2>
-              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
-                <p>
-                  Fly into Ngurah Rai International Airport (DPS) in Denpasar. From the airport it is about 1.5 to 2 hours by car to our shala in Gianyar, depending on traffic.
-                </p>
-                {/* TODO: Confirmed in course200.faqs[6] & inclusionsList that airport pickup from DPS is included for residential packages; please confirm if any special arrival conditions apply. */}
-                <p>
-                  <strong>Airport pickup:</strong> Complimentary airport pickup from DPS is included with residential packages; tuition-only students can arrange a transfer or book an airport taxi directly.
-                </p>
-                <p>
-                  <strong>Visas:</strong> Most nationalities can enter on an Indonesian Visa on Arrival / e-VOA (30 days, extendable once to 60 days), which covers the 24-day course. Check your passport&apos;s current entry rules before booking flights.
-                </p>
-              </div>
-            </div>
-          </section>
-        )}
-
-        {/* ===== LOCATION & MAP ===== */}
-        <section className="py-20 bg-secondary/30">
-          <div className="container mx-auto px-4">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-4">
-              {tCommon("location") || "Location"}
-            </h2>
-            <p className="text-center text-muted-foreground mb-12">
-              YogaGarhi, Gianyar, Bali 80515, Indonesia
-            </p>
-
-            <div className="max-w-4xl mx-auto">
-              <div className="aspect-video rounded-lg overflow-hidden bg-muted shadow-elevated">
-                <iframe
-                  src="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title={locale === "it" ? "Sede Yogagarhi - Gianyar, Bali" : "Yogagarhi Location - Gianyar, Bali"}
-                />
-              </div>
-
-              {/* Location Details */}
-              <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Button variant="outline" asChild>
-                  <a
-                    href="https://maps.app.goo.gl/VSRyCTgeJJBCBPrU7"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <MapPin className="w-4 h-4 mr-2" />
-                    {t("ethicsExtra.openGoogleMaps")}
-                  </a>
-                </Button>
-                <p className="text-sm text-muted-foreground">
-                  <span className="font-medium text-foreground">{t("ethicsExtra.open24Hours")}</span> • Gianyar, Bali
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ===== HELPFUL GUIDES SECTION ===== */}
-        <HelpfulGuidesSection />
-
-        {/* ===== IS THIS TRAINING RIGHT FOR YOU? ===== */}
-        {locale === "en" && (
-          <section className="py-16 bg-secondary/20">
-            <div className="container mx-auto px-4 max-w-4xl prose-copy">
-              <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-6">
-                Is This Training Right for You?
-              </h2>
-              <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
-                <p>
-                  Our 200-hour YTTC is built for serious beginners and steady practitioners who want to understand yoga deeply, not just tick a box for a certificate. Join us if you:
-                </p>
-                <ul className="list-disc pl-6 space-y-3">
-                  <li>Can commit to a 6 AM start, two daily asana classes and study sessions six days a week</li>
-                  <li>Want small-group posture feedback (max 8–10 students) rather than a 40-person hall</li>
-                  <li>Value traditional Indian philosophy and breathwork as much as physical flow</li>
-                  <li>Want to graduate ready to teach safely, whether you plan to teach full-time or deepen your own practice</li>
-                </ul>
-                <p>
-                  Still comparing schools or countries? Read our honest guide on{" "}
-                  <Link
-                    href="/blogs/yoga-teacher-training-retreat-abroad"
-                    className="text-primary underline underline-offset-2 font-medium"
-                  >
-                    how to choose a teacher training retreat abroad
-                  </Link>
-                  .
-                </p>
-              </div>
-            </div>
-          </section>
-        )}
-
-        {/* ===== FREQUENTLY ASKED QUESTIONS ===== */}
-        <CourseFAQSection />
-
-        {/* ===== ALSO AVAILABLE IN RISHIKESH & VARKALA ===== */}
-        <AlsoAvailableInRishikeshSection locale={locale} />
-        <AlsoAvailableInVarkalaSection locale={locale} />
+        {bottomStaticSlot}
 
         {/* ===== FINAL CONVERSION HUB ===== */}
-        <section className="py-20 relative overflow-hidden">
+        <section className="py-20 relative overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 750px" }}>
           {/* Background Image with Overlay */}
           <div className="absolute inset-0">
             <Image
               src={heroImage}
               alt={`${t("heroTitle")} - YogaGarhi`}
               fill sizes="100vw"
+              loading="lazy"
               className="object-cover"
             />
             <div className="absolute inset-0 bg-foreground/85" />

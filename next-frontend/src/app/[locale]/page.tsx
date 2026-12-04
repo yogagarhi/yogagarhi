@@ -108,10 +108,17 @@ export default async function Page({
 
   const messages: any = await getMessages();
   const pageMessages = {
-    home: messages.home,
-    whyChoose: messages.home?.whyChoose || messages.whyChoose,
-    faq: messages.faq,
-    reviews: messages.reviews,
+    home: {
+      hero: messages.home?.hero,
+      courses: messages.home?.courses,
+      gallery: messages.home?.gallery,
+      faq: messages.home?.faq,
+      ready: messages.home?.ready,
+      dosha: messages.home?.dosha,
+      webinar: messages.home?.webinar,
+      support: messages.home?.support,
+    },
+    yogicEnergy: messages.yogicEnergy,
     promo: messages.promo,
     common: messages.common,
     dialogs: messages.dialogs,
@@ -119,7 +126,6 @@ export default async function Page({
     switcher: messages.switcher,
     nav: messages.nav,
     navDropdown: messages.navDropdown,
-    footer: messages.footer,
   };
 
   const homeFaqSchema = {
