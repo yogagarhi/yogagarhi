@@ -427,7 +427,7 @@ export default function Header() {
                             suppressHydrationWarning
                             aria-haspopup="true"
                             aria-expanded={openDropdown === dropdownKey}
-                            aria-label={`${link.name} navigation menu`}
+                            aria-label={tNav.has("navMenuAria") ? tNav("navMenuAria", { name: link.name }) : `${link.name} navigation menu`}
                             onClick={() => setOpenDropdown(openDropdown === dropdownKey ? null : dropdownKey)}
                             className={`flex items-center ${isCompactNav ? 'gap-0.5' : 'gap-1'} rounded-full font-medium transition-all duration-300 whitespace-nowrap shrink-0 ${
                               isCompactNav
@@ -446,7 +446,7 @@ export default function Header() {
                           {/* Dropdown Menu */}
                           <div
                             role="menu"
-                            aria-label={`${link.name} Submenu`}
+                            aria-label={tNav.has("submenuAria") ? tNav("submenuAria", { name: link.name }) : `${link.name} Submenu`}
                             className={`absolute top-full left-1/2 -translate-x-1/2 mt-3 w-64 bg-card rounded-2xl shadow-xl border border-border/50 transition-all duration-300 ${openDropdown === dropdownKey
                               ? 'opacity-100 visible translate-y-0'
                               : 'opacity-0 invisible -translate-y-4'
@@ -485,7 +485,7 @@ export default function Header() {
                                       {/* Sub-dropdown */}
                                       <div
                                         role="menu"
-                                        aria-label={`${item.name} Retreat Durations`}
+                                        aria-label={tNav.has("retreatDurationsAria") ? tNav("retreatDurationsAria", { name: item.name }) : `${item.name} Retreat Durations`}
                                         className={`absolute top-0 left-full ml-1 w-56 bg-card rounded-2xl shadow-xl border border-border/50 overflow-hidden transition-all duration-300 ${openSubDropdown === subItemKey
                                           ? 'opacity-100 visible translate-x-0'
                                           : 'opacity-0 invisible -translate-x-2'
@@ -744,7 +744,7 @@ export default function Header() {
             <div className="mt-6 px-4 pb-8 flex flex-col gap-4">
               <div className="flex items-center justify-between py-2 border-t border-border/40 pt-4">
                 <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">
-                  Language / Bhasha
+                  {tNav.has("languageLabel") ? tNav("languageLabel") : "Language / Bhasha"}
                 </span>
                 <LanguageSwitcher align="left" />
               </div>

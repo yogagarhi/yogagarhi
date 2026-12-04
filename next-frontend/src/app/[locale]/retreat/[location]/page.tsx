@@ -166,6 +166,10 @@ export default async function RetreatLocationPage({ params }: Props) {
     ? t("breadcrumbHome")
     : "Home";
 
+  const currencyCode = (!isEn && t.has("currencyCode"))
+    ? t("currencyCode")
+    : "USD";
+
   return (
     <Layout>
       {/* Top Banner for Bali (Bali Yoga School Style) */}
@@ -341,13 +345,13 @@ export default async function RetreatLocationPage({ params }: Props) {
                     <div>
                       <span className="text-[11px] text-stone-500 uppercase">{isEn ? "From" : tHub("from")}</span>
                       <div className="text-2xl font-extrabold text-[#b40000]">
-                        {retreat.priceShared} <span className="text-xs font-normal text-stone-500">USD</span>
+                        {retreat.priceShared} <span className="text-xs font-normal text-stone-500">{currencyCode}</span>
                       </div>
                     </div>
                     <div className="text-right">
                       <span className="text-[11px] text-stone-500 uppercase">{isEn ? "Private Villa" : tHub("privateVilla")}</span>
                       <div className="text-base font-bold text-stone-800">
-                        {retreat.pricePrivate} USD
+                        {retreat.pricePrivate} {currencyCode}
                       </div>
                     </div>
                   </div>

@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { getCloudinaryImage } from "@/utils/cloudinary";
-import { getLocale } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { PARTNERSHIPS_UI } from "@/constants/partnershipsUi";
 
 const yogaAllianceLogo = getCloudinaryImage("yoga-alliance-official.png");
@@ -62,11 +62,32 @@ export default async function PartnershipsSection() {
         if (intlLoc) activeLocale = intlLoc;
     } catch (e) {}
 
+    let yogaAllianceAlt = "Yoga Alliance";
+    let googleReviewsLabel = activeLocale === "it" ? "Recensioni Google" : "Google Reviews";
+    try {
+        const tCommon = await getTranslations("common");
+        if (tCommon.has("yogaAllianceAlt")) yogaAllianceAlt = tCommon("yogaAllianceAlt");
+        if (tCommon.has("googleReviews")) googleReviewsLabel = tCommon("googleReviews");
+    } catch (e) {}
+
     const isEn = !activeLocale || activeLocale === 'en';
     const sectionTitle = (isEn ? null : PARTNERSHIPS_UI[activeLocale]) || PARTNERSHIPS_UI.en;
 
+    const localizedPartnerships = partnerships.map((p) => {
+        if (p.name === "Yoga Alliance (USA)") {
+            return {
+                ...p,
+                icon: <Image src={yogaAllianceLogo} alt={yogaAllianceAlt} width={66} height={38} className="w-full h-full object-contain filter brightness-95" />,
+            };
+        }
+        if (p.name === "Google Reviews") {
+            return { ...p, name: googleReviewsLabel };
+        }
+        return p;
+    });
+
     // Duplicate for seamless marquee
-    const items = [...partnerships, ...partnerships, ...partnerships];
+    const items = [...localizedPartnerships, ...localizedPartnerships, ...localizedPartnerships];
 
     return (
         <section
@@ -92,7 +113,7 @@ export default async function PartnershipsSection() {
                                 {item.icon}
                             </div>
                             <span className="text-sm md:text-base font-bold text-foreground/90 group-hover/item:text-primary transition-colors">
-                                {activeLocale === "it" && item.name === "Google Reviews" ? "Recensioni Google" : item.name}
+                                {item.name}
                             </span>
                         </div>
                     ))}

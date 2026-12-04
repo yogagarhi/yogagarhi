@@ -19,7 +19,9 @@ export default function WhatsAppButton() {
     if (isLandingPage) return null;
 
     const phoneNumber = "917895350563"; // Format: CountryCode + Number without '+'
-    const message = "Namaste! I am interested in Yoga Teacher Training.";
+    const message = t.has("whatsappDefaultMsg")
+        ? t("whatsappDefaultMsg")
+        : "Namaste! I am interested in Yoga Teacher Training.";
     const link = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
     return (

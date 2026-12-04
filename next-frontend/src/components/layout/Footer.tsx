@@ -173,7 +173,7 @@ export default async function Footer() {
             <div className="w-8 h-8 rounded-full border border-primary-foreground/20 flex items-center justify-center">
               <MapPin className="h-3.5 w-3.5" />
             </div>
-            <span>Gianyar, Bali</span>
+            <span>{tFooter.has("locationLabel") ? tFooter("locationLabel") : "Gianyar, Bali"}</span>
           </a>
         </div>
 
