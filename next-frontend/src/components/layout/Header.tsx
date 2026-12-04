@@ -218,6 +218,13 @@ export default function Header() {
   const tDrop = useTranslations("navDropdown");
 
   const [isOpen, setIsOpen] = useState(false);
+  // The slide-down menu's links are only mounted once it has been opened, so a
+  // closed menu adds no DOM/style/layout work to the first paint on mobile.
+  // (The desktop <nav> above still server-renders every link for crawlers.)
+  const [hasOpenedMenu, setHasOpenedMenu] = useState(false);
+  useEffect(() => {
+    if (isOpen) setHasOpenedMenu(true);
+  }, [isOpen]);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [openSubDropdown, setOpenSubDropdown] = useState<string | null>(null);
   const [mobileOpenDropdown, setMobileOpenDropdown] = useState<string | null>(null);
@@ -618,6 +625,7 @@ export default function Header() {
             isOpen ? 'max-h-[85vh] opacity-100 pointer-events-auto overflow-y-auto' : 'max-h-0 opacity-0 pointer-events-none'
           }`}
         >
+          {(isOpen || hasOpenedMenu) && (
           <nav className="container mx-auto px-4 py-5 flex flex-col gap-1">
             {/* Prominent Mobile CTA Button at top of menu */}
             <div className="pb-3 pt-1 md:hidden">
@@ -763,6 +771,7 @@ export default function Header() {
               </Button>
             </div>
           </nav>
+          )}
         </div>
 
         {/* Visually hidden measurement scratchpad for dynamic element sizing (desktop client only) */}
