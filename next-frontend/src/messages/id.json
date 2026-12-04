@@ -4850,102 +4850,102 @@
         "tagline": "Temukan ketenangan batin melalui perjalanan 3 hari yang mencerahkan di Ubud, ibu kota budaya Bali, di tengah suasananya yang damai.",
         "heroImageAlt": "Latihan yoga dikelilingi alam tropis Bali",
         "overview": [
-          "Step into your zen zone through an enlightening 3-day journey in the cultural capital of Bali – Ubud amidst its tranquility. Find the best 3 days yoga retreat in Ubud Bali to achieve your purpose and restore inner balance.",
-          "Escape the hustle of daily routines and nourish yourself with authentic Hatha Vinyasa yoga, restorative evening sound healing, daily Balinese massage treatments, and wholesome plant-based dining in a lush tropical sanctuary."
+          "Temukan ketenangan batin melalui perjalanan 3 hari yang mencerahkan di Ubud, ibu kota budaya Bali, di tengah suasananya yang damai. Temukan retret yoga 3 hari terbaik di Ubud, Bali untuk mencapai tujuan Anda dan memulihkan keseimbangan batin.",
+          "Lepaskan diri dari kesibukan sehari-hari dan rawat diri Anda dengan yoga Hatha Vinyasa yang autentik, sound healing yang menenangkan di sore hari, pijat Bali setiap hari, serta hidangan nabati yang sehat di tempat peristirahatan tropis yang asri."
         ],
         "accommodation": {
-          "title": "YogaGarhi Ubud Campus-I & Campus-II",
-          "description": "Nestled amidst lush green rice terraces and tropical palms in Ubud, our campuses offer peaceful garden sanctuaries with sparkling swimming pools, airy bamboo yoga shalas, and modern air-conditioned rooms.",
+          "title": "Kampus-I & Kampus-II YogaGarhi Ubud",
+          "description": "Terletak di tengah hijaunya terasering sawah dan pohon palem tropis di Ubud, kampus kami menawarkan taman yang damai dengan kolam renang jernih, shala yoga bambu yang lapang, dan kamar ber-AC yang modern.",
           "features": [
-            "Air Conditioning & ceiling fan in every room",
-            "Ensuite bathroom with hot & cold water",
-            "10:00 AM to 8:00 PM swimming pool access",
-            "High-Speed Wi-Fi across the entire sanctuary",
-            "Daily housekeeping service"
+            "AC & kipas angin di setiap kamar",
+            "Kamar mandi dalam dengan air panas & dingin",
+            "Akses kolam renang pukul 10.00 – 20.00",
+            "Wi-Fi berkecepatan tinggi di seluruh area",
+            "Layanan kebersihan kamar setiap hari"
           ]
         },
         "meals": {
-          "title": "YogaGarhi Dining – Pure Plant-Based & Ahimsa Nutrition",
-          "description": "We believe that food is a sacred expression of care and one of the ways to enhance our spirit. We serve plant-based meals, prepared with the highest standards of hygiene, cleanliness, and love to support your yoga journey. One of the primary practices in yoga is Ahimsa, meaning non-violence. By following a pure vegetarian and vegan diet, our meals heal the gut and energize the soul.",
+          "title": "Hidangan YogaGarhi – Nutrisi Nabati Murni & Ahimsa",
+          "description": "Kami percaya bahwa makanan adalah wujud kepedulian yang sakral dan salah satu cara untuk menguatkan jiwa. Kami menyajikan hidangan nabati yang disiapkan dengan standar kebersihan tertinggi dan penuh cinta untuk mendukung perjalanan yoga Anda. Salah satu praktik utama dalam yoga adalah Ahimsa, yang berarti tanpa kekerasan. Dengan pola makan vegetarian dan vegan murni, hidangan kami menyehatkan pencernaan dan memberi energi bagi jiwa.",
           "types": [
-            "100% Vegetarian & Vegan Plant-Based Cuisine",
-            "Fresh tropical fruits, juices & digestive herbal infusions",
-            "Gluten-Free & Dairy-Free friendly menu"
+            "Masakan nabati 100% vegetarian & vegan",
+            "Buah tropis segar, jus & seduhan herbal untuk pencernaan",
+            "Menu ramah bebas gluten & bebas susu"
           ]
         },
         "schedule": [
           {
             "time": "07:00 AM",
-            "activity": "Pranayama & Meditation",
-            "description": "Centering breathwork and morning silence."
+            "activity": "Pranayama & Meditasi",
+            "description": "Latihan napas untuk memusatkan diri dan keheningan pagi."
           },
           {
             "time": "08:00 AM",
-            "activity": "Hatha Vinyasa Yoga",
-            "description": "Fluid, mindful alignment flow."
+            "activity": "Yoga Hatha Vinyasa",
+            "description": "Gerakan mengalir dengan penyelarasan yang penuh kesadaran."
           },
           {
             "time": "09:30 AM",
-            "activity": "Nutritious Breakfast",
-            "description": "Fresh tropical fruit, smoothie bowls, and porridge."
+            "activity": "Sarapan Bergizi",
+            "description": "Buah tropis segar, smoothie bowl, dan bubur."
           },
           {
             "time": "11:00 AM",
-            "activity": "Sound Healing Session",
-            "description": "Tibetan singing bowl resonance and nervous system relaxation."
+            "activity": "Sesi Sound Healing",
+            "description": "Getaran mangkuk nyanyi Tibet untuk merelaksasi sistem saraf."
           },
           {
             "time": "12:30 PM",
-            "activity": "Plant-Based Lunch",
-            "description": "Vibrant organic vegetarian and vegan cuisine."
+            "activity": "Makan Siang Nabati",
+            "description": "Masakan vegetarian dan vegan organik yang penuh warna."
           },
           {
             "time": "04:00 PM",
-            "activity": "Balinese Massage",
-            "description": "Daily 60-min complimentary traditional full-body massage."
+            "activity": "Pijat Bali",
+            "description": "Pijat tradisional seluruh tubuh selama 60 menit setiap hari, gratis."
           },
           {
             "time": "07:00 PM",
-            "activity": "Wholesome Dinner",
-            "description": "Nourishing dinner prepared with Ahimsa love."
+            "activity": "Makan Malam Sehat",
+            "description": "Makan malam bergizi yang disiapkan dengan cinta Ahimsa."
           }
         ],
         "dayByDaySchedule": [
           {
             "dayNumber": 1,
-            "dayLabel": "Day 1 Schedule",
-            "title": "Arrival, Check-in & Relaxation",
+            "dayLabel": "Jadwal Hari 1",
+            "title": "Kedatangan, Check-in & Relaksasi",
             "items": [
               {
                 "time": "12:00 PM",
-                "activity": "Check in & Welcome Coconut Water"
+                "activity": "Check-in & Sambutan Air Kelapa"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Nutritious & Delicious Plant-Based Lunch"
+                "activity": "Makan Siang Nabati yang Bergizi & Lezat"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Complimentary Full-Body Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "05:30 PM – 06:30 PM",
-                "activity": "Sunset Welcome Meditation & Gentle Stretch"
+                "activity": "Meditasi Sambutan saat Matahari Terbenam & Peregangan Ringan"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Wholesome Vegetarian / Vegan Dinner"
+                "activity": "Makan Malam Vegetarian / Vegan yang Sehat"
               }
             ]
           },
           {
             "dayNumber": 2,
-            "dayLabel": "Day 2 Schedule",
-            "title": "Yoga, Sound Healing & Spa Care",
+            "dayLabel": "Jadwal Hari 2",
+            "title": "Yoga, Sound Healing & Perawatan Spa",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Silent Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi Hening"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -4953,54 +4953,54 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Nutritious & Energizing Tropical Breakfast"
+                "activity": "Sarapan Tropis yang Bergizi & Menyegarkan"
               },
               {
                 "time": "11:00 AM – 12:00 PM",
-                "activity": "Sound Healing & Tibetan Singing Bowls Session"
+                "activity": "Sesi Sound Healing & Mangkuk Nyanyi Tibet"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Fresh Organic Plant-Based Lunch"
+                "activity": "Makan Siang Nabati Organik Segar"
               },
               {
                 "time": "02:00 PM – 04:00 PM",
-                "activity": "Free Time for Swimming Pool & Jungle Relaxation"
+                "activity": "Waktu Bebas untuk Berenang & Bersantai di Alam"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Complimentary Full-Body Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Candlelight Dinner & Heart Circle"
+                "activity": "Makan Malam Diterangi Lilin & Lingkaran Berbagi"
               }
             ]
           },
           {
             "dayNumber": 3,
-            "dayLabel": "Day 3 Schedule",
-            "title": "Morning Yoga, Closing Blessing & Departure",
+            "dayLabel": "Jadwal Hari 3",
+            "title": "Yoga Pagi, Berkat Penutupan & Kepulangan",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama & Mindfulness Meditation"
+                "activity": "Pranayama & Meditasi Mindfulness"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
-                "activity": "Morning Energizing Hatha Yoga Practice"
+                "activity": "Latihan Hatha Yoga Pagi yang Menyegarkan"
               },
               {
                 "time": "09:30 AM",
-                "activity": "Farewell Tropical Breakfast"
+                "activity": "Sarapan Tropis Perpisahan"
               },
               {
                 "time": "11:00 AM",
-                "activity": "Closing Blessing Ceremony & Retreat Certificate"
+                "activity": "Upacara Berkat Penutupan & Sertifikat Retret"
               },
               {
                 "time": "12:00 PM",
-                "activity": "Check out with renewed energy and peace"
+                "activity": "Check-out dengan energi dan kedamaian baru"
               }
             ]
           }
@@ -5008,35 +5008,35 @@
         "campusPricing": [
           {
             "campus": "Deluxe Garden Villa",
-            "roomType": "Private Room in Campus-I",
+            "roomType": "Kamar Pribadi di Kampus-I",
             "features": [
-              "King / Queen Bed with luxury mattress",
-              "Silent Air Conditioning & ceiling fan",
-              "Ensuite Balinese semi-open bathroom",
-              "Private balcony overlooking lush tropical foliage",
-              "Complimentary High-Speed Wi-Fi"
+              "Tempat tidur king / queen dengan kasur mewah",
+              "AC senyap & kipas angin",
+              "Kamar mandi dalam semi-terbuka khas Bali",
+              "Balkon pribadi menghadap taman tropis yang rimbun",
+              "Wi-Fi berkecepatan tinggi gratis"
             ]
           },
           {
             "campus": "Twin Share Comfort",
-            "roomType": "Twin Shared Room in Campus-I",
+            "roomType": "Kamar Berbagi Twin di Kampus-I",
             "features": [
-              "Two separate comfortable single beds",
-              "Shared with one retreat companion (same gender)",
-              "Silent Air Conditioning & ensuite bathroom",
-              "Direct tropical garden & pool access",
-              "Complimentary High-Speed Wi-Fi"
+              "Dua tempat tidur single terpisah yang nyaman",
+              "Berbagi dengan satu teman retret (jenis kelamin sama)",
+              "AC senyap & kamar mandi dalam",
+              "Akses langsung ke taman tropis & kolam renang",
+              "Wi-Fi berkecepatan tinggi gratis"
             ]
           },
           {
             "campus": "New Luxury Pool Campus",
-            "roomType": "Private Room in Campus-II",
+            "roomType": "Kamar Pribadi di Kampus-II",
             "features": [
-              "Spacious modern private room",
-              "Direct sparkling swimming pool views",
-              "Premium bathroom with rainfall hot shower",
-              "Work desk, safe box & wardrobe",
-              "Peaceful sanctuary location in Ubud"
+              "Kamar pribadi modern yang luas",
+              "Pemandangan langsung ke kolam renang",
+              "Kamar mandi premium dengan shower air panas",
+              "Meja kerja, brankas & lemari pakaian",
+              "Lokasi tenang di Ubud"
             ]
           }
         ]
@@ -5087,104 +5087,104 @@
         "tagline": "Temukan ketenangan batin melalui perjalanan 7 hari yang mencerahkan di Ubud, ibu kota budaya Bali, di tengah suasananya yang damai.",
         "heroImageAlt": "Wanita bermeditasi saat matahari terbit di pusat retret Bali",
         "overview": [
-          "Step into your zen zone through an enlightening 7-day journey in the cultural capital of Bali – Ubud amidst its tranquility. Find the Best 7 days yoga retreat in Ubud Bali to achieve your purpose. And you will certainly find the best retreat at YogaGarhi due to our authentic Himalayan teaching lineage, experienced gurus, and peaceful tropical sanctuary.",
-          "Our 7-day retreat is uniquely designed to give you profound holistic rejuvenation. Every single day features daily Hatha Vinyasa yoga, soothing Himalayan pranayama, daily complimentary full-body Balinese massage treatments, and healing modalities like Sound Healing and Reiki. Immerse in sacred temple water purification at Tirta Empul and taste delicious, hygienic plant-based meals prepared with love and Ahimsa."
+          "Temukan ketenangan batin melalui perjalanan 7 hari yang mencerahkan di Ubud, ibu kota budaya Bali, di tengah suasananya yang damai. Temukan retret yoga 7 hari terbaik di Ubud, Bali untuk mencapai tujuan Anda. Anda akan menemukan retret terbaik di YogaGarhi berkat garis silsilah pengajaran Himalaya yang autentik, guru-guru berpengalaman, dan tempat peristirahatan tropis yang damai.",
+          "Retret 7 hari kami dirancang khusus untuk memberikan peremajaan holistik yang mendalam. Setiap hari ada yoga Hatha Vinyasa, pranayama Himalaya yang menenangkan, pijat Bali seluruh tubuh gratis, serta terapi penyembuhan seperti Sound Healing dan Reiki. Rasakan penyucian air suci di Pura Tirta Empul dan nikmati hidangan nabati yang lezat dan higienis, disiapkan dengan cinta dan Ahimsa."
         ],
         "accommodation": {
-          "title": "YogaGarhi Ubud Campus-I & Campus-II",
-          "description": "We offer two tranquil campus sanctuaries in Ubud. Campus-I offers authentic Balinese boutique villas with lush jungle and garden views. Campus-II is our newly opened luxury pool campus featuring contemporary design, private sun balconies, and immediate pool access.",
+          "title": "Kampus-I & Kampus-II YogaGarhi Ubud",
+          "description": "Kami memiliki dua kampus yang tenang di Ubud. Kampus-I menawarkan vila butik khas Bali dengan pemandangan hutan dan taman yang rimbun. Kampus-II adalah kampus kolam renang mewah kami yang baru dibuka, dengan desain kontemporer, balkon pribadi, dan akses langsung ke kolam renang.",
           "features": [
-            "Air Conditioning & ceiling fan in all rooms",
-            "Attached semi-open Balinese bathroom with hot rainfall shower",
-            "Large outdoor swimming pool open 10:00 AM to 8:00 PM",
-            "Traditional open-air bamboo yoga shala surrounded by nature",
-            "Complimentary High-Speed Wi-Fi throughout the property",
-            "Daily housekeeping and fresh linens"
+            "AC & kipas angin di semua kamar",
+            "Kamar mandi semi-terbuka khas Bali dengan shower air panas",
+            "Kolam renang luar ruangan yang besar, buka pukul 10.00 – 20.00",
+            "Shala yoga bambu terbuka tradisional yang dikelilingi alam",
+            "Wi-Fi berkecepatan tinggi gratis di seluruh area",
+            "Layanan kebersihan kamar dan seprai bersih setiap hari"
           ]
         },
         "meals": {
-          "title": "YogaGarhi Dining – Pure Plant-Based & Ahimsa Nutrition",
-          "description": "At YogaGarhi, we believe that food is a sacred expression of care and one of the most powerful ways to enhance our spirit. What we serve is plant-based meals, prepared with the highest standards of hygiene, cleanliness, and love to support your yoga journey. One of the primary ethical pillars of yoga is Ahimsa, meaning non-violence. By honoring a vegetarian and vegan lifestyle, our kitchen provides clean, easily digestible, and deeply nourishing meals that promote physical vitality and mental clarity.",
+          "title": "Hidangan YogaGarhi – Nutrisi Nabati Murni & Ahimsa",
+          "description": "Di YogaGarhi, kami percaya bahwa makanan adalah wujud kepedulian yang sakral dan salah satu cara paling kuat untuk menguatkan jiwa. Kami menyajikan hidangan nabati yang disiapkan dengan standar kebersihan tertinggi dan penuh cinta untuk mendukung perjalanan yoga Anda. Salah satu pilar etika utama dalam yoga adalah Ahimsa, yang berarti tanpa kekerasan. Dengan menghormati gaya hidup vegetarian dan vegan, dapur kami menyediakan hidangan yang bersih, mudah dicerna, dan sangat bergizi untuk mendukung vitalitas fisik dan kejernihan pikiran.",
           "types": [
-            "100% Nutritious Vegetarian & Vegan Plant-Based Cuisine",
-            "Daily fresh tropical fruits (papaya, dragon fruit, mango, banana)",
-            "Freshly pressed juices, detox elixirs & Balinese herbal Jamu",
-            "Gluten-Free and dairy-free friendly choices upon request"
+            "Masakan nabati 100% vegetarian & vegan yang bergizi",
+            "Buah tropis segar setiap hari (pepaya, buah naga, mangga, pisang)",
+            "Jus segar, minuman detoks & jamu herbal Bali",
+            "Pilihan bebas gluten dan bebas susu sesuai permintaan"
           ]
         },
         "schedule": [
           {
-            "time": "07:00 to 08:00 AM",
-            "activity": "Pranayama & Meditation",
-            "description": "Centering breathwork and morning silence."
+            "time": "07:00 – 08:00 AM",
+            "activity": "Pranayama & Meditasi",
+            "description": "Latihan napas untuk memusatkan diri dan keheningan pagi."
           },
           {
-            "time": "08:00 to 09:00 AM",
-            "activity": "Hatha Vinyasa Yoga",
-            "description": "Dynamic, mindful alignment flow."
+            "time": "08:00 – 09:00 AM",
+            "activity": "Yoga Hatha Vinyasa",
+            "description": "Gerakan dinamis dengan penyelarasan yang penuh kesadaran."
           },
           {
             "time": "09:30 AM",
-            "activity": "Nutritious Breakfast",
-            "description": "Fresh tropical fruit, smoothie bowls, and porridge."
+            "activity": "Sarapan Bergizi",
+            "description": "Buah tropis segar, smoothie bowl, dan bubur."
           },
           {
-            "time": "11:00 AM to 12:00 PM",
-            "activity": "Healing Session (Sound / Reiki)",
-            "description": "Tibetan singing bowls and energy alignment."
+            "time": "11:00 AM – 12:00 PM",
+            "activity": "Sesi Penyembuhan (Sound / Reiki)",
+            "description": "Mangkuk nyanyi Tibet dan penyelarasan energi."
           },
           {
             "time": "12:30 PM",
-            "activity": "Nutritious Lunch",
-            "description": "Vibrant organic vegetarian and vegan cuisine."
+            "activity": "Makan Siang Bergizi",
+            "description": "Masakan vegetarian dan vegan organik yang penuh warna."
           },
           {
-            "time": "04:00 to 05:00 PM",
-            "activity": "Balinese Massage Treatment",
-            "description": "Daily 60-min complimentary full-body traditional massage."
+            "time": "04:00 – 05:00 PM",
+            "activity": "Pijat Bali",
+            "description": "Pijat tradisional seluruh tubuh selama 60 menit setiap hari, gratis."
           },
           {
             "time": "07:00 PM",
-            "activity": "Wholesome Dinner",
-            "description": "Nourishing dinner prepared with Ahimsa love."
+            "activity": "Makan Malam Sehat",
+            "description": "Makan malam bergizi yang disiapkan dengan cinta Ahimsa."
           }
         ],
         "dayByDaySchedule": [
           {
             "dayNumber": 1,
-            "dayLabel": "Day 1 Schedule",
-            "title": "Check-In, Welcome & Balinese Massage",
+            "dayLabel": "Jadwal Hari 1",
+            "title": "Check-in, Sambutan & Pijat Bali",
             "items": [
               {
                 "time": "12:00 PM",
-                "activity": "Check in & Fresh Welcome Young Coconut"
+                "activity": "Check-in & Sambutan Kelapa Muda Segar"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Delicious Plant-Based Lunch"
+                "activity": "Makan Siang Nabati yang Lezat"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "05:30 PM – 06:30 PM",
-                "activity": "Welcome Circle & Twilight Gentle Stretch"
+                "activity": "Lingkaran Sambutan & Peregangan Ringan Senja"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Nutritious Vegetarian / Vegan Dinner"
+                "activity": "Makan Malam Vegetarian / Vegan yang Bergizi"
               }
             ]
           },
           {
             "dayNumber": 2,
-            "dayLabel": "Day 2 Schedule",
-            "title": "Yoga, Sound Healing & Spa Treatment",
+            "dayLabel": "Jadwal Hari 2",
+            "title": "Yoga, Sound Healing & Perawatan Spa",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -5192,38 +5192,38 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Nutritious & Delicious Tropical Breakfast"
+                "activity": "Sarapan Tropis yang Bergizi & Lezat"
               },
               {
                 "time": "11:00 AM – 12:00 PM",
-                "activity": "Sound Healing Session (Tibetan Singing Bowls)"
+                "activity": "Sesi Sound Healing (Mangkuk Nyanyi Tibet)"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Plant-Based Organic Lunch"
+                "activity": "Makan Siang Nabati Organik"
               },
               {
                 "time": "02:00 PM – 04:00 PM",
-                "activity": "Pool Relaxation, Reading & Jungle Leisure"
+                "activity": "Bersantai di Kolam, Membaca & Menikmati Alam"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Wholesome Sattvic Dinner"
+                "activity": "Makan Malam Sattvic yang Sehat"
               }
             ]
           },
           {
             "dayNumber": 3,
-            "dayLabel": "Day 3 Schedule",
-            "title": "Reiki Healing, Energy Flow & Massage",
+            "dayLabel": "Jadwal Hari 3",
+            "title": "Penyembuhan Reiki, Aliran Energi & Pijat",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -5231,69 +5231,69 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Nourishing Tropical Breakfast"
+                "activity": "Sarapan Tropis yang Menyehatkan"
               },
               {
                 "time": "11:00 AM – 12:00 PM",
-                "activity": "Reiki Healing & Energy Balancing Session"
+                "activity": "Sesi Penyembuhan Reiki & Penyeimbangan Energi"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Nutritious Plant-Based Lunch"
+                "activity": "Makan Siang Nabati yang Bergizi"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "05:30 PM – 06:30 PM",
-                "activity": "Restorative Yin Yoga & Yoga Nidra"
+                "activity": "Yin Yoga Restoratif & Yoga Nidra"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Nutritious Vegetarian / Vegan Dinner"
+                "activity": "Makan Malam Vegetarian / Vegan yang Bergizi"
               }
             ]
           },
           {
             "dayNumber": 4,
-            "dayLabel": "Day 4 Schedule",
-            "title": "Sacred Temple Water Blessing Excursion",
+            "dayLabel": "Jadwal Hari 4",
+            "title": "Wisata Berkat Air Suci di Pura",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama & Gentle Morning Practice"
+                "activity": "Pranayama & Latihan Pagi yang Lembut"
               },
               {
                 "time": "08:00 AM",
-                "activity": "Hearty Breakfast"
+                "activity": "Sarapan Mengenyangkan"
               },
               {
                 "time": "09:30 AM – 01:30 PM",
-                "activity": "Sacred Melukat Water Purification Temple Tour (Tirta Empul)"
+                "activity": "Tur Pura dan Penyucian Air Suci Melukat (Tirta Empul)"
               },
               {
                 "time": "01:30 PM",
-                "activity": "Fresh Lunch at Sanctuary"
+                "activity": "Makan Siang Segar di Tempat Peristirahatan"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Nutritious Dinner & Quiet Integration"
+                "activity": "Makan Malam Bergizi & Waktu Hening untuk Integrasi"
               }
             ]
           },
           {
             "dayNumber": 5,
-            "dayLabel": "Day 5 Schedule",
-            "title": "Sound Healing, Vinyasa & Deep Rest",
+            "dayLabel": "Jadwal Hari 5",
+            "title": "Sound Healing, Vinyasa & Istirahat Mendalam",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -5301,34 +5301,34 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Nutritious Breakfast"
+                "activity": "Sarapan Bergizi"
               },
               {
                 "time": "11:00 AM – 12:00 PM",
-                "activity": "Sound Healing & Breath Alignment Session"
+                "activity": "Sesi Sound Healing & Penyelarasan Napas"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Plant-Based Lunch"
+                "activity": "Makan Siang Nabati"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Nutritious Vegetarian / Vegan Dinner"
+                "activity": "Makan Malam Vegetarian / Vegan yang Bergizi"
               }
             ]
           },
           {
             "dayNumber": 6,
-            "dayLabel": "Day 6 Schedule",
-            "title": "Culture Workshop, Farewell Kirtan & Celebration",
+            "dayLabel": "Jadwal Hari 6",
+            "title": "Lokakarya Budaya, Kirtan Perpisahan & Perayaan",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -5336,38 +5336,38 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Nutritious Breakfast"
+                "activity": "Sarapan Bergizi"
               },
               {
                 "time": "11:00 AM – 12:30 PM",
-                "activity": "Balinese Herbal Offering (Canang Sari) & Culture Session"
+                "activity": "Membuat Persembahan Canang Sari & Sesi Budaya Bali"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Plant-Based Organic Lunch"
+                "activity": "Makan Siang Nabati Organik"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "06:00 PM",
-                "activity": "Candlelight Kirtan Chanting & Farewell Celebration"
+                "activity": "Nyanyian Kirtan Diterangi Lilin & Perayaan Perpisahan"
               },
               {
                 "time": "07:30 PM",
-                "activity": "Special Feast Dinner"
+                "activity": "Jamuan Makan Malam Istimewa"
               }
             ]
           },
           {
             "dayNumber": 7,
-            "dayLabel": "Day 7 Schedule",
-            "title": "Morning Yoga, Closing Blessing & Check-Out",
+            "dayLabel": "Jadwal Hari 7",
+            "title": "Yoga Pagi, Berkat Penutupan & Check-out",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -5375,15 +5375,15 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Farewell Tropical Breakfast"
+                "activity": "Sarapan Tropis Perpisahan"
               },
               {
                 "time": "11:00 AM",
-                "activity": "Closing Blessing Ceremony & Certificate Presentation"
+                "activity": "Upacara Berkat Penutupan & Penyerahan Sertifikat"
               },
               {
                 "time": "12:00 PM",
-                "activity": "Check out with rejuvenated body, mind, and spirit"
+                "activity": "Check-out dengan tubuh, pikiran, dan jiwa yang segar kembali"
               }
             ]
           }
@@ -5391,38 +5391,38 @@
         "campusPricing": [
           {
             "campus": "Deluxe Garden Villa",
-            "roomType": "Private Room in Campus-I",
+            "roomType": "Kamar Pribadi di Kampus-I",
             "features": [
-              "King / Queen Bed with plush luxury mattress",
-              "Silent Air Conditioning & ceiling fan",
-              "Ensuite semi-open Balinese bathroom with hot rainfall shower",
-              "Private balcony overlooking tropical palm gardens",
-              "Daily housekeeping, fresh organic towels & linens",
-              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+              "Tempat tidur king / queen dengan kasur mewah yang empuk",
+              "AC senyap & kipas angin",
+              "Kamar mandi dalam semi-terbuka khas Bali dengan shower air panas",
+              "Balkon pribadi menghadap taman palem tropis",
+              "Layanan kebersihan harian, handuk & seprai organik bersih",
+              "Wi-Fi berkecepatan tinggi gratis di seluruh kampus"
             ]
           },
           {
             "campus": "Twin Share Comfort",
-            "roomType": "Twin Shared Room in Campus-I",
+            "roomType": "Kamar Berbagi Twin di Kampus-I",
             "features": [
-              "Two comfortable single beds for two students (same gender)",
-              "Ensuite spacious bathroom with hot water shower",
-              "Silent Air Conditioning & tropical garden view",
-              "Safety locker, wardrobe & luggage storage",
-              "Perfect for friends or solo travelers seeking companion value",
-              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+              "Dua tempat tidur single yang nyaman untuk dua peserta (jenis kelamin sama)",
+              "Kamar mandi dalam yang luas dengan shower air panas",
+              "AC senyap & pemandangan taman tropis",
+              "Loker pengaman, lemari pakaian & tempat penyimpanan koper",
+              "Cocok untuk teman atau pelancong solo yang mencari pilihan hemat",
+              "Wi-Fi berkecepatan tinggi gratis di seluruh kampus"
             ]
           },
           {
             "campus": "New Luxury Pool Campus",
-            "roomType": "Private Room in Campus-II",
+            "roomType": "Kamar Pribadi di Kampus-II",
             "features": [
-              "Brand new boutique private room overlooking swimming pool",
-              "Modern Balinese design with teakwood finishes",
-              "Silent Air Conditioning & luxury ensuite bath",
-              "Writing desk, reading lounge & private terrace",
-              "Direct steps to outdoor swimming pool and sun loungers",
-              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+              "Kamar pribadi butik baru dengan pemandangan kolam renang",
+              "Desain Bali modern dengan sentuhan kayu jati",
+              "AC senyap & kamar mandi dalam yang mewah",
+              "Meja tulis, sudut baca & teras pribadi",
+              "Langsung menuju kolam renang luar ruangan dan kursi berjemur",
+              "Wi-Fi berkecepatan tinggi gratis di seluruh kampus"
             ]
           }
         ]
@@ -5467,104 +5467,104 @@
         "tagline": "Alami transformasi hidup selama dua minggu di Ubud, di tengah ketenangan hutan dan praktik sadhana yang autentik.",
         "heroImageAlt": "Shala yoga yang tenang di tengah sawah Bali",
         "overview": [
-          "Two weeks in Bali gives your mind, nervous system, and body the luxury of time – allowing you to truly decompress, heal chronic fatigue, and establish a profound yoga and meditation habit that lasts forever.",
-          "Our 14-day retreat in Ubud Bali features 12 complimentary full-body Balinese massages, multiple Sound Healing and Reiki sessions, deep Himalayan pranayama, alignment masterclasses, sacred water temple ceremonies, and exquisite plant-based dining."
+          "Dua minggu di Bali memberi pikiran, sistem saraf, dan tubuh Anda kemewahan waktu, sehingga Anda benar-benar bisa melepas penat, memulihkan kelelahan kronis, dan membangun kebiasaan yoga serta meditasi yang bertahan seumur hidup.",
+          "Retret 14 hari kami di Ubud, Bali mencakup 12 kali pijat Bali seluruh tubuh gratis, beberapa sesi Sound Healing dan Reiki, pranayama Himalaya yang mendalam, kelas master penyelarasan, upacara air suci di pura, dan hidangan nabati yang istimewa."
         ],
         "accommodation": {
-          "title": "YogaGarhi Ubud Campus-I & Campus-II",
-          "description": "Experience your two-week transformation in complete comfort. Choose between Campus-I (Deluxe Garden Villa with traditional Balinese stonework) and Campus-II (New Luxury Pool Campus with modern aesthetic, pool views, and expansive sun deck).",
+          "title": "Kampus-I & Kampus-II YogaGarhi Ubud",
+          "description": "Jalani transformasi dua minggu Anda dengan kenyamanan penuh. Pilih antara Kampus-I (Vila Taman Deluxe dengan ukiran batu tradisional Bali) dan Kampus-II (Kampus Kolam Renang Mewah Baru dengan desain modern, pemandangan kolam, dan dek berjemur yang luas).",
           "features": [
-            "Air Conditioning & ceiling fan in all rooms",
-            "Attached semi-open Balinese bathroom with hot rainfall shower",
-            "Large outdoor swimming pool open 10:00 AM to 8:00 PM",
-            "Traditional open-air bamboo yoga shala surrounded by nature",
-            "Complimentary High-Speed Wi-Fi throughout the property",
-            "Daily housekeeping and fresh linens"
+            "AC & kipas angin di semua kamar",
+            "Kamar mandi semi-terbuka khas Bali dengan shower air panas",
+            "Kolam renang luar ruangan yang besar, buka pukul 10.00 – 20.00",
+            "Shala yoga bambu terbuka tradisional yang dikelilingi alam",
+            "Wi-Fi berkecepatan tinggi gratis di seluruh area",
+            "Layanan kebersihan kamar dan seprai bersih setiap hari"
           ]
         },
         "meals": {
-          "title": "YogaGarhi Dining – Pure Plant-Based & Ahimsa Nutrition",
-          "description": "At YogaGarhi, we believe that food is a sacred expression of care and one of the most powerful ways to enhance our spirit. What we serve is plant-based meals, prepared with the highest standards of hygiene, cleanliness, and love to support your yoga journey. One of the primary ethical pillars of yoga is Ahimsa, meaning non-violence. By honoring a vegetarian and vegan lifestyle, our kitchen provides clean, easily digestible, and deeply nourishing meals that promote physical vitality and mental clarity.",
+          "title": "Hidangan YogaGarhi – Nutrisi Nabati Murni & Ahimsa",
+          "description": "Di YogaGarhi, kami percaya bahwa makanan adalah wujud kepedulian yang sakral dan salah satu cara paling kuat untuk menguatkan jiwa. Kami menyajikan hidangan nabati yang disiapkan dengan standar kebersihan tertinggi dan penuh cinta untuk mendukung perjalanan yoga Anda. Salah satu pilar etika utama dalam yoga adalah Ahimsa, yang berarti tanpa kekerasan. Dengan menghormati gaya hidup vegetarian dan vegan, dapur kami menyediakan hidangan yang bersih, mudah dicerna, dan sangat bergizi untuk mendukung vitalitas fisik dan kejernihan pikiran.",
           "types": [
-            "100% Nutritious Vegetarian & Vegan Plant-Based Cuisine",
-            "Daily fresh tropical fruits (papaya, dragon fruit, mango, banana)",
-            "Freshly pressed juices, detox elixirs & Balinese herbal Jamu",
-            "Gluten-Free and dairy-free friendly choices upon request"
+            "Masakan nabati 100% vegetarian & vegan yang bergizi",
+            "Buah tropis segar setiap hari (pepaya, buah naga, mangga, pisang)",
+            "Jus segar, minuman detoks & jamu herbal Bali",
+            "Pilihan bebas gluten dan bebas susu sesuai permintaan"
           ]
         },
         "schedule": [
           {
-            "time": "07:00 to 08:00 AM",
-            "activity": "Pranayama & Meditation",
-            "description": "Deep breathwork and Himalayan stillness."
+            "time": "07:00 – 08:00 AM",
+            "activity": "Pranayama & Meditasi",
+            "description": "Latihan napas mendalam dan keheningan ala Himalaya."
           },
           {
-            "time": "08:00 to 09:00 AM",
-            "activity": "Hatha Vinyasa Yoga",
-            "description": "Dynamic, mindful alignment practice."
+            "time": "08:00 – 09:00 AM",
+            "activity": "Yoga Hatha Vinyasa",
+            "description": "Latihan dinamis dengan penyelarasan yang penuh kesadaran."
           },
           {
             "time": "09:30 AM",
-            "activity": "Nutritious Breakfast",
-            "description": "Fresh tropical fruit, smoothie bowls, and porridge."
+            "activity": "Sarapan Bergizi",
+            "description": "Buah tropis segar, smoothie bowl, dan bubur."
           },
           {
-            "time": "11:00 AM to 12:00 PM",
-            "activity": "Healing Session (Sound / Reiki)",
-            "description": "Tibetan singing bowls and energy alignment."
+            "time": "11:00 AM – 12:00 PM",
+            "activity": "Sesi Penyembuhan (Sound / Reiki)",
+            "description": "Mangkuk nyanyi Tibet dan penyelarasan energi."
           },
           {
             "time": "12:30 PM",
-            "activity": "Nutritious Lunch",
-            "description": "Vibrant organic vegetarian and vegan cuisine."
+            "activity": "Makan Siang Bergizi",
+            "description": "Masakan vegetarian dan vegan organik yang penuh warna."
           },
           {
-            "time": "04:00 to 05:00 PM",
-            "activity": "Balinese Massage Treatment",
-            "description": "Daily 60-min complimentary full-body traditional massage."
+            "time": "04:00 – 05:00 PM",
+            "activity": "Pijat Bali",
+            "description": "Pijat tradisional seluruh tubuh selama 60 menit setiap hari, gratis."
           },
           {
             "time": "07:00 PM",
-            "activity": "Wholesome Dinner",
-            "description": "Nourishing dinner prepared with Ahimsa love."
+            "activity": "Makan Malam Sehat",
+            "description": "Makan malam bergizi yang disiapkan dengan cinta Ahimsa."
           }
         ],
         "dayByDaySchedule": [
           {
             "dayNumber": 1,
-            "dayLabel": "Day 1 Schedule",
-            "title": "Check-In, Welcome & Balinese Massage",
+            "dayLabel": "Jadwal Hari 1",
+            "title": "Check-in, Sambutan & Pijat Bali",
             "items": [
               {
                 "time": "12:00 PM",
-                "activity": "Check in & Fresh Welcome Young Coconut"
+                "activity": "Check-in & Sambutan Kelapa Muda Segar"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Delicious Plant-Based Lunch"
+                "activity": "Makan Siang Nabati yang Lezat"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "05:30 PM – 06:30 PM",
-                "activity": "Welcome Circle & Twilight Gentle Stretch"
+                "activity": "Lingkaran Sambutan & Peregangan Ringan Senja"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Nutritious Vegetarian / Vegan Dinner"
+                "activity": "Makan Malam Vegetarian / Vegan yang Bergizi"
               }
             ]
           },
           {
             "dayNumber": 2,
-            "dayLabel": "Day 2 Schedule",
-            "title": "Hatha Flow, Sound Healing & Spa Care",
+            "dayLabel": "Jadwal Hari 2",
+            "title": "Hatha Flow, Sound Healing & Perawatan Spa",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -5572,34 +5572,34 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Nutritious & Delicious Tropical Breakfast"
+                "activity": "Sarapan Tropis yang Bergizi & Lezat"
               },
               {
                 "time": "11:00 AM – 12:00 PM",
-                "activity": "Sound Healing Session (Tibetan Singing Bowls)"
+                "activity": "Sesi Sound Healing (Mangkuk Nyanyi Tibet)"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Plant-Based Organic Lunch"
+                "activity": "Makan Siang Nabati Organik"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Wholesome Sattvic Dinner"
+                "activity": "Makan Malam Sattvic yang Sehat"
               }
             ]
           },
           {
             "dayNumber": 3,
-            "dayLabel": "Day 3 Schedule",
-            "title": "Reiki Energy Healing & Yin Yoga",
+            "dayLabel": "Jadwal Hari 3",
+            "title": "Penyembuhan Energi Reiki & Yin Yoga",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama Breathwork & Meditation"
+                "activity": "Latihan Napas Pranayama & Meditasi"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
@@ -5607,124 +5607,124 @@
               },
               {
                 "time": "09:30 AM",
-                "activity": "Nourishing Tropical Breakfast"
+                "activity": "Sarapan Tropis yang Menyehatkan"
               },
               {
                 "time": "11:00 AM – 12:00 PM",
-                "activity": "Reiki Healing & Energy Balancing"
+                "activity": "Penyembuhan Reiki & Penyeimbangan Energi"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Nutritious Plant-Based Lunch"
+                "activity": "Makan Siang Nabati yang Bergizi"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "05:30 PM – 06:30 PM",
-                "activity": "Restorative Yin Yoga"
+                "activity": "Yin Yoga Restoratif"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Nutritious Dinner"
+                "activity": "Makan Malam Bergizi"
               }
             ]
           },
           {
             "dayNumber": 4,
-            "dayLabel": "Day 4 Schedule",
-            "title": "Sacred Water Temple Excursion (Tirta Empul)",
+            "dayLabel": "Jadwal Hari 4",
+            "title": "Wisata Pura Air Suci (Tirta Empul)",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Pranayama & Gentle Stretch"
+                "activity": "Pranayama & Peregangan Ringan"
               },
               {
                 "time": "08:00 AM",
-                "activity": "Hearty Breakfast"
+                "activity": "Sarapan Mengenyangkan"
               },
               {
                 "time": "09:30 AM – 01:30 PM",
-                "activity": "Sacred Melukat Water Purification Temple Tour"
+                "activity": "Tur Pura dan Penyucian Air Suci Melukat"
               },
               {
                 "time": "01:30 PM",
-                "activity": "Fresh Lunch at Sanctuary"
+                "activity": "Makan Siang Segar di Tempat Peristirahatan"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Nutritious Dinner"
+                "activity": "Makan Malam Bergizi"
               }
             ]
           },
           {
             "dayNumber": 5,
-            "dayLabel": "Days 5–13",
-            "title": "Deep Sadhana, Sound Baths, Massages & Waterfall Excursions",
+            "dayLabel": "Hari 5–13",
+            "title": "Sadhana Mendalam, Sound Bath, Pijat & Wisata Air Terjun",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Advanced Pranayama Breathwork & Silent Meditation"
+                "activity": "Pranayama Tingkat Lanjut & Meditasi Hening"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
-                "activity": "Hatha Vinyasa Yoga Alignment & Sequencing"
+                "activity": "Penyelarasan & Rangkaian Gerakan Hatha Vinyasa Yoga"
               },
               {
                 "time": "09:30 AM",
-                "activity": "Abundant Tropical Breakfast"
+                "activity": "Sarapan Tropis yang Melimpah"
               },
               {
                 "time": "11:00 AM – 12:00 PM",
-                "activity": "Alternating Sound Baths, Reiki & Philosophy Workshops"
+                "activity": "Bergantian: Sound Bath, Reiki & Lokakarya Filosofi"
               },
               {
                 "time": "12:30 PM",
-                "activity": "Gourmet Organic Plant-Based Lunch"
+                "activity": "Makan Siang Nabati Organik Istimewa"
               },
               {
                 "time": "04:00 PM – 05:00 PM",
-                "activity": "Daily Complimentary Full-Body Balinese Massage"
+                "activity": "Pijat Bali Seluruh Tubuh Gratis Setiap Hari"
               },
               {
                 "time": "05:30 PM – 06:30 PM",
-                "activity": "Sunset Yin Yoga / Yoga Nidra / Candlelight Kirtan"
+                "activity": "Yin Yoga Senja / Yoga Nidra / Kirtan Diterangi Lilin"
               },
               {
                 "time": "07:00 PM",
-                "activity": "Wholesome Community Dinner"
+                "activity": "Makan Malam Bersama yang Sehat"
               }
             ]
           },
           {
             "dayNumber": 14,
-            "dayLabel": "Day 14 Schedule",
-            "title": "Closing Puja, Blessings & Check-Out",
+            "dayLabel": "Jadwal Hari 14",
+            "title": "Puja Penutupan, Berkat & Check-out",
             "items": [
               {
                 "time": "07:00 AM – 08:00 AM",
-                "activity": "Final Celebration Pranayama & Meditation"
+                "activity": "Pranayama & Meditasi Perayaan Terakhir"
               },
               {
                 "time": "08:00 AM – 09:00 AM",
-                "activity": "Heart-Opening Hatha Yoga"
+                "activity": "Hatha Yoga Pembuka Hati"
               },
               {
                 "time": "09:30 AM",
-                "activity": "Celebration Tropical Breakfast"
+                "activity": "Sarapan Tropis Perayaan"
               },
               {
                 "time": "11:00 AM",
-                "activity": "Closing Fire Blessing & Certificate Presentation"
+                "activity": "Berkat Api Penutupan & Penyerahan Sertifikat"
               },
               {
                 "time": "12:00 PM",
-                "activity": "Check out with lifelong transformation"
+                "activity": "Check-out dengan transformasi untuk seumur hidup"
               }
             ]
           }
@@ -5732,38 +5732,38 @@
         "campusPricing": [
           {
             "campus": "Deluxe Garden Villa",
-            "roomType": "Private Room in Campus-I",
+            "roomType": "Kamar Pribadi di Kampus-I",
             "features": [
-              "King / Queen Bed with plush luxury mattress",
-              "Silent Air Conditioning & ceiling fan",
-              "Ensuite semi-open Balinese bathroom with hot rainfall shower",
-              "Private balcony overlooking tropical palm gardens",
-              "Daily housekeeping, fresh organic towels & linens",
-              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+              "Tempat tidur king / queen dengan kasur mewah yang empuk",
+              "AC senyap & kipas angin",
+              "Kamar mandi dalam semi-terbuka khas Bali dengan shower air panas",
+              "Balkon pribadi menghadap taman palem tropis",
+              "Layanan kebersihan harian, handuk & seprai organik bersih",
+              "Wi-Fi berkecepatan tinggi gratis di seluruh kampus"
             ]
           },
           {
             "campus": "Twin Share Comfort",
-            "roomType": "Twin Shared Room in Campus-I",
+            "roomType": "Kamar Berbagi Twin di Kampus-I",
             "features": [
-              "Two comfortable single beds for two students (same gender)",
-              "Ensuite spacious bathroom with hot water shower",
-              "Silent Air Conditioning & tropical garden view",
-              "Safety locker, wardrobe & luggage storage",
-              "Ideal for two friends or solo travelers seeking shared value",
-              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+              "Dua tempat tidur single yang nyaman untuk dua peserta (jenis kelamin sama)",
+              "Kamar mandi dalam yang luas dengan shower air panas",
+              "AC senyap & pemandangan taman tropis",
+              "Loker pengaman, lemari pakaian & tempat penyimpanan koper",
+              "Ideal untuk dua teman atau pelancong solo yang mencari pilihan hemat",
+              "Wi-Fi berkecepatan tinggi gratis di seluruh kampus"
             ]
           },
           {
             "campus": "New Luxury Pool Campus",
-            "roomType": "Private Room in Campus-II",
+            "roomType": "Kamar Pribadi di Kampus-II",
             "features": [
-              "Brand new boutique private room overlooking swimming pool",
-              "Modern Balinese design with teakwood finishes",
-              "Silent Air Conditioning & luxury ensuite bath",
-              "Writing desk, reading lounge & private terrace",
-              "Direct steps to outdoor swimming pool and sun loungers",
-              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+              "Kamar pribadi butik baru dengan pemandangan kolam renang",
+              "Desain Bali modern dengan sentuhan kayu jati",
+              "AC senyap & kamar mandi dalam yang mewah",
+              "Meja tulis, sudut baca & teras pribadi",
+              "Langsung menuju kolam renang luar ruangan dan kursi berjemur",
+              "Wi-Fi berkecepatan tinggi gratis di seluruh kampus"
             ]
           }
         ]
@@ -5797,68 +5797,68 @@
         "tagline": "Isi ulang energi spiritual di akhir pekan di ibu kota yoga dunia, di tepi Sungai Gangga yang suci.",
         "heroImageAlt": "Latihan yoga menghadap Sungai Gangga yang suci di Rishikesh",
         "overview": [
-          "Escape to the foothills of the mighty Himalayas for a transformative weekend retreat in Rishikesh, India. Situated where the sacred river Ganges emerges into the plains, Rishikesh has been charged with spiritual energy for millennia.",
-          "Our 3-day retreat offers authentic classical Hatha yoga, traditional pranayama passed down by Himalayan masters, and attendance at the world-renowned evening Ganga Aarti ceremony."
+          "Kunjungi kaki pegunungan Himalaya yang megah untuk retret akhir pekan yang transformatif di Rishikesh, India. Terletak di tempat Sungai Gangga yang suci mengalir ke dataran, Rishikesh telah dipenuhi energi spiritual selama ribuan tahun.",
+          "Retret 3 hari kami menawarkan Hatha yoga klasik yang autentik, pranayama tradisional yang diwariskan oleh para guru Himalaya, dan kesempatan menghadiri upacara Ganga Aarti senja yang terkenal di dunia."
         ],
         "accommodation": {
-          "title": "Peaceful Ashram Sanctuary in Tapovan",
-          "description": "Located away from city traffic in the spiritual enclave of Tapovan, our rooms feature clean private bathrooms, mountain-view balconies, high-speed Wi-Fi, and air conditioning.",
+          "title": "Ashram yang Damai di Tapovan",
+          "description": "Terletak jauh dari keramaian kota di kawasan spiritual Tapovan, kamar kami dilengkapi kamar mandi pribadi yang bersih, balkon dengan pemandangan gunung, Wi-Fi berkecepatan tinggi, dan AC.",
           "features": [
-            "Attached modern bathroom with hot water",
-            "Balcony with Himalayan green views",
-            "Rooftop yoga shala overlooking the mountains",
-            "Elevator & Wi-Fi access"
+            "Kamar mandi modern dalam kamar dengan air panas",
+            "Balkon dengan pemandangan hijau Himalaya",
+            "Shala yoga di atap menghadap pegunungan",
+            "Akses lift & Wi-Fi"
           ]
         },
         "meals": {
-          "title": "Authentic Himalayan Sattvic Cuisine",
-          "description": "Prepared following ancient Ayurvedic guidelines to soothe the nervous system, nourish the doshas, and promote lightness of body.",
+          "title": "Masakan Sattvic Himalaya yang Autentik",
+          "description": "Disiapkan sesuai pedoman Ayurveda kuno untuk menenangkan sistem saraf, menyeimbangkan dosha, dan membuat tubuh terasa ringan.",
           "types": [
-            "Pure vegetarian and vegan dishes",
-            "Freshly ground spices and herbs",
-            "Digestive herbal teas & golden milk"
+            "Hidangan vegetarian dan vegan murni",
+            "Rempah dan herba yang baru digiling",
+            "Teh herbal untuk pencernaan & susu kunyit (golden milk)"
           ]
         },
         "schedule": [
           {
             "time": "06:00 AM",
-            "activity": "Himalayan Sunrise Meditation",
-            "description": "Chanting of Gayatri Mantra and pranayama as the sun rises over the peaks."
+            "activity": "Meditasi Matahari Terbit Himalaya",
+            "description": "Melantunkan Mantra Gayatri dan pranayama saat matahari terbit di atas puncak gunung."
           },
           {
             "time": "06:45 AM",
-            "activity": "Classical Hatha Asana Practice",
-            "description": "Traditional postures held with steady breath and focus."
+            "activity": "Latihan Asana Hatha Klasik",
+            "description": "Postur tradisional yang ditahan dengan napas dan fokus yang stabil."
           },
           {
             "time": "08:30 AM",
-            "activity": "Ayurvedic Breakfast",
-            "description": "Fresh seasonal fruits, warm porridge, herbal tea, and Indian breakfast staples."
+            "activity": "Sarapan Ayurveda",
+            "description": "Buah musiman segar, bubur hangat, teh herbal, dan menu sarapan khas India."
           },
           {
             "time": "10:30 AM",
-            "activity": "Yogic Philosophy & Self-Inquiry",
-            "description": "Introduction to the Eight Limbs of Yoga (Ashtanga) in daily life."
+            "activity": "Filosofi Yoga & Refleksi Diri",
+            "description": "Pengenalan Delapan Tahapan Yoga (Ashtanga) dalam kehidupan sehari-hari."
           },
           {
             "time": "01:00 PM",
-            "activity": "Sattvic Lunch & Rest",
-            "description": "Nutritious balanced lunch followed by quiet contemplation."
+            "activity": "Makan Siang Sattvic & Istirahat",
+            "description": "Makan siang seimbang yang bergizi, dilanjutkan dengan perenungan hening."
           },
           {
             "time": "03:30 PM",
-            "activity": "Ayurvedic Abhyanga Therapy",
-            "description": "Traditional full-body warm herbal oil massage."
+            "activity": "Terapi Abhyanga Ayurveda",
+            "description": "Pijat tradisional seluruh tubuh dengan minyak herbal hangat."
           },
           {
             "time": "05:30 PM",
-            "activity": "Evening Ganga Aarti Pilgrimage",
-            "description": "Experience the mesmerizing lamps, bells, and chants on the banks of Ganga."
+            "activity": "Ziarah Ganga Aarti Senja",
+            "description": "Saksikan lampu, lonceng, dan nyanyian yang memukau di tepi Sungai Gangga."
           },
           {
             "time": "08:00 PM",
-            "activity": "Nourishing Dinner",
-            "description": "Warm comforting vegetarian meal and peaceful rest."
+            "activity": "Makan Malam Bergizi",
+            "description": "Hidangan vegetarian hangat yang menenangkan dan istirahat yang damai."
           }
         ]
       },
@@ -5892,78 +5892,78 @@
         "tagline": "Rasakan energi suci Himalaya dan Sungai Gangga untuk pemulihan spiritual yang mendalam.",
         "heroImageAlt": "Bermeditasi di atas bebatuan di tepi Sungai Gangga yang suci di Rishikesh",
         "overview": [
-          "Spend a full week in the spiritual haven of Rishikesh, where sages and yogis have meditated for centuries. This 7-day retreat is a deep dive into authentic yogic living designed to clear emotional clutter and build lasting spiritual strength.",
-          "Enjoy daily sunrise pranayama overlooking the mountain ridges, classical Hatha & dynamic Vinyasa, holy riverbank meditations, traditional Ayurvedic massages, and an inspiring sunrise trek to Kunjapuri Temple."
+          "Habiskan satu minggu penuh di tempat suci Rishikesh, tempat para resi dan yogi bermeditasi selama berabad-abad. Retret 7 hari ini adalah perjalanan mendalam ke dalam kehidupan yoga yang autentik, dirancang untuk membersihkan beban emosional dan membangun kekuatan spiritual yang bertahan lama.",
+          "Nikmati pranayama matahari terbit setiap hari dengan pemandangan punggung gunung, Hatha klasik & Vinyasa dinamis, meditasi di tepi sungai suci, pijat Ayurveda tradisional, dan pendakian matahari terbit yang menginspirasi ke Kuil Kunjapuri."
         ],
         "accommodation": {
-          "title": "Himalayan Foothills Sanctuary",
-          "description": "Quiet, well-ventilated rooms with private balconies, ensuite modern bathrooms, clean white linens, air conditioning, and peaceful rooftop yoga facilities.",
+          "title": "Tempat Peristirahatan di Kaki Himalaya",
+          "description": "Kamar yang tenang dan berventilasi baik dengan balkon pribadi, kamar mandi dalam yang modern, seprai putih bersih, AC, dan fasilitas yoga di atap yang damai.",
           "features": [
-            "Air conditioning and heating",
-            "Private balcony with mountain views",
-            "Hot water shower 24 hours",
-            "Peaceful rooftop with panoramic Himalayan vistas"
+            "AC dan pemanas ruangan",
+            "Balkon pribadi dengan pemandangan gunung",
+            "Shower air panas 24 jam",
+            "Atap yang damai dengan pemandangan panorama Himalaya"
           ]
         },
         "meals": {
-          "title": "Mindful Ayurvedic Nutrition",
-          "description": "Cooked with organic Himalayan grains, fresh lentils, garden vegetables, and ghee, completely free from onion, garlic, and processed ingredients.",
+          "title": "Nutrisi Ayurveda yang Penuh Kesadaran",
+          "description": "Dimasak dengan biji-bijian organik Himalaya, lentil segar, sayuran kebun, dan ghee, sepenuhnya tanpa bawang merah, bawang putih, dan bahan olahan.",
           "types": [
-            "Pure Sattvic vegetarian cuisine",
-            "Vegan and dairy-free options available",
-            "Digestive spices: Cumin, coriander, turmeric, fennel"
+            "Masakan vegetarian Sattvic murni",
+            "Tersedia pilihan vegan dan bebas susu",
+            "Rempah pencernaan: jintan, ketumbar, kunyit, adas"
           ]
         },
         "schedule": [
           {
             "time": "06:00 AM",
-            "activity": "Shatkarma & Jal Neti Cleansing",
-            "description": "Optional traditional nasal cleansing and eye exercises."
+            "activity": "Pembersihan Shatkarma & Jal Neti",
+            "description": "Pembersihan hidung tradisional dan latihan mata (opsional)."
           },
           {
             "time": "06:30 AM",
-            "activity": "Pranayama & Himalayan Dhyana",
-            "description": "Prana expansion, breath retention, and silent meditation."
+            "activity": "Pranayama & Dhyana Himalaya",
+            "description": "Perluasan prana, menahan napas, dan meditasi hening."
           },
           {
             "time": "07:30 AM",
-            "activity": "Classical Hatha Yoga",
-            "description": "Alignment-focused postures to build stamina and balance."
+            "activity": "Hatha Yoga Klasik",
+            "description": "Postur yang berfokus pada penyelarasan untuk membangun stamina dan keseimbangan."
           },
           {
             "time": "09:15 AM",
-            "activity": "Ayurvedic Breakfast",
-            "description": "Warm porridge, fresh papaya, spiced nuts, and herbal infusions."
+            "activity": "Sarapan Ayurveda",
+            "description": "Bubur hangat, pepaya segar, kacang berbumbu, dan seduhan herbal."
           },
           {
             "time": "11:00 AM",
-            "activity": "Yoga Philosophy & Bhagavad Gita Insights",
-            "description": "Living with wisdom, non-attachment, and inner peace."
+            "activity": "Filosofi Yoga & Wawasan Bhagavad Gita",
+            "description": "Hidup dengan kebijaksanaan, tanpa kemelekatan, dan kedamaian batin."
           },
           {
             "time": "01:00 PM",
-            "activity": "Healthy Sattvic Lunch",
-            "description": "Lentil soups (dahl), organic rice, steamed greens, and chapatis."
+            "activity": "Makan Siang Sattvic yang Sehat",
+            "description": "Sup lentil (dal), nasi organik, sayuran hijau kukus, dan chapati."
           },
           {
             "time": "03:30 PM",
-            "activity": "Ayurvedic Therapy / Rest",
-            "description": "Shirodhara oil stream therapy for calming the mind."
+            "activity": "Terapi Ayurveda / Istirahat",
+            "description": "Terapi aliran minyak Shirodhara untuk menenangkan pikiran."
           },
           {
             "time": "05:00 PM",
-            "activity": "Sunset Riverbank Meditation & Asana",
-            "description": "Gentle stretches and meditation beside Mother Ganga."
+            "activity": "Meditasi & Asana Senja di Tepi Sungai",
+            "description": "Peregangan ringan dan meditasi di samping Ibu Gangga."
           },
           {
             "time": "07:00 PM",
-            "activity": "Ganga Aarti Ceremony or Kirtan",
-            "description": "Soul-stirring devotional music and river blessing."
+            "activity": "Upacara Ganga Aarti atau Kirtan",
+            "description": "Musik renungan yang menyentuh jiwa dan berkat sungai."
           },
           {
             "time": "08:15 PM",
-            "activity": "Community Dinner",
-            "description": "Warm comforting meal and bedtime herbal milk."
+            "activity": "Makan Malam Bersama",
+            "description": "Hidangan hangat yang menenangkan dan susu herbal sebelum tidur."
           }
         ]
       },
@@ -5997,83 +5997,83 @@
         "tagline": "Imersi autentik selama dua minggu dalam sadhana yoga klasik, keheningan batin, dan penguasaan diri ala Himalaya.",
         "heroImageAlt": "Yogi bermeditasi di ashram Himalaya di Rishikesh",
         "overview": [
-          "For seekers ready for genuine inner change, our 14-day Himalayan Sadhana in Rishikesh is an unforgettable spiritual journey. Two weeks in this sacred valley creates the spaciousness needed to peel back layers of mental conditioning and experience profound clarity.",
-          "Under the guidance of master yogacharyas, you will develop a steadfast self-practice, learn traditional cleansing kriyas, receive regular Ayurvedic body therapies, and visit secluded cave hermitages where saints have sat for centuries."
+          "Bagi para pencari yang siap untuk perubahan batin yang sejati, Sadhana Himalaya 14 hari kami di Rishikesh adalah perjalanan spiritual yang tak terlupakan. Dua minggu di lembah suci ini memberi ruang yang dibutuhkan untuk mengupas lapisan pola pikir dan merasakan kejernihan yang mendalam.",
+          "Di bawah bimbingan para yogacharya berpengalaman, Anda akan membangun latihan mandiri yang kuat, mempelajari kriya pembersihan tradisional, menerima terapi tubuh Ayurveda secara rutin, dan mengunjungi gua pertapaan terpencil tempat para orang suci bermeditasi selama berabad-abad."
         ],
         "accommodation": {
-          "title": "Spiritual Tapovan Ashram Sanctuary",
-          "description": "Bright, airy, clean rooms designed to foster inner tranquility, featuring private modern bathrooms, scenic mountain balconies, air conditioning, and quiet meditation spaces.",
+          "title": "Ashram Spiritual di Tapovan",
+          "description": "Kamar yang terang, lapang, dan bersih yang dirancang untuk menumbuhkan ketenangan batin, dilengkapi kamar mandi pribadi modern, balkon dengan pemandangan gunung, AC, dan ruang meditasi yang tenang.",
           "features": [
-            "Private balcony with Himalayan valley views",
-            "Attached western bathroom with hot water",
-            "Rooftop yoga shala overlooking mountains",
-            "Free high-speed fiber Wi-Fi"
+            "Balkon pribadi dengan pemandangan lembah Himalaya",
+            "Kamar mandi dalam bergaya barat dengan air panas",
+            "Shala yoga di atap menghadap pegunungan",
+            "Wi-Fi fiber berkecepatan tinggi gratis"
           ]
         },
         "meals": {
-          "title": "Ayurvedic Vitality Dining",
-          "description": "Seasonal, freshly cooked organic meals created by trained ashram chefs to support vitality, deep detox, and mental peace.",
+          "title": "Hidangan Ayurveda untuk Vitalitas",
+          "description": "Hidangan organik musiman yang dimasak segar oleh koki ashram terlatih untuk mendukung vitalitas, detoks mendalam, dan kedamaian pikiran.",
           "types": [
-            "100% Vegetarian and Vegan options",
-            "Zero refined sugars or preservatives",
-            "Therapeutic digestive herbal teas provided all day"
+            "Pilihan 100% vegetarian dan vegan",
+            "Tanpa gula rafinasi atau pengawet",
+            "Teh herbal terapeutik untuk pencernaan tersedia sepanjang hari"
           ]
         },
         "schedule": [
           {
             "time": "05:45 AM",
-            "activity": "Wake Up & Herbal Tea",
-            "description": "Tulsi-ginger tea to awaken the digestive fire."
+            "activity": "Bangun Pagi & Teh Herbal",
+            "description": "Teh tulsi-jahe untuk membangkitkan api pencernaan."
           },
           {
             "time": "06:15 AM",
-            "activity": "Shatkarma & Cleansing Kriyas",
-            "description": "Jal Neti, Kapalabhati, and eye cleansing."
+            "activity": "Shatkarma & Kriya Pembersihan",
+            "description": "Jal Neti, Kapalabhati, dan pembersihan mata."
           },
           {
             "time": "06:45 AM",
-            "activity": "Pranayama & Chanting",
-            "description": "Vedic mantras and breath retention practices."
+            "activity": "Pranayama & Lantunan Mantra",
+            "description": "Mantra Weda dan latihan menahan napas."
           },
           {
             "time": "07:45 AM",
-            "activity": "Dynamic & Classical Asana",
-            "description": "Deep posture alignment, breath synchronization, and joint opening."
+            "activity": "Asana Dinamis & Klasik",
+            "description": "Penyelarasan postur mendalam, sinkronisasi napas, dan pembukaan sendi."
           },
           {
             "time": "09:30 AM",
-            "activity": "Nourishing Breakfast",
-            "description": "Fresh local fruit, warm spiced porridge, and Ayurvedic bread."
+            "activity": "Sarapan Bergizi",
+            "description": "Buah lokal segar, bubur berbumbu hangat, dan roti Ayurveda."
           },
           {
             "time": "11:00 AM",
-            "activity": "Patanjali Sutras & Practical Philosophy",
-            "description": "Deconstructing the nature of the mind and overcoming mental patterns."
+            "activity": "Yoga Sutra Patanjali & Filosofi Praktis",
+            "description": "Memahami sifat pikiran dan mengatasi pola-pola mental."
           },
           {
             "time": "01:00 PM",
-            "activity": "Sattvic Lunch & Self-Study",
-            "description": "Balanced meal followed by mindful journaling or rest."
+            "activity": "Makan Siang Sattvic & Belajar Mandiri",
+            "description": "Makan siang seimbang dilanjutkan dengan menulis jurnal atau istirahat."
           },
           {
             "time": "04:00 PM",
-            "activity": "Ayurvedic Treatment or Excursion",
-            "description": "Scheduled therapeutic massages or temple cave visit."
+            "activity": "Perawatan Ayurveda atau Wisata",
+            "description": "Pijat terapeutik terjadwal atau kunjungan ke gua kuil."
           },
           {
             "time": "05:30 PM",
-            "activity": "Gentle Yin & Yoga Nidra",
-            "description": "Subtle body awareness and deep psychic sleep."
+            "activity": "Yin Lembut & Yoga Nidra",
+            "description": "Kesadaran tubuh halus dan tidur yogis yang mendalam."
           },
           {
             "time": "07:00 PM",
-            "activity": "Evening Ganga Aarti or Satsang",
-            "description": "Q&A discussions with teachers and devotional singing."
+            "activity": "Ganga Aarti Senja atau Satsang",
+            "description": "Diskusi tanya jawab dengan para guru dan nyanyian renungan."
           },
           {
             "time": "08:15 PM",
-            "activity": "Dinner & Noble Silence",
-            "description": "Light dinner and transition into mindful nighttime silence."
+            "activity": "Makan Malam & Keheningan Mulia",
+            "description": "Makan malam ringan dan beralih ke keheningan malam yang penuh kesadaran."
           }
         ]
       },
@@ -6106,68 +6106,68 @@
         "tagline": "Retret akhir pekan yang menyegarkan di pesisir, di atas tebing merah Varkala yang memukau di Kerala.",
         "heroImageAlt": "Tebing merah dan matahari terbenam di laut Varkala, Kerala",
         "overview": [
-          "Perched along the stunning red laterite cliffs of the Arabian Sea, Varkala is one of India’s most breathtaking natural wellness sanctuaries. Here, the fresh salty ocean breeze and tropical coconut groves create the ideal environment to release stress and recalibrate your senses.",
-          "Our 3-day weekend retreat combines morning sunrise yoga facing the ocean, gentle sunset Yin yoga, one authentic Kerala Ayurvedic oil massage, and mouthwatering South Indian vegetarian delicacies."
+          "Terletak di sepanjang tebing laterit merah yang memukau di tepi Laut Arab, Varkala adalah salah satu tempat kesehatan alami paling menakjubkan di India. Di sini, angin laut yang segar dan kebun kelapa tropis menciptakan suasana ideal untuk melepaskan stres dan menyegarkan kembali indra Anda.",
+          "Retret akhir pekan 3 hari kami memadukan yoga matahari terbit menghadap laut, Yin yoga senja yang lembut, satu kali pijat minyak Ayurveda khas Kerala yang autentik, dan hidangan vegetarian India Selatan yang menggugah selera."
         ],
         "accommodation": {
-          "title": "Boutique Coastal Retreat near Varkala Cliff",
-          "description": "Nestled amidst swaying palm trees just a short stroll from the main cliff, our rooms provide air conditioning, private balconies, clean ensuite bathrooms, and serene sea breeze.",
+          "title": "Retret Butik Pesisir dekat Tebing Varkala",
+          "description": "Terletak di antara pohon palem yang melambai, hanya beberapa langkah dari tebing utama, kamar kami dilengkapi AC, balkon pribadi, kamar mandi dalam yang bersih, dan angin laut yang menenangkan.",
           "features": [
-            "Air conditioning and ceiling fan",
-            "Private veranda with garden or sea view",
-            "Ensuite bathroom with modern fittings",
-            "Swimming pool & shaded hammocks"
+            "AC dan kipas angin",
+            "Beranda pribadi dengan pemandangan taman atau laut",
+            "Kamar mandi dalam dengan perlengkapan modern",
+            "Kolam renang & hammock yang teduh"
           ]
         },
         "meals": {
-          "title": "Flavors of Kerala & Ayurvedic Healing",
-          "description": "Delight in authentic Kerala plant-based cooking featuring fresh coconuts, turmeric, curry leaves, and farm-grown spices known for deep cellular nourishment.",
+          "title": "Cita Rasa Kerala & Penyembuhan Ayurveda",
+          "description": "Nikmati masakan nabati khas Kerala yang autentik dengan kelapa segar, kunyit, daun kari, dan rempah hasil kebun yang dikenal menyehatkan tubuh hingga ke tingkat sel.",
           "types": [
-            "Traditional Kerala vegetarian meals",
-            "Vegan and gluten-free friendly",
-            "Fresh young coconuts & spiced buttermilk"
+            "Hidangan vegetarian tradisional Kerala",
+            "Ramah vegan dan bebas gluten",
+            "Kelapa muda segar & buttermilk berbumbu"
           ]
         },
         "schedule": [
           {
             "time": "06:30 AM",
-            "activity": "Oceanfront Sunrise Pranayama",
-            "description": "Deep breathwork absorbing the negative ions from ocean waves."
+            "activity": "Pranayama Matahari Terbit di Tepi Laut",
+            "description": "Latihan napas mendalam sambil menghirup udara segar dari deburan ombak."
           },
           {
             "time": "07:15 AM",
-            "activity": "Invigorating Morning Vinyasa",
-            "description": "Flowing movement to open the hips, spine, and shoulders."
+            "activity": "Vinyasa Pagi yang Menyegarkan",
+            "description": "Gerakan mengalir untuk membuka panggul, tulang belakang, dan bahu."
           },
           {
             "time": "08:45 AM",
-            "activity": "Coastal Ayurvedic Breakfast",
-            "description": "Fresh tropical fruits, idlis, coconut chutney, fresh juices, and herbal tea."
+            "activity": "Sarapan Ayurveda Khas Pesisir",
+            "description": "Buah tropis segar, idli, chutney kelapa, jus segar, dan teh herbal."
           },
           {
             "time": "10:30 AM",
-            "activity": "Free Time & Beach Exploration",
-            "description": "Relax on Papanasam beach or explore the charming cliffside boutique cafes."
+            "activity": "Waktu Bebas & Menjelajah Pantai",
+            "description": "Bersantai di Pantai Papanasam atau menjelajahi kafe butik yang menawan di tepi tebing."
           },
           {
             "time": "01:00 PM",
-            "activity": "Traditional Kerala Lunch",
-            "description": "Nutritious coastal vegetarian meal served with red rice and coconut curries."
+            "activity": "Makan Siang Tradisional Kerala",
+            "description": "Hidangan vegetarian pesisir yang bergizi dengan nasi merah dan kari kelapa."
           },
           {
             "time": "03:30 PM",
-            "activity": "Ayurvedic Rejuvenation Massage",
-            "description": "Warm herbal oils tailored to balance your body constitution."
+            "activity": "Pijat Peremajaan Ayurveda",
+            "description": "Minyak herbal hangat yang disesuaikan untuk menyeimbangkan konstitusi tubuh Anda."
           },
           {
             "time": "05:30 PM",
-            "activity": "Sunset Yin Yoga & Sound Waves",
-            "description": "Gentle restorative stretches as the sun dips into the Arabian Sea."
+            "activity": "Yin Yoga Senja & Suara Ombak",
+            "description": "Peregangan restoratif yang lembut saat matahari tenggelam di Laut Arab."
           },
           {
             "time": "07:30 PM",
-            "activity": "Dinner by Candlelight",
-            "description": "Wholesome dinner and warm evening conversation."
+            "activity": "Makan Malam Diterangi Lilin",
+            "description": "Makan malam sehat dan obrolan hangat di malam hari."
           }
         ]
       },
@@ -6202,68 +6202,68 @@
         "tagline": "Seimbangkan dosha Anda dengan Ayurveda Kerala yang autentik, yoga di tepi tebing, dan ketenangan samudra.",
         "heroImageAlt": "Latihan yoga di atas tebing menghadap laut di Varkala, Kerala",
         "overview": [
-          "Kerala is globally renowned as the authentic birthplace of Ayurveda. Our 7-day retreat in Varkala merges the timeless wisdom of traditional yoga with classical Kerala Ayurvedic therapies to rejuvenate your entire being.",
-          "Wake up to the sound of crashing waves, practice invigorating multi-style asana and breathwork on our oceanview deck, receive personalized Ayurvedic body therapies, and take a peaceful canoe tour through Kerala’s famous emerald backwaters."
+          "Kerala dikenal di seluruh dunia sebagai tempat lahirnya Ayurveda yang autentik. Retret 7 hari kami di Varkala memadukan kebijaksanaan yoga tradisional yang abadi dengan terapi Ayurveda klasik Kerala untuk meremajakan seluruh diri Anda.",
+          "Bangun dengan suara deburan ombak, berlatih asana multi-gaya dan teknik pernapasan yang menyegarkan di dek dengan pemandangan laut, terima terapi tubuh Ayurveda yang dipersonalisasi, dan nikmati tur kano yang damai menyusuri backwaters Kerala yang hijau dan terkenal."
         ],
         "accommodation": {
-          "title": "Coastal Haven by the Cliffs",
-          "description": "Charming, eco-conscious rooms surrounded by tropical foliage, featuring air conditioning, ensuite modern bathrooms, solar water heating, and private sit-outs.",
+          "title": "Tempat Peristirahatan Pesisir di Tepi Tebing",
+          "description": "Kamar ramah lingkungan yang menawan dikelilingi tanaman tropis, dilengkapi AC, kamar mandi dalam yang modern, pemanas air tenaga surya, dan teras pribadi.",
           "features": [
-            "Air conditioning and high-speed Wi-Fi",
-            "Private sit-out overlooking tropical gardens",
-            "Swimming pool with sun loungers",
-            "Quiet yoga deck with ocean breeze"
+            "AC dan Wi-Fi berkecepatan tinggi",
+            "Teras pribadi menghadap taman tropis",
+            "Kolam renang dengan kursi berjemur",
+            "Dek yoga yang tenang dengan angin laut"
           ]
         },
         "meals": {
-          "title": "Ayurvedic Dosha-Balancing Diet",
-          "description": "Prepared strictly according to Ayurvedic healing principles to restore gut health, eliminate toxins (Ama), and revitalize skin glow.",
+          "title": "Pola Makan Ayurveda untuk Menyeimbangkan Dosha",
+          "description": "Disiapkan sesuai prinsip penyembuhan Ayurveda untuk memulihkan kesehatan pencernaan, membuang racun (Ama), dan mengembalikan kilau kulit.",
           "types": [
-            "Pure vegetarian and vegan dishes",
-            "Gluten-free and dairy-free friendly",
-            "Freshly pressed organic juices & herbal infusions"
+            "Hidangan vegetarian dan vegan murni",
+            "Ramah bebas gluten dan bebas susu",
+            "Jus organik segar & seduhan herbal"
           ]
         },
         "schedule": [
           {
             "time": "06:30 AM",
-            "activity": "Pranayama & Ocean Meditation",
-            "description": "Prana awakening overlooking the radiant morning Arabian Sea."
+            "activity": "Pranayama & Meditasi di Tepi Laut",
+            "description": "Membangkitkan prana dengan pemandangan Laut Arab yang berkilau di pagi hari."
           },
           {
             "time": "07:15 AM",
-            "activity": "Morning Hatha-Vinyasa Flow",
-            "description": "Joint-strengthening and energizing sequence."
+            "activity": "Hatha-Vinyasa Flow Pagi",
+            "description": "Rangkaian gerakan yang memperkuat sendi dan memberi energi."
           },
           {
             "time": "09:00 AM",
-            "activity": "Ayurvedic Breakfast",
-            "description": "Fresh tropical fruits, appams, fresh fruit juices, and digestive teas."
+            "activity": "Sarapan Ayurveda",
+            "description": "Buah tropis segar, appam, jus buah segar, dan teh pencernaan."
           },
           {
             "time": "11:00 AM",
-            "activity": "Ayurvedic Doctor Consultation / Workshop",
-            "description": "Learn your personal Prakriti (Vata, Pitta, Kapha) and lifestyle medicine."
+            "activity": "Konsultasi Dokter Ayurveda / Lokakarya",
+            "description": "Kenali Prakriti pribadi Anda (Vata, Pitta, Kapha) dan pengobatan gaya hidup."
           },
           {
             "time": "01:00 PM",
-            "activity": "Sattvic Coastal Lunch",
-            "description": "Freshly prepared traditional Kerala Sadya-inspired dishes."
+            "activity": "Makan Siang Sattvic Khas Pesisir",
+            "description": "Hidangan tradisional Kerala yang terinspirasi Sadya, disiapkan segar."
           },
           {
             "time": "03:00 PM",
-            "activity": "Ayurvedic Treatment Session",
-            "description": "Kizhi herbal pouch therapy or warm oil Shirodhara."
+            "activity": "Sesi Perawatan Ayurveda",
+            "description": "Terapi kantong herbal Kizhi atau Shirodhara dengan minyak hangat."
           },
           {
             "time": "05:00 PM",
-            "activity": "Gentle Sunset Restorative & Sound Healing",
-            "description": "Deep calming stretches as the sea breeze cools down."
+            "activity": "Yoga Restoratif Senja & Sound Healing",
+            "description": "Peregangan yang sangat menenangkan saat angin laut mulai sejuk."
           },
           {
             "time": "07:30 PM",
-            "activity": "Gourmet Dinner & Beach Stroll",
-            "description": "Warm comforting dinner and optional moonlit walk along the cliff."
+            "activity": "Makan Malam Istimewa & Jalan-Jalan di Pantai",
+            "description": "Makan malam hangat dan jalan santai di bawah sinar bulan di sepanjang tebing (opsional)."
           }
         ]
       },
@@ -6298,68 +6298,68 @@
         "tagline": "Transformasi tubuh menyeluruh selama dua minggu: detoks dan penyegaran yogis di pesisir suci Kerala.",
         "heroImageAlt": "Wanita berlatih yoga saat matahari terbenam di pantai Varkala, Kerala",
         "overview": [
-          "Two weeks in Varkala provides the ideal timeframe for authentic Ayurvedic rejuvenation and deep yogic transformation. When bodywork and mindful movement are practiced consistently over 14 days, the body naturally releases deep-seated stress and resets metabolic harmony.",
-          "This immersion includes continuous monitoring by an Ayurvedic physician, 6 specialized healing treatments, daily classical yoga classes, breath mastery, backwater canoe trips, and pure coastal living."
+          "Dua minggu di Varkala adalah waktu yang ideal untuk peremajaan Ayurveda yang autentik dan transformasi yoga yang mendalam. Ketika terapi tubuh dan gerakan yang penuh kesadaran dilakukan secara konsisten selama 14 hari, tubuh secara alami melepaskan stres yang terpendam dan memulihkan keseimbangan metabolisme.",
+          "Program imersi ini mencakup pemantauan berkelanjutan oleh dokter Ayurveda, 6 perawatan penyembuhan khusus, kelas yoga klasik setiap hari, penguasaan teknik pernapasan, perjalanan kano di backwaters, dan kehidupan pesisir yang murni."
         ],
         "accommodation": {
-          "title": "Tranquil Cliffside Coastal Sanctuary",
-          "description": "Spacious, peaceful suites designed with traditional Kerala architectural aesthetics, featuring air conditioning, ensuite modern bathrooms, private balconies, and lush tropical gardens.",
+          "title": "Tempat Peristirahatan Pesisir yang Tenang di Tepi Tebing",
+          "description": "Suite yang luas dan damai dengan estetika arsitektur tradisional Kerala, dilengkapi AC, kamar mandi dalam yang modern, balkon pribadi, dan taman tropis yang rimbun.",
           "features": [
-            "Air conditioning and high-speed Wi-Fi",
-            "Private sit-out with garden or pool view",
-            "Swimming pool and open-air wooden yoga deck",
-            "Short walk to beach and cliff cafes"
+            "AC dan Wi-Fi berkecepatan tinggi",
+            "Teras pribadi dengan pemandangan taman atau kolam",
+            "Kolam renang dan dek yoga kayu terbuka",
+            "Jalan kaki singkat ke pantai dan kafe di tepi tebing"
           ]
         },
         "meals": {
-          "title": "Two-Week Ayurvedic Cellular Rejuvenation",
-          "description": "Carefully planned to cleanse impurities from the digestive tract, re-establish digestive fire (Agni), and promote enduring vitality.",
+          "title": "Peremajaan Sel Ayurveda Selama Dua Minggu",
+          "description": "Direncanakan dengan cermat untuk membersihkan kotoran dari saluran pencernaan, memulihkan api pencernaan (Agni), dan menumbuhkan vitalitas yang bertahan lama.",
           "types": [
-            "100% Ayurvedic vegetarian and vegan diet",
-            "Specialized herbal decoctions (Kashayams)",
-            "Zero processed foods, white sugar, or chemicals"
+            "Pola makan Ayurveda 100% vegetarian dan vegan",
+            "Ramuan herbal khusus (Kashayam)",
+            "Tanpa makanan olahan, gula putih, atau bahan kimia"
           ]
         },
         "schedule": [
           {
             "time": "06:15 AM",
-            "activity": "Sunrise Breathwork & Japa Meditation",
-            "description": "Early morning ocean meditation as the sun warms the sky."
+            "activity": "Latihan Napas Matahari Terbit & Meditasi Japa",
+            "description": "Meditasi pagi di tepi laut saat matahari mulai menghangatkan langit."
           },
           {
             "time": "07:00 AM",
-            "activity": "Morning Asana Practice",
-            "description": "Strengthening flow with posture alignment and pranic focus."
+            "activity": "Latihan Asana Pagi",
+            "description": "Gerakan penguatan dengan penyelarasan postur dan fokus pada prana."
           },
           {
             "time": "09:00 AM",
-            "activity": "Wholesome Ayurvedic Breakfast",
-            "description": "Seasonal fruit platters, steamed rice cakes, and herbal digestives."
+            "activity": "Sarapan Ayurveda yang Sehat",
+            "description": "Piring buah musiman, kue beras kukus, dan herbal pencernaan."
           },
           {
             "time": "10:30 AM",
-            "activity": "Ayurveda & Lifestyle Workshop",
-            "description": "Understanding herbs, nutrition, and daily rhythm (Dinacharya)."
+            "activity": "Lokakarya Ayurveda & Gaya Hidup",
+            "description": "Memahami herba, nutrisi, dan ritme harian (Dinacharya)."
           },
           {
             "time": "01:00 PM",
-            "activity": "Sattvic Coastal Lunch",
-            "description": "Delicious regional vegetable dishes and organic red rice."
+            "activity": "Makan Siang Sattvic Khas Pesisir",
+            "description": "Hidangan sayuran khas daerah yang lezat dan nasi merah organik."
           },
           {
             "time": "03:30 PM",
-            "activity": "Ayurvedic Treatment / Therapy",
-            "description": "Assigned personalized oil therapy or steam bath."
+            "activity": "Perawatan / Terapi Ayurveda",
+            "description": "Terapi minyak yang dipersonalisasi atau mandi uap sesuai jadwal."
           },
           {
             "time": "05:30 PM",
-            "activity": "Sunset Yin & Yoga Nidra",
-            "description": "Deep nervous system unwinding and conscious sleep guidance."
+            "activity": "Yin Senja & Yoga Nidra",
+            "description": "Melepaskan ketegangan sistem saraf secara mendalam dan panduan tidur yang sadar."
           },
           {
             "time": "07:30 PM",
-            "activity": "Community Dinner",
-            "description": "Nutritious dinner with retreat guests and teachers."
+            "activity": "Makan Malam Bersama",
+            "description": "Makan malam bergizi bersama peserta retret dan para guru."
           }
         ]
       }
@@ -6367,102 +6367,102 @@
     "breadcrumbHome": "Beranda",
     "limitedOfferAriaLabel": "Penawaran Spesial",
     "whatsappPrefill": "Halo YogaGarhi! Saya tertarik memesan {title}. Mohon informasikan ketersediaan dan diskon yang berlaku saat ini.",
-    "heroBadgeBali": "AUTHENTIC YOGIC JOURNEY NEAR UBUD, BALI",
-    "heroBadgeRishikesh": "First Batch: March 2027",
-    "heroBadgeVarkala": "First Batch: July 2027",
-    "daysSuffix": "Days",
-    "yogaStyle": "Yoga Style",
+    "heroBadgeBali": "PERJALANAN YOGA AUTENTIK DEKAT UBUD, BALI",
+    "heroBadgeRishikesh": "Angkatan Pertama: Maret 2027",
+    "heroBadgeVarkala": "Angkatan Pertama: Juli 2027",
+    "daysSuffix": "Hari",
+    "yogaStyle": "Gaya Yoga",
     "yogaStyleVal": "Hatha & Vinyasa Flow",
-    "startingFrom": "Starting From",
+    "startingFrom": "Mulai Dari",
     "currencyCode": "USD",
-    "reserveYourSeat": "Reserve Your Seat",
-    "yearRoundAvailability": "Year-Round Availability • Start Any Date",
-    "overviewEyebrowBali": "Ubud Sanctuary Immersion",
-    "overviewEyebrowDefault": "Sanctuary Immersion",
-    "offersEyebrow": "Signature Experience",
+    "reserveYourSeat": "Pesan Tempat Anda",
+    "yearRoundAvailability": "Tersedia Sepanjang Tahun • Mulai Kapan Saja",
+    "overviewEyebrowBali": "Imersi di Tempat Peristirahatan Ubud",
+    "overviewEyebrowDefault": "Imersi di Tempat Peristirahatan",
+    "offersEyebrow": "Pengalaman Unggulan",
     "campusLabels": {
-      "Deluxe Garden Villa": "Deluxe Garden Villa",
-      "Twin Share Comfort": "Twin Share Comfort",
-      "New Luxury Pool Campus": "New Luxury Pool Campus"
+      "Deluxe Garden Villa": "Vila Taman Deluxe",
+      "Twin Share Comfort": "Kamar Berbagi Twin yang Nyaman",
+      "New Luxury Pool Campus": "Kampus Kolam Renang Mewah Baru"
     },
-    "fallbackTwinShare": "Twin Share",
-    "fallbackSharedRoom": "Shared Room",
-    "fallbackSharedDesc": "Shared with another retreat participant. Separate beds.",
-    "fallbackBookShared": "Book Shared",
-    "fallbackPrivateVilla": "Private Villa",
-    "fallbackPrivateRoom": "Private Room",
-    "fallbackPrivateDesc": "Complete privacy with king bed and private terrace.",
-    "fallbackBookPrivate": "Book Private",
-    "diningHeading": "YogaGarhi Dining",
-    "scheduleEyebrow": "Daily Itinerary",
-    "accommodationEyebrowBali": "Peaceful Sanctuary",
-    "accommodationEyebrowDefault": "Accommodation & Campus",
-    "accommodationTitleDefault": "Accommodation & Campus Details",
-    "campusOneLabel": "Campus-I",
-    "campusTwoLabel": "Campus-II",
-    "teachersEyebrow": "Authentic Mentorship",
-    "faqEyebrow": "Got Questions?",
-    "yogaAlliancePrograms": "Yoga Alliance Certified Programs",
+    "fallbackTwinShare": "Kamar Berbagi Twin",
+    "fallbackSharedRoom": "Kamar Berbagi",
+    "fallbackSharedDesc": "Berbagi dengan satu peserta retret lain. Tempat tidur terpisah.",
+    "fallbackBookShared": "Pesan Kamar Berbagi",
+    "fallbackPrivateVilla": "Vila Pribadi",
+    "fallbackPrivateRoom": "Kamar Pribadi",
+    "fallbackPrivateDesc": "Privasi penuh dengan tempat tidur king dan teras pribadi.",
+    "fallbackBookPrivate": "Pesan Kamar Pribadi",
+    "diningHeading": "Hidangan YogaGarhi",
+    "scheduleEyebrow": "Jadwal Harian",
+    "accommodationEyebrowBali": "Tempat Peristirahatan yang Damai",
+    "accommodationEyebrowDefault": "Akomodasi & Kampus",
+    "accommodationTitleDefault": "Detail Akomodasi & Kampus",
+    "campusOneLabel": "Kampus-I",
+    "campusTwoLabel": "Kampus-II",
+    "teachersEyebrow": "Bimbingan Autentik",
+    "faqEyebrow": "Ada Pertanyaan?",
+    "yogaAlliancePrograms": "Program Bersertifikat Yoga Alliance",
     "crossLinkTitles": {
-      "varkala100": "100-Hour YTT Varkala",
-      "varkala200": "200-Hour YTT Varkala",
-      "varkala300": "300-Hour YTT Varkala",
-      "default100": "100-Hour YTT",
-      "default200": "200-Hour YTT",
-      "default300": "300-Hour YTT"
+      "varkala100": "YTT 100 Jam Varkala",
+      "varkala200": "YTT 200 Jam Varkala",
+      "varkala300": "YTT 300 Jam Varkala",
+      "default100": "YTT 100 Jam",
+      "default200": "YTT 200 Jam",
+      "default300": "YTT 300 Jam"
     },
-    "crossLinkSrOnly": " about {course} in {loc}",
-    "whatsappAsideAria": "WhatsApp Contact",
-    "whatsappChatAria": "Chat with YogaGarhi on WhatsApp",
+    "crossLinkSrOnly": " tentang {course} di {loc}",
+    "whatsappAsideAria": "Kontak WhatsApp",
+    "whatsappChatAria": "Chat dengan YogaGarhi di WhatsApp",
     "locationFullNames": {
       "bali": "Ubud, Bali, Indonesia",
       "rishikesh": "Tapovan, Rishikesh, Uttarakhand, India",
-      "varkala": "Varkala Beach & Cliff, Kerala, India"
+      "varkala": "Pantai & Tebing Varkala, Kerala, India"
     },
     "teachers": [
       {
         "name": "Yogacharya Sachin",
-        "role": "Founder & Spiritual Director",
-        "credentials": "E-RYT 500 • Master in Yogic Science",
-        "bio": "With over 12 years of Himalayan sadhana, Sachin Ji bridges ancient Vedic techniques with modern mindfulness, guiding thousands of international practitioners to profound awakening.",
-        "bioVarkala": "With over 12 years of dedicated yogic sadhana, Sachin Ji bridges ancient Vedic wisdom with modern mindfulness, guiding practitioners to deep somatic restoration.",
+        "role": "Pendiri & Direktur Spiritual",
+        "credentials": "E-RYT 500 • Magister Ilmu Yoga",
+        "bio": "Dengan lebih dari 12 tahun sadhana di Himalaya, Sachin Ji memadukan teknik Weda kuno dengan mindfulness modern, membimbing ribuan praktisi internasional menuju kesadaran yang mendalam.",
+        "bioVarkala": "Dengan lebih dari 12 tahun sadhana yoga yang tekun, Sachin Ji memadukan kebijaksanaan Weda kuno dengan mindfulness modern, membimbing praktisi menuju pemulihan tubuh yang mendalam.",
         "specialties": [
           "Hatha Yoga",
           "Ashtanga Flow",
-          "Yoga Philosophy"
+          "Filosofi Yoga"
         ],
         "imageAlt": "Yogacharya Sachin"
       },
       {
         "name": "Chanda Ji",
-        "role": "Co-Founder & Lead Mentor",
-        "credentials": "Bhakti & Kriya Yoga Lineage",
-        "bio": "Born into a traditional yogic family, Chanda Ji spent over four decades practicing deep sadhana, inspiring students through gentle alignment, mudras, and devotion.",
+        "role": "Salah Satu Pendiri & Mentor Utama",
+        "credentials": "Garis Silsilah Bhakti & Kriya Yoga",
+        "bio": "Lahir dalam keluarga yoga tradisional, Chanda Ji telah menjalani sadhana mendalam selama lebih dari empat dekade, menginspirasi para siswa melalui penyelarasan yang lembut, mudra, dan pengabdian.",
         "specialties": [
           "Hatha Yoga",
           "Bhakti Yoga",
-          "Kriya & Breath"
+          "Kriya & Napas"
         ],
         "imageAlt": "Chanda Ji"
       },
       {
         "name": "Rahul Ji",
-        "role": "Senior Vinyasa Master",
-        "credentials": "E-RYT 500 • Alignment Specialist",
-        "bio": "Known for his fluid sequencing and anatomical precision, Rahul Ji brings vibrant energy to morning flows, making advanced asanas joyful and safe.",
+        "role": "Master Vinyasa Senior",
+        "credentials": "E-RYT 500 • Spesialis Penyelarasan",
+        "bio": "Dikenal dengan rangkaian gerakan yang mengalir dan ketepatan anatomi, Rahul Ji membawa energi yang bersemangat ke kelas pagi, menjadikan asana tingkat lanjut menyenangkan dan aman.",
         "specialties": [
           "Vinyasa Flow",
-          "Alignment",
-          "Sequencing"
+          "Penyelarasan",
+          "Penyusunan Rangkaian"
         ],
         "imageAlt": "Rahul Ji"
       },
       {
         "name": "Rohit Ji",
-        "role": "Pranayama & Meditation Guru",
-        "credentials": "Traditional Hatha Yogic Scholar",
-        "bio": "Trained at sacred ashrams along the Ganges, Rohit Ji teaches subtle breath mechanics and deep somatic release that melt nervous tension.",
-        "bioVarkala": "Trained in classical yoga and breath sciences, Rohit Ji teaches subtle breath mechanics and deep somatic release that melt nervous tension.",
+        "role": "Guru Pranayama & Meditasi",
+        "credentials": "Cendekiawan Hatha Yoga Tradisional",
+        "bio": "Terlatih di ashram suci di sepanjang Sungai Gangga, Rohit Ji mengajarkan mekanika napas yang halus dan pelepasan ketegangan tubuh yang mendalam untuk meredakan stres saraf.",
+        "bioVarkala": "Terlatih dalam yoga klasik dan ilmu pernapasan, Rohit Ji mengajarkan mekanika napas yang halus dan pelepasan ketegangan tubuh yang mendalam untuk meredakan stres saraf.",
         "specialties": [
           "Pranayama",
           "Yoga Nidra",
@@ -6473,34 +6473,34 @@
     ],
     "galleryItems": [
       {
-        "title": "Sanctuary Swimming Pool",
-        "desc": "Open daily 10:00 AM – 8:00 PM amidst jungle greenery",
-        "imageAlt": "Sanctuary Swimming Pool"
+        "title": "Kolam Renang di Tempat Peristirahatan",
+        "desc": "Buka setiap hari pukul 10.00 – 20.00 di tengah hijaunya hutan",
+        "imageAlt": "Kolam renang di tempat peristirahatan YogaGarhi"
       },
       {
-        "title": "Open-Air Bamboo Yoga Shala",
-        "desc": "High ceilings and natural airflow facing Ubud palms",
-        "imageAlt": "Open-Air Bamboo Yoga Shala"
+        "title": "Shala Yoga Bambu Terbuka",
+        "desc": "Langit-langit tinggi dan sirkulasi udara alami menghadap pohon palem Ubud",
+        "imageAlt": "Shala yoga bambu terbuka"
       },
       {
-        "title": "Deluxe Private Garden Suite",
-        "desc": "Plush king bed, silent air conditioning & terrace",
-        "imageAlt": "Deluxe Private Garden Suite"
+        "title": "Suite Taman Pribadi Deluxe",
+        "desc": "Tempat tidur king yang empuk, AC senyap & teras",
+        "imageAlt": "Suite taman pribadi deluxe"
       },
       {
-        "title": "Twin Shared Room Comfort",
-        "desc": "Spacious layout with two separate beds & ensuite bath",
-        "imageAlt": "Twin Shared Room Comfort"
+        "title": "Kamar Berbagi Twin yang Nyaman",
+        "desc": "Tata ruang luas dengan dua tempat tidur terpisah & kamar mandi dalam",
+        "imageAlt": "Kamar berbagi twin yang nyaman"
       },
       {
-        "title": "Ahimsa Plant-Based Dining",
-        "desc": "Three daily fresh, organic vegan and vegetarian feasts",
-        "imageAlt": "Ahimsa Plant-Based Dining"
+        "title": "Hidangan Nabati Ahimsa",
+        "desc": "Tiga kali sehari hidangan vegan dan vegetarian organik yang segar",
+        "imageAlt": "Hidangan nabati Ahimsa"
       },
       {
-        "title": "Sound Healing & Meditation",
-        "desc": "Tibetan singing bowls and sacred vibration therapy",
-        "imageAlt": "Sound Healing & Meditation"
+        "title": "Sound Healing & Meditasi",
+        "desc": "Mangkuk nyanyi Tibet dan terapi getaran suci",
+        "imageAlt": "Sesi sound healing dan meditasi"
       }
     ]
   },
