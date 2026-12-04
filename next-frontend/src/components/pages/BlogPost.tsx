@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Calendar, Clock, User, Share2, Sparkles, CheckCircle2 } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import BlogHtmlWrapper from "@/components/blog/BlogHtmlWrapper";
+import { withResponsiveImages } from "@/utils/responsive-html-images";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
@@ -2169,7 +2170,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
                   <CustomPostComponent />
                 </div>
               ) : (post as any).htmlContent ? (
-                <BlogHtmlWrapper html={(post as any).htmlContent} />
+                <BlogHtmlWrapper html={withResponsiveImages((post as any).htmlContent)} />
               ) : ReactMarkdownComp ? (
                 <ReactMarkdownComp
                   remarkPlugins={[remarkGfmPlugin]}

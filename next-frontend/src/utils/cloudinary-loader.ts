@@ -17,10 +17,15 @@ export default function cloudinaryLoader({ src, width, quality }: ImageLoaderPro
   // 1. Optimize Unsplash responsive width & WebP format, pass through other non-Cloudinary external URLs
   if (src.startsWith('http://') || src.startsWith('https://')) {
     if (src.includes('images.unsplash.com')) {
+      // Photos mirrored into /public/images/stock are served from our own resized variants.
+      const stockId = /\/(photo-[a-z0-9-]+)/i.exec(src)?.[1];
+      const stockUrl = stockId && LOCAL_STOCK.has(stockId) ? optimizedLocalUrl(`/images/stock/${stockId}.jpg`, width) : null;
+      if (stockUrl) return stockUrl;
       try {
         const u = new URL(src);
-        u.searchParams.set('w', String(width));
-        u.searchParams.set('q', String(q));
+        // Unsplash serves these photos very large above ~1200px; none is authored wider.
+        u.searchParams.set('w', String(Math.min(width, 1200)));
+        u.searchParams.set('q', String(Math.min(q, 60)));
         u.searchParams.set('fm', 'webp');
         u.searchParams.set('auto', 'format');
         return u.toString();
@@ -61,6 +66,32 @@ export default function cloudinaryLoader({ src, width, quality }: ImageLoaderPro
     return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/f_auto,q_${q},c_limit,w_${width}/${cleanPath}`;
   }
 
-  // 4. Local fallback: unmapped files served from /public
-  return src.startsWith('/') ? src : `/${src}`;
+  // 4. Local files with pre-generated WebP variants (scripts/optimize-local-images.cjs)
+  const local = src.startsWith('/') ? src : `/${src}`;
+  const optimized = optimizedLocalUrl(local, width);
+  if (optimized) return optimized;
+
+  // 5. Local fallback: unmapped files served from /public
+  return local;
+}
+
+// Unsplash photos with a local copy in public/images/stock/<id>.jpg.
+const LOCAL_STOCK = new Set(['photo-1506126613408-eca07ce68773', 'photo-1512100356356-de1b84283e18']);
+
+// Keep in sync with DIRS / FILES / WIDTHS in scripts/optimize-local-images.cjs.
+const OPTIMIZED_WIDTHS = [480, 828, 1200];
+const OPTIMIZED_LOCAL =
+  /^\/(?:images\/(?:blogs|sound-healing|teachers|stock)\/[^/?#]+|sachin-anatomy-projection\.jpg|sachin-ji-instructor\.jpg|quiz-trikonasana-[ab]\.jpg|yogagarhi-logo-hd-preview\.png)$/i;
+
+/** Resized WebP variant for a /public image, or null when it has none. */
+export function optimizedLocalUrl(src: string, width: number): string | null {
+  if (!OPTIMIZED_LOCAL.test(src) || !/\.(?:png|jpe?g|webp)$/i.test(src)) return null;
+  const w = OPTIMIZED_WIDTHS.find((v) => v >= width) ?? OPTIMIZED_WIDTHS[OPTIMIZED_WIDTHS.length - 1];
+  return `/_opt${src}.${w}.webp`;
+}
+
+/** srcset covering every variant, for plain <img> tags outside next/image. */
+export function optimizedLocalSrcSet(src: string): string | null {
+  if (!optimizedLocalUrl(src, 1)) return null;
+  return OPTIMIZED_WIDTHS.map((w) => `/_opt${src}.${w}.webp ${w}w`).join(', ');
 }

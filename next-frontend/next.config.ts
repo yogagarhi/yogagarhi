@@ -263,6 +263,17 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Resized WebP variants (scripts/optimize-local-images.cjs). Not immutable:
+        // the file name does not change when a source image is replaced.
+        source: '/_opt/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=2592000, stale-while-revalidate=31536000',
+          },
+        ],
+      },
+      {
         source: '/images/:path*',
         headers: [
           {
