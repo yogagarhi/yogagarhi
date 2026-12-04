@@ -35,13 +35,16 @@ export function applyQualityGate(meta: Metadata, locale?: string, pagePath?: str
   const isRishikesh = pathStr.includes('rishikesh');
   const isVarkala = pathStr.includes('varkala');
   const isLocationDisabled = (isRishikesh && !LOCATION_LIVE.rishikesh) || (isVarkala && !LOCATION_LIVE.varkala);
+  const isExplicitNoindex =
+    (typeof meta.robots === 'string' && meta.robots.toLowerCase().includes('noindex')) ||
+    (typeof meta.robots === 'object' && meta.robots !== null && meta.robots.index === false);
 
   const baseMeta: Metadata = {
     metadataBase: meta.metadataBase || new URL("https://www.yogagarhi.com"),
     ...meta,
   };
 
-  if (!isReviewed || isLocationDisabled) {
+  if (!isReviewed || isLocationDisabled || isExplicitNoindex) {
     return {
       ...baseMeta,
       alternates: {
@@ -49,17 +52,19 @@ export function applyQualityGate(meta: Metadata, locale?: string, pagePath?: str
         // No hreflang alternates for unreviewed/noindex pages
         languages: undefined,
       },
-      robots: {
-        index: false,
-        follow: true,
-        googleBot: {
-          index: false,
-          follow: true,
-          'max-video-preview': -1,
-          'max-image-preview': 'large',
-          'max-snippet': -1,
-        },
-      },
+      robots: isExplicitNoindex
+        ? meta.robots
+        : {
+            index: false,
+            follow: true,
+            googleBot: {
+              index: false,
+              follow: true,
+              'max-video-preview': -1,
+              'max-image-preview': 'large',
+              'max-snippet': -1,
+            },
+          },
     };
   }
   return baseMeta;

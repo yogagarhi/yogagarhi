@@ -32,21 +32,29 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
 
   if (locale === "en") {
+    const enTitle = "Yoga Retreats in Bali, Rishikesh & Varkala | YogaGarhi";
+    const enDesc = "Rejuvenate with 3, 7 and 14-day yoga retreats in Ubud Bali, Rishikesh and Varkala beach. Daily yoga, sound healing and organic meals. Book now!";
     return {
       metadataBase: new URL("https://www.yogagarhi.com"),
       title: {
-        absolute: "Yoga Retreats in Bali, Rishikesh & Varkala | YogaGarhi",
+        absolute: enTitle,
       },
-      description: "Rejuvenate with 3, 7 and 14-day yoga retreats in Ubud Bali, Rishikesh and Varkala beach. Daily yoga, sound healing and organic meals. Book now!",
+      description: enDesc,
       alternates: {
         canonical: "https://www.yogagarhi.com/retreat",
+        languages: getReviewedHreflang("/retreat"),
       },
       openGraph: {
-        title: "Yoga Retreats in Bali, Rishikesh & Varkala | YogaGarhi",
-        description: "Rejuvenate with 3, 7 and 14-day yoga retreats in Ubud Bali, Rishikesh and Varkala beach. Daily yoga, sound healing and organic meals. Book now!",
+        title: enTitle,
+        description: enDesc,
         url: "https://www.yogagarhi.com/retreat",
         type: "website",
         siteName: "YogaGarhi",
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: enTitle,
+        description: enDesc,
       },
     };
   }
@@ -78,7 +86,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "website",
       siteName: "YogaGarhi",
     },
-  }, locale);
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+    },
+  }, locale, "/retreat");
 }
 
 export default async function RetreatsHubPage({ params }: Props) {
@@ -97,6 +110,7 @@ export default async function RetreatsHubPage({ params }: Props) {
 
   const homeUrl = isEn ? "https://www.yogagarhi.com" : `https://www.yogagarhi.com/${locale}`;
   const retreatUrl = isEn ? "https://www.yogagarhi.com/retreat" : `https://www.yogagarhi.com/${locale}/retreat`;
+  const breadcrumbHomeLabel = (!isEn && t.has("breadcrumbHome")) ? t("breadcrumbHome") : "Home";
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -105,7 +119,7 @@ export default async function RetreatsHubPage({ params }: Props) {
       {
         "@type": "ListItem",
         "position": 1,
-        "name": isEn ? "Home" : "Home",
+        "name": breadcrumbHomeLabel,
         "item": homeUrl
       },
       {
@@ -174,7 +188,7 @@ export default async function RetreatsHubPage({ params }: Props) {
             <ol className="flex items-center justify-center gap-2 text-xs md:text-sm text-muted-foreground">
               <li>
                 <Link href={isEn ? "/" : `/${locale}`} className="hover:text-primary transition-colors">
-                  {isEn ? "Home" : "Home"}
+                  {breadcrumbHomeLabel}
                 </Link>
               </li>
               <li>/</li>
@@ -245,7 +259,15 @@ export default async function RetreatsHubPage({ params }: Props) {
               </div>
 
               <div className="grid md:grid-cols-3 gap-8">
-                {retreats.map((retreat) => (
+                {retreats.map((retreat) => {
+                  const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
+                  const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
+                  const cardTitle = (!isEn && pkg?.title) ? pkg.title : retreat.title;
+                  const cardBadge = (!isEn && pkg?.badge) ? pkg.badge : retreat.badge;
+                  const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : retreat.tagline;
+                  const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : retreat.heroImageAlt;
+                  const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 3) : retreat.highlights.slice(0, 3);
+                  return (
                   <div
                     key={retreat.slug}
                     className="rounded-3xl bg-card border border-border/70 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group"
@@ -254,7 +276,7 @@ export default async function RetreatsHubPage({ params }: Props) {
                       <div className="relative h-56 overflow-hidden">
                         <Image
                           src={retreat.heroImage}
-                          alt={retreat.heroImageAlt}
+                          alt={cardHeroAlt}
                           fill
                           sizes="(max-width: 768px) 100vw, 33vw"
                           className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -276,33 +298,25 @@ export default async function RetreatsHubPage({ params }: Props) {
                         )}
                       </div>
 
-                      {(() => {
-                        const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
-                        const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
-                        const cardTitle = (!isEn && pkg?.title) ? pkg.title : retreat.title;
-                        const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 3) : retreat.highlights.slice(0, 3);
-                        return (
-                          <div className="p-6">
-                            <span className="text-xs uppercase font-bold tracking-wider text-primary">
-                              {retreat.badge}
-                            </span>
-                            <h3 className="font-heading font-bold text-xl text-foreground mt-1 mb-2">
-                              {cardTitle}
-                            </h3>
-                            <p className="text-sm text-muted-foreground line-clamp-2 mb-4">
-                              {retreat.tagline}
-                            </p>
-                            <div className="space-y-2 mb-6">
-                              {cardHighlights.map((h: string, i: number) => (
-                                <div key={i} className="flex items-center gap-2 text-xs text-foreground/80">
-                                  <Check className="w-3.5 h-3.5 text-primary flex-shrink-0" />
-                                  <span className="line-clamp-1">{h}</span>
-                                </div>
-                              ))}
+                      <div className="p-6">
+                        <span className="text-xs uppercase font-bold tracking-wider text-primary">
+                          {cardBadge}
+                        </span>
+                        <h3 className="font-heading font-bold text-xl text-foreground mt-1 mb-2">
+                          {cardTitle}
+                        </h3>
+                        <p className="text-sm text-muted-foreground line-clamp-2 mb-4">
+                          {cardTagline}
+                        </p>
+                        <div className="space-y-2 mb-6">
+                          {cardHighlights.map((h: string, i: number) => (
+                            <div key={i} className="flex items-center gap-2 text-xs text-foreground/80">
+                              <Check className="w-3.5 h-3.5 text-primary flex-shrink-0" />
+                              <span className="line-clamp-1">{h}</span>
                             </div>
-                          </div>
-                        );
-                      })()}
+                          ))}
+                        </div>
+                      </div>
                     </div>
 
                     <div className="p-6 pt-0 border-t border-border/40 mt-auto flex items-center justify-between">
@@ -318,7 +332,8 @@ export default async function RetreatsHubPage({ params }: Props) {
                       </Button>
                     </div>
                   </div>
-                ))}
+                  );
+                })}
               </div>
             </section>
           );

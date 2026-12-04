@@ -32,31 +32,31 @@ export async function generateMetadata({
         messages = (await import(`@/messages/en.json`)).default;
     }
 
-    // Only English page should be indexed by Google US
     if (locale !== "en") {
         const title = messages.course200?.metaTitle || "200 Hour Yoga Teacher Training Bali – 24 Days, from $999 | YogaGarhi";
         const description =
             messages.course200?.metaDesc ||
             "24-day Yoga Alliance RYT 200 course near Ubud, Bali. Small groups of 8–10, Hatha, Vinyasa & Ashtanga, 1-year mentorship. 5★ on Google. From $999.";
+        const url = `https://www.yogagarhi.com/${locale}/200-hour-yoga-teacher-training-in-bali`;
 
-        return {
+        return applyQualityGate({
             metadataBase: new URL("https://www.yogagarhi.com"),
             title: {
                 absolute: title,
             },
             description,
             robots: {
-                index: false,
+                index: true,
                 follow: true,
             },
             alternates: {
-                canonical: "https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali",
+                canonical: url,
                 languages: getReviewedHreflang("/200-hour-yoga-teacher-training-in-bali"),
             },
             openGraph: {
                 title,
                 description,
-                url: "https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali",
+                url,
                 type: "website",
                 images: [
                     {
@@ -72,7 +72,7 @@ export async function generateMetadata({
                 title,
                 description,
             },
-        };
+        }, locale, "/200-hour-yoga-teacher-training-in-bali");
     }
 
     // English page metadata
@@ -294,7 +294,7 @@ export default async function Page({
         }
     }));
     
-    const activeFaqs = (locale !== "en" && messages.course200?.faqs && Array.isArray(messages.course200.faqs) && messages.course200.faqs.length === COURSE_200_FAQS.length)
+    const activeFaqs = (locale !== "en" && messages.course200?.faqs && Array.isArray(messages.course200.faqs) && messages.course200.faqs.length > 0)
         ? messages.course200.faqs
         : COURSE_200_FAQS;
 

@@ -35,7 +35,6 @@ export async function generateMetadata({
         description,
         alternates: {
             canonical: canonicalUrl,
-            languages: getReviewedHreflang("/pre-yttc-prep"),
         },
         robots: {
             index: false,
@@ -49,7 +48,7 @@ export async function generateMetadata({
         },
     };
 
-    return locale === "en" ? metadata : applyQualityGate(metadata, locale);
+    return applyQualityGate(metadata, locale, "/pre-yttc-prep");
 }
 
 export default async function PreYTTCPrepPage({

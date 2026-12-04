@@ -55,6 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       alternates: {
         canonical: `https://www.yogagarhi.com/retreat/${loc.key}`,
+        languages: getReviewedHreflang(`/retreat/${loc.key}`),
       },
       openGraph: {
         title,
@@ -62,6 +63,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         url: `https://www.yogagarhi.com/retreat/${loc.key}`,
         type: "website",
         siteName: "YogaGarhi",
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
       },
     };
   }
@@ -84,7 +90,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "website",
       siteName: "YogaGarhi",
     },
-  }, locale);
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+    },
+  }, locale, `/retreat/${loc.key}`);
 }
 
 export default async function RetreatLocationPage({ params }: Props) {
@@ -139,15 +150,27 @@ export default async function RetreatLocationPage({ params }: Props) {
 
   const displayName = getLocalizedLocationName(loc.key, loc.name, locale);
 
+  const whatsappPrefillTemplate = (!isEn && t.has("whatsappPrefill"))
+    ? t("whatsappPrefill", { loc: loc.name })
+    : `Hello YogaGarhi! I am interested in exploring yoga retreats in ${loc.name}. Please share available dates and seasonal offers.`;
+
   const whatsappUrl = `https://wa.me/918279705844?text=${encodeURIComponent(
-    `Hello YogaGarhi! I am interested in exploring yoga retreats in ${loc.name}. Please share available dates and seasonal offers.`
+    whatsappPrefillTemplate
   )}`;
+
+  const limitedOfferAriaLabel = (!isEn && t.has("limitedOfferAriaLabel"))
+    ? t("limitedOfferAriaLabel")
+    : "Limited Time Special Offer";
+
+  const breadcrumbHomeLabel = (!isEn && t.has("breadcrumbHome"))
+    ? t("breadcrumbHome")
+    : "Home";
 
   return (
     <Layout>
       {/* Top Banner for Bali (Bali Yoga School Style) */}
       {isBali && (
-        <aside aria-label="Limited Time Special Offer" className="bg-[#460e40] text-white py-2.5 px-4 text-center text-xs md:text-sm font-medium tracking-wide">
+        <aside aria-label={limitedOfferAriaLabel} className="bg-[#460e40] text-white py-2.5 px-4 text-center text-xs md:text-sm font-medium tracking-wide">
           <div className="container mx-auto flex items-center justify-center gap-3 flex-wrap">
             <span className="bg-amber-400 text-stone-900 text-[11px] font-bold px-2 py-0.5 rounded-full uppercase">
               {isEn ? "Limited Time Special Offer" : t("limitedOfferBadge")}
@@ -181,7 +204,7 @@ export default async function RetreatLocationPage({ params }: Props) {
             <ol className="flex items-center gap-2 text-xs md:text-sm text-stone-500">
               <li>
                 <Link href={isEn ? "/" : `/${locale}`} className="hover:text-amber-800 transition-colors">
-                  {isEn ? "Home" : "Home"}
+                  {breadcrumbHomeLabel}
                 </Link>
               </li>
               <li>/</li>
@@ -251,7 +274,16 @@ export default async function RetreatLocationPage({ params }: Props) {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {locationRetreats.map((retreat) => (
+            {locationRetreats.map((retreat) => {
+              const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
+              const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
+              const cardTitle = (!isEn && pkg?.title) ? pkg.title : retreat.title;
+              const cardBadge = (!isEn && pkg?.badge) ? pkg.badge : retreat.badge;
+              const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : retreat.tagline;
+              const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : retreat.heroImageAlt;
+              const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 4) : retreat.highlights.slice(0, 4);
+
+              return (
               <div
                 key={retreat.slug}
                 className="rounded-3xl bg-white border border-stone-200/90 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
@@ -260,7 +292,7 @@ export default async function RetreatLocationPage({ params }: Props) {
                   <div className="relative h-60 overflow-hidden">
                     <Image
                       src={retreat.heroImage}
-                      alt={retreat.heroImageAlt}
+                      alt={cardHeroAlt}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -284,33 +316,23 @@ export default async function RetreatLocationPage({ params }: Props) {
 
                   <div className="p-6">
                     <span className="text-[11px] uppercase font-bold tracking-wider text-amber-800">
-                      {retreat.badge}
+                      {cardBadge}
                     </span>
-                    {(() => {
-                      const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
-                      const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
-                      const cardTitle = (!isEn && pkg?.title) ? pkg.title : retreat.title;
-                      const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 4) : retreat.highlights.slice(0, 4);
-                      return (
-                        <>
-                          <h3 className="font-heading font-bold text-lg text-amber-950 mt-1 mb-2 line-clamp-2">
-                            {cardTitle}
-                          </h3>
-                          <p className="text-xs sm:text-sm text-stone-600 line-clamp-2 mb-5">
-                            {retreat.tagline}
-                          </p>
+                    <h3 className="font-heading font-bold text-lg text-amber-950 mt-1 mb-2 line-clamp-2">
+                      {cardTitle}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-stone-600 line-clamp-2 mb-5">
+                      {cardTagline}
+                    </p>
 
-                          <div className="space-y-2 mb-6 pt-4 border-t border-stone-100">
-                            {cardHighlights.map((h: string, i: number) => (
-                              <div key={i} className="flex items-start gap-2 text-xs text-stone-700">
-                                <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                                <span className="line-clamp-1">{h}</span>
-                              </div>
-                            ))}
-                          </div>
-                        </>
-                      );
-                    })()}
+                    <div className="space-y-2 mb-6 pt-4 border-t border-stone-100">
+                      {cardHighlights.map((h: string, i: number) => (
+                        <div key={i} className="flex items-start gap-2 text-xs text-stone-700">
+                          <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
+                          <span className="line-clamp-1">{h}</span>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
@@ -337,7 +359,8 @@ export default async function RetreatLocationPage({ params }: Props) {
                   </Link>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </section>
       </main>

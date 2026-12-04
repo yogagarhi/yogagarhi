@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { SUPPORTED_LOCALES, isLocaleReviewed, TRANSLATED_PAGES } from '@/config/i18nConfig'
 import { LOCATION_LIVE } from '@/config/locationConfig'
+import { getReviewedHreflang } from '@/utils/seoQualityGate'
 import { SOUND_HEALING_RISHIKESH_READY, KUNDALINI_RISHIKESH_READY, PRENATAL_RISHIKESH_READY } from '@/config/specialtyCoursesConfig'
 import { DHARAMSHALA_200_READY, DHARAMSHALA_100_READY, DHARAMSHALA_300_READY } from '@/config/dharamshalaConfig'
 
@@ -352,22 +353,38 @@ export default function sitemap(): MetadataRoute.Sitemap {
     );
 
     const localizedUrls: MetadataRoute.Sitemap = [];
+    const baseAlternatesMap = new Map<string, Record<string, string>>();
+
+    for (const [pagePath] of Object.entries(TRANSLATED_PAGES)) {
+        const normalized = pagePath === '/' ? '' : pagePath;
+        const langs = getReviewedHreflang(normalized);
+        if (langs) {
+            baseAlternatesMap.set(`https://www.yogagarhi.com${normalized}`, langs);
+        }
+    }
 
     for (const loc of reviewedNonEnLocales) {
         for (const [pagePath] of Object.entries(TRANSLATED_PAGES)) {
             const normalized = pagePath === '/' ? '' : pagePath;
+            const languages = getReviewedHreflang(normalized);
             localizedUrls.push({
                 url: `https://www.yogagarhi.com/${loc}${normalized}`,
                 lastModified: new Date(),
                 changeFrequency: 'weekly',
                 priority: pagePath === '/' || pagePath === '/200-hour-yoga-teacher-training-in-bali' ? 0.9 : 0.7,
+                ...(languages ? { alternates: { languages } } : {}),
             });
         }
     }
 
     const NOINDEX_EXCLUDED_PATHS = ['/thank-you', '/pre-yttc-prep', '/yogic-energy', '/payment', '/apply-now'];
 
-    const allUrls = [...baseUrls, ...localizedUrls].filter((item) => {
+    const baseWithAlternates = baseUrls.map((item) => {
+        const languages = baseAlternatesMap.get(item.url);
+        return languages ? { ...item, alternates: { languages } } : item;
+    });
+
+    const allUrls = [...baseWithAlternates, ...localizedUrls].filter((item) => {
         if (!LOCATION_LIVE.rishikesh && item.url.includes('rishikesh')) return false;
         if (!LOCATION_LIVE.varkala && item.url.includes('varkala')) return false;
         if (NOINDEX_EXCLUDED_PATHS.some((p) => item.url.endsWith(p) || item.url.includes(`${p}/`))) return false;

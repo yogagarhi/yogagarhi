@@ -46,7 +46,6 @@ export async function generateMetadata({
             : { index: false, follow: true },
         alternates: {
             canonical: canonicalUrl,
-            languages: getReviewedHreflang("/yogic-energy"),
         },
         openGraph: {
             title: ogTitle,
@@ -56,7 +55,7 @@ export async function generateMetadata({
         },
     };
 
-    return locale === "en" ? metadata : applyQualityGate(metadata, locale);
+    return applyQualityGate(metadata, locale, "/yogic-energy");
 }
 
 export default async function YogicEnergyPage({
