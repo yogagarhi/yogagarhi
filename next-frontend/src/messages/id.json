@@ -4730,7 +4730,8 @@
     "faqA2": "Ya, program kami dirancang terbuka untuk semua tingkat kemampuan, dari pemula hingga praktisi berpengalaman.",
     "faqQ3": "Apa saja yang termasuk dalam paket retret?",
     "faqA3": "Semua paket mencakup sesi yoga harian, meditasi, pijat relaksasi, 3 kali makan nabati organik setiap hari, wisata budaya, dan akomodasi nyaman.",
-    "privateVilla": "Vila Pribadi"
+    "privateVilla": "Vila Pribadi",
+    "breadcrumbHome": "Home"
   },
   "retreatLocation": {
     "limitedOfferBadge": "Penawaran Terbatas",
@@ -4743,7 +4744,10 @@
     "selectDuration": "Pilih Durasi Anda",
     "packagesTitle": "Paket Retret Yoga di {loc}",
     "packagesSub": "Tersedia sepanjang tahun dengan tanggal kedatangan fleksibel. Pilih 3, 7, atau 14 hari penyegaran jiwa raga.",
-    "viewDetailsSchedule": "Lihat Detail & Jadwal Retret →"
+    "viewDetailsSchedule": "Lihat Detail & Jadwal Retret →",
+    "limitedOfferAriaLabel": "Limited Time Special Offer",
+    "breadcrumbHome": "Home",
+    "whatsappPrefill": "Hello YogaGarhi! I am interested in exploring yoga retreats in {loc}. Please share available dates and seasonal offers."
   },
   "retreatDetail": {
     "limitedOfferBadge": "Penawaran Terbatas",
@@ -4825,7 +4829,10 @@
             "question": "Bagaimana cara menuju kampus dari bandara?",
             "answer": "Bandara Internasional Denpasar (DPS) berjarak sekitar 38 km. Kami menyediakan taksi pribadi berdasarkan permintaan."
           }
-        ]
+        ],
+        "badge": "Short Wellness Reset",
+        "tagline": "Step into your zen zone through an enlightening 3 day journey in the cultural capital of Bali – Ubud amidst its tranquility.",
+        "heroImageAlt": "Yoga practice surrounded by Bali tropical nature"
       },
       "bali-7-days": {
         "title": "RETREAT YOGA 7 HARI & 6 MALAM DI UBUD BALI",
@@ -4868,7 +4875,10 @@
             "question": "Apakah aman untuk pelancong solo?",
             "answer": "Lebih dari 80% tamu kami datang sendiri. Komunitas kampus sangat ramah, hangat, dan aman."
           }
-        ]
+        ],
+        "badge": "Most Popular",
+        "tagline": "Step into your zen zone through an enlightening 7 day journey in the cultural capital of Bali – Ubud amidst its tranquility.",
+        "heroImageAlt": "Woman meditating at sunrise in Bali retreat center"
       },
       "bali-14-days": {
         "title": "RETREAT YOGA 14 HARI & 13 MALAM DI UBUD BALI",
@@ -4905,7 +4915,10 @@
             "question": "Apakah perlu pengalaman yoga sebelumnya?",
             "answer": "Tidak perlu. Guru-guru kami membimbing setiap tingkatan dengan penuh perhatian."
           }
-        ]
+        ],
+        "badge": "Deep Immersion",
+        "tagline": "Step into your zen zone through a profound two-week life transformation in Ubud amidst deep jungle tranquility and authentic sadhana.",
+        "heroImageAlt": "Serene yoga shala in the rice fields of Bali"
       },
       "rishikesh-3-days": {
         "title": "Retreat Yoga Akhir Pekan Himalaya 3 Hari di Rishikesh",
@@ -4931,7 +4944,10 @@
             "question": "Apakah aman untuk pelancong wanita solo?",
             "answer": "Sangat aman. Ashram kami dijaga 24 jam dan mayoritas peserta adalah wanita yang bepergian sendiri."
           }
-        ]
+        ],
+        "badge": "Quick Reset",
+        "tagline": "A spiritual weekend recharge in the world capital of yoga beside the sacred Ganges.",
+        "heroImageAlt": "Yoga practice overlooking the holy river Ganges in Rishikesh"
       },
       "rishikesh-7-days": {
         "title": "Retreat Yoga & Meditasi Sungai Gangga Suci 7 Hari di Rishikesh",
@@ -4958,7 +4974,10 @@
             "question": "Bolehkah ikut jika belum paham filsafat yoga?",
             "answer": "Tentu saja! Pengajar menjelaskan konsep dasar dengan bahasa yang mudah dipahami."
           }
-        ]
+        ],
+        "badge": "Most Popular",
+        "tagline": "Immerse in the holy energy of the Himalayas and the Ganges for deep spiritual restoration.",
+        "heroImageAlt": "Meditating on the rocks beside the holy river Ganga in Rishikesh"
       },
       "rishikesh-14-days": {
         "title": "Retreat Yoga & Sadhana Ashram Himalaya 14 Hari di Rishikesh",
@@ -4985,7 +5004,10 @@
             "question": "Apakah saya bisa melanjutkan latihan ini di rumah?",
             "answer": "Ya, Anda akan menerima panduan sadhana harian pribadi yang dapat dipraktikkan di rumah."
           }
-        ]
+        ],
+        "badge": "Deep Immersion",
+        "tagline": "An authentic two-week immersion into classical yogic sadhana, inner silence, and Himalayan mastery.",
+        "heroImageAlt": "Yogi meditating in Himalayan ashram in Rishikesh"
       },
       "varkala-3-days": {
         "title": "Retreat Yoga Semilir Angin Laut 3 Hari di Varkala",
@@ -5011,7 +5033,10 @@
             "question": "Bandara terdekat ke Varkala apa?",
             "answer": "Bandara Internasional Trivandrum (TRV), hanya berjarak 45 km (sekitar 1 jam perjalanan dengan taksi)."
           }
-        ]
+        ],
+        "badge": "Quick Reset",
+        "tagline": "A revitalizing coastal weekend retreat perched above the dramatic red cliffs of Varkala, Kerala.",
+        "heroImageAlt": "Stunning red cliffs and ocean sunset in Varkala Kerala"
       },
       "varkala-7-days": {
         "title": "Retreat Yoga Pantai & Ayurveda 7 Hari di Varkala, Kerala",
@@ -5039,7 +5064,10 @@
             "question": "Apakah Varkala terlalu ramai wisatawan?",
             "answer": "Tidak, Varkala dikenal dengan suasananya yang damai, santai, dan sarat nilai spiritual."
           }
-        ]
+        ],
+        "badge": "Most Popular",
+        "tagline": "Harmonize your doshas with authentic Kerala Ayurveda, cliffside yoga, and ocean tranquility.",
+        "heroImageAlt": "Yoga practice on the cliff overlooking the sea in Varkala Kerala"
       },
       "varkala-14-days": {
         "title": "Imersi Penyembuhan Ayurveda & Yoga Lengkap 14 Hari di Varkala",
@@ -5067,9 +5095,15 @@
             "question": "Bisakah mengakomodasi kebutuhan diet khusus?",
             "answer": "Tentu saja! Koki kami dengan senang hati menyajikan menu vegan, bebas gluten, dan sesuai dosha Anda."
           }
-        ]
+        ],
+        "badge": "Deep Immersion",
+        "tagline": "A comprehensive two-week body transformation, detox, and yogic reset on Kerala’s sacred coast.",
+        "heroImageAlt": "Woman practicing yoga at sunset on the beach in Varkala Kerala"
       }
-    }
+    },
+    "breadcrumbHome": "Home",
+    "limitedOfferAriaLabel": "Special Offer",
+    "whatsappPrefill": "Hello YogaGarhi! I am interested in booking the {title}. Please share availability and current discounts."
   },
   "yogicEnergy": {
     "metaTitle": "Temukan Energi Yogik Unik Anda",

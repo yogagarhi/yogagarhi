@@ -117,11 +117,15 @@ export default function FAQInteractiveGrid() {
                   }`}
                 />
               </button>
-              {mobileOpenIndex === index && (
+              <div
+                className={`overflow-hidden transition-all duration-300 ${
+                  mobileOpenIndex === index ? "max-h-96" : "max-h-0"
+                }`}
+              >
                 <div className="px-4 pb-4 pt-1 border-t border-border/40 text-sm text-muted-foreground leading-relaxed pl-14">
                   {faq.answer}
                 </div>
-              )}
+              </div>
             </div>
           ))}
         </div>

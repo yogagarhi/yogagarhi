@@ -137,6 +137,9 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
   const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
   const pkg = !isEn && messages?.packages ? messages.packages[retreatKey] : null;
   const displayTitle = (isEn || !pkg?.title) ? retreat.title : pkg.title;
+  const displayTagline = (isEn || !pkg?.tagline) ? retreat.tagline : pkg.tagline;
+  const displayBadge = (isEn || !pkg?.badge) ? retreat.badge : pkg.badge;
+  const displayHeroImageAlt = (isEn || !pkg?.heroImageAlt) ? retreat.heroImageAlt : pkg.heroImageAlt;
   const displayIncluded = (isEn || !pkg?.included) ? retreat.included : pkg.included;
   const displayNotIncluded = (isEn || !pkg?.notIncluded) ? retreat.notIncluded : pkg.notIncluded;
   const displayFaqs = (isEn || !pkg?.faqs) ? retreat.faqs : pkg.faqs;
@@ -146,10 +149,12 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
   const locationInfo = RETREAT_LOCATIONS[retreat.locationKey];
   const isBali = retreat.locationKey === "bali";
 
+  const whatsappPrefill = (!isEn && messages?.whatsappPrefill)
+    ? messages.whatsappPrefill.replace("{title}", displayTitle)
+    : `Hello YogaGarhi! I am interested in booking the ${retreat.title}. Please share availability and current discounts.`;
+
   // WhatsApp prefilled booking message
-  const whatsappUrl = `https://wa.me/918279705844?text=${encodeURIComponent(
-    `Hello YogaGarhi! I am interested in booking the ${retreat.title}. Please share availability and current discounts.`
-  )}`;
+  const whatsappUrl = `https://wa.me/918279705844?text=${encodeURIComponent(whatsappPrefill)}`;
 
   // Schema.org Structured Data
   const jsonLd = {
@@ -241,7 +246,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
 
       {/* Top Special Offer Announcement Bar (Bali Yoga School Style) */}
       {SHOW_COMPARE_PRICE && (
-        <aside aria-label="Special Offer" className="bg-[#460e40] text-white py-2.5 px-4 text-center text-xs md:text-sm font-medium tracking-wide">
+        <aside aria-label={isEn ? "Special Offer" : (messages?.limitedOfferAriaLabel || "Special Offer")} className="bg-[#460e40] text-white py-2.5 px-4 text-center text-xs md:text-sm font-medium tracking-wide">
           <div className="container mx-auto flex items-center justify-center gap-3 flex-wrap">
             <span className="bg-amber-400 text-stone-900 text-[11px] font-bold px-2 py-0.5 rounded-full uppercase">
               {isEn ? "Limited Time Offer" : (messages?.limitedOfferBadge || "Limited Time Offer")}
@@ -276,7 +281,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex items-center gap-2 text-xs md:text-sm text-stone-500 flex-wrap">
               <li>
-                <Link href={`${linkPrefix}/`} className="hover:text-amber-800 transition-colors">Home</Link>
+                <Link href={`${linkPrefix}/`} className="hover:text-amber-800 transition-colors">{isEn ? "Home" : (messages?.breadcrumbHome || "Home")}</Link>
               </li>
               <li>/</li>
               <li>
@@ -300,7 +305,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* Subtitle Badge */}
           <div className="flex flex-wrap items-center gap-2.5 mb-4">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-amber-100/80 border border-amber-300/60 text-amber-900 text-xs font-bold uppercase tracking-wider">
-              ✦ {isBali ? "AUTHENTIC YOGIC JOURNEY NEAR UBUD, BALI" : (retreat.locationKey === "rishikesh" ? "First Batch: March 2027" : (retreat.locationKey === "varkala" ? "First Batch: July 2027" : retreat.badge))}
+              ✦ {isBali ? "AUTHENTIC YOGIC JOURNEY NEAR UBUD, BALI" : (retreat.locationKey === "rishikesh" ? "First Batch: March 2027" : (retreat.locationKey === "varkala" ? "First Batch: July 2027" : displayBadge))}
             </span>
             <span className="inline-flex items-center gap-1 px-3 py-1 rounded-md bg-stone-200/60 text-stone-700 text-xs font-medium">
               <MapPin className="w-3.5 h-3.5 text-amber-700" />
@@ -319,7 +324,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
 
           {/* Zen Zone Statement / Tagline */}
           <p className="text-base sm:text-lg md:text-xl text-stone-700 leading-relaxed max-w-3xl mb-8 font-serif italic">
-            "{retreat.tagline}"
+            "{displayTagline}"
           </p>
 
           {/* Quick Metrics Bar */}
@@ -383,7 +388,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           <div className="relative h-[320px] sm:h-[440px] md:h-[500px] rounded-2xl overflow-hidden shadow-lg border border-stone-200">
             <Image
               src={retreat.heroImage}
-              alt={retreat.heroImageAlt}
+              alt={displayHeroImageAlt}
               fill sizes="100vw" 
               priority
               className="object-cover"
