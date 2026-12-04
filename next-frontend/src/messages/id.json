@@ -29,11 +29,11 @@
     "transformWithin": "Transformasi dari Dalam",
     "teachers": "Guru Kami",
     "testimonials": "Testimoni",
-    "mainNavAria": "Main Navigation",
-    "navMenuAria": "{name} navigation menu",
-    "submenuAria": "{name} Submenu",
-    "retreatDurationsAria": "{name} Retreat Durations",
-    "languageLabel": "Language / Bhasha"
+    "mainNavAria": "Navigasi Utama",
+    "navMenuAria": "Menu navigasi {name}",
+    "submenuAria": "Submenu {name}",
+    "retreatDurationsAria": "Durasi Retret {name}",
+    "languageLabel": "Bahasa"
   },
   "navDropdown": {
     "aboutSchool": "Tentang Sekolah",
@@ -55,12 +55,12 @@
     "retreat7Days": "Retret 7 Hari",
     "retreat14Days": "Retret 14 Hari",
     "varkalaLocation": "Varkala, Kerala",
-    "course200Rishikesh": "200 Hour Yoga TTC in Rishikesh",
-    "course100Rishikesh": "100 Hour Yoga TTC in Rishikesh",
-    "course300Rishikesh": "300 Hour Yoga TTC in Rishikesh",
-    "course100Varkala": "100 Hour Yoga TTC in Varkala",
-    "course200Varkala": "200 Hour Yoga TTC in Varkala",
-    "course300Varkala": "300 Hour Yoga TTC in Varkala"
+    "course200Rishikesh": "Pelatihan Instruktur Yoga 200 Jam di Rishikesh",
+    "course100Rishikesh": "Pelatihan Instruktur Yoga 100 Jam di Rishikesh",
+    "course300Rishikesh": "Pelatihan Instruktur Yoga 300 Jam di Rishikesh",
+    "course100Varkala": "Pelatihan Instruktur Yoga 100 Jam di Varkala",
+    "course200Varkala": "Pelatihan Instruktur Yoga 200 Jam di Varkala",
+    "course300Varkala": "Pelatihan Instruktur Yoga 300 Jam di Varkala"
   },
   "promo": {
     "title": "Promo Early Bird",
@@ -150,9 +150,9 @@
     "sending": "Mengirim...",
     "pricingNotice": "Hanya biaya kursus mulai <price>{tuitionPrice}</price> | Paket residensial mulai <price>{residentialPrice}</price>",
     "nextAvailableTraining": "Pelatihan berikutnya yang tersedia: {startDate} – {endDate}",
-    "googleReviews": "Google Reviews",
-    "yogaAllianceAlt": "Yoga Alliance",
-    "whatsappDefaultMsg": "Namaste! I am interested in Yoga Teacher Training."
+    "googleReviews": "Ulasan Google",
+    "yogaAllianceAlt": "Logo Yoga Alliance",
+    "whatsappDefaultMsg": "Namaste! Saya tertarik dengan Pelatihan Instruktur Yoga."
   },
   "footer": {
     "tagline": "Transformasi dari Dalam",
@@ -4848,7 +4848,198 @@
         ],
         "badge": "Penyegaran Singkat",
         "tagline": "Temukan ketenangan batin melalui perjalanan 3 hari yang mencerahkan di Ubud, ibu kota budaya Bali, di tengah suasananya yang damai.",
-        "heroImageAlt": "Latihan yoga dikelilingi alam tropis Bali"
+        "heroImageAlt": "Latihan yoga dikelilingi alam tropis Bali",
+        "overview": [
+          "Step into your zen zone through an enlightening 3-day journey in the cultural capital of Bali – Ubud amidst its tranquility. Find the best 3 days yoga retreat in Ubud Bali to achieve your purpose and restore inner balance.",
+          "Escape the hustle of daily routines and nourish yourself with authentic Hatha Vinyasa yoga, restorative evening sound healing, daily Balinese massage treatments, and wholesome plant-based dining in a lush tropical sanctuary."
+        ],
+        "accommodation": {
+          "title": "YogaGarhi Ubud Campus-I & Campus-II",
+          "description": "Nestled amidst lush green rice terraces and tropical palms in Ubud, our campuses offer peaceful garden sanctuaries with sparkling swimming pools, airy bamboo yoga shalas, and modern air-conditioned rooms.",
+          "features": [
+            "Air Conditioning & ceiling fan in every room",
+            "Ensuite bathroom with hot & cold water",
+            "10:00 AM to 8:00 PM swimming pool access",
+            "High-Speed Wi-Fi across the entire sanctuary",
+            "Daily housekeeping service"
+          ]
+        },
+        "meals": {
+          "title": "YogaGarhi Dining – Pure Plant-Based & Ahimsa Nutrition",
+          "description": "We believe that food is a sacred expression of care and one of the ways to enhance our spirit. We serve plant-based meals, prepared with the highest standards of hygiene, cleanliness, and love to support your yoga journey. One of the primary practices in yoga is Ahimsa, meaning non-violence. By following a pure vegetarian and vegan diet, our meals heal the gut and energize the soul.",
+          "types": [
+            "100% Vegetarian & Vegan Plant-Based Cuisine",
+            "Fresh tropical fruits, juices & digestive herbal infusions",
+            "Gluten-Free & Dairy-Free friendly menu"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "07:00 AM",
+            "activity": "Pranayama & Meditation",
+            "description": "Centering breathwork and morning silence."
+          },
+          {
+            "time": "08:00 AM",
+            "activity": "Hatha Vinyasa Yoga",
+            "description": "Fluid, mindful alignment flow."
+          },
+          {
+            "time": "09:30 AM",
+            "activity": "Nutritious Breakfast",
+            "description": "Fresh tropical fruit, smoothie bowls, and porridge."
+          },
+          {
+            "time": "11:00 AM",
+            "activity": "Sound Healing Session",
+            "description": "Tibetan singing bowl resonance and nervous system relaxation."
+          },
+          {
+            "time": "12:30 PM",
+            "activity": "Plant-Based Lunch",
+            "description": "Vibrant organic vegetarian and vegan cuisine."
+          },
+          {
+            "time": "04:00 PM",
+            "activity": "Balinese Massage",
+            "description": "Daily 60-min complimentary traditional full-body massage."
+          },
+          {
+            "time": "07:00 PM",
+            "activity": "Wholesome Dinner",
+            "description": "Nourishing dinner prepared with Ahimsa love."
+          }
+        ],
+        "dayByDaySchedule": [
+          {
+            "dayNumber": 1,
+            "dayLabel": "Day 1 Schedule",
+            "title": "Arrival, Check-in & Relaxation",
+            "items": [
+              {
+                "time": "12:00 PM",
+                "activity": "Check in & Welcome Coconut Water"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Nutritious & Delicious Plant-Based Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Complimentary Full-Body Balinese Massage Treatment"
+              },
+              {
+                "time": "05:30 PM – 06:30 PM",
+                "activity": "Sunset Welcome Meditation & Gentle Stretch"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Wholesome Vegetarian / Vegan Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 2,
+            "dayLabel": "Day 2 Schedule",
+            "title": "Yoga, Sound Healing & Spa Care",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Silent Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Nutritious & Energizing Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:00 PM",
+                "activity": "Sound Healing & Tibetan Singing Bowls Session"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Fresh Organic Plant-Based Lunch"
+              },
+              {
+                "time": "02:00 PM – 04:00 PM",
+                "activity": "Free Time for Swimming Pool & Jungle Relaxation"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Complimentary Full-Body Balinese Massage Treatment"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Candlelight Dinner & Heart Circle"
+              }
+            ]
+          },
+          {
+            "dayNumber": 3,
+            "dayLabel": "Day 3 Schedule",
+            "title": "Morning Yoga, Closing Blessing & Departure",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama & Mindfulness Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Morning Energizing Hatha Yoga Practice"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Farewell Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM",
+                "activity": "Closing Blessing Ceremony & Retreat Certificate"
+              },
+              {
+                "time": "12:00 PM",
+                "activity": "Check out with renewed energy and peace"
+              }
+            ]
+          }
+        ],
+        "campusPricing": [
+          {
+            "campus": "Deluxe Garden Villa",
+            "roomType": "Private Room in Campus-I",
+            "features": [
+              "King / Queen Bed with luxury mattress",
+              "Silent Air Conditioning & ceiling fan",
+              "Ensuite Balinese semi-open bathroom",
+              "Private balcony overlooking lush tropical foliage",
+              "Complimentary High-Speed Wi-Fi"
+            ]
+          },
+          {
+            "campus": "Twin Share Comfort",
+            "roomType": "Twin Shared Room in Campus-I",
+            "features": [
+              "Two separate comfortable single beds",
+              "Shared with one retreat companion (same gender)",
+              "Silent Air Conditioning & ensuite bathroom",
+              "Direct tropical garden & pool access",
+              "Complimentary High-Speed Wi-Fi"
+            ]
+          },
+          {
+            "campus": "New Luxury Pool Campus",
+            "roomType": "Private Room in Campus-II",
+            "features": [
+              "Spacious modern private room",
+              "Direct sparkling swimming pool views",
+              "Premium bathroom with rainfall hot shower",
+              "Work desk, safe box & wardrobe",
+              "Peaceful sanctuary location in Ubud"
+            ]
+          }
+        ]
       },
       "bali-7-days": {
         "title": "RETREAT YOGA 7 HARI & 6 MALAM DI UBUD BALI",
@@ -4894,7 +5085,347 @@
         ],
         "badge": "Paling Populer",
         "tagline": "Temukan ketenangan batin melalui perjalanan 7 hari yang mencerahkan di Ubud, ibu kota budaya Bali, di tengah suasananya yang damai.",
-        "heroImageAlt": "Wanita bermeditasi saat matahari terbit di pusat retret Bali"
+        "heroImageAlt": "Wanita bermeditasi saat matahari terbit di pusat retret Bali",
+        "overview": [
+          "Step into your zen zone through an enlightening 7-day journey in the cultural capital of Bali – Ubud amidst its tranquility. Find the Best 7 days yoga retreat in Ubud Bali to achieve your purpose. And you will certainly find the best retreat at YogaGarhi due to our authentic Himalayan teaching lineage, experienced gurus, and peaceful tropical sanctuary.",
+          "Our 7-day retreat is uniquely designed to give you profound holistic rejuvenation. Every single day features daily Hatha Vinyasa yoga, soothing Himalayan pranayama, daily complimentary full-body Balinese massage treatments, and healing modalities like Sound Healing and Reiki. Immerse in sacred temple water purification at Tirta Empul and taste delicious, hygienic plant-based meals prepared with love and Ahimsa."
+        ],
+        "accommodation": {
+          "title": "YogaGarhi Ubud Campus-I & Campus-II",
+          "description": "We offer two tranquil campus sanctuaries in Ubud. Campus-I offers authentic Balinese boutique villas with lush jungle and garden views. Campus-II is our newly opened luxury pool campus featuring contemporary design, private sun balconies, and immediate pool access.",
+          "features": [
+            "Air Conditioning & ceiling fan in all rooms",
+            "Attached semi-open Balinese bathroom with hot rainfall shower",
+            "Large outdoor swimming pool open 10:00 AM to 8:00 PM",
+            "Traditional open-air bamboo yoga shala surrounded by nature",
+            "Complimentary High-Speed Wi-Fi throughout the property",
+            "Daily housekeeping and fresh linens"
+          ]
+        },
+        "meals": {
+          "title": "YogaGarhi Dining – Pure Plant-Based & Ahimsa Nutrition",
+          "description": "At YogaGarhi, we believe that food is a sacred expression of care and one of the most powerful ways to enhance our spirit. What we serve is plant-based meals, prepared with the highest standards of hygiene, cleanliness, and love to support your yoga journey. One of the primary ethical pillars of yoga is Ahimsa, meaning non-violence. By honoring a vegetarian and vegan lifestyle, our kitchen provides clean, easily digestible, and deeply nourishing meals that promote physical vitality and mental clarity.",
+          "types": [
+            "100% Nutritious Vegetarian & Vegan Plant-Based Cuisine",
+            "Daily fresh tropical fruits (papaya, dragon fruit, mango, banana)",
+            "Freshly pressed juices, detox elixirs & Balinese herbal Jamu",
+            "Gluten-Free and dairy-free friendly choices upon request"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "07:00 to 08:00 AM",
+            "activity": "Pranayama & Meditation",
+            "description": "Centering breathwork and morning silence."
+          },
+          {
+            "time": "08:00 to 09:00 AM",
+            "activity": "Hatha Vinyasa Yoga",
+            "description": "Dynamic, mindful alignment flow."
+          },
+          {
+            "time": "09:30 AM",
+            "activity": "Nutritious Breakfast",
+            "description": "Fresh tropical fruit, smoothie bowls, and porridge."
+          },
+          {
+            "time": "11:00 AM to 12:00 PM",
+            "activity": "Healing Session (Sound / Reiki)",
+            "description": "Tibetan singing bowls and energy alignment."
+          },
+          {
+            "time": "12:30 PM",
+            "activity": "Nutritious Lunch",
+            "description": "Vibrant organic vegetarian and vegan cuisine."
+          },
+          {
+            "time": "04:00 to 05:00 PM",
+            "activity": "Balinese Massage Treatment",
+            "description": "Daily 60-min complimentary full-body traditional massage."
+          },
+          {
+            "time": "07:00 PM",
+            "activity": "Wholesome Dinner",
+            "description": "Nourishing dinner prepared with Ahimsa love."
+          }
+        ],
+        "dayByDaySchedule": [
+          {
+            "dayNumber": 1,
+            "dayLabel": "Day 1 Schedule",
+            "title": "Check-In, Welcome & Balinese Massage",
+            "items": [
+              {
+                "time": "12:00 PM",
+                "activity": "Check in & Fresh Welcome Young Coconut"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Delicious Plant-Based Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "05:30 PM – 06:30 PM",
+                "activity": "Welcome Circle & Twilight Gentle Stretch"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Nutritious Vegetarian / Vegan Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 2,
+            "dayLabel": "Day 2 Schedule",
+            "title": "Yoga, Sound Healing & Spa Treatment",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Nutritious & Delicious Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:00 PM",
+                "activity": "Sound Healing Session (Tibetan Singing Bowls)"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Plant-Based Organic Lunch"
+              },
+              {
+                "time": "02:00 PM – 04:00 PM",
+                "activity": "Pool Relaxation, Reading & Jungle Leisure"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Wholesome Sattvic Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 3,
+            "dayLabel": "Day 3 Schedule",
+            "title": "Reiki Healing, Energy Flow & Massage",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Nourishing Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:00 PM",
+                "activity": "Reiki Healing & Energy Balancing Session"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Nutritious Plant-Based Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "05:30 PM – 06:30 PM",
+                "activity": "Restorative Yin Yoga & Yoga Nidra"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Nutritious Vegetarian / Vegan Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 4,
+            "dayLabel": "Day 4 Schedule",
+            "title": "Sacred Temple Water Blessing Excursion",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama & Gentle Morning Practice"
+              },
+              {
+                "time": "08:00 AM",
+                "activity": "Hearty Breakfast"
+              },
+              {
+                "time": "09:30 AM – 01:30 PM",
+                "activity": "Sacred Melukat Water Purification Temple Tour (Tirta Empul)"
+              },
+              {
+                "time": "01:30 PM",
+                "activity": "Fresh Lunch at Sanctuary"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Nutritious Dinner & Quiet Integration"
+              }
+            ]
+          },
+          {
+            "dayNumber": 5,
+            "dayLabel": "Day 5 Schedule",
+            "title": "Sound Healing, Vinyasa & Deep Rest",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Nutritious Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:00 PM",
+                "activity": "Sound Healing & Breath Alignment Session"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Plant-Based Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Nutritious Vegetarian / Vegan Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 6,
+            "dayLabel": "Day 6 Schedule",
+            "title": "Culture Workshop, Farewell Kirtan & Celebration",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Nutritious Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:30 PM",
+                "activity": "Balinese Herbal Offering (Canang Sari) & Culture Session"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Plant-Based Organic Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "06:00 PM",
+                "activity": "Candlelight Kirtan Chanting & Farewell Celebration"
+              },
+              {
+                "time": "07:30 PM",
+                "activity": "Special Feast Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 7,
+            "dayLabel": "Day 7 Schedule",
+            "title": "Morning Yoga, Closing Blessing & Check-Out",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Farewell Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM",
+                "activity": "Closing Blessing Ceremony & Certificate Presentation"
+              },
+              {
+                "time": "12:00 PM",
+                "activity": "Check out with rejuvenated body, mind, and spirit"
+              }
+            ]
+          }
+        ],
+        "campusPricing": [
+          {
+            "campus": "Deluxe Garden Villa",
+            "roomType": "Private Room in Campus-I",
+            "features": [
+              "King / Queen Bed with plush luxury mattress",
+              "Silent Air Conditioning & ceiling fan",
+              "Ensuite semi-open Balinese bathroom with hot rainfall shower",
+              "Private balcony overlooking tropical palm gardens",
+              "Daily housekeeping, fresh organic towels & linens",
+              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+            ]
+          },
+          {
+            "campus": "Twin Share Comfort",
+            "roomType": "Twin Shared Room in Campus-I",
+            "features": [
+              "Two comfortable single beds for two students (same gender)",
+              "Ensuite spacious bathroom with hot water shower",
+              "Silent Air Conditioning & tropical garden view",
+              "Safety locker, wardrobe & luggage storage",
+              "Perfect for friends or solo travelers seeking companion value",
+              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+            ]
+          },
+          {
+            "campus": "New Luxury Pool Campus",
+            "roomType": "Private Room in Campus-II",
+            "features": [
+              "Brand new boutique private room overlooking swimming pool",
+              "Modern Balinese design with teakwood finishes",
+              "Silent Air Conditioning & luxury ensuite bath",
+              "Writing desk, reading lounge & private terrace",
+              "Direct steps to outdoor swimming pool and sun loungers",
+              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+            ]
+          }
+        ]
       },
       "bali-14-days": {
         "title": "RETREAT YOGA 14 HARI & 13 MALAM DI UBUD BALI",
@@ -4934,7 +5465,308 @@
         ],
         "badge": "Imersi Mendalam",
         "tagline": "Alami transformasi hidup selama dua minggu di Ubud, di tengah ketenangan hutan dan praktik sadhana yang autentik.",
-        "heroImageAlt": "Shala yoga yang tenang di tengah sawah Bali"
+        "heroImageAlt": "Shala yoga yang tenang di tengah sawah Bali",
+        "overview": [
+          "Two weeks in Bali gives your mind, nervous system, and body the luxury of time – allowing you to truly decompress, heal chronic fatigue, and establish a profound yoga and meditation habit that lasts forever.",
+          "Our 14-day retreat in Ubud Bali features 12 complimentary full-body Balinese massages, multiple Sound Healing and Reiki sessions, deep Himalayan pranayama, alignment masterclasses, sacred water temple ceremonies, and exquisite plant-based dining."
+        ],
+        "accommodation": {
+          "title": "YogaGarhi Ubud Campus-I & Campus-II",
+          "description": "Experience your two-week transformation in complete comfort. Choose between Campus-I (Deluxe Garden Villa with traditional Balinese stonework) and Campus-II (New Luxury Pool Campus with modern aesthetic, pool views, and expansive sun deck).",
+          "features": [
+            "Air Conditioning & ceiling fan in all rooms",
+            "Attached semi-open Balinese bathroom with hot rainfall shower",
+            "Large outdoor swimming pool open 10:00 AM to 8:00 PM",
+            "Traditional open-air bamboo yoga shala surrounded by nature",
+            "Complimentary High-Speed Wi-Fi throughout the property",
+            "Daily housekeeping and fresh linens"
+          ]
+        },
+        "meals": {
+          "title": "YogaGarhi Dining – Pure Plant-Based & Ahimsa Nutrition",
+          "description": "At YogaGarhi, we believe that food is a sacred expression of care and one of the most powerful ways to enhance our spirit. What we serve is plant-based meals, prepared with the highest standards of hygiene, cleanliness, and love to support your yoga journey. One of the primary ethical pillars of yoga is Ahimsa, meaning non-violence. By honoring a vegetarian and vegan lifestyle, our kitchen provides clean, easily digestible, and deeply nourishing meals that promote physical vitality and mental clarity.",
+          "types": [
+            "100% Nutritious Vegetarian & Vegan Plant-Based Cuisine",
+            "Daily fresh tropical fruits (papaya, dragon fruit, mango, banana)",
+            "Freshly pressed juices, detox elixirs & Balinese herbal Jamu",
+            "Gluten-Free and dairy-free friendly choices upon request"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "07:00 to 08:00 AM",
+            "activity": "Pranayama & Meditation",
+            "description": "Deep breathwork and Himalayan stillness."
+          },
+          {
+            "time": "08:00 to 09:00 AM",
+            "activity": "Hatha Vinyasa Yoga",
+            "description": "Dynamic, mindful alignment practice."
+          },
+          {
+            "time": "09:30 AM",
+            "activity": "Nutritious Breakfast",
+            "description": "Fresh tropical fruit, smoothie bowls, and porridge."
+          },
+          {
+            "time": "11:00 AM to 12:00 PM",
+            "activity": "Healing Session (Sound / Reiki)",
+            "description": "Tibetan singing bowls and energy alignment."
+          },
+          {
+            "time": "12:30 PM",
+            "activity": "Nutritious Lunch",
+            "description": "Vibrant organic vegetarian and vegan cuisine."
+          },
+          {
+            "time": "04:00 to 05:00 PM",
+            "activity": "Balinese Massage Treatment",
+            "description": "Daily 60-min complimentary full-body traditional massage."
+          },
+          {
+            "time": "07:00 PM",
+            "activity": "Wholesome Dinner",
+            "description": "Nourishing dinner prepared with Ahimsa love."
+          }
+        ],
+        "dayByDaySchedule": [
+          {
+            "dayNumber": 1,
+            "dayLabel": "Day 1 Schedule",
+            "title": "Check-In, Welcome & Balinese Massage",
+            "items": [
+              {
+                "time": "12:00 PM",
+                "activity": "Check in & Fresh Welcome Young Coconut"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Delicious Plant-Based Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "05:30 PM – 06:30 PM",
+                "activity": "Welcome Circle & Twilight Gentle Stretch"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Nutritious Vegetarian / Vegan Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 2,
+            "dayLabel": "Day 2 Schedule",
+            "title": "Hatha Flow, Sound Healing & Spa Care",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Nutritious & Delicious Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:00 PM",
+                "activity": "Sound Healing Session (Tibetan Singing Bowls)"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Plant-Based Organic Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Wholesome Sattvic Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 3,
+            "dayLabel": "Day 3 Schedule",
+            "title": "Reiki Energy Healing & Yin Yoga",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama Breathwork & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Flow"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Nourishing Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:00 PM",
+                "activity": "Reiki Healing & Energy Balancing"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Nutritious Plant-Based Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "05:30 PM – 06:30 PM",
+                "activity": "Restorative Yin Yoga"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Nutritious Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 4,
+            "dayLabel": "Day 4 Schedule",
+            "title": "Sacred Water Temple Excursion (Tirta Empul)",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Pranayama & Gentle Stretch"
+              },
+              {
+                "time": "08:00 AM",
+                "activity": "Hearty Breakfast"
+              },
+              {
+                "time": "09:30 AM – 01:30 PM",
+                "activity": "Sacred Melukat Water Purification Temple Tour"
+              },
+              {
+                "time": "01:30 PM",
+                "activity": "Fresh Lunch at Sanctuary"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Full-Body Complimentary Balinese Massage Treatment"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Nutritious Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 5,
+            "dayLabel": "Days 5–13",
+            "title": "Deep Sadhana, Sound Baths, Massages & Waterfall Excursions",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Advanced Pranayama Breathwork & Silent Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Hatha Vinyasa Yoga Alignment & Sequencing"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Abundant Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM – 12:00 PM",
+                "activity": "Alternating Sound Baths, Reiki & Philosophy Workshops"
+              },
+              {
+                "time": "12:30 PM",
+                "activity": "Gourmet Organic Plant-Based Lunch"
+              },
+              {
+                "time": "04:00 PM – 05:00 PM",
+                "activity": "Daily Complimentary Full-Body Balinese Massage"
+              },
+              {
+                "time": "05:30 PM – 06:30 PM",
+                "activity": "Sunset Yin Yoga / Yoga Nidra / Candlelight Kirtan"
+              },
+              {
+                "time": "07:00 PM",
+                "activity": "Wholesome Community Dinner"
+              }
+            ]
+          },
+          {
+            "dayNumber": 14,
+            "dayLabel": "Day 14 Schedule",
+            "title": "Closing Puja, Blessings & Check-Out",
+            "items": [
+              {
+                "time": "07:00 AM – 08:00 AM",
+                "activity": "Final Celebration Pranayama & Meditation"
+              },
+              {
+                "time": "08:00 AM – 09:00 AM",
+                "activity": "Heart-Opening Hatha Yoga"
+              },
+              {
+                "time": "09:30 AM",
+                "activity": "Celebration Tropical Breakfast"
+              },
+              {
+                "time": "11:00 AM",
+                "activity": "Closing Fire Blessing & Certificate Presentation"
+              },
+              {
+                "time": "12:00 PM",
+                "activity": "Check out with lifelong transformation"
+              }
+            ]
+          }
+        ],
+        "campusPricing": [
+          {
+            "campus": "Deluxe Garden Villa",
+            "roomType": "Private Room in Campus-I",
+            "features": [
+              "King / Queen Bed with plush luxury mattress",
+              "Silent Air Conditioning & ceiling fan",
+              "Ensuite semi-open Balinese bathroom with hot rainfall shower",
+              "Private balcony overlooking tropical palm gardens",
+              "Daily housekeeping, fresh organic towels & linens",
+              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+            ]
+          },
+          {
+            "campus": "Twin Share Comfort",
+            "roomType": "Twin Shared Room in Campus-I",
+            "features": [
+              "Two comfortable single beds for two students (same gender)",
+              "Ensuite spacious bathroom with hot water shower",
+              "Silent Air Conditioning & tropical garden view",
+              "Safety locker, wardrobe & luggage storage",
+              "Ideal for two friends or solo travelers seeking shared value",
+              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+            ]
+          },
+          {
+            "campus": "New Luxury Pool Campus",
+            "roomType": "Private Room in Campus-II",
+            "features": [
+              "Brand new boutique private room overlooking swimming pool",
+              "Modern Balinese design with teakwood finishes",
+              "Silent Air Conditioning & luxury ensuite bath",
+              "Writing desk, reading lounge & private terrace",
+              "Direct steps to outdoor swimming pool and sun loungers",
+              "Complimentary High-Speed Wi-Fi anywhere in Campus"
+            ]
+          }
+        ]
       },
       "rishikesh-3-days": {
         "title": "Retreat Yoga Akhir Pekan Himalaya 3 Hari di Rishikesh",
@@ -4963,7 +5795,72 @@
         ],
         "badge": "Penyegaran Cepat",
         "tagline": "Isi ulang energi spiritual di akhir pekan di ibu kota yoga dunia, di tepi Sungai Gangga yang suci.",
-        "heroImageAlt": "Latihan yoga menghadap Sungai Gangga yang suci di Rishikesh"
+        "heroImageAlt": "Latihan yoga menghadap Sungai Gangga yang suci di Rishikesh",
+        "overview": [
+          "Escape to the foothills of the mighty Himalayas for a transformative weekend retreat in Rishikesh, India. Situated where the sacred river Ganges emerges into the plains, Rishikesh has been charged with spiritual energy for millennia.",
+          "Our 3-day retreat offers authentic classical Hatha yoga, traditional pranayama passed down by Himalayan masters, and attendance at the world-renowned evening Ganga Aarti ceremony."
+        ],
+        "accommodation": {
+          "title": "Peaceful Ashram Sanctuary in Tapovan",
+          "description": "Located away from city traffic in the spiritual enclave of Tapovan, our rooms feature clean private bathrooms, mountain-view balconies, high-speed Wi-Fi, and air conditioning.",
+          "features": [
+            "Attached modern bathroom with hot water",
+            "Balcony with Himalayan green views",
+            "Rooftop yoga shala overlooking the mountains",
+            "Elevator & Wi-Fi access"
+          ]
+        },
+        "meals": {
+          "title": "Authentic Himalayan Sattvic Cuisine",
+          "description": "Prepared following ancient Ayurvedic guidelines to soothe the nervous system, nourish the doshas, and promote lightness of body.",
+          "types": [
+            "Pure vegetarian and vegan dishes",
+            "Freshly ground spices and herbs",
+            "Digestive herbal teas & golden milk"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "06:00 AM",
+            "activity": "Himalayan Sunrise Meditation",
+            "description": "Chanting of Gayatri Mantra and pranayama as the sun rises over the peaks."
+          },
+          {
+            "time": "06:45 AM",
+            "activity": "Classical Hatha Asana Practice",
+            "description": "Traditional postures held with steady breath and focus."
+          },
+          {
+            "time": "08:30 AM",
+            "activity": "Ayurvedic Breakfast",
+            "description": "Fresh seasonal fruits, warm porridge, herbal tea, and Indian breakfast staples."
+          },
+          {
+            "time": "10:30 AM",
+            "activity": "Yogic Philosophy & Self-Inquiry",
+            "description": "Introduction to the Eight Limbs of Yoga (Ashtanga) in daily life."
+          },
+          {
+            "time": "01:00 PM",
+            "activity": "Sattvic Lunch & Rest",
+            "description": "Nutritious balanced lunch followed by quiet contemplation."
+          },
+          {
+            "time": "03:30 PM",
+            "activity": "Ayurvedic Abhyanga Therapy",
+            "description": "Traditional full-body warm herbal oil massage."
+          },
+          {
+            "time": "05:30 PM",
+            "activity": "Evening Ganga Aarti Pilgrimage",
+            "description": "Experience the mesmerizing lamps, bells, and chants on the banks of Ganga."
+          },
+          {
+            "time": "08:00 PM",
+            "activity": "Nourishing Dinner",
+            "description": "Warm comforting vegetarian meal and peaceful rest."
+          }
+        ]
       },
       "rishikesh-7-days": {
         "title": "Retreat Yoga & Meditasi Sungai Gangga Suci 7 Hari di Rishikesh",
@@ -4993,7 +5890,82 @@
         ],
         "badge": "Paling Populer",
         "tagline": "Rasakan energi suci Himalaya dan Sungai Gangga untuk pemulihan spiritual yang mendalam.",
-        "heroImageAlt": "Bermeditasi di atas bebatuan di tepi Sungai Gangga yang suci di Rishikesh"
+        "heroImageAlt": "Bermeditasi di atas bebatuan di tepi Sungai Gangga yang suci di Rishikesh",
+        "overview": [
+          "Spend a full week in the spiritual haven of Rishikesh, where sages and yogis have meditated for centuries. This 7-day retreat is a deep dive into authentic yogic living designed to clear emotional clutter and build lasting spiritual strength.",
+          "Enjoy daily sunrise pranayama overlooking the mountain ridges, classical Hatha & dynamic Vinyasa, holy riverbank meditations, traditional Ayurvedic massages, and an inspiring sunrise trek to Kunjapuri Temple."
+        ],
+        "accommodation": {
+          "title": "Himalayan Foothills Sanctuary",
+          "description": "Quiet, well-ventilated rooms with private balconies, ensuite modern bathrooms, clean white linens, air conditioning, and peaceful rooftop yoga facilities.",
+          "features": [
+            "Air conditioning and heating",
+            "Private balcony with mountain views",
+            "Hot water shower 24 hours",
+            "Peaceful rooftop with panoramic Himalayan vistas"
+          ]
+        },
+        "meals": {
+          "title": "Mindful Ayurvedic Nutrition",
+          "description": "Cooked with organic Himalayan grains, fresh lentils, garden vegetables, and ghee, completely free from onion, garlic, and processed ingredients.",
+          "types": [
+            "Pure Sattvic vegetarian cuisine",
+            "Vegan and dairy-free options available",
+            "Digestive spices: Cumin, coriander, turmeric, fennel"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "06:00 AM",
+            "activity": "Shatkarma & Jal Neti Cleansing",
+            "description": "Optional traditional nasal cleansing and eye exercises."
+          },
+          {
+            "time": "06:30 AM",
+            "activity": "Pranayama & Himalayan Dhyana",
+            "description": "Prana expansion, breath retention, and silent meditation."
+          },
+          {
+            "time": "07:30 AM",
+            "activity": "Classical Hatha Yoga",
+            "description": "Alignment-focused postures to build stamina and balance."
+          },
+          {
+            "time": "09:15 AM",
+            "activity": "Ayurvedic Breakfast",
+            "description": "Warm porridge, fresh papaya, spiced nuts, and herbal infusions."
+          },
+          {
+            "time": "11:00 AM",
+            "activity": "Yoga Philosophy & Bhagavad Gita Insights",
+            "description": "Living with wisdom, non-attachment, and inner peace."
+          },
+          {
+            "time": "01:00 PM",
+            "activity": "Healthy Sattvic Lunch",
+            "description": "Lentil soups (dahl), organic rice, steamed greens, and chapatis."
+          },
+          {
+            "time": "03:30 PM",
+            "activity": "Ayurvedic Therapy / Rest",
+            "description": "Shirodhara oil stream therapy for calming the mind."
+          },
+          {
+            "time": "05:00 PM",
+            "activity": "Sunset Riverbank Meditation & Asana",
+            "description": "Gentle stretches and meditation beside Mother Ganga."
+          },
+          {
+            "time": "07:00 PM",
+            "activity": "Ganga Aarti Ceremony or Kirtan",
+            "description": "Soul-stirring devotional music and river blessing."
+          },
+          {
+            "time": "08:15 PM",
+            "activity": "Community Dinner",
+            "description": "Warm comforting meal and bedtime herbal milk."
+          }
+        ]
       },
       "rishikesh-14-days": {
         "title": "Retreat Yoga & Sadhana Ashram Himalaya 14 Hari di Rishikesh",
@@ -5023,7 +5995,87 @@
         ],
         "badge": "Imersi Mendalam",
         "tagline": "Imersi autentik selama dua minggu dalam sadhana yoga klasik, keheningan batin, dan penguasaan diri ala Himalaya.",
-        "heroImageAlt": "Yogi bermeditasi di ashram Himalaya di Rishikesh"
+        "heroImageAlt": "Yogi bermeditasi di ashram Himalaya di Rishikesh",
+        "overview": [
+          "For seekers ready for genuine inner change, our 14-day Himalayan Sadhana in Rishikesh is an unforgettable spiritual journey. Two weeks in this sacred valley creates the spaciousness needed to peel back layers of mental conditioning and experience profound clarity.",
+          "Under the guidance of master yogacharyas, you will develop a steadfast self-practice, learn traditional cleansing kriyas, receive regular Ayurvedic body therapies, and visit secluded cave hermitages where saints have sat for centuries."
+        ],
+        "accommodation": {
+          "title": "Spiritual Tapovan Ashram Sanctuary",
+          "description": "Bright, airy, clean rooms designed to foster inner tranquility, featuring private modern bathrooms, scenic mountain balconies, air conditioning, and quiet meditation spaces.",
+          "features": [
+            "Private balcony with Himalayan valley views",
+            "Attached western bathroom with hot water",
+            "Rooftop yoga shala overlooking mountains",
+            "Free high-speed fiber Wi-Fi"
+          ]
+        },
+        "meals": {
+          "title": "Ayurvedic Vitality Dining",
+          "description": "Seasonal, freshly cooked organic meals created by trained ashram chefs to support vitality, deep detox, and mental peace.",
+          "types": [
+            "100% Vegetarian and Vegan options",
+            "Zero refined sugars or preservatives",
+            "Therapeutic digestive herbal teas provided all day"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "05:45 AM",
+            "activity": "Wake Up & Herbal Tea",
+            "description": "Tulsi-ginger tea to awaken the digestive fire."
+          },
+          {
+            "time": "06:15 AM",
+            "activity": "Shatkarma & Cleansing Kriyas",
+            "description": "Jal Neti, Kapalabhati, and eye cleansing."
+          },
+          {
+            "time": "06:45 AM",
+            "activity": "Pranayama & Chanting",
+            "description": "Vedic mantras and breath retention practices."
+          },
+          {
+            "time": "07:45 AM",
+            "activity": "Dynamic & Classical Asana",
+            "description": "Deep posture alignment, breath synchronization, and joint opening."
+          },
+          {
+            "time": "09:30 AM",
+            "activity": "Nourishing Breakfast",
+            "description": "Fresh local fruit, warm spiced porridge, and Ayurvedic bread."
+          },
+          {
+            "time": "11:00 AM",
+            "activity": "Patanjali Sutras & Practical Philosophy",
+            "description": "Deconstructing the nature of the mind and overcoming mental patterns."
+          },
+          {
+            "time": "01:00 PM",
+            "activity": "Sattvic Lunch & Self-Study",
+            "description": "Balanced meal followed by mindful journaling or rest."
+          },
+          {
+            "time": "04:00 PM",
+            "activity": "Ayurvedic Treatment or Excursion",
+            "description": "Scheduled therapeutic massages or temple cave visit."
+          },
+          {
+            "time": "05:30 PM",
+            "activity": "Gentle Yin & Yoga Nidra",
+            "description": "Subtle body awareness and deep psychic sleep."
+          },
+          {
+            "time": "07:00 PM",
+            "activity": "Evening Ganga Aarti or Satsang",
+            "description": "Q&A discussions with teachers and devotional singing."
+          },
+          {
+            "time": "08:15 PM",
+            "activity": "Dinner & Noble Silence",
+            "description": "Light dinner and transition into mindful nighttime silence."
+          }
+        ]
       },
       "varkala-3-days": {
         "title": "Retreat Yoga Semilir Angin Laut 3 Hari di Varkala",
@@ -5052,7 +6104,72 @@
         ],
         "badge": "Penyegaran Cepat",
         "tagline": "Retret akhir pekan yang menyegarkan di pesisir, di atas tebing merah Varkala yang memukau di Kerala.",
-        "heroImageAlt": "Tebing merah dan matahari terbenam di laut Varkala, Kerala"
+        "heroImageAlt": "Tebing merah dan matahari terbenam di laut Varkala, Kerala",
+        "overview": [
+          "Perched along the stunning red laterite cliffs of the Arabian Sea, Varkala is one of India’s most breathtaking natural wellness sanctuaries. Here, the fresh salty ocean breeze and tropical coconut groves create the ideal environment to release stress and recalibrate your senses.",
+          "Our 3-day weekend retreat combines morning sunrise yoga facing the ocean, gentle sunset Yin yoga, one authentic Kerala Ayurvedic oil massage, and mouthwatering South Indian vegetarian delicacies."
+        ],
+        "accommodation": {
+          "title": "Boutique Coastal Retreat near Varkala Cliff",
+          "description": "Nestled amidst swaying palm trees just a short stroll from the main cliff, our rooms provide air conditioning, private balconies, clean ensuite bathrooms, and serene sea breeze.",
+          "features": [
+            "Air conditioning and ceiling fan",
+            "Private veranda with garden or sea view",
+            "Ensuite bathroom with modern fittings",
+            "Swimming pool & shaded hammocks"
+          ]
+        },
+        "meals": {
+          "title": "Flavors of Kerala & Ayurvedic Healing",
+          "description": "Delight in authentic Kerala plant-based cooking featuring fresh coconuts, turmeric, curry leaves, and farm-grown spices known for deep cellular nourishment.",
+          "types": [
+            "Traditional Kerala vegetarian meals",
+            "Vegan and gluten-free friendly",
+            "Fresh young coconuts & spiced buttermilk"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "06:30 AM",
+            "activity": "Oceanfront Sunrise Pranayama",
+            "description": "Deep breathwork absorbing the negative ions from ocean waves."
+          },
+          {
+            "time": "07:15 AM",
+            "activity": "Invigorating Morning Vinyasa",
+            "description": "Flowing movement to open the hips, spine, and shoulders."
+          },
+          {
+            "time": "08:45 AM",
+            "activity": "Coastal Ayurvedic Breakfast",
+            "description": "Fresh tropical fruits, idlis, coconut chutney, fresh juices, and herbal tea."
+          },
+          {
+            "time": "10:30 AM",
+            "activity": "Free Time & Beach Exploration",
+            "description": "Relax on Papanasam beach or explore the charming cliffside boutique cafes."
+          },
+          {
+            "time": "01:00 PM",
+            "activity": "Traditional Kerala Lunch",
+            "description": "Nutritious coastal vegetarian meal served with red rice and coconut curries."
+          },
+          {
+            "time": "03:30 PM",
+            "activity": "Ayurvedic Rejuvenation Massage",
+            "description": "Warm herbal oils tailored to balance your body constitution."
+          },
+          {
+            "time": "05:30 PM",
+            "activity": "Sunset Yin Yoga & Sound Waves",
+            "description": "Gentle restorative stretches as the sun dips into the Arabian Sea."
+          },
+          {
+            "time": "07:30 PM",
+            "activity": "Dinner by Candlelight",
+            "description": "Wholesome dinner and warm evening conversation."
+          }
+        ]
       },
       "varkala-7-days": {
         "title": "Retreat Yoga Pantai & Ayurveda 7 Hari di Varkala, Kerala",
@@ -5083,7 +6200,72 @@
         ],
         "badge": "Paling Populer",
         "tagline": "Seimbangkan dosha Anda dengan Ayurveda Kerala yang autentik, yoga di tepi tebing, dan ketenangan samudra.",
-        "heroImageAlt": "Latihan yoga di atas tebing menghadap laut di Varkala, Kerala"
+        "heroImageAlt": "Latihan yoga di atas tebing menghadap laut di Varkala, Kerala",
+        "overview": [
+          "Kerala is globally renowned as the authentic birthplace of Ayurveda. Our 7-day retreat in Varkala merges the timeless wisdom of traditional yoga with classical Kerala Ayurvedic therapies to rejuvenate your entire being.",
+          "Wake up to the sound of crashing waves, practice invigorating multi-style asana and breathwork on our oceanview deck, receive personalized Ayurvedic body therapies, and take a peaceful canoe tour through Kerala’s famous emerald backwaters."
+        ],
+        "accommodation": {
+          "title": "Coastal Haven by the Cliffs",
+          "description": "Charming, eco-conscious rooms surrounded by tropical foliage, featuring air conditioning, ensuite modern bathrooms, solar water heating, and private sit-outs.",
+          "features": [
+            "Air conditioning and high-speed Wi-Fi",
+            "Private sit-out overlooking tropical gardens",
+            "Swimming pool with sun loungers",
+            "Quiet yoga deck with ocean breeze"
+          ]
+        },
+        "meals": {
+          "title": "Ayurvedic Dosha-Balancing Diet",
+          "description": "Prepared strictly according to Ayurvedic healing principles to restore gut health, eliminate toxins (Ama), and revitalize skin glow.",
+          "types": [
+            "Pure vegetarian and vegan dishes",
+            "Gluten-free and dairy-free friendly",
+            "Freshly pressed organic juices & herbal infusions"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "06:30 AM",
+            "activity": "Pranayama & Ocean Meditation",
+            "description": "Prana awakening overlooking the radiant morning Arabian Sea."
+          },
+          {
+            "time": "07:15 AM",
+            "activity": "Morning Hatha-Vinyasa Flow",
+            "description": "Joint-strengthening and energizing sequence."
+          },
+          {
+            "time": "09:00 AM",
+            "activity": "Ayurvedic Breakfast",
+            "description": "Fresh tropical fruits, appams, fresh fruit juices, and digestive teas."
+          },
+          {
+            "time": "11:00 AM",
+            "activity": "Ayurvedic Doctor Consultation / Workshop",
+            "description": "Learn your personal Prakriti (Vata, Pitta, Kapha) and lifestyle medicine."
+          },
+          {
+            "time": "01:00 PM",
+            "activity": "Sattvic Coastal Lunch",
+            "description": "Freshly prepared traditional Kerala Sadya-inspired dishes."
+          },
+          {
+            "time": "03:00 PM",
+            "activity": "Ayurvedic Treatment Session",
+            "description": "Kizhi herbal pouch therapy or warm oil Shirodhara."
+          },
+          {
+            "time": "05:00 PM",
+            "activity": "Gentle Sunset Restorative & Sound Healing",
+            "description": "Deep calming stretches as the sea breeze cools down."
+          },
+          {
+            "time": "07:30 PM",
+            "activity": "Gourmet Dinner & Beach Stroll",
+            "description": "Warm comforting dinner and optional moonlit walk along the cliff."
+          }
+        ]
       },
       "varkala-14-days": {
         "title": "Imersi Penyembuhan Ayurveda & Yoga Lengkap 14 Hari di Varkala",
@@ -5114,12 +6296,213 @@
         ],
         "badge": "Imersi Mendalam",
         "tagline": "Transformasi tubuh menyeluruh selama dua minggu: detoks dan penyegaran yogis di pesisir suci Kerala.",
-        "heroImageAlt": "Wanita berlatih yoga saat matahari terbenam di pantai Varkala, Kerala"
+        "heroImageAlt": "Wanita berlatih yoga saat matahari terbenam di pantai Varkala, Kerala",
+        "overview": [
+          "Two weeks in Varkala provides the ideal timeframe for authentic Ayurvedic rejuvenation and deep yogic transformation. When bodywork and mindful movement are practiced consistently over 14 days, the body naturally releases deep-seated stress and resets metabolic harmony.",
+          "This immersion includes continuous monitoring by an Ayurvedic physician, 6 specialized healing treatments, daily classical yoga classes, breath mastery, backwater canoe trips, and pure coastal living."
+        ],
+        "accommodation": {
+          "title": "Tranquil Cliffside Coastal Sanctuary",
+          "description": "Spacious, peaceful suites designed with traditional Kerala architectural aesthetics, featuring air conditioning, ensuite modern bathrooms, private balconies, and lush tropical gardens.",
+          "features": [
+            "Air conditioning and high-speed Wi-Fi",
+            "Private sit-out with garden or pool view",
+            "Swimming pool and open-air wooden yoga deck",
+            "Short walk to beach and cliff cafes"
+          ]
+        },
+        "meals": {
+          "title": "Two-Week Ayurvedic Cellular Rejuvenation",
+          "description": "Carefully planned to cleanse impurities from the digestive tract, re-establish digestive fire (Agni), and promote enduring vitality.",
+          "types": [
+            "100% Ayurvedic vegetarian and vegan diet",
+            "Specialized herbal decoctions (Kashayams)",
+            "Zero processed foods, white sugar, or chemicals"
+          ]
+        },
+        "schedule": [
+          {
+            "time": "06:15 AM",
+            "activity": "Sunrise Breathwork & Japa Meditation",
+            "description": "Early morning ocean meditation as the sun warms the sky."
+          },
+          {
+            "time": "07:00 AM",
+            "activity": "Morning Asana Practice",
+            "description": "Strengthening flow with posture alignment and pranic focus."
+          },
+          {
+            "time": "09:00 AM",
+            "activity": "Wholesome Ayurvedic Breakfast",
+            "description": "Seasonal fruit platters, steamed rice cakes, and herbal digestives."
+          },
+          {
+            "time": "10:30 AM",
+            "activity": "Ayurveda & Lifestyle Workshop",
+            "description": "Understanding herbs, nutrition, and daily rhythm (Dinacharya)."
+          },
+          {
+            "time": "01:00 PM",
+            "activity": "Sattvic Coastal Lunch",
+            "description": "Delicious regional vegetable dishes and organic red rice."
+          },
+          {
+            "time": "03:30 PM",
+            "activity": "Ayurvedic Treatment / Therapy",
+            "description": "Assigned personalized oil therapy or steam bath."
+          },
+          {
+            "time": "05:30 PM",
+            "activity": "Sunset Yin & Yoga Nidra",
+            "description": "Deep nervous system unwinding and conscious sleep guidance."
+          },
+          {
+            "time": "07:30 PM",
+            "activity": "Community Dinner",
+            "description": "Nutritious dinner with retreat guests and teachers."
+          }
+        ]
       }
     },
     "breadcrumbHome": "Beranda",
     "limitedOfferAriaLabel": "Penawaran Spesial",
-    "whatsappPrefill": "Halo YogaGarhi! Saya tertarik memesan {title}. Mohon informasikan ketersediaan dan diskon yang berlaku saat ini."
+    "whatsappPrefill": "Halo YogaGarhi! Saya tertarik memesan {title}. Mohon informasikan ketersediaan dan diskon yang berlaku saat ini.",
+    "heroBadgeBali": "AUTHENTIC YOGIC JOURNEY NEAR UBUD, BALI",
+    "heroBadgeRishikesh": "First Batch: March 2027",
+    "heroBadgeVarkala": "First Batch: July 2027",
+    "daysSuffix": "Days",
+    "yogaStyle": "Yoga Style",
+    "yogaStyleVal": "Hatha & Vinyasa Flow",
+    "startingFrom": "Starting From",
+    "currencyCode": "USD",
+    "reserveYourSeat": "Reserve Your Seat",
+    "yearRoundAvailability": "Year-Round Availability • Start Any Date",
+    "overviewEyebrowBali": "Ubud Sanctuary Immersion",
+    "overviewEyebrowDefault": "Sanctuary Immersion",
+    "offersEyebrow": "Signature Experience",
+    "campusLabels": {
+      "Deluxe Garden Villa": "Deluxe Garden Villa",
+      "Twin Share Comfort": "Twin Share Comfort",
+      "New Luxury Pool Campus": "New Luxury Pool Campus"
+    },
+    "fallbackTwinShare": "Twin Share",
+    "fallbackSharedRoom": "Shared Room",
+    "fallbackSharedDesc": "Shared with another retreat participant. Separate beds.",
+    "fallbackBookShared": "Book Shared",
+    "fallbackPrivateVilla": "Private Villa",
+    "fallbackPrivateRoom": "Private Room",
+    "fallbackPrivateDesc": "Complete privacy with king bed and private terrace.",
+    "fallbackBookPrivate": "Book Private",
+    "diningHeading": "YogaGarhi Dining",
+    "scheduleEyebrow": "Daily Itinerary",
+    "accommodationEyebrowBali": "Peaceful Sanctuary",
+    "accommodationEyebrowDefault": "Accommodation & Campus",
+    "accommodationTitleDefault": "Accommodation & Campus Details",
+    "campusOneLabel": "Campus-I",
+    "campusTwoLabel": "Campus-II",
+    "teachersEyebrow": "Authentic Mentorship",
+    "faqEyebrow": "Got Questions?",
+    "yogaAlliancePrograms": "Yoga Alliance Certified Programs",
+    "crossLinkTitles": {
+      "varkala100": "100-Hour YTT Varkala",
+      "varkala200": "200-Hour YTT Varkala",
+      "varkala300": "300-Hour YTT Varkala",
+      "default100": "100-Hour YTT",
+      "default200": "200-Hour YTT",
+      "default300": "300-Hour YTT"
+    },
+    "crossLinkSrOnly": " about {course} in {loc}",
+    "whatsappAsideAria": "WhatsApp Contact",
+    "whatsappChatAria": "Chat with YogaGarhi on WhatsApp",
+    "locationFullNames": {
+      "bali": "Ubud, Bali, Indonesia",
+      "rishikesh": "Tapovan, Rishikesh, Uttarakhand, India",
+      "varkala": "Varkala Beach & Cliff, Kerala, India"
+    },
+    "teachers": [
+      {
+        "name": "Yogacharya Sachin",
+        "role": "Founder & Spiritual Director",
+        "credentials": "E-RYT 500 • Master in Yogic Science",
+        "bio": "With over 12 years of Himalayan sadhana, Sachin Ji bridges ancient Vedic techniques with modern mindfulness, guiding thousands of international practitioners to profound awakening.",
+        "bioVarkala": "With over 12 years of dedicated yogic sadhana, Sachin Ji bridges ancient Vedic wisdom with modern mindfulness, guiding practitioners to deep somatic restoration.",
+        "specialties": [
+          "Hatha Yoga",
+          "Ashtanga Flow",
+          "Yoga Philosophy"
+        ],
+        "imageAlt": "Yogacharya Sachin"
+      },
+      {
+        "name": "Chanda Ji",
+        "role": "Co-Founder & Lead Mentor",
+        "credentials": "Bhakti & Kriya Yoga Lineage",
+        "bio": "Born into a traditional yogic family, Chanda Ji spent over four decades practicing deep sadhana, inspiring students through gentle alignment, mudras, and devotion.",
+        "specialties": [
+          "Hatha Yoga",
+          "Bhakti Yoga",
+          "Kriya & Breath"
+        ],
+        "imageAlt": "Chanda Ji"
+      },
+      {
+        "name": "Rahul Ji",
+        "role": "Senior Vinyasa Master",
+        "credentials": "E-RYT 500 • Alignment Specialist",
+        "bio": "Known for his fluid sequencing and anatomical precision, Rahul Ji brings vibrant energy to morning flows, making advanced asanas joyful and safe.",
+        "specialties": [
+          "Vinyasa Flow",
+          "Alignment",
+          "Sequencing"
+        ],
+        "imageAlt": "Rahul Ji"
+      },
+      {
+        "name": "Rohit Ji",
+        "role": "Pranayama & Meditation Guru",
+        "credentials": "Traditional Hatha Yogic Scholar",
+        "bio": "Trained at sacred ashrams along the Ganges, Rohit Ji teaches subtle breath mechanics and deep somatic release that melt nervous tension.",
+        "bioVarkala": "Trained in classical yoga and breath sciences, Rohit Ji teaches subtle breath mechanics and deep somatic release that melt nervous tension.",
+        "specialties": [
+          "Pranayama",
+          "Yoga Nidra",
+          "Shatkarma"
+        ],
+        "imageAlt": "Rohit Ji"
+      }
+    ],
+    "galleryItems": [
+      {
+        "title": "Sanctuary Swimming Pool",
+        "desc": "Open daily 10:00 AM – 8:00 PM amidst jungle greenery",
+        "imageAlt": "Sanctuary Swimming Pool"
+      },
+      {
+        "title": "Open-Air Bamboo Yoga Shala",
+        "desc": "High ceilings and natural airflow facing Ubud palms",
+        "imageAlt": "Open-Air Bamboo Yoga Shala"
+      },
+      {
+        "title": "Deluxe Private Garden Suite",
+        "desc": "Plush king bed, silent air conditioning & terrace",
+        "imageAlt": "Deluxe Private Garden Suite"
+      },
+      {
+        "title": "Twin Shared Room Comfort",
+        "desc": "Spacious layout with two separate beds & ensuite bath",
+        "imageAlt": "Twin Shared Room Comfort"
+      },
+      {
+        "title": "Ahimsa Plant-Based Dining",
+        "desc": "Three daily fresh, organic vegan and vegetarian feasts",
+        "imageAlt": "Ahimsa Plant-Based Dining"
+      },
+      {
+        "title": "Sound Healing & Meditation",
+        "desc": "Tibetan singing bowls and sacred vibration therapy",
+        "imageAlt": "Sound Healing & Meditation"
+      }
+    ]
   },
   "yogicEnergy": {
     "metaTitle": "Temukan Energi Yogik Unik Anda",
