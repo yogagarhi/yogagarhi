@@ -183,9 +183,6 @@ export default function YogaAnatomyMasterclass() {
   useEffect(() => {
     setSundayInfo(getUpcomingSunday());
 
-    // Preload Razorpay Checkout Script in background
-    loadRazorpayScript();
-
     // 15-minute countdown loop
     const timer = setInterval(() => {
       setTimeLeft((prev) => {
@@ -212,6 +209,9 @@ export default function YogaAnatomyMasterclass() {
 
   const openBookingModal = () => {
     setIsModalOpen(true);
+    // Fetch Razorpay checkout (~800 KB) only once the visitor shows intent to pay;
+    // it finishes while they fill in the form.
+    loadRazorpayScript();
     setBookingStep("form");
   };
 

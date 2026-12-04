@@ -1,4 +1,5 @@
 "use client";
+import MapFacade from "@/components/common/MapFacade";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { cosDeg, sinDeg } from "@/utils/ornament";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
@@ -4183,14 +4184,9 @@ This is not a transactional relationship — it is a lifelong connection.`}
 
             <div className="max-w-4xl mx-auto">
               <div className="aspect-video rounded-lg overflow-hidden bg-muted shadow-elevated">
-                <iframe
+                <MapFacade
                   src="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+                  heightClass="h-full"
                   title="Yogagarhi Location - Gianyar, Bali"
                 />
               </div>

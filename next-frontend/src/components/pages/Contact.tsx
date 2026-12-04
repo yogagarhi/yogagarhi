@@ -1,5 +1,6 @@
 "use client";
 
+import MapFacade from "@/components/common/MapFacade";
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
@@ -280,28 +281,16 @@ export default function Contact() {
           {/* Map Frame Container */}
           <div className="w-full h-[400px] md:h-[480px] rounded-3xl overflow-hidden border border-border shadow-elevated relative bg-muted">
             {activeCampus === "bali" ? (
-              <iframe
-                title="YogaGarhi Bali Ashram Map"
+              <MapFacade key="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
                 src="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen={false}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="w-full h-full"
+                heightClass="h-full"
+                title="YogaGarhi Bali Ashram Map"
               />
             ) : (
-              <iframe
-                title="YogaGarhi Rishikesh Himalayan Campus Map"
+              <MapFacade key="https://maps.google.com/maps?q=30.1312,78.3245&hl=en&z=15&output=embed"
                 src="https://maps.google.com/maps?q=30.1312,78.3245&hl=en&z=15&output=embed"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen={false}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="w-full h-full"
+                heightClass="h-full"
+                title="YogaGarhi Rishikesh Himalayan Campus Map"
               />
             )}
           </div>
