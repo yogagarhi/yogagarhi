@@ -297,17 +297,17 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex items-center gap-2 text-xs md:text-sm text-stone-500 flex-wrap">
               <li>
-                <Link href={`${linkPrefix}/`} className="hover:text-amber-800 transition-colors">{isEn ? "Home" : (messages?.breadcrumbHome || "Home")}</Link>
+                <Link href={`${linkPrefix}/`} prefetch={false} className="hover:text-amber-800 transition-colors">{isEn ? "Home" : (messages?.breadcrumbHome || "Home")}</Link>
               </li>
               <li>/</li>
               <li>
-                <Link href={`${linkPrefix}/retreat`} className="hover:text-amber-800 transition-colors">
+                <Link href={`${linkPrefix}/retreat`} prefetch={false} className="hover:text-amber-800 transition-colors">
                   {isEn ? "Retreats" : (messages?.breadcrumbRetreats || "Retreats")}
                 </Link>
               </li>
               <li>/</li>
               <li>
-                <Link href={`${linkPrefix}/retreat/${retreat.locationKey}`} className="hover:text-amber-800 transition-colors">
+                <Link href={`${linkPrefix}/retreat/${retreat.locationKey}`} prefetch={false} className="hover:text-amber-800 transition-colors">
                   {isEn ? retreat.locationName : displayName}
                 </Link>
               </li>

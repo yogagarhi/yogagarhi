@@ -66,6 +66,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
                   alt="Varkala red cliffs and Arabian Sea coastline"
                   width={600}
                   height={380}
+                  sizes="(max-width: 1024px) 100vw, 40vw"
                   className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-4">
@@ -86,6 +87,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
                     alt="Beach yoga and meditation at Papanasam beach"
                     width={300}
                     height={200}
+                    sizes="(max-width: 1024px) 50vw, 20vw"
                     className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-3">
@@ -102,6 +104,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
                     alt="Ayurvedic herbs and coastal sunset meditation"
                     width={300}
                     height={200}
+                    sizes="(max-width: 1024px) 50vw, 20vw"
                     className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-3">

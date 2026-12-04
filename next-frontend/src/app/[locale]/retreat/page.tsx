@@ -187,7 +187,7 @@ export default async function RetreatsHubPage({ params }: Props) {
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex items-center justify-center gap-2 text-xs md:text-sm text-muted-foreground">
               <li>
-                <Link href={isEn ? "/" : `/${locale}`} className="hover:text-primary transition-colors">
+                <Link href={isEn ? "/" : `/${locale}`} prefetch={false} className="hover:text-primary transition-colors">
                   {breadcrumbHomeLabel}
                 </Link>
               </li>

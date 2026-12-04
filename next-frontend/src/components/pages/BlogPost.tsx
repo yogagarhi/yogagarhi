@@ -2066,11 +2066,11 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex items-center gap-2 text-xs md:text-sm text-muted-foreground flex-wrap">
               <li>
-                <Link href="/" className="hover:text-primary transition-colors">Home</Link>
+                <Link href="/" prefetch={false} className="hover:text-primary transition-colors">Home</Link>
               </li>
               <li>/</li>
               <li>
-                <Link href="/blogs" className="hover:text-primary transition-colors">Blogs</Link>
+                <Link href="/blogs" prefetch={false} className="hover:text-primary transition-colors">Blogs</Link>
               </li>
               <li>/</li>
               <li className="text-foreground font-semibold line-clamp-1" aria-current="page">

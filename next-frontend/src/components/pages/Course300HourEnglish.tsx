@@ -1540,7 +1540,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                           <Image
                             src={item.image}
                             alt={item.title}
-                            fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                            fill sizes="256px"
                             className="object-cover"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
@@ -2174,7 +2174,6 @@ This is not a transactional relationship — it is a lifelong connection.`}
                 alt="Yoga practice in nature"
                 fill sizes="100vw"
                 className="object-cover"
-                priority
               />
               <div className="absolute inset-0 bg-black/60" />
             </div>

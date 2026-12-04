@@ -207,13 +207,13 @@ export default async function RetreatLocationPage({ params }: Props) {
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex items-center gap-2 text-xs md:text-sm text-stone-500">
               <li>
-                <Link href={isEn ? "/" : `/${locale}`} className="hover:text-amber-800 transition-colors">
+                <Link href={isEn ? "/" : `/${locale}`} prefetch={false} className="hover:text-amber-800 transition-colors">
                   {breadcrumbHomeLabel}
                 </Link>
               </li>
               <li>/</li>
               <li>
-                <Link href={isEn ? "/retreat" : `/${locale}/retreat`} className="hover:text-amber-800 transition-colors">
+                <Link href={isEn ? "/retreat" : `/${locale}/retreat`} prefetch={false} className="hover:text-amber-800 transition-colors">
                   {isEn ? "Retreats" : t("breadcrumbRetreats")}
                 </Link>
               </li>
