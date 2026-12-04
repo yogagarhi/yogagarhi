@@ -1,3 +1,4 @@
+import { CoursePageTemplateLazy as CoursePageTemplate, Course300HourRishikeshEnglishLazy as Course300HourRishikeshEnglish } from "./CoursePageVariants";
 import { BATCHES_300_HOUR_RISHIKESH, CourseBatch } from "@/constants/courseDates";
 import { COURSE_300_HOUR_RISHIKESH_PRICING } from "@/constants/pricing";
 
@@ -11,7 +12,6 @@ export default async function Course300HourRishikesh({
   syllabusSlot?: React.ReactNode;
 } = {}) {
   if (locale === "en") {
-    const Course300HourRishikeshEnglish = (await import("./Course300HourRishikeshEnglish")).default;
     return (
       <Course300HourRishikeshEnglish
         initialBatches={initialBatches}
@@ -20,7 +20,6 @@ export default async function Course300HourRishikesh({
     );
   }
 
-  const CoursePageTemplate = (await import("./CoursePageTemplate")).default;
   return (
     <CoursePageTemplate
       namespace="course300Rishikesh"

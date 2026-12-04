@@ -1,3 +1,4 @@
+import { CoursePageTemplateLazy as CoursePageTemplate, Course200HourVarkalaEnglishLazy as Course200HourVarkalaEnglish } from "./CoursePageVariants";
 import { BATCHES_200_HOUR_VARKALA, CourseBatch } from "@/constants/courseDates";
 
 export default async function Course200HourVarkala({
@@ -10,7 +11,6 @@ export default async function Course200HourVarkala({
   syllabusSlot?: React.ReactNode;
 } = {}) {
   if (locale === "en") {
-    const Course200HourVarkalaEnglish = (await import("./Course200HourVarkalaEnglish")).default;
     return (
       <Course200HourVarkalaEnglish
         initialBatches={initialBatches}
@@ -19,7 +19,6 @@ export default async function Course200HourVarkala({
     );
   }
 
-  const CoursePageTemplate = (await import("./CoursePageTemplate")).default;
   return (
     <CoursePageTemplate
       namespace="course200Varkala"

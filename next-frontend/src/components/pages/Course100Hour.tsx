@@ -1,3 +1,4 @@
+import { CoursePageTemplateLazy as CoursePageTemplate, Course100HourEnglishLazy as Course100HourEnglish } from "./CoursePageVariants";
 import { BATCHES_100_HOUR, CourseBatch } from "@/constants/courseDates";
 
 export default async function Course100Hour({
@@ -10,7 +11,6 @@ export default async function Course100Hour({
   syllabusSlot?: React.ReactNode;
 } = {}) {
   if (locale === "en") {
-    const Course100HourEnglish = (await import("./Course100HourEnglish")).default;
     return (
       <Course100HourEnglish
         initialBatches={initialBatches}
@@ -19,7 +19,6 @@ export default async function Course100Hour({
     );
   }
 
-  const CoursePageTemplate = (await import("./CoursePageTemplate")).default;
   return (
     <CoursePageTemplate
       namespace="course100"
