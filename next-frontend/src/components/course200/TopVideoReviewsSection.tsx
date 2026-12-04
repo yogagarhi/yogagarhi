@@ -29,13 +29,15 @@ export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSe
 
   let localizedReviews = reviews;
   try {
-    const raw = t.raw("topVideoReviews");
-    if (Array.isArray(raw) && raw.length > 0) {
-      localizedReviews = reviews.map((r, i) => ({
-        ...r,
-        role: raw[i]?.role || r.role,
-        quote: raw[i]?.quote || r.quote
-      }));
+    if (typeof (t as any).has === "function" && (t as any).has("topVideoReviews")) {
+      const raw = t.raw("topVideoReviews");
+      if (Array.isArray(raw) && raw.length > 0) {
+        localizedReviews = reviews.map((r, i) => ({
+          ...r,
+          role: raw[i]?.role || r.role,
+          quote: raw[i]?.quote || r.quote
+        }));
+      }
     }
   } catch {}
 
