@@ -1,7 +1,7 @@
 import React from "react";
 import { Award, Users, Star, ShieldCheck, GraduationCap } from "lucide-react";
 import { useLocale } from "next-intl";
-import { TRUST_BADGES_RISHIKESH } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface TrustBadgesRowProps {
   locale?: string;
@@ -15,6 +15,7 @@ export default function TrustBadgesRow({ locale }: TrustBadgesRowProps = {}) {
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { TRUST_BADGES_RISHIKESH } = useLocaleRecords();
   const badges = (isEn ? null : TRUST_BADGES_RISHIKESH[activeLocale || "en"]) || TRUST_BADGES_RISHIKESH.en;
 
   return (

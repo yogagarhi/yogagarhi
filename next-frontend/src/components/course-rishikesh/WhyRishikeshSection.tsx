@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Mountain, Compass } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
-import { WHY_RISHIKESH_TRANSLATIONS } from "@/constants/whyLocationTranslations";
+import { useLocaleRecords } from "#locale-records";
 import { useLocale } from "next-intl";
 
 const rishikeshSurroundings = getCloudinaryImage("rishikesh-surroundings.png");
@@ -22,6 +22,7 @@ export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { WHY_RISHIKESH_TRANSLATIONS } = useLocaleRecords();
   const data = (isEn ? null : WHY_RISHIKESH_TRANSLATIONS[activeLocale || "en"]) || WHY_RISHIKESH_TRANSLATIONS.en;
 
   return (

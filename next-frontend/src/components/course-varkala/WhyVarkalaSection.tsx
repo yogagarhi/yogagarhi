@@ -3,7 +3,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Waves, Sparkles, MapPin, Compass, Landmark, Sun } from "lucide-react";
-import { WHY_VARKALA_TRANSLATIONS } from "@/constants/whyLocationTranslations";
+import { useLocaleRecords } from "#locale-records";
 import { useLocale } from "next-intl";
 
 interface WhyVarkalaSectionProps {
@@ -18,6 +18,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { WHY_VARKALA_TRANSLATIONS } = useLocaleRecords();
   const data = (isEn ? null : WHY_VARKALA_TRANSLATIONS[activeLocale || "en"]) || WHY_VARKALA_TRANSLATIONS.en;
   const pillars = data.pillars || WHY_VARKALA_TRANSLATIONS.en.pillars!;
 

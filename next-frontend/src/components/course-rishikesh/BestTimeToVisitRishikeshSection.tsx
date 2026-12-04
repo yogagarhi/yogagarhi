@@ -2,7 +2,7 @@ import React from "react";
 import { Calendar, Sun, CloudRain, Sparkles, Thermometer } from "lucide-react";
 import { RISHIKESH_SEASONS } from "@/constants/rishikeshCourseData";
 import { useLocale } from "next-intl";
-import { BEST_TIME_TO_VISIT_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface BestTimeToVisitRishikeshSectionProps {
   locale?: string;
@@ -16,6 +16,7 @@ export default function BestTimeToVisitRishikeshSection({ locale }: BestTimeToVi
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { BEST_TIME_TO_VISIT_UI } = useLocaleRecords();
   const ui = (isEn ? null : BEST_TIME_TO_VISIT_UI[activeLocale || "en"]) || BEST_TIME_TO_VISIT_UI.en;
   const seasons = (!isEn && ui.seasonsRishikesh && ui.seasonsRishikesh.length > 0)
     ? ui.seasonsRishikesh.map((s, idx) => ({ ...RISHIKESH_SEASONS[idx], ...s }))

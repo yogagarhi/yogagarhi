@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Clock, Award, MapPin, Waves } from "lucide-react";
 import { useLocale } from "next-intl";
-import { ALSO_AVAILABLE_VARKALA } from "@/constants/alsoAvailableTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface AlsoAvailableInVarkalaSectionProps {
   locale?: string;
@@ -17,6 +17,7 @@ export default function AlsoAvailableInVarkalaSection({ locale }: AlsoAvailableI
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { ALSO_AVAILABLE_VARKALA } = useLocaleRecords();
   const data = (isEn ? null : ALSO_AVAILABLE_VARKALA[activeLocale || "en"]) || ALSO_AVAILABLE_VARKALA.en;
 
   const images = [

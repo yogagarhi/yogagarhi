@@ -2,7 +2,7 @@
 import React from "react";
 import { Users, Sparkles, Waves, Leaf, RefreshCw } from "lucide-react";
 import { useLocale } from "next-intl";
-import { YOGAGARHI_DIFFERENCE_VARKALA } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface YogaGarhiDifferenceVarkalaSectionProps {
   locale?: string;
@@ -16,6 +16,7 @@ export default function YogaGarhiDifferenceVarkalaSection({ locale }: YogaGarhiD
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { YOGAGARHI_DIFFERENCE_VARKALA } = useLocaleRecords();
   const data = (isEn ? null : YOGAGARHI_DIFFERENCE_VARKALA[activeLocale || "en"]) || YOGAGARHI_DIFFERENCE_VARKALA.en;
 
   const icons = [Users, Sparkles, Waves, Leaf, RefreshCw];

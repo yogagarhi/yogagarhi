@@ -2,7 +2,7 @@
 import React from "react";
 import { BookOpen, Brain, Activity, HeartHandshake, Compass, CheckCircle2, Clock, Leaf, Waves, Sun, Sparkles } from "lucide-react";
 import { useLocale } from "next-intl";
-import { STUDY_GUIDE_VARKALA } from "@/constants/courseStudyGuidesTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface VarkalaCourseStudyGuideProps {
   locale?: string;
@@ -16,6 +16,7 @@ export default function VarkalaCourseStudyGuide({ locale }: VarkalaCourseStudyGu
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { STUDY_GUIDE_VARKALA } = useLocaleRecords();
   const data = (isEn ? null : STUDY_GUIDE_VARKALA[activeLocale || "en"]) || STUDY_GUIDE_VARKALA.en;
 
   const icons = [

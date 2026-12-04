@@ -1,7 +1,7 @@
 import React from "react";
 import { Users, Sparkles, GraduationCap, BookOpen, RefreshCw, CheckCircle2 } from "lucide-react";
 import { useLocale } from "next-intl";
-import { YOGAGARHI_DIFFERENCE_RISHIKESH } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface YogaGarhiDifferenceSectionProps {
   locale?: string;
@@ -15,6 +15,7 @@ export default function YogaGarhiDifferenceSection({ locale }: YogaGarhiDifferen
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { YOGAGARHI_DIFFERENCE_RISHIKESH } = useLocaleRecords();
   const data = (isEn ? null : YOGAGARHI_DIFFERENCE_RISHIKESH[activeLocale || "en"]) || YOGAGARHI_DIFFERENCE_RISHIKESH.en;
 
   const icons = [Users, Sparkles, GraduationCap, BookOpen, RefreshCw];

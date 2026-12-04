@@ -1,3 +1,5 @@
+import { pickLocaleRecords } from "@/lib/locale-records/server";
+import { LOCALE_RECORDS_KEY } from "@/lib/locale-records/types";
 import { Metadata } from "next";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import Course200Hour from "@/components/pages/Course200Hour";
@@ -141,6 +143,7 @@ export default async function Page({
 
     const messages: any = await getMessages();
     const courseClientMessages = {
+        [LOCALE_RECORDS_KEY]: pickLocaleRecords(locale),
         course200: messages.course200,
         common: messages.common,
         dialogs: messages.dialogs,

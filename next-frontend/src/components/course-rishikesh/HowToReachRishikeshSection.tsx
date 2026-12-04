@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { Plane, Train, Bus, MapPin, Car, PhoneCall, Check, ExternalLink, ShieldCheck, FileText, CheckCircle2 } from "lucide-react";
 import { RISHIKESH_HOW_TO_REACH_INFO } from "@/constants/rishikeshCourseData";
 import { useLocale } from "next-intl";
-import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 import MapFacade from "@/components/common/MapFacade";
 
 interface HowToReachRishikeshSectionProps {
@@ -19,6 +19,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { HOW_TO_REACH_UI } = useLocaleRecords();
   const ui = (isEn ? null : HOW_TO_REACH_UI[activeLocale || "en"]) || HOW_TO_REACH_UI.en;
   const airItems = (!isEn && ui.airItemsRishikesh && ui.airItemsRishikesh.length > 0) ? ui.airItemsRishikesh : RISHIKESH_HOW_TO_REACH_INFO.air;
   const trainItems = (!isEn && ui.trainItemsRishikesh && ui.trainItemsRishikesh.length > 0) ? ui.trainItemsRishikesh : RISHIKESH_HOW_TO_REACH_INFO.train;

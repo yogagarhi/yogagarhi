@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Check, ArrowRight, TableProperties } from "lucide-react";
 import { COMPARE_VARKALA_COURSES_DATA } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
-import { COMPARE_COURSES_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface CompareVarkalaCoursesTableProps {
   locale?: string;
@@ -18,6 +18,7 @@ export default function CompareVarkalaCoursesTable({ locale }: CompareVarkalaCou
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { COMPARE_COURSES_UI } = useLocaleRecords();
   const ui = (isEn ? null : COMPARE_COURSES_UI[activeLocale || "en"]) || COMPARE_COURSES_UI.en;
   const rows = (!isEn && ui.rowsVarkala && ui.rowsVarkala.length > 0)
     ? ui.rowsVarkala

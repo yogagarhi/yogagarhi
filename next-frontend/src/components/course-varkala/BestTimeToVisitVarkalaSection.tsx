@@ -3,7 +3,7 @@ import React from "react";
 import { Calendar, Sun, CloudRain, Sparkles, Thermometer } from "lucide-react";
 import { VARKALA_SEASONS } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
-import { BEST_TIME_TO_VISIT_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface BestTimeToVisitVarkalaSectionProps {
   locale?: string;
@@ -17,6 +17,7 @@ export default function BestTimeToVisitVarkalaSection({ locale }: BestTimeToVisi
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { BEST_TIME_TO_VISIT_UI } = useLocaleRecords();
   const ui = (isEn ? null : BEST_TIME_TO_VISIT_UI[activeLocale || "en"]) || BEST_TIME_TO_VISIT_UI.en;
   const seasons = (!isEn && ui.seasonsVarkala && ui.seasonsVarkala.length > 0)
     ? ui.seasonsVarkala.map((s, idx) => ({ ...VARKALA_SEASONS[idx], ...s }))

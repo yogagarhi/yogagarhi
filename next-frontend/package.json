@@ -81,5 +81,11 @@
     "puppeteer-core": "^24.43.1",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "imports": {
+    "#locale-records": {
+      "react-server": "./src/lib/locale-records/server.ts",
+      "default": "./src/lib/locale-records/client.ts"
+    }
   }
 }

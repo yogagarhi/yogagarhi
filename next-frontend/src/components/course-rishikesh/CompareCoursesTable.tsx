@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Check, ArrowRight, TableProperties } from "lucide-react";
 import { COMPARE_COURSES_DATA } from "@/constants/rishikeshCourseData";
 import { useLocale } from "next-intl";
-import { COMPARE_COURSES_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface CompareCoursesTableProps {
   locale?: string;
@@ -17,6 +17,7 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { COMPARE_COURSES_UI } = useLocaleRecords();
   const ui = (isEn ? null : COMPARE_COURSES_UI[activeLocale || "en"]) || COMPARE_COURSES_UI.en;
   const rows = (!isEn && ui.rowsRishikesh && ui.rowsRishikesh.length > 0)
     ? ui.rowsRishikesh

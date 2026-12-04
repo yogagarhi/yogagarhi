@@ -2,10 +2,11 @@ import React from "react";
 import { Link } from "@/i18n/routing";
 import { BookOpen, ArrowRight } from "lucide-react";
 import { HELPFUL_GUIDES } from "@/constants/course200Data";
-import { LOCALIZED_HELPFUL_GUIDES } from "@/constants/courseCardTranslations";
+import { useLocaleRecords } from "#locale-records";
 import { useTranslations, useLocale } from "next-intl";
 
 export default function HelpfulGuidesSection() {
+  const { LOCALIZED_HELPFUL_GUIDES } = useLocaleRecords();
   const t = useTranslations("course200");
   const locale = useLocale();
 

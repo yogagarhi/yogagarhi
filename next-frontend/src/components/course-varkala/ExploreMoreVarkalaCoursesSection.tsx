@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, Clock, Award, MapPin, Sparkles } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { useLocale } from "next-intl";
-import { EXPLORE_MORE_COURSES_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 const varkalaCliffShala = getCloudinaryImage("varkala-cliff-shala.jpg");
 const varkalaBeachYoga = getCloudinaryImage("varkala-beach-yoga.jpg");
@@ -25,6 +25,7 @@ export default function ExploreMoreVarkalaCoursesSection({ currentCourse = "200-
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { EXPLORE_MORE_COURSES_UI } = useLocaleRecords();
   const ui = (isEn ? null : EXPLORE_MORE_COURSES_UI[activeLocale || "en"]) || EXPLORE_MORE_COURSES_UI.en;
 
   const allCourses = [

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ArrowRight, Clock, Award, MapPin, Mountain } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { useLocale } from "next-intl";
-import { ALSO_AVAILABLE_RISHIKESH } from "@/constants/alsoAvailableTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 const rishikeshSurroundings = getCloudinaryImage("rishikesh-surroundings.png");
 const groupPose = getCloudinaryImage("group-pose.png");
@@ -22,6 +22,7 @@ export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailabl
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { ALSO_AVAILABLE_RISHIKESH } = useLocaleRecords();
   const data = (isEn ? null : ALSO_AVAILABLE_RISHIKESH[activeLocale || "en"]) || ALSO_AVAILABLE_RISHIKESH.en;
 
   const images = [rishikeshSurroundings, groupPose, warriorSequence];

@@ -1,7 +1,7 @@
 import React from "react";
 import { BookOpen, Brain, Activity, HeartHandshake, Compass, CheckCircle2, Clock } from "lucide-react";
 import { useLocale } from "next-intl";
-import { STUDY_GUIDE_RISHIKESH } from "@/constants/courseStudyGuidesTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface RishikeshCourseStudyGuideProps {
   locale?: string;
@@ -15,6 +15,7 @@ export default function RishikeshCourseStudyGuide({ locale }: RishikeshCourseStu
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { STUDY_GUIDE_RISHIKESH } = useLocaleRecords();
   const data = (isEn ? null : STUDY_GUIDE_RISHIKESH[activeLocale || "en"]) || STUDY_GUIDE_RISHIKESH.en;
 
   const icons = [Activity, Compass, Brain, BookOpen, HeartHandshake];

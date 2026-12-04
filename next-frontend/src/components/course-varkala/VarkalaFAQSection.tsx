@@ -8,7 +8,7 @@ import {
   VARKALA_FAQS_300_HOUR
 } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
-import { FAQS_HEADER_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 import { getLocalizedFaqQuestion } from "@/constants/rvFaqQuestionTranslations";
 
 interface VarkalaFAQSectionProps {
@@ -25,6 +25,7 @@ export default function VarkalaFAQSection({ courseHours = "200", locale }: Varka
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { FAQS_HEADER_UI } = useLocaleRecords();
   const ui = (isEn ? null : FAQS_HEADER_UI[activeLocale || "en"]) || FAQS_HEADER_UI.en;
 
   const faqs: FAQItem[] =

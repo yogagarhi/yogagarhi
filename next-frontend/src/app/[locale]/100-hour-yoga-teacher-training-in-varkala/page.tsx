@@ -1,3 +1,5 @@
+import { pickLocaleRecords } from "@/lib/locale-records/server";
+import { LOCALE_RECORDS_KEY } from "@/lib/locale-records/types";
 import { Metadata } from "next";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 
@@ -151,6 +153,7 @@ export default async function Page({
     } : undefined;
 
     const courseClientMessages = {
+        [LOCALE_RECORDS_KEY]: pickLocaleRecords(locale),
         course100Varkala: messages.course100Varkala,
         course200: course200Shared,
         common: messages.common,

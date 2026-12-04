@@ -3,7 +3,7 @@ import React from "react";
 import { Plane, Clock, MapPin } from "lucide-react";
 import { HOW_TO_REACH } from "@/constants/course200Data";
 import { useLocale } from "next-intl";
-import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 
 interface HowToReachSectionProps {
   locale?: string;
@@ -17,6 +17,7 @@ export default function HowToReachSection({ locale }: HowToReachSectionProps = {
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { HOW_TO_REACH_UI } = useLocaleRecords();
   const ui = (isEn ? null : HOW_TO_REACH_UI[activeLocale || "en"]) || HOW_TO_REACH_UI.en;
 
   // If how to reach is null or unconfirmed, DO NOT RENDER anything

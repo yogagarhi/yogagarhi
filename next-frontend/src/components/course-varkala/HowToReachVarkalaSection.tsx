@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { Plane, Train, Bus, MapPin, Car, PhoneCall, Check, ExternalLink, FileText, CheckCircle2 } from "lucide-react";
 import { VARKALA_HOW_TO_REACH_INFO } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
-import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 import MapFacade from "@/components/common/MapFacade";
 
 interface HowToReachVarkalaSectionProps {
@@ -19,6 +19,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
   } catch (e) {}
 
   const isEn = !activeLocale || activeLocale === "en";
+  const { HOW_TO_REACH_UI } = useLocaleRecords();
   const ui = (isEn ? null : HOW_TO_REACH_UI[activeLocale || "en"]) || HOW_TO_REACH_UI.en;
   const airItems = (!isEn && ui.airItemsVarkala && ui.airItemsVarkala.length > 0) ? ui.airItemsVarkala : VARKALA_HOW_TO_REACH_INFO.air;
   const trainItems = (!isEn && ui.trainItemsVarkala && ui.trainItemsVarkala.length > 0) ? ui.trainItemsVarkala : VARKALA_HOW_TO_REACH_INFO.train;

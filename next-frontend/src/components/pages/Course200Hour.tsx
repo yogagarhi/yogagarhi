@@ -1,7 +1,7 @@
 "use client";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
-import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
+import { useLocaleRecords } from "#locale-records";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { useState, useEffect, useRef, useMemo, Suspense } from "react";
@@ -948,6 +948,7 @@ export default function Course200Hour({
   /* Form Submission States */
   const [isSubmittingManual, setIsSubmittingManual] = useState(false);
   const [isSubmittingSyllabus, setIsSubmittingSyllabus] = useState(false);
+  const { HOW_TO_REACH_UI } = useLocaleRecords();
   const syllabusUI = (locale && locale !== "en" && HOW_TO_REACH_UI[locale]) ? HOW_TO_REACH_UI[locale] : HOW_TO_REACH_UI.en;
   const [isSubmittingWebinar, setIsSubmittingWebinar] = useState(false);
   const [isSubmittingPreYTTC, setIsSubmittingPreYTTC] = useState(false);
