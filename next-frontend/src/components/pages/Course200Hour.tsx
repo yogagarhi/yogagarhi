@@ -1,9 +1,10 @@
 "use client";
+import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
 import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
-import { useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useRef, useMemo, Suspense } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
@@ -50,6 +51,12 @@ import WhyYogaGarhiBox from "@/components/course200/WhyYogaGarhiBox";
 const TopVideoReviewsSection = dynamic(() => import("@/components/course200/TopVideoReviewsSection"));
 import { trackEvent } from "@/utils/analytics";
 import { getCloudinaryImage } from "@/utils/cloudinary";
+
+// Orbital dots of the decorative mandala (radius 10 around 20,20, every 60°),
+// precomputed so they can be server-rendered without a client-only re-render.
+const ORBITAL_DOTS: [number, number][] = [
+  [30, 20], [25, 28.66], [15, 28.66], [10, 20], [15, 11.34], [25, 11.34],
+];
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 const preYttcOnline = getCloudinaryImage("pre-yttc-online.png");
@@ -724,7 +731,13 @@ export default function Course200Hour({
   });
   useEffect(() => {
     setSaleLive(isSaleLive());
-    setUpcomingDates(getBali200Batches());
+    // Refresh batches for "today" (the page is statically built), but keep the
+    // same array when nothing changed: a new array identity re-renders the
+    // whole page right after hydration.
+    const fresh = getBali200Batches();
+    setUpcomingDates((prev) =>
+      JSON.stringify(prev) === JSON.stringify(fresh) ? prev : fresh
+    );
   }, []);
   const firstBatch = upcomingDates && upcomingDates.length > 0 ? upcomingDates[0] : null;
   const tuitionPricing = useMemo(() => getBali200Price("Tuition Only"), []);
@@ -747,7 +760,6 @@ export default function Course200Hour({
   const { setShowBookingDialog: openBookingDialog } = useBooking();
   const { setShowEnrollDialog: openEnrollDialog } = useEnrollment();
   const { setShowYogicEnergy } = useYogicEnergy();
-  const [showCompactHeader, setShowCompactHeader] = useState(false);
   const [showQuizDialog, setShowQuizDialog] = useState(false);
   const [showQuizThankYou, setShowQuizThankYou] = useState(false);
   const [showManualDialog, setShowManualDialog] = useState(false);
@@ -875,7 +887,6 @@ export default function Course200Hour({
 
   // Scroll to top functionality
   const [showPreYttcOptions, setShowPreYttcOptions] = useState(false);
-  const [showScrollTop, setShowScrollTop] = useState(false);
 
   // Check for #book-now hash and open enrollment dialog
   useEffect(() => {
@@ -901,17 +912,6 @@ export default function Course200Hour({
     return () => window.removeEventListener('hashchange', checkAndOpenBookNow);
   }, []);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setShowScrollTop(window.scrollY > 500);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
 
   const isBookingFormComplete = bookingForm.name && bookingForm.contact && bookingForm.countryCode && bookingForm.email && bookingForm.course;
@@ -925,14 +925,6 @@ export default function Course200Hour({
 
   const isWebinarFormComplete = webinarForm.name && webinarForm.email && webinarForm.timezone && webinarForm.date && webinarForm.time;
 
-  useEffect(() => {
-    setIsMounted(true);
-    const handleScroll = () => {
-      setShowCompactHeader(window.scrollY > 500);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   const handleQuizAnswer = (answer: string) => {
     const newAnswers = [...quizAnswers, answer];
@@ -952,7 +944,6 @@ export default function Course200Hour({
     setShowQuizThankYou(false);
   };
 
-  const [isMounted, setIsMounted] = useState(false);
 
   /* Form Submission States */
   const [isSubmittingManual, setIsSubmittingManual] = useState(false);
@@ -1445,6 +1436,7 @@ export default function Course200Hour({
           </div>
         </section>
 
+        <Suspense fallback={null}>
         {/* ===== WHY YOGAGARHI HIGHLIGHT BOX ===== */}
         <WhyYogaGarhiBox
           onCheckAvailability={() => {
@@ -1542,6 +1534,8 @@ export default function Course200Hour({
           </div>
         </section>
 
+        </Suspense>
+        <Suspense fallback={null}>
         {whyTrainSlot}
 
         {/* ===== COURSE SYLLABUS ===== */}
@@ -1727,6 +1721,8 @@ export default function Course200Hour({
           </div>
         </section>
 
+        </Suspense>
+        <Suspense fallback={null}>
         {midWorkshopsSupportScheduleSlot}
 
         {/* ===== UPCOMING DATES ===== */}
@@ -2022,8 +2018,8 @@ export default function Course200Hour({
                 <circle cx="20" cy="20" r="16" />
                 <circle cx="20" cy="20" r="6" strokeDasharray="2 2" />
                 {/* Orbital dots */}
-                {isMounted && [0, 60, 120, 180, 240, 300].map((angle, i) => (
-                  <circle key={i} cx={20 + 10 * Math.cos(angle * Math.PI / 180)} cy={20 + 10 * Math.sin(angle * Math.PI / 180)} r="3" fill="currentColor" />
+                {ORBITAL_DOTS.map(([cx, cy], i) => (
+                  <circle key={i} cx={cx} cy={cy} r="3" fill="currentColor" />
                 ))}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
@@ -2092,6 +2088,8 @@ export default function Course200Hour({
         </section>
 
 
+        </Suspense>
+        <Suspense fallback={null}>
         {midCarryTimelineAccomSlot}
 
         {/* ===== ACCOMMODATION GALLERY ===== */}
@@ -2436,7 +2434,10 @@ export default function Course200Hour({
           </div>
         </section>
 
+        </Suspense>
+        <Suspense fallback={null}>
         {lowerStaticSlot}
+        </Suspense>
 
         {showQuizDialog && (
         <Dialog open={showQuizDialog} onOpenChange={(open) => {
@@ -3286,6 +3287,7 @@ export default function Course200Hour({
         </Dialog>
         )}
 
+        <Suspense fallback={null}>
         {/* ===== SACHIN JI'S RESEARCH & PRAKRITI SECTION ===== */}
         <section id="sachinji-research" className="py-24 bg-background relative overflow-hidden scroll-mt-24" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 3613px" }}>
           {/* Decorative background elements */}
@@ -3532,6 +3534,7 @@ export default function Course200Hour({
           </div>
         </section>
 
+        </Suspense>
         {/* ===== QUICK ENQUIRY DIALOG ===== */}
         {showQuickEnquiryDialog && (
         <Dialog open={showQuickEnquiryDialog} onOpenChange={setShowQuickEnquiryDialog}>
@@ -3824,17 +3827,7 @@ export default function Course200Hour({
 
 
         {/* Scroll to Top Button */}
-        {
-          showScrollTop && (
-            <button
-              onClick={scrollToTop}
-              className="fixed bottom-6 right-6 z-50 w-12 h-12 bg-primary text-primary-foreground rounded-full shadow-elevated hover:bg-primary/90 transition-all duration-300 hidden md:flex items-center justify-center animate-fade-in hover:scale-110"
-              aria-label={locale === "it" ? "Torna all'inizio" : "Scroll to top"}
-            >
-              <ChevronDown className="w-6 h-6 rotate-180" />
-            </button>
-          )
-        }
+        <ScrollToTopButton label={locale === "it" ? "Torna all'inizio" : "Scroll to top"} />
         </div>
       </Layout>
     </>

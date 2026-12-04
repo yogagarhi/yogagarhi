@@ -1,4 +1,6 @@
 "use client";
+import ScrollToTopButton from "@/components/ScrollToTopButton";
+import { cosDeg, sinDeg } from "@/utils/ornament";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
@@ -582,7 +584,6 @@ export default function Course200HourRishikesh({
   const { setShowBookingDialog: openBookingDialog } = useBooking();
   const { setShowEnrollDialog: openEnrollDialog } = useEnrollment();
   const { setShowYogicEnergy } = useYogicEnergy();
-  const [showCompactHeader, setShowCompactHeader] = useState(false);
   const [showQuizDialog, setShowQuizDialog] = useState(false);
   const [showQuizThankYou, setShowQuizThankYou] = useState(false);
   const [showManualDialog, setShowManualDialog] = useState(false);
@@ -710,7 +711,6 @@ export default function Course200HourRishikesh({
 
   // Scroll to top functionality
   const [showPreYttcOptions, setShowPreYttcOptions] = useState(false);
-  const [showScrollTop, setShowScrollTop] = useState(false);
 
   // Check for #book-now hash and open enrollment dialog
   useEffect(() => {
@@ -736,17 +736,6 @@ export default function Course200HourRishikesh({
     return () => window.removeEventListener('hashchange', checkAndOpenBookNow);
   }, []);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setShowScrollTop(window.scrollY > 500);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
 
   const isBookingFormComplete = bookingForm.name && bookingForm.contact && bookingForm.countryCode && bookingForm.email && bookingForm.course;
@@ -760,14 +749,6 @@ export default function Course200HourRishikesh({
 
   const isWebinarFormComplete = webinarForm.name && webinarForm.email && webinarForm.timezone && webinarForm.date && webinarForm.time;
 
-  useEffect(() => {
-    setIsMounted(true);
-    const handleScroll = () => {
-      setShowCompactHeader(window.scrollY > 500);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   const handleQuizAnswer = (answer: string) => {
     const newAnswers = [...quizAnswers, answer];
@@ -787,7 +768,6 @@ export default function Course200HourRishikesh({
     setShowQuizThankYou(false);
   };
 
-  const [isMounted, setIsMounted] = useState(false);
 
   /* Form Submission States */
   const [isSubmittingManual, setIsSubmittingManual] = useState(false);
@@ -1945,8 +1925,8 @@ export default function Course200HourRishikesh({
                 <circle cx="20" cy="20" r="16" />
                 <circle cx="20" cy="20" r="6" strokeDasharray="2 2" />
                 {/* Orbital dots */}
-                {isMounted && [0, 60, 120, 180, 240, 300].map((angle, i) => (
-                  <circle key={i} cx={20 + 10 * Math.cos(angle * Math.PI / 180)} cy={20 + 10 * Math.sin(angle * Math.PI / 180)} r="3" fill="currentColor" />
+                {[0, 60, 120, 180, 240, 300].map((angle, i) => (
+                  <circle key={i} cx={20 + 10 * cosDeg(angle)} cy={20 + 10 * sinDeg(angle)} r="3" fill="currentColor" />
                 ))}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
@@ -3514,17 +3494,7 @@ export default function Course200HourRishikesh({
         </Dialog>
         )}
 
-        {
-          showScrollTop && (
-            <button
-              onClick={scrollToTop}
-              className="fixed bottom-6 right-6 z-50 w-12 h-12 bg-primary text-primary-foreground rounded-full shadow-elevated hover:bg-primary/90 transition-all duration-300 hidden md:flex items-center justify-center animate-fade-in hover:scale-110"
-              aria-label="Scroll to top"
-            >
-              <ChevronDown className="w-6 h-6 rotate-180" />
-            </button>
-          )
-        }
+        <ScrollToTopButton label="Scroll to top" />
       </Layout >
     </>
   );

@@ -1,4 +1,6 @@
 "use client";
+import ScrollToTopButton from "@/components/ScrollToTopButton";
+import { cosDeg, sinDeg } from "@/utils/ornament";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
 import { HOW_TO_REACH_UI } from "@/constants/courseSectionsTranslations";
 import { LOCALIZED_POST_SUPPORT, LOCALIZED_ACCOMMODATION_NOTICE } from "@/constants/courseCardTranslations";
@@ -719,7 +721,6 @@ export default function CoursePageTemplate({
   const { setShowBookingDialog: openBookingDialog } = useBooking();
   const { setShowEnrollDialog: openEnrollDialog } = useEnrollment();
   const { setShowYogicEnergy } = useYogicEnergy();
-  const [showCompactHeader, setShowCompactHeader] = useState(false);
   const [showQuizDialog, setShowQuizDialog] = useState(false);
   const [showQuizThankYou, setShowQuizThankYou] = useState(false);
   const [showManualDialog, setShowManualDialog] = useState(false);
@@ -848,7 +849,6 @@ export default function CoursePageTemplate({
 
   // Scroll to top functionality
   const [showPreYttcOptions, setShowPreYttcOptions] = useState(false);
-  const [showScrollTop, setShowScrollTop] = useState(false);
 
   // Check for #book-now hash and open enrollment dialog
   useEffect(() => {
@@ -874,17 +874,6 @@ export default function CoursePageTemplate({
     return () => window.removeEventListener('hashchange', checkAndOpenBookNow);
   }, []);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setShowScrollTop(window.scrollY > 500);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
 
   const isBookingFormComplete = bookingForm.name && bookingForm.contact && bookingForm.countryCode && bookingForm.email && bookingForm.course;
@@ -898,14 +887,6 @@ export default function CoursePageTemplate({
 
   const isWebinarFormComplete = webinarForm.name && webinarForm.email && webinarForm.timezone && webinarForm.date && webinarForm.time;
 
-  useEffect(() => {
-    setIsMounted(true);
-    const handleScroll = () => {
-      setShowCompactHeader(window.scrollY > 500);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   const handleQuizAnswer = (answer: string) => {
     const newAnswers = [...quizAnswers, answer];
@@ -925,7 +906,6 @@ export default function CoursePageTemplate({
     setShowQuizThankYou(false);
   };
 
-  const [isMounted, setIsMounted] = useState(false);
 
   /* Form Submission States */
   const [isSubmittingManual, setIsSubmittingManual] = useState(false);
@@ -2021,8 +2001,8 @@ export default function CoursePageTemplate({
               <svg className="w-10 h-10 text-primary" viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <circle cx="20" cy="20" r="9" />
                 {/* Sun rays */}
-                {isMounted && [0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                  <line key={i} x1={20 + 11 * Math.cos(angle * Math.PI / 180)} y1={20 + 11 * Math.sin(angle * Math.PI / 180)} x2={20 + 16 * Math.cos(angle * Math.PI / 180)} y2={20 + 16 * Math.sin(angle * Math.PI / 180)} />
+                {[0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
+                  <line key={i} x1={20 + 11 * cosDeg(angle)} y1={20 + 11 * sinDeg(angle)} x2={20 + 16 * cosDeg(angle)} y2={20 + 16 * sinDeg(angle)} />
                 ))}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
@@ -2379,8 +2359,8 @@ export default function CoursePageTemplate({
                 <circle cx="20" cy="20" r="16" />
                 <circle cx="20" cy="20" r="6" strokeDasharray="2 2" />
                 {/* Orbital dots */}
-                {isMounted && [0, 60, 120, 180, 240, 300].map((angle, i) => (
-                  <circle key={i} cx={20 + 10 * Math.cos(angle * Math.PI / 180)} cy={20 + 10 * Math.sin(angle * Math.PI / 180)} r="3" fill="currentColor" />
+                {[0, 60, 120, 180, 240, 300].map((angle, i) => (
+                  <circle key={i} cx={20 + 10 * cosDeg(angle)} cy={20 + 10 * sinDeg(angle)} r="3" fill="currentColor" />
                 ))}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
@@ -3277,8 +3257,8 @@ export default function CoursePageTemplate({
               <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" strokeWidth="0.3" />
               <circle cx="50" cy="50" r="30" strokeDasharray="2 4" />
               {/* Outer dots */}
-              {isMounted && [0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                <circle key={i} cx={50 + 40 * Math.cos(angle * Math.PI / 180)} cy={50 + 40 * Math.sin(angle * Math.PI / 180)} r="2" fill="currentColor" opacity="0.5" />
+              {[0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
+                <circle key={i} cx={50 + 40 * cosDeg(angle)} cy={50 + 40 * sinDeg(angle)} r="2" fill="currentColor" opacity="0.5" />
               ))}
             </svg>
 
@@ -3289,8 +3269,8 @@ export default function CoursePageTemplate({
               <circle cx="50" cy="50" r="18" />
               <circle cx="50" cy="50" r="9" />
               {/* Radial lines */}
-              {isMounted && [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => (
-                <line key={i} x1="50" y1="50" x2={50 + 48 * Math.cos(angle * Math.PI / 180)} y2={50 + 48 * Math.sin(angle * Math.PI / 180)} stroke="currentColor" strokeWidth="0.15" />
+              {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => (
+                <line key={i} x1="50" y1="50" x2={50 + 48 * cosDeg(angle)} y2={50 + 48 * sinDeg(angle)} stroke="currentColor" strokeWidth="0.15" />
               ))}
             </svg>
           </div>
@@ -4858,17 +4838,7 @@ export default function CoursePageTemplate({
 
 
         {/* Scroll to Top Button */}
-        {
-          showScrollTop && (
-            <button
-              onClick={scrollToTop}
-              className="fixed bottom-6 right-6 z-50 w-12 h-12 bg-primary text-primary-foreground rounded-full shadow-elevated hover:bg-primary/90 transition-all duration-300 hidden md:flex items-center justify-center animate-fade-in hover:scale-110"
-              aria-label="Scroll to top"
-            >
-              <ChevronDown className="w-6 h-6 rotate-180" />
-            </button>
-          )
-        }
+        <ScrollToTopButton label="Scroll to top" />
       </Layout >
     </>
   );

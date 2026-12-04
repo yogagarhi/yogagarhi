@@ -1,4 +1,6 @@
 "use client";
+import ScrollToTopButton from "@/components/ScrollToTopButton";
+import { cosDeg, sinDeg } from "@/utils/ornament";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
@@ -564,7 +566,6 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
   const { setShowBookingDialog: openBookingDialog } = useBooking();
   const { setShowEnrollDialog: openEnrollDialog } = useEnrollment();
   const { setShowYogicEnergy } = useYogicEnergy();
-  const [showCompactHeader, setShowCompactHeader] = useState(false);
   const [showQuizDialog, setShowQuizDialog] = useState(false);
   const [showQuizThankYou, setShowQuizThankYou] = useState(false);
   const [showManualDialog, setShowManualDialog] = useState(false);
@@ -659,19 +660,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
 
   // Scroll to top functionality
   const [showPreYttcOptions, setShowPreYttcOptions] = useState(false);
-  const [showScrollTop, setShowScrollTop] = useState(false);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setShowScrollTop(window.scrollY > 500);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
 
   const isBookingFormComplete = bookingForm.name && bookingForm.contact && bookingForm.countryCode && bookingForm.email && bookingForm.course;
@@ -685,14 +674,6 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
 
   const isWebinarFormComplete = webinarForm.name && webinarForm.email && webinarForm.timezone && webinarForm.date && webinarForm.time;
 
-  useEffect(() => {
-    setIsMounted(true);
-    const handleScroll = () => {
-      setShowCompactHeader(window.scrollY > 500);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   const handleQuizAnswer = (answer: string) => {
     const newAnswers = [...quizAnswers, answer];
@@ -713,7 +694,6 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
   };
 
   /* Form Submission States */
-  const [isMounted, setIsMounted] = useState(false);
   const [isSubmittingManual, setIsSubmittingManual] = useState(false);
   const [isSubmittingSyllabus, setIsSubmittingSyllabus] = useState(false);
   const [isSubmittingWebinar, setIsSubmittingWebinar] = useState(false);
@@ -1570,8 +1550,8 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                 <circle cx="20" cy="20" r="16" />
                 <circle cx="20" cy="20" r="6" strokeDasharray="2 2" />
                 {/* Orbital dots */}
-                {isMounted && [0, 60, 120, 180, 240, 300].map((angle, i) => (
-                  <circle key={i} cx={20 + 10 * Math.cos(angle * Math.PI / 180)} cy={20 + 10 * Math.sin(angle * Math.PI / 180)} r="3" fill="currentColor" />
+                {[0, 60, 120, 180, 240, 300].map((angle, i) => (
+                  <circle key={i} cx={20 + 10 * cosDeg(angle)} cy={20 + 10 * sinDeg(angle)} r="3" fill="currentColor" />
                 ))}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
@@ -1817,7 +1797,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
               <circle cx="50" cy="50" r="16" strokeWidth="0.2" />
               {/* 8-pointed star */}
               {[0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                <line key={i} x1="50" y1="50" x2={50 + 48 * Math.cos(angle * Math.PI / 180)} y2={50 + 48 * Math.sin(angle * Math.PI / 180)} strokeWidth="0.15" />
+                <line key={i} x1="50" y1="50" x2={50 + 48 * cosDeg(angle)} y2={50 + 48 * sinDeg(angle)} strokeWidth="0.15" />
               ))}
             </svg>
 
@@ -1877,8 +1857,8 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
               <circle cx="50" cy="50" r="18" />
               <circle cx="50" cy="50" r="9" />
               {/* Decorative petals */}
-              {isMounted && [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => (
-                <ellipse key={i} cx={50 + 36 * Math.cos(angle * Math.PI / 180)} cy={50 + 36 * Math.sin(angle * Math.PI / 180)} rx="4" ry="8" transform={`rotate(${angle} ${50 + 36 * Math.cos(angle * Math.PI / 180)} ${50 + 36 * Math.sin(angle * Math.PI / 180)})`} />
+              {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => (
+                <ellipse key={i} cx={50 + 36 * cosDeg(angle)} cy={50 + 36 * sinDeg(angle)} rx="4" ry="8" transform={`rotate(${angle} ${50 + 36 * cosDeg(angle)} ${50 + 36 * sinDeg(angle)})`} />
               ))}
             </svg>
 
@@ -1977,8 +1957,8 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
               <svg className="w-10 h-10 text-primary" viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <circle cx="20" cy="20" r="9" />
                 {/* Sun rays */}
-                {isMounted && [0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                  <line key={i} x1={20 + 11 * Math.cos(angle * Math.PI / 180)} y1={20 + 11 * Math.sin(angle * Math.PI / 180)} x2={20 + 16 * Math.cos(angle * Math.PI / 180)} y2={20 + 16 * Math.sin(angle * Math.PI / 180)} />
+                {[0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
+                  <line key={i} x1={20 + 11 * cosDeg(angle)} y1={20 + 11 * sinDeg(angle)} x2={20 + 16 * cosDeg(angle)} y2={20 + 16 * sinDeg(angle)} />
                 ))}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
@@ -2836,8 +2816,8 @@ This is not a transactional relationship — it is a lifelong connection.`}
                 <circle cx="20" cy="20" r="16" />
                 <circle cx="20" cy="20" r="8" />
                 {/* Petals */}
-                {isMounted && [0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                  <ellipse key={i} cx={20 + 12 * Math.cos(angle * Math.PI / 180)} cy={20 + 12 * Math.sin(angle * Math.PI / 180)} rx="2" ry="4" transform={`rotate(${angle} ${20 + 12 * Math.cos(angle * Math.PI / 180)} ${20 + 12 * Math.sin(angle * Math.PI / 180)})`} />
+                {[0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
+                  <ellipse key={i} cx={20 + 12 * cosDeg(angle)} cy={20 + 12 * sinDeg(angle)} rx="2" ry="4" transform={`rotate(${angle} ${20 + 12 * cosDeg(angle)} ${20 + 12 * sinDeg(angle)})`} />
                 ))}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
@@ -3473,8 +3453,8 @@ This is not a transactional relationship — it is a lifelong connection.`}
               <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" strokeWidth="0.3" />
               <circle cx="50" cy="50" r="30" strokeDasharray="2 4" />
               {/* Outer dots */}
-              {isMounted && [0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
-                <circle key={i} cx={50 + 40 * Math.cos(angle * Math.PI / 180)} cy={50 + 40 * Math.sin(angle * Math.PI / 180)} r="2" fill="currentColor" opacity="0.5" />
+              {[0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => (
+                <circle key={i} cx={50 + 40 * cosDeg(angle)} cy={50 + 40 * sinDeg(angle)} r="2" fill="currentColor" opacity="0.5" />
               ))}
             </svg>
 
@@ -3485,8 +3465,8 @@ This is not a transactional relationship — it is a lifelong connection.`}
               <circle cx="50" cy="50" r="32" fill="none" stroke="currentColor" />
               <circle cx="50" cy="50" r="15" />
               {/* Radial lines */}
-              {isMounted && [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => (
-                <line key={i} x1="50" y1="50" x2={50 + 48 * Math.cos(angle * Math.PI / 180)} y2={50 + 48 * Math.sin(angle * Math.PI / 180)} stroke="currentColor" strokeWidth="0.15" />
+              {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => (
+                <line key={i} x1="50" y1="50" x2={50 + 48 * cosDeg(angle)} y2={50 + 48 * sinDeg(angle)} stroke="currentColor" strokeWidth="0.15" />
               ))}
             </svg>
           </div>
@@ -4466,15 +4446,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
         </Dialog>
         )}
 
-        {showScrollTop && (
-          <button
-            onClick={scrollToTop}
-            className="fixed bottom-6 right-6 z-50 w-12 h-12 bg-primary text-primary-foreground rounded-full shadow-elevated hover:bg-primary/90 transition-all duration-300 hidden md:flex items-center justify-center animate-fade-in hover:scale-110"
-            aria-label="Scroll to top"
-          >
-            <ChevronDown className="w-6 h-6 rotate-180" />
-          </button>
-        )}
+        <ScrollToTopButton label="Scroll to top" />
       </Layout >
     </>
   );
