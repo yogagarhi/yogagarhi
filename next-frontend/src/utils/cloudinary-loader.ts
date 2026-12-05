@@ -78,20 +78,24 @@ export default function cloudinaryLoader({ src, width, quality }: ImageLoaderPro
 // Unsplash photos with a local copy in public/images/stock/<id>.jpg.
 const LOCAL_STOCK = new Set(['photo-1506126613408-eca07ce68773', 'photo-1512100356356-de1b84283e18']);
 
-// Keep in sync with DIRS / FILES / WIDTHS in scripts/optimize-local-images.cjs.
+// Keep in sync with DIRS / FILES / WIDTHS / EXTRA_WIDTHS in scripts/optimize-local-images.cjs.
 const OPTIMIZED_WIDTHS = [480, 828, 1200];
+// Extra small variants for images that are also shown at icon size.
+const EXTRA_WIDTHS: Record<string, number[]> = { '/yogagarhi-logo-hd-preview.png': [192] };
+const widthsFor = (src: string): number[] => [...(EXTRA_WIDTHS[src] ?? []), ...OPTIMIZED_WIDTHS];
 const OPTIMIZED_LOCAL =
   /^\/(?:images\/(?:blogs|sound-healing|teachers|stock)\/[^/?#]+|sachin-anatomy-projection\.jpg|sachin-ji-instructor\.jpg|quiz-trikonasana-[ab]\.jpg|yogagarhi-logo-hd-preview\.png)$/i;
 
 /** Resized WebP variant for a /public image, or null when it has none. */
 export function optimizedLocalUrl(src: string, width: number): string | null {
   if (!OPTIMIZED_LOCAL.test(src) || !/\.(?:png|jpe?g|webp)$/i.test(src)) return null;
-  const w = OPTIMIZED_WIDTHS.find((v) => v >= width) ?? OPTIMIZED_WIDTHS[OPTIMIZED_WIDTHS.length - 1];
+  const widths = widthsFor(src);
+  const w = widths.find((v) => v >= width) ?? widths[widths.length - 1];
   return `/_opt${src}.${w}.webp`;
 }
 
 /** srcset covering every variant, for plain <img> tags outside next/image. */
 export function optimizedLocalSrcSet(src: string): string | null {
   if (!optimizedLocalUrl(src, 1)) return null;
-  return OPTIMIZED_WIDTHS.map((w) => `/_opt${src}.${w}.webp ${w}w`).join(', ');
+  return widthsFor(src).map((w) => `/_opt${src}.${w}.webp ${w}w`).join(', ');
 }

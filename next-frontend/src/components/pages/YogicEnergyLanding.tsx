@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
+import { useCurrentYear } from "@/hooks/useCurrentYear";
 
 const logoSrc = getCloudinaryImage("yogagarhi-logo-hd-preview.png");
 
@@ -138,9 +139,12 @@ const testimonials = [
 
 interface YogicEnergyLandingProps {
     locale?: string;
+    /** The copyright year as the server rendered it (see useCurrentYear). */
+    initialYear?: number;
 }
 
-export default function YogicEnergyLanding({ locale: propLocale }: YogicEnergyLandingProps) {
+export default function YogicEnergyLanding({ locale: propLocale, initialYear }: YogicEnergyLandingProps) {
+    const currentYear = useCurrentYear(initialYear);
     const hookLocale = useLocale();
     const locale = propLocale || hookLocale || "en";
     const isEn = locale === "en";
@@ -563,7 +567,7 @@ export default function YogicEnergyLanding({ locale: propLocale }: YogicEnergyLa
 
             {/* ── Footer ── */}
             <footer className="text-center py-6 text-xs text-[#1A4D45]/40 border-t border-[#2D7A70]/10">
-                © {new Date().getFullYear()} YogaGarhi · Bali & Rishikesh ·{" "}
+                © {currentYear} YogaGarhi · Bali & Rishikesh ·{" "}
                 <Link href={privacyLink} className="hover:text-[#2D7A70] underline">
                     {isEn ? "Privacy" : t("footer.privacy")}
                 </Link> ·{" "}

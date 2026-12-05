@@ -1,4 +1,5 @@
 "use client";
+import LazyBackgroundSection from "@/components/LazyBackgroundSection";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { cosDeg, sinDeg } from "@/utils/ornament";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
@@ -1264,7 +1265,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
         <WhyChooseUs />
 
         {/* ===== STUDENT TESTIMONIALS SECTION ===== */}
-        <section className="py-20 bg-secondary/20 overflow-hidden relative" style={{ contentVisibility: 'auto', containIntrinsicSize: '950px' }}>
+        <section className="py-20 bg-secondary/20 overflow-hidden relative" style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 950px' }}>
           {/* Subtle background decorative shapes */}
           <div className="absolute top-1/2 left-10 w-72 h-72 rounded-full bg-primary/5 blur-3xl -translate-y-1/2 pointer-events-none" />
           <div className="absolute top-1/2 right-10 w-72 h-72 rounded-full bg-accent/5 blur-3xl -translate-y-1/2 pointer-events-none" />
@@ -2856,9 +2857,9 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
         {/* ===== YOGA ALLIANCE CERTIFICATION ===== */}
 
         {/* ===== YOGA ALLIANCE CERTIFICATION ===== */}
-        <section
+        <LazyBackgroundSection
           className="py-24 relative bg-cover bg-center bg-fixed"
-          style={{ backgroundImage: `url(${apartYogaAllianceGraduates.src})` }}
+          image={apartYogaAllianceGraduates.src}
         >
           {/* Dark Overlay */}
           <div className="absolute inset-0 bg-black/50" />
@@ -2886,7 +2887,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                 </div>
             </div>
           </div>
-        </section>
+        </LazyBackgroundSection>
 
         {/* COURSE_SYLLABUS_REMOVED_FROM_HERE */}
 

@@ -22,7 +22,7 @@ export default function YogaGarhiDifferenceVarkalaSection({ locale }: YogaGarhiD
   const icons = [Users, Sparkles, Waves, Leaf, RefreshCw];
 
   return (
-    <section className="py-20 bg-secondary/30 relative overflow-hidden" id="yogagarhi-difference" style={{ contentVisibility: "auto", containIntrinsicSize: "980px" }}>
+    <section className="py-20 bg-secondary/30 relative overflow-hidden" id="yogagarhi-difference" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 980px" }}>
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
           {/* Header */}

@@ -75,7 +75,7 @@ export default async function YogicEnergyPage({
 
     return (
         <NextIntlClientProvider locale={locale} messages={pageMessages}>
-            <YogicEnergyLanding locale={locale} />
+            <YogicEnergyLanding locale={locale} initialYear={new Date().getFullYear()} />
         </NextIntlClientProvider>
     );
 }

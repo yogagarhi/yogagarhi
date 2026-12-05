@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/check-rishikesh-specialty-pages.cjs && node scripts/check-dharamshala-pages.cjs && node scripts/optimize-local-images.cjs --check && next build",
+    "build": "node scripts/check-rishikesh-specialty-pages.cjs && node scripts/check-dharamshala-pages.cjs && node scripts/optimize-local-images.cjs --check && node scripts/check-defer-chunks.cjs && next build && node scripts/check-defer-chunks.cjs --built",
     "optimize:images": "node scripts/optimize-local-images.cjs",
     "start": "next start",
     "lint": "eslint",

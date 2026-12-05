@@ -68,8 +68,13 @@ export default function MainLayout({ children, footerSlot }: { children: React.R
         };
     }, []);
 
-    // Strip optional locale prefix (e.g. /de/yoga-anatomy-masterclass -> /yoga-anatomy-masterclass)
-    const normalizedPathname = pathname?.replace(/^\/(id|de|ko|ja|zh|nl|ru|it|es|fr)(\/|$)/, '/') || pathname;
+    // Strip optional locale prefix (e.g. /de/yoga-anatomy-masterclass -> /yoga-anatomy-masterclass).
+    // "en" must be stripped too: the browser shows /yoga-anatomy-masterclass, but the
+    // server renders that URL as /en/yoga-anatomy-masterclass (the middleware rewrites
+    // the default locale). Without it the server HTML contained the header and footer
+    // these landing pages hide, the client render did not, and React threw away the
+    // whole server-rendered page on load (hydration error #418).
+    const normalizedPathname = pathname?.replace(/^\/(en|id|de|ko|ja|zh|nl|ru|it|es|fr)(\/|$)/, '/') || pathname;
 
     const hideHeader = [
         "/yoga-anatomy-masterclass",

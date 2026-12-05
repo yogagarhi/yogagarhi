@@ -40,7 +40,7 @@ export default function VarkalaFAQSection({ courseHours = "200", locale }: Varka
   };
 
   return (
-    <section className="py-20 bg-background relative overflow-hidden" id="faqs" style={{ contentVisibility: "auto", containIntrinsicSize: "1200px" }}>
+    <section className="py-20 bg-background relative overflow-hidden" id="faqs" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1200px" }}>
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto">
           {/* Header */}

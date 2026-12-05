@@ -160,7 +160,11 @@ YogaGarhi Team`,
     const quizSection = document.getElementById("prakriti-section");
     if (quizSection) {
       quizSection.scrollIntoView({ behavior: "smooth" });
+      return;
     }
+    // These buttons are also shown on pages without the quiz (about, teachers,
+    // testimonials, gallery, Sunday schedule): it lives on the home page.
+    router.push(locale === "en" ? "/#prakriti-section" : `/${locale}#prakriti-section`);
   };
 
   return (

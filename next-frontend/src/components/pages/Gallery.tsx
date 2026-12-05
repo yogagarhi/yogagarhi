@@ -241,7 +241,7 @@ export default function Gallery() {
                             <Image
                               src={image.src}
                               alt={image.alt}
-                              fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 250px" 
+                              fill sizes="(max-width: 639px) 64px, (max-width: 767px) 96px, (max-width: 1023px) 128px, 160px"
                               className="object-cover"
                             />
                             {/* Hover overlay */}
@@ -265,8 +265,11 @@ export default function Gallery() {
                       <Image
                         src={galleryImages[currentIndex].src}
                         alt={galleryImages[currentIndex].alt}
-                        fill sizes="(max-width: 640px) 100vw, 420px" 
+                        fill sizes="(max-width: 639px) 176px, (max-width: 767px) 240px, (max-width: 1023px) 320px, 420px"
                         className="object-cover transition-opacity duration-500"
+                        priority
+                        fetchPriority="high"
+                        decoding="sync"
                       />
                     </div>
 

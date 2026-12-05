@@ -24,7 +24,7 @@ export default function BestTimeToVisitVarkalaSection({ locale }: BestTimeToVisi
     : VARKALA_SEASONS;
 
   return (
-    <section className="py-20 bg-background relative overflow-hidden" id="best-time-to-visit" style={{ contentVisibility: "auto", containIntrinsicSize: "600px" }}>
+    <section className="py-20 bg-background relative overflow-hidden" id="best-time-to-visit" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 600px" }}>
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-5xl mx-auto">
           {/* Header */}

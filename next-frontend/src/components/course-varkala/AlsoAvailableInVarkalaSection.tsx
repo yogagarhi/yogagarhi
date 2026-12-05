@@ -32,7 +32,7 @@ export default function AlsoAvailableInVarkalaSection({ locale }: AlsoAvailableI
   ];
 
   return (
-    <section className="py-20 bg-secondary/30 relative overflow-hidden" id="also-in-varkala" style={{ contentVisibility: "auto", containIntrinsicSize: "800px" }}>
+    <section className="py-20 bg-secondary/30 relative overflow-hidden" id="also-in-varkala" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 800px" }}>
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
           {/* Header */}

@@ -9,7 +9,8 @@
  * The output is committed. `npm run build` runs it with --check and fails if a
  * variant is missing, so a forgotten run can never ship a broken image.
  *
- * Keep DIRS / FILES / WIDTHS in sync with OPTIMIZED_LOCAL in cloudinary-loader.ts.
+ * Keep DIRS / FILES / WIDTHS / EXTRA_WIDTHS in sync with OPTIMIZED_LOCAL,
+ * OPTIMIZED_WIDTHS and EXTRA_WIDTHS in cloudinary-loader.ts.
  */
 const fs = require("fs");
 const path = require("path");
@@ -17,6 +18,10 @@ const path = require("path");
 const PUBLIC = path.join(__dirname, "..", "public");
 const OUT = path.join(PUBLIC, "_opt");
 const WIDTHS = [480, 828, 1200];
+// Extra small variants for images that are also shown at icon size (a 48px logo
+// should not download the 480px file).
+const EXTRA_WIDTHS = { "yogagarhi-logo-hd-preview.png": [192] };
+const widthsFor = (rel) => [...(EXTRA_WIDTHS[rel] || []), ...WIDTHS];
 const DIRS = ["images/blogs", "images/sound-healing", "images/teachers", "images/stock"];
 const FILES = [
   "sachin-anatomy-projection.jpg",
@@ -45,7 +50,7 @@ const outPath = (rel, w) => path.join(OUT, `${rel}.${w}.webp`);
   const todo = [];
   for (const rel of sources()) {
     const srcStat = fs.statSync(path.join(PUBLIC, rel));
-    for (const w of WIDTHS) {
+    for (const w of widthsFor(rel)) {
       const out = outPath(rel, w);
       if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < srcStat.mtimeMs) todo.push([rel, w, out]);
     }

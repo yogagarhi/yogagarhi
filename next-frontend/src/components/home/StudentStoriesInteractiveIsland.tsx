@@ -44,13 +44,18 @@ const VideoPlayer = ({
         />
       ) : (
         <div className="relative w-full h-full">
-          <Image
+          {/* Plain <img>: next/image cannot build a srcset for an unoptimized remote
+              image, and a phone should not download the 1280px poster. sddefault is
+              4:3 with black bars; object-cover crops them to the same 16:9 frame. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
             src={`https://img.youtube.com/vi/${video.id}/maxresdefault.jpg`}
+            srcSet={`https://img.youtube.com/vi/${video.id}/sddefault.jpg 640w, https://img.youtube.com/vi/${video.id}/maxresdefault.jpg 1280w`}
+            sizes="(max-width: 1024px) 88vw, 60vw"
             alt={video.name}
-            fill
-            sizes="(max-width: 1024px) 100vw, 60vw"
-            unoptimized
-            className="object-cover"
+            loading="lazy"
+            decoding="async"
+            className="absolute inset-0 w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-foreground/20" />
 

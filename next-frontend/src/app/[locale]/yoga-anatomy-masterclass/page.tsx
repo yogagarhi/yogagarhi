@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import YogaAnatomyMasterclass from "@/components/pages/YogaAnatomyMasterclass";
+import { getUpcomingSunday } from "@/lib/upcoming-sunday";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.yogagarhi.com"),
@@ -66,7 +67,12 @@ export default function Page() {
           __html: JSON.stringify(eventSchema),
         }}
       />
-      <YogaAnatomyMasterclass />
+      {/* Date and year are computed here and handed down, so the browser's first
+          render shows the same text as this HTML (see the component's props). */}
+      <YogaAnatomyMasterclass
+        initialSunday={getUpcomingSunday()}
+        initialYear={new Date().getFullYear()}
+      />
     </>
   );
 }

@@ -23,7 +23,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
   const pillars = data.pillars || WHY_VARKALA_TRANSLATIONS.en.pillars!;
 
   return (
-    <section className="py-20 bg-background relative overflow-hidden" id="why-varkala" style={{ contentVisibility: "auto", containIntrinsicSize: "950px" }}>
+    <section className="py-20 bg-background relative overflow-hidden" id="why-varkala" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 950px" }}>
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
           {/* Header */}

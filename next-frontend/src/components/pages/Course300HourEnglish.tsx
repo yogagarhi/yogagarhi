@@ -1,4 +1,5 @@
 "use client";
+import LazyBackgroundSection from "@/components/LazyBackgroundSection";
 import MapFacade from "@/components/common/MapFacade";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { cosDeg, sinDeg } from "@/utils/ornament";
@@ -1577,9 +1578,9 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
         </section>
 
         {/* ===== YOGA ALLIANCE CERTIFICATION ===== */}
-        <section
+        <LazyBackgroundSection
           className="py-24 relative bg-cover bg-center bg-fixed"
-          style={{ backgroundImage: `url(${apartYogaAllianceGraduates.src})` }}
+          image={apartYogaAllianceGraduates.src}
         >
           {/* Dark Overlay */}
           <div className="absolute inset-0 bg-black/50" />
@@ -1611,7 +1612,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
               </div>
             </div>
           </div>
-        </section>
+        </LazyBackgroundSection>
 
         {/* ===== COURSE SYLLABUS ===== */}
         <section className="py-20 bg-background overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2065px" }}>

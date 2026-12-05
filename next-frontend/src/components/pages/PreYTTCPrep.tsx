@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,6 +10,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import SacredGeometryLazy from "@/components/3d/SacredGeometryLazy";
+import { useTextTypedBeforeHydration } from "@/hooks/useTextTypedBeforeHydration";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 
@@ -36,6 +37,9 @@ export default function PreYTTCPrep({ locale: propLocale }: PreYTTCPrepProps) {
     const router = useRouter();
     const [email, setEmail] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
+
+    const formRef = useRef<HTMLFormElement>(null);
+    useTextTypedBeforeHydration(formRef, ([emailField]) => setEmail(emailField.value));
 
     const isValidEmail = email.trim().length > 0 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
@@ -155,7 +159,7 @@ export default function PreYTTCPrep({ locale: propLocale }: PreYTTCPrepProps) {
 
                         {/* Inline Email Capture Form */}
                         <div className="max-w-xl mx-auto mb-10">
-                            <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 p-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-[2rem] border border-primary/20 shadow-xl">
+                            <form ref={formRef} onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 p-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-[2rem] border border-primary/20 shadow-xl">
                                 <div className="relative flex-1 group">
                                     <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground group-focus-within:text-primary transition-colors" />
                                     <Input

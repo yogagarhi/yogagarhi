@@ -11,6 +11,7 @@ import { QuickEnquiryProvider } from "@/components/QuickEnquiryDialog";
 import { YogicEnergyProvider } from "@/components/YogicEnergyDialog";
 import { ContactDialogProvider } from "@/components/ContactDialog";
 import ScrollToTop from "@/components/ScrollToTop";
+import ExactSectionHeights from "@/components/ExactSectionHeights";
 
 export function Providers({ children }: { children: React.ReactNode }) {
     return (
@@ -20,6 +21,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
                     <YogicEnergyProvider>
                         <ContactDialogProvider>
                             <ScrollToTop />
+                            <ExactSectionHeights />
                             {children}
                             <Toaster />
                             <Sonner />

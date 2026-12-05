@@ -27,7 +27,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
   const taxiFares = (!isEn && ui.taxiFaresRishikesh && ui.taxiFaresRishikesh.length > 0) ? ui.taxiFaresRishikesh : RISHIKESH_HOW_TO_REACH_INFO.taxiFares;
 
   return (
-    <section className="py-20 bg-secondary/30 relative overflow-hidden" id="how-to-reach" style={{ contentVisibility: "auto", containIntrinsicSize: "1100px" }}>
+    <section className="py-20 bg-secondary/30 relative overflow-hidden" id="how-to-reach" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1100px" }}>
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-5xl mx-auto">
           {/* Header */}

@@ -14,6 +14,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { isLocaleReviewed } from "@/config/i18nConfig";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
+import { DEFER_CHUNKS_FALLBACK, FALLBACK_SCRIPT_ID } from "@/lib/defer-chunks";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -189,6 +190,13 @@ export default async function LocaleLayout({
           id="init-datalayer"
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];`,
+          }}
+        />
+        {/* Safety net for the deferred chunk loader (src/lib/defer-chunks.ts) */}
+        <script
+          id={FALLBACK_SCRIPT_ID}
+          dangerouslySetInnerHTML={{
+            __html: DEFER_CHUNKS_FALLBACK,
           }}
         />
         <script

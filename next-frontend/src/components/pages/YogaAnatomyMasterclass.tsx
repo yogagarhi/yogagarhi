@@ -42,43 +42,22 @@ import {
   CreditCard
 } from "lucide-react";
 import { getCloudinaryUrl, getCloudinaryImage } from "@/utils/cloudinary";
+import { getUpcomingSunday, type UpcomingSunday } from "@/lib/upcoming-sunday";
+import { useCurrentYear } from "@/hooks/useCurrentYear";
 
 const logo = getCloudinaryImage("yogagarhi-logo-hd-preview.png");
 
-// Dynamic Next Sunday Date Calculator (Auto-calculates every week in IST)
-function getUpcomingSunday(): { fullDate: string; shortDate: string; ordinalDate: string; isoDate: string } {
-  const now = new Date();
-  // Compute current time in IST (UTC + 5:30)
-  const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
-  const istNow = new Date(utc + (3600000 * 5.5));
-
-  const currentDay = istNow.getDay(); // 0 is Sunday
-  let daysUntilSunday = (7 - currentDay) % 7;
-
-  // If today is Sunday in IST and past 1:00 PM IST (workshop finished), target next Sunday
-  const currentISTHour = istNow.getHours();
-  const currentISTMinute = istNow.getMinutes();
-  if (currentDay === 0 && (currentISTHour > 13 || (currentISTHour === 13 && currentISTMinute >= 0))) {
-    daysUntilSunday = 7;
-  }
-
-  const targetDate = new Date(istNow.getTime() + daysUntilSunday * 24 * 60 * 60 * 1000);
-
-  const dayNum = targetDate.getDate();
-  const suffix = (dayNum % 10 === 1 && dayNum !== 11) ? "st" :
-                 (dayNum % 10 === 2 && dayNum !== 12) ? "nd" :
-                 (dayNum % 10 === 3 && dayNum !== 13) ? "rd" : "th";
-  
-  const monthName = targetDate.toLocaleDateString("en-US", { month: "short" });
-  const monthFullName = targetDate.toLocaleDateString("en-US", { month: "long" });
-  const year = targetDate.getFullYear();
-
-  const ordinalDate = `Sunday, ${dayNum}${suffix} ${monthName}`;
-  const fullDate = `Sunday, ${dayNum}${suffix} ${monthFullName} ${year}`;
-  const shortDate = `${dayNum} ${monthName} ${year}`;
-  const isoDate = targetDate.toISOString().split("T")[0];
-
-  return { fullDate, shortDate, ordinalDate, isoDate };
+interface YogaAnatomyMasterclassProps {
+  /**
+   * The masterclass date and the copyright year exactly as the server rendered
+   * them into the HTML. The first render in the browser has to produce the same
+   * text; the visitor's own clock takes over right after (see the effect below).
+   * Reading the clock during that first render made React throw away the whole
+   * server-rendered page (hydration error #418) for every visitor who arrived
+   * after the Sunday that followed the last deploy.
+   */
+  initialSunday?: UpcomingSunday;
+  initialYear?: number;
 }
 
 // Razorpay Dynamic Script Loader
@@ -162,8 +141,9 @@ const whatsappReviews = [
 
 
 
-export default function YogaAnatomyMasterclass() {
-  const [sundayInfo, setSundayInfo] = useState(() => getUpcomingSunday());
+export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: YogaAnatomyMasterclassProps = {}) {
+  const [sundayInfo, setSundayInfo] = useState(() => initialSunday ?? getUpcomingSunday());
+  const currentYear = useCurrentYear(initialYear);
 
   // Countdown timer: 14 mins 59 secs
   const [timeLeft, setTimeLeft] = useState({ minutes: 14, seconds: 59 });
@@ -181,6 +161,8 @@ export default function YogaAnatomyMasterclass() {
   const [selectedQuizOption, setSelectedQuizOption] = useState<"A" | "B" | null>(null);
 
   useEffect(() => {
+    // Now that the page is hydrated, switch from the date in the HTML (computed
+    // when the site was built) to the one that is current for this visitor.
     setSundayInfo(getUpcomingSunday());
 
     // 15-minute countdown loop
@@ -200,6 +182,8 @@ export default function YogaAnatomyMasterclass() {
       setShowStickyBar(window.scrollY > 400);
     };
     window.addEventListener("scroll", handleScroll);
+    // The visitor may have scrolled before this ran.
+    handleScroll();
 
     return () => {
       clearInterval(timer);
@@ -426,6 +410,8 @@ export default function YogaAnatomyMasterclass() {
               fill sizes="100vw" 
               className="object-cover object-[72%_center] md:object-[80%_center] scale-100"
               priority
+              fetchPriority="high"
+              decoding="sync"
             />
             {/* Mobile Gradient Overlay: dark scrim at top and bottom so text is razor sharp while keeping projection visible */}
             <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/40 to-black/75 md:hidden" />
@@ -833,7 +819,14 @@ export default function YogaAnatomyMasterclass() {
         {/* ========================================================================= */}
         {/* 3. ALIGNMENT QUIZ INTERACTIVE SECTION */}
         {/* ========================================================================= */}
-        <section className="py-16 md:py-20 bg-white text-[#1c2420] border-b border-[#E7E5E4]">
+        {/* From here down every section is below the first screen. contentVisibility
+            lets the browser skip laying it out until it comes near the viewport (the
+            first layout of this page was a single long task); containIntrinsicSize is
+            the height of the section's content on a phone (without the section's own
+            padding), which stands in for it until then. ExactSectionHeights replaces
+            it with the real height once the page has loaded. Keep position:fixed
+            elements (modals, the sticky bar) outside these sections. */}
+        <section className="py-16 md:py-20 bg-white text-[#1c2420] border-b border-[#E7E5E4]" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 885px" }}>
           <div className="max-w-4xl mx-auto px-4">
             
             {/* Header */}
@@ -1032,7 +1025,7 @@ export default function YogaAnatomyMasterclass() {
         {/* ========================================================================= */}
         {/* 3.5 "WHAT YOU'LL LEARN IN 2 HOURS" (3-STEP METHOD SECTION) */}
         {/* ========================================================================= */}
-        <section className="py-16 md:py-20 bg-white text-[#1c2420] border-b border-[#E7E5E4]">
+        <section className="py-16 md:py-20 bg-white text-[#1c2420] border-b border-[#E7E5E4]" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1294px" }}>
           <div className="max-w-5xl mx-auto px-4">
             
             {/* Header */}
@@ -1210,7 +1203,7 @@ export default function YogaAnatomyMasterclass() {
         {/* ========================================================================= */}
         {/* 5. INSTRUCTOR SPOTLIGHT: ACHARYA SACHIN KOTIYAL */}
         {/* ========================================================================= */}
-        <section className="py-16 md:py-20 bg-white text-[#1C1917] border-b border-[#E7E5E4]">
+        <section className="py-16 md:py-20 bg-white text-[#1C1917] border-b border-[#E7E5E4]" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1776px" }}>
           <div className="max-w-5xl mx-auto px-4">
             
             {/* Header Badge & Title */}
@@ -1370,7 +1363,7 @@ export default function YogaAnatomyMasterclass() {
         {/* ========================================================================= */}
         {/* 6. DEDICATED REVIEWS & STUDENT PROOF HOLDER (3 TABS) */}
         {/* ========================================================================= */}
-        <section className="py-16 md:py-20 bg-white text-[#1C1917] border-b border-[#E7E5E4]">
+        <section className="py-16 md:py-20 bg-white text-[#1C1917] border-b border-[#E7E5E4]" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1723px" }}>
           <div className="max-w-5xl mx-auto px-4">
             
             <div className="text-center max-w-3xl mx-auto mb-10">
@@ -1538,7 +1531,7 @@ export default function YogaAnatomyMasterclass() {
         {/* ========================================================================= */}
         {/* 7. COMPARISON TABLE */}
         {/* ========================================================================= */}
-        <section className="py-16 md:py-20 bg-white text-[#1C1917] border-b border-[#E7E5E4]">
+        <section className="py-16 md:py-20 bg-white text-[#1C1917] border-b border-[#E7E5E4]" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 675px" }}>
           <div className="max-w-4xl mx-auto px-4">
             
             <div className="text-center mb-10">
@@ -1595,7 +1588,7 @@ export default function YogaAnatomyMasterclass() {
         {/* ========================================================================= */}
         {/* 8. WHAT YOU GET FOR ₹99 & FINAL PRICING CARD */}
         {/* ========================================================================= */}
-        <section id="pricing-section" className="py-16 md:py-24 bg-white text-[#1C1917] border-b border-[#E7E5E4]">
+        <section id="pricing-section" className="py-16 md:py-24 bg-white text-[#1C1917] border-b border-[#E7E5E4]" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 602px" }}>
           <div className="max-w-3xl mx-auto px-4">
             
             <div className="bg-white rounded-3xl border-2 border-[#D97706] p-6 sm:p-10 shadow-xl relative overflow-hidden text-left">
@@ -1667,7 +1660,7 @@ export default function YogaAnatomyMasterclass() {
         {/* ========================================================================= */}
         {/* 9. FREQUENTLY ASKED QUESTIONS */}
         {/* ========================================================================= */}
-        <section className="py-16 bg-white text-[#1C1917] border-t border-[#E7E5E4]">
+        <section className="py-16 bg-white text-[#1C1917] border-t border-[#E7E5E4]" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 741px" }}>
           <div className="max-w-3xl mx-auto px-4">
             
             <div className="text-center mb-10">
@@ -1753,7 +1746,7 @@ export default function YogaAnatomyMasterclass() {
       {/* ========================================================================= */}
       <footer className="bg-white text-[#78716C] py-8 px-4 text-center text-xs border-t border-[#E7E5E4]">
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© {new Date().getFullYear()} YogaGarhi Ashram & Yoga School. All Rights Reserved.</p>
+          <p>© {currentYear} YogaGarhi Ashram & Yoga School. All Rights Reserved.</p>
           <div className="flex gap-4 text-[#44403C]">
             <Link href="/privacy-policy" className="hover:underline hover:text-[#1C1917]">Privacy Policy</Link>
             <Link href="/terms-and-conditions" className="hover:underline hover:text-[#1C1917]">Terms of Service</Link>

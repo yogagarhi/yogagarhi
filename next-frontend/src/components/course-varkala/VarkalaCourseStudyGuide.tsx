@@ -35,7 +35,7 @@ export default function VarkalaCourseStudyGuide({ locale }: VarkalaCourseStudyGu
   ];
 
   return (
-    <section className="py-20 bg-background relative overflow-hidden" id="curriculum-overview" style={{ contentVisibility: "auto", containIntrinsicSize: "1400px" }}>
+    <section className="py-20 bg-background relative overflow-hidden" id="curriculum-overview" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1400px" }}>
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
           {/* Header */}

@@ -1,7 +1,7 @@
 "use client";
 
 import MapFacade from "@/components/common/MapFacade";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
@@ -11,6 +11,7 @@ import { Phone, Mail, MapPin, Clock, Navigation, Plane, Sparkles } from "lucide-
 import { getCloudinaryImage } from "@/utils/cloudinary";
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 import Image from "next/image";
+import { useTextTypedBeforeHydration } from "@/hooks/useTextTypedBeforeHydration";
 
 export default function Contact() {
   const router = useRouter();
@@ -24,6 +25,16 @@ export default function Contact() {
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const formRef = useRef<HTMLFormElement>(null);
+  useTextTypedBeforeHydration(formRef, (fields) => {
+    const typed = (id: string) => fields.find((field) => field.id === id)?.value;
+    setFormData((current) => ({
+      name: typed("name") ?? current.name,
+      email: typed("email") ?? current.email,
+      message: typed("message") ?? current.message,
+    }));
+  });
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -354,7 +365,7 @@ export default function Contact() {
 
             {/* Form */}
             <div className="bg-card rounded-2xl p-8 shadow-card border border-border">
-              <form onSubmit={handleSubmit} className="space-y-5">
+              <form ref={formRef} onSubmit={handleSubmit} className="space-y-5">
                 <div>
                   <label htmlFor="name" className="block text-sm font-medium text-foreground mb-1.5">
                     {t("nameLabel")} <span className="text-destructive">*</span>
@@ -365,7 +376,7 @@ export default function Contact() {
                     required
                     aria-label={t("nameLabel")}
                     value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                    onChange={(e) => { const value = e.target.value; setFormData((current) => ({ ...current, name: value })); }}
                     className="w-full"
                     placeholder={t("namePlaceholder")}
                   />
@@ -380,7 +391,7 @@ export default function Contact() {
                     required
                     aria-label={t("emailLabel")}
                     value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    onChange={(e) => { const value = e.target.value; setFormData((current) => ({ ...current, email: value })); }}
                     className="w-full"
                     placeholder={t("emailPlaceholder")}
                   />
@@ -394,7 +405,7 @@ export default function Contact() {
                     required
                     aria-label={t("messageLabel")}
                     value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                    onChange={(e) => { const value = e.target.value; setFormData((current) => ({ ...current, message: value })); }}
                     className="w-full min-h-[140px]"
                     placeholder={t("messagePlaceholder")}
                   />

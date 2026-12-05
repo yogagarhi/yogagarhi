@@ -292,6 +292,17 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Deferred chunk loader (src/lib/defer-chunks.ts). The file name carries
+        // its version, so it can be cached forever like the chunks themselves.
+        source: '/:loader(chunks-v\\d+\\.js)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
         source: '/:icon(favicon\\.ico|favicon\\.png|icon\\.png)',
         headers: [
           {

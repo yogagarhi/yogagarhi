@@ -1266,8 +1266,8 @@ export default function Course200Hour({
                 <div className="w-full max-w-md mx-auto bg-black/30 backdrop-blur-sm rounded-lg px-4 sm:px-6 py-3 border border-white/10 text-center">
                   <p className="text-white font-semibold text-sm md:text-base leading-snug break-words">
                     {t.rich("hero.pricingNotice", {
-                      tuitionPrice: `$${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString()}`,
-                      residentialPrice: `$${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString()}`,
+                      tuitionPrice: `$${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString("en-US")}`,
+                      residentialPrice: `$${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString("en-US")}`,
                       price: (chunks) => <span className="whitespace-nowrap">{chunks}</span>,
                     })}
                   </p>
@@ -1358,10 +1358,10 @@ export default function Course200Hour({
                     <p className="text-sm uppercase tracking-wider text-muted-foreground mb-1">{t("quickInfo.startingFrom")}</p>
                     <div className="flex flex-col items-center lg:items-start min-w-0">
                       <div className="flex items-baseline gap-2 justify-center lg:justify-start flex-wrap">
-                        {saleLive && (<span className="text-base text-muted-foreground line-through">${tuitionPricing.original.toLocaleString()}</span>)}
+                        {saleLive && (<span className="text-base text-muted-foreground line-through">${tuitionPricing.original.toLocaleString("en-US")}</span>)}
                         <div className="relative group">
                           <span className="font-heading text-4xl md:text-5xl font-extrabold text-primary drop-shadow-[0_0_15px_rgba(255,140,0,0.3)] animate-pulse inline-block">
-                            ${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString()}
+                            ${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString("en-US")}
                           </span>
                           <div className="absolute -inset-1 bg-primary/20 blur-lg rounded-full opacity-0 group-hover:opacity-100 transition-opacity -z-10" />
                         </div>
@@ -1858,10 +1858,10 @@ export default function Course200Hour({
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
                         <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.tuitionFees")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
-                          ${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString()}
+                          ${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString("en-US")}
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
-                          <span className="line-through">${tuitionPricing.original.toLocaleString()}</span>
+                          <span className="line-through">${tuitionPricing.original.toLocaleString("en-US")}</span>
                           <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
@@ -1870,10 +1870,10 @@ export default function Course200Hour({
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
                         <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.tripleSharing")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
-                          ${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString()}
+                          ${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString("en-US")}
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
-                          <span className="line-through">${triplePricing.original.toLocaleString()}</span>
+                          <span className="line-through">${triplePricing.original.toLocaleString("en-US")}</span>
                           <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
@@ -1882,10 +1882,10 @@ export default function Course200Hour({
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
                         <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.doubleSharing")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
-                          ${(saleLive ? doublePricing.sale : doublePricing.original).toLocaleString()}
+                          ${(saleLive ? doublePricing.sale : doublePricing.original).toLocaleString("en-US")}
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
-                          <span className="line-through">${doublePricing.original.toLocaleString()}</span>
+                          <span className="line-through">${doublePricing.original.toLocaleString("en-US")}</span>
                           <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
@@ -1894,10 +1894,10 @@ export default function Course200Hour({
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
                         <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">{t("pricing.privateRoom")}</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
-                          ${(saleLive ? privatePricing.sale : privatePricing.original).toLocaleString()}
+                          ${(saleLive ? privatePricing.sale : privatePricing.original).toLocaleString("en-US")}
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
-                          <span className="line-through">${privatePricing.original.toLocaleString()}</span>
+                          <span className="line-through">${privatePricing.original.toLocaleString("en-US")}</span>
                           <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
@@ -2157,8 +2157,8 @@ export default function Course200Hour({
                   title: t("pricing.tuitionOnly"),
                   beds: t("accommodationExtra.courseOnly"),
                   description: t("pricing.tuitionOnlyDesc"),
-                  originalPrice: `$${tuitionPricing.original.toLocaleString()}`,
-                  price: `$${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString()}`,
+                  originalPrice: `$${tuitionPricing.original.toLocaleString("en-US")}`,
+                  price: `$${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
                   discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
                   images: [apartGroupClass, apartSeatedTalk, apartGroupPose, apartChildPose, apartMountainPose],
@@ -2170,8 +2170,8 @@ export default function Course200Hour({
                   title: t("pricing.triple"),
                   beds: 3,
                   description: t("pricing.tripleDesc"),
-                  originalPrice: `$${triplePricing.original.toLocaleString()}`,
-                  price: `$${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString()}`,
+                  originalPrice: `$${triplePricing.original.toLocaleString("en-US")}`,
+                  price: `$${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
                   discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
                   images: [tripleBalcony, tripleBathroom, tripleBedroom1, tripleBedroom2, tripleBedroom3],
@@ -2183,8 +2183,8 @@ export default function Course200Hour({
                   title: t("pricing.double"),
                   beds: 2,
                   description: t("pricing.doubleDesc"),
-                  originalPrice: `$${doublePricing.original.toLocaleString()}`,
-                  price: `$${(saleLive ? doublePricing.sale : doublePricing.original).toLocaleString()}`,
+                  originalPrice: `$${doublePricing.original.toLocaleString("en-US")}`,
+                  price: `$${(saleLive ? doublePricing.sale : doublePricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
                   discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
                   images: [doubleBedroom1, doubleBedroom2, doubleBedroom3, doubleBedroom4, doubleBalcony],
@@ -2196,8 +2196,8 @@ export default function Course200Hour({
                   title: t("pricing.private"),
                   beds: 1,
                   description: t("pricing.privateDesc"),
-                  originalPrice: `$${privatePricing.original.toLocaleString()}`,
-                  price: `$${(saleLive ? privatePricing.sale : privatePricing.original).toLocaleString()}`,
+                  originalPrice: `$${privatePricing.original.toLocaleString("en-US")}`,
+                  price: `$${(saleLive ? privatePricing.sale : privatePricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
                   discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
                   images: [

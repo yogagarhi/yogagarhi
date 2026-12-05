@@ -1,4 +1,5 @@
 "use client";
+import LazyBackgroundSection from "@/components/LazyBackgroundSection";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { cosDeg, sinDeg } from "@/utils/ornament";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
@@ -1620,9 +1621,9 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
         </section>
 
         {/* ===== YOGA ALLIANCE CERTIFICATION ===== */}
-        <section
+        <LazyBackgroundSection
           className="py-24 relative bg-cover bg-center bg-fixed"
-          style={{ backgroundImage: `url(${apartYogaAllianceGraduates.src})` }}
+          image={apartYogaAllianceGraduates.src}
         >
           {/* Dark Overlay */}
           <div className="absolute inset-0 bg-black/50" />
@@ -1650,7 +1651,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                 </div>
             </div>
           </div>
-        </section>
+        </LazyBackgroundSection>
 
         {/* ===== COURSE SYLLABUS ===== */}
         <section className="py-20 bg-background overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2065px" }}>

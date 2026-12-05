@@ -91,7 +91,7 @@ export function RishikeshTopStaticSlot() {
         <WhyChooseUs />
 
         {/* ===== STUDENT TESTIMONIALS SECTION ===== */}
-        <section className="py-20 bg-secondary/20 overflow-hidden relative" style={{ contentVisibility: 'auto', containIntrinsicSize: '950px' }}>
+        <section className="py-20 bg-secondary/20 overflow-hidden relative" style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 950px' }}>
           {/* Subtle background decorative shapes */}
           <div className="absolute top-1/2 left-10 w-72 h-72 rounded-full bg-primary/5 blur-3xl -translate-y-1/2 pointer-events-none" />
           <div className="absolute top-1/2 right-10 w-72 h-72 rounded-full bg-accent/5 blur-3xl -translate-y-1/2 pointer-events-none" />
