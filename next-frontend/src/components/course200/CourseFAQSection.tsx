@@ -4,16 +4,28 @@ import { useTranslations, useLocale } from "next-intl";
 import { HelpCircle, ChevronDown } from "lucide-react";
 import { COURSE_200_FAQS } from "@/constants/course200Data";
 
+type Faq = {
+  question: string;
+  answer: string;
+  /** Turns the first occurrence of `text` in the answer into a link. */
+  link?: { text: string; href: string };
+};
+
 export default function CourseFAQSection({
   namespace = "course200",
-  fallbackFaqs = COURSE_200_FAQS
+  fallbackFaqs = COURSE_200_FAQS,
+  faqs: givenFaqs,
+  heading
 }: {
   namespace?: string;
   fallbackFaqs?: Array<{ question: string; answer: string }>;
+  /** A page that keeps its questions in code passes them (and the heading) here instead of in the messages. */
+  faqs?: Faq[];
+  heading?: string;
 } = {}) {
   const t = useTranslations(namespace as any);
   const locale = useLocale();
-  const faqs = (t.raw("faqs") as Array<{ question: string; answer: string }>) || fallbackFaqs;
+  const faqs: Faq[] = givenFaqs || (t.raw("faqs") as Faq[]) || fallbackFaqs;
   if (!faqs || faqs.length === 0) return null;
 
   return (
@@ -27,7 +39,7 @@ export default function CourseFAQSection({
               <span>{locale === "it" ? "Domande frequenti" : "FAQ"}</span>
             </div>
             <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-4">
-              {t("faqsHeading")}
+              {heading || t("faqsHeading")}
             </h2>
           </div>
 
@@ -68,6 +80,17 @@ export default function CourseFAQSection({
                           yoga retreats for beginners
                         </Link>
                         .
+                      </>
+                    ) : faq.link && faq.answer.includes(faq.link.text) ? (
+                      <>
+                        {faq.answer.slice(0, faq.answer.indexOf(faq.link.text))}
+                        <Link
+                          href={faq.link.href}
+                          className="text-primary underline underline-offset-2 font-medium"
+                        >
+                          {faq.link.text}
+                        </Link>
+                        {faq.answer.slice(faq.answer.indexOf(faq.link.text) + faq.link.text.length)}
                       </>
                     ) : (
                       faq.answer

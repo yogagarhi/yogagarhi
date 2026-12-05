@@ -8,6 +8,7 @@ import { courseData } from "@/constants/courses";
 import { BATCHES_300_HOUR, filterUpcomingBatches } from "@/constants/courseDates";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
+import { FAQ_300_BALI } from "@/constants/faq300Bali";
 
 /* =========================
    SEO METADATA
@@ -26,9 +27,9 @@ export async function generateMetadata({
     }
 
     if (locale === "en") {
-        const title = "300 Hour Yoga Teacher Training Bali – Advanced Immersion | YogaGarhi";
+        const title = "300 Hour Yoga Teacher Training in Bali | Advanced YTT | YogaGarhi";
         const description =
-            "28-day advanced 300-hour training near Ubud, Bali for RYT 200 graduates. Deepen teaching, philosophy & therapeutic yoga. Small groups of 8–10.";
+            "Yoga Alliance registered 300 hour yoga teacher training in Bali, near Ubud. 28 days, small groups, for 200-hour graduates. Advanced asana, pranayama and teaching. From $2,499.";
         return {
             metadataBase: new URL("https://www.yogagarhi.com"),
             title: {
@@ -200,7 +201,7 @@ export default async function Page({
         "@context": "https://schema.org",
         "@type": "Course",
         "name": isEn
-            ? "300 Hour Yoga Teacher Training in Bali | Yogagarhi"
+            ? "300 Hour Yoga Teacher Training in Bali"
             : messages.course300?.metaTitle || "300 Hour Yoga Teacher Training in Bali | Yogagarhi",
         "description": isEn
             ? "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."
@@ -235,18 +236,35 @@ export default async function Page({
                 }
             }
         })),
-        "offers": {
-            "@type": "Offer",
-            "price": course.price.replace("$", ""),
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/InStock",
-            "url": pageUrl
-        },
-        "educationalCredentialAwarded": "300-Hour Certificate of Completion from YogaGarhi",
+        // The three residential packages shown in the fee table of the page.
+        "offers": isEn
+            ? [
+                { name: "Triple Sharing Room", price: "2499" },
+                { name: "Double Sharing Room", price: "2699" },
+                { name: "Private Room", price: "3499" },
+            ].map((room) => ({
+                "@type": "Offer",
+                "name": room.name,
+                "price": room.price,
+                "priceCurrency": "USD",
+                "category": "Residential package",
+                "availability": "https://schema.org/InStock",
+                "url": pageUrl
+            }))
+            : {
+                "@type": "Offer",
+                "price": course.price.replace("$", ""),
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": pageUrl
+            },
+        "educationalCredentialAwarded": isEn
+            ? "300-Hour Yoga Teacher Training Certificate (Yoga Alliance RYS 300)"
+            : "300-Hour Certificate of Completion from YogaGarhi",
         "coursePrerequisites": [
             {
                 "@type": "Course",
-                "name": "RYT-200 Certification"
+                "name": isEn ? "200-Hour Yoga Teacher Training" : "RYT-200 Certification"
             }
         ]
     };
@@ -305,7 +323,21 @@ export default async function Page({
         }
     }));
     
-    const faqSchema = {
+    // English: the same list the page shows (src/constants/faq300Bali.ts).
+    const faqSchema = isEn
+        ? {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": FAQ_300_BALI.map((faq) => ({
+                "@type": "Question",
+                "name": faq.question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": faq.answer
+                }
+            }))
+        }
+        : {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [{

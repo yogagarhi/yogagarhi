@@ -197,6 +197,20 @@ export default async function CoursesSection() {
           </div>
         </div>
 
+        {currentLocale === "en" && (
+          <p className="text-center text-sm text-muted-foreground mt-10 max-w-2xl mx-auto">
+            Already a certified teacher? Take the next step with our{" "}
+            <Link
+              href="/300-hour-yoga-teacher-training-in-bali"
+              prefetch={false}
+              className="text-primary font-medium underline underline-offset-2 hover:text-primary/80"
+            >
+              300 hour yoga teacher training in Bali
+            </Link>
+            .
+          </p>
+        )}
+
         {/* Campus Exploration Strip */}
         <div className="mt-12 p-6 rounded-2xl bg-secondary/30 border border-border/60 max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <div>

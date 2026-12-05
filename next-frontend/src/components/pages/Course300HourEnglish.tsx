@@ -49,6 +49,8 @@ import RoomCard from "./RoomCard";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import AlsoAvailableInRishikeshSection from "@/components/course-rishikesh/AlsoAvailableInRishikeshSection";
 import AlsoAvailableInVarkalaSection from "@/components/course-varkala/AlsoAvailableInVarkalaSection";
+import CourseFAQSection from "@/components/course200/CourseFAQSection";
+import { FAQ_300_BALI, FAQ_300_BALI_HEADING } from "@/constants/faq300Bali";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 const preYttcOnline = getCloudinaryImage("pre-yttc-online.png");
@@ -217,10 +219,10 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "Yoga Alliance Registered School (RYS 200)", subtitle: "YogaGarhi" },
+  { icon: Award, title: "Yoga Alliance Registered School (RYS 200 & RYS 300)", subtitle: "YogaGarhi" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Advanced Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
-  { icon: Users, title: "Small Batch", subtitle: "6-8 Students" },
+  { icon: Users, title: "Small Batch", subtitle: "8–10 Students" },
   { icon: BookOpen, title: "Traditional + Practical", subtitle: "Complete System" },
   { icon: MapPin, title: "Bali Immersion", subtitle: "28-Day Retreat" },
 ];
@@ -246,6 +248,9 @@ const whatSetsApart = [
 ];
 
 // Daily Schedule
+// TODO(owner): meal times disagree. This schedule: breakfast 9:00 AM, lunch 12:00 PM,
+// dinner 7:30 PM. foodMenu below: 7:00 AM, 12:30 PM, 6:30 PM. courses.ts ("300-hour"):
+// 9:30 AM, 12:30 PM, 7:30 PM. Waiting for the real times before changing either.
 const dailySchedule = [
   { time: "6:00 AM", activity: "Wake Up & Morning Cleansing" },
   { time: "6:30 AM", activity: "Pranayama & Meditation" },
@@ -355,8 +360,8 @@ const whatYouWillReceive = [
     image: apartSeatedTalk
   },
   {
-    title: "Yoga Alliance Registered School (RYS 200)",
-    description: "Receive globally recognized certification. Begin teaching yoga with confidence worldwide.",
+    title: "Yoga Alliance Registered School (RYS 200 & RYS 300)",
+    description: "Receive a 300-hour certificate from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 300). Teach yoga with confidence worldwide.",
     icon: Award,
     image: apartYogaAllianceGraduates
   },
@@ -975,7 +980,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
               </div>
 
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight opacity-0 animate-fade-in text-primary-foreground/95 leading-tight mb-8" style={{ animationDelay: '1.2s', animationFillMode: 'forwards' }}>
-                300 Hour Yoga Teacher Training Bali
+                300 Hour Yoga Teacher Training in Bali
               </h1>
 
               <div className="space-y-10 opacity-0 animate-fade-in mb-12" style={{ animationDelay: '1.4s', animationFillMode: 'forwards' }}>
@@ -990,6 +995,8 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
               {/* Stats */}
               <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 pt-4">
                 <div className="text-center">
+                  {/* TODO(owner): graduate count disagrees on this page: 500+ here, 600+ in
+                      StudentStoriesSection, 2000+ in FounderSection (both shared with other pages). */}
                   <p className="font-heading text-3xl md:text-4xl font-bold">500+</p>
                   <p className="text-xs md:text-sm opacity-80">Graduated Students</p>
                 </div>
@@ -1213,6 +1220,11 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                   300 Hour Yoga Teacher Training Course
                 </p>
 
+                {/* Intro: the first body text of the page */}
+                <p className="text-base sm:text-lg text-foreground/80 leading-relaxed mb-6 text-left">
+                  Our 300 hour yoga teacher training in Bali is an advanced, 28-day residential course for teachers who have already completed a 200-hour training. You will study at our quiet ashram in Gianyar, near Ubud, in a small group, and go deeper into advanced asana, pranayama, yoga philosophy, therapeutic alignment and the art of teaching. Residential packages start from $2,499 and include accommodation, three Sattvic meals a day, course materials and excursions. Trainings run from the 1st to the 28th of every month in 2027.
+                </p>
+
                 {/* YouTube Video - Shows here on mobile, hidden on desktop */}
                 <div className="relative w-full mb-6 lg:hidden">
                   <div className="aspect-video rounded-lg overflow-hidden shadow-card bg-muted">
@@ -1222,8 +1234,8 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
 
 
 
-                {/* Mobile-only Pre-YTTC Section */}
-                <div className="mb-10 p-6 rounded-2xl bg-primary/10 border-2 border-primary/20 lg:hidden group shadow-sm text-left">
+                {/* Free 2-Day Foundation: the only copy on the page, for every screen size */}
+                <div className="mb-10 p-6 rounded-2xl bg-primary/10 border-2 border-primary/20 group shadow-sm text-left">
                   <h3 className="font-heading text-xl font-extrabold text-foreground mb-3 flex items-start gap-2">
                     <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
                       <Zap className="w-4 h-4 text-primary" />
@@ -1268,16 +1280,19 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                     Prerequisite: completion of a 200-hour Yoga Alliance registered training (RYT 200).
                   </p>
                   <p className="text-xs text-muted-foreground">
-                    <span className="font-semibold text-primary">Award:</span> 300-Hour Certificate of Completion from YogaGarhi.
+                    <span className="font-semibold text-primary">Award:</span> a 300-hour certificate from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 300).
+                  </p>
+                  <p className="text-xs text-muted-foreground mt-1">
+                    Not certified yet? Start with our <Link href="/200-hour-yoga-teacher-training-in-bali" className="text-primary font-semibold underline hover:text-primary/80">200 hour yoga teacher training in Bali</Link>.
                   </p>
                 </div>
 
                 <div className="space-y-6 text-muted-foreground leading-relaxed text-left">
                   {/* First 2 paragraphs - always visible */}
                   <p className="text-base sm:text-lg text-foreground/80 font-medium">
-                    Deepen your teaching credentials with a 300-Hour Certificate of Completion from YogaGarhi through our
-                    300-Hour Yoga Teacher Training in Bali Ubud and join a life-changing journey
-                    of yoga and self-realization.
+                    Deepen your teaching credentials with a 300-hour certificate from YogaGarhi, a Yoga Alliance
+                    Registered Yoga School (RYS 300), and join a life-changing journey
+                    of yoga and self-realization near Ubud.
                   </p>
                   <p>
                     This advanced training is designed specifically for graduates of a 200-hour Yoga Alliance registered training (RYT 200) seeking master-level teaching credentials, advanced pranayama, and therapeutic alignment.
@@ -1341,74 +1356,12 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                 </div>
               </div>
 
-              {/* Right Column - YouTube Video & Pre-YTTC Support (desktop only) */}
+              {/* Right Column - YouTube Video (desktop only) */}
               <div className="relative w-full order-2 lg:order-1 hidden lg:block sticky top-24 self-start space-y-8">
                 <div className="aspect-video rounded-lg overflow-hidden shadow-card bg-muted">
                   <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="300 Hour Yoga Teacher Training in Bali" />
                 </div>
 
-                {/* Desktop-only Pre-YTTC Section */}
-                <div className="p-8 rounded-3xl bg-primary/[0.07] border-2 border-primary/20 relative overflow-hidden group shadow-xl shadow-primary/5">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110" />
-                  <div className="relative z-10">
-                    <h3 className="font-heading text-2xl font-extrabold text-foreground mb-4 flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                        <Zap className="w-5 h-5 text-primary" />
-                      </div>
-                      Not Sure Which YTTC to Trust? Experience It First Free 2-Day Yoga Teacher Training Foundation
-                    </h3>
-                    <div className="text-muted-foreground leading-relaxed space-y-4">
-                      <p>At Yogagarhi, we understand that choosing a YTTC is about much more than just a certificate.</p>
-                      <p className="text-lg font-medium text-foreground italic">
-                        It’s about <span className="text-primary not-italic">feeling safe</span>, it’s about <span className="text-primary not-italic">feeling guided</span>, and it’s about knowing you are finally in the <span className="text-primary not-italic">right hands</span>.
-                      </p>
-                      <p className="font-semibold text-accent uppercase tracking-wider text-xs">That’s why we keep things simple and transparent.</p>
-                    </div>
-
-                    <div className="mt-8 flex flex-col md:flex-row items-start md:items-center gap-6 p-5 rounded-2xl bg-orange-50/50 border border-orange-200/50 backdrop-blur-sm">
-                      <div className="flex-1 space-y-2">
-                        <div className="flex items-center gap-3 text-orange-800 font-extrabold text-lg leading-none">
-                          <Calendar className="w-5 h-5 text-orange-600" />
-                          Next Batch: <DynamicBatchDate />
-                        </div>
-                        <div className="flex items-center gap-3 text-orange-700 font-semibold text-sm">
-                          <Clock className="w-4 h-4 text-orange-500" />
-                          10:00 AM CET (German Time) | 5:00 PM (Singapore) | 6:00 PM (South Korea)
-                        </div>
-                      </div>
-                      <div className="flex flex-col items-end gap-3">
-                        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-500 text-white text-xs font-black uppercase tracking-widest shadow-lg shadow-red-500/20 animate-bounce-subtle">
-                          <UsersRound className="w-3.5 h-3.5" />
-                          Limited Seats Only
-                        </div>
-                      </div>
-                    </div>
-                    <div className="mt-8 flex flex-wrap items-center gap-6 justify-between">
-                      <Button
-                        size="lg"
-                        className="bg-gradient-to-r from-[#FF8C00] to-[#FF4500] text-white hover:from-[#FF4500] hover:to-[#FF8C00] font-bold px-8 shadow-xl shadow-orange-500/20 hover:scale-105 transition-all duration-300 border-none relative overflow-hidden group/btn"
-                        asChild
-                      >
-                        <Link href="/teacher-training-foundation">
-                          <span className="relative z-10 flex items-center gap-2">
-                            Join Foundation for FREE
-                            <Zap className="w-4 h-4 fill-current animate-pulse" />
-                          </span>
-                          <div className="absolute inset-0 bg-white/20 translate-x-[-100%] group-hover/btn:translate-x-[100%] transition-transform duration-500 ease-in-out" />
-                        </Link>
-                      </Button>
-
-                      <div className="flex items-center gap-5 text-sm font-medium text-primary">
-                        <span className="flex items-center gap-1.5 bg-primary/5 px-3 py-1.5 rounded-full">
-                          <Check className="w-4 h-4" /> 2-Day Experience
-                        </span>
-                        <span className="flex items-center gap-1.5 bg-primary/5 px-3 py-1.5 rounded-full">
-                          <Check className="w-4 h-4" /> Live Interraction
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -1449,7 +1402,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                 {[
                   {
                     title: "Global Certification",
-                    desc: "Yoga Alliance RYT-300 to reach the next level of teaching.",
+                    desc: "Eligible to register with Yoga Alliance as an RYT 500 (after completing both 200-hour and 300-hour trainings).",
                     icon: Award
                   },
                   {
@@ -1560,9 +1513,10 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                             <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                               <item.icon className="w-7 h-7 text-primary" />
                             </div>
-                            <h3 className="font-heading text-lg font-semibold text-foreground mb-3">
+                            {/* Not a heading: the card's heading is on its front. */}
+                            <p className="font-heading text-lg font-semibold text-foreground mb-3">
                               {item.title}
-                            </h3>
+                            </p>
                             <p className="text-sm text-muted-foreground leading-relaxed">
                               {item.description}
                             </p>
@@ -1594,15 +1548,17 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
 
               {/* Main Title */}
               <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-amber-500 mb-6">
-                Yoga Alliance USA Registered School (RYS 200)
+                Yoga Alliance USA Registered School (RYS 200 & RYS 300)
               </h2>
 
               {/* Description */}
               <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
-                Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course,
-                you will receive an internationally recognized certification, allowing you to become a
-                <span className="text-white font-medium"> Registered Yoga Teacher (RYT)</span>.
-                Upon completing this course, you will receive a 300-Hour Certificate of Completion from YogaGarhi, recognizing advanced mastery in asana, pranayama, and philosophy.
+                Our school, YogaGarhi, is registered with Yoga Alliance USA at both the 200-hour and 300-hour levels.
+                Upon completing this course, you will receive a 300-hour certificate from YogaGarhi, a Yoga Alliance
+                Registered Yoga School (RYS 300), recognizing advanced mastery in asana, pranayama, and philosophy.
+                You are then <span className="text-white font-medium">eligible to register with Yoga Alliance as an RYT 500</span> (after
+                completing both 200-hour and 300-hour trainings). New to these terms? Read{" "}
+                <Link href="/blogs/what-is-ryt-200" className="text-amber-400 font-medium underline underline-offset-2 hover:text-amber-300">what RYT 200 means</Link>.
               </p>
 
               {/* Certification Badges - Real Images */}
@@ -1618,7 +1574,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
         <section className="py-20 bg-background overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2065px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-4">
-              Course Syllabus
+              300 Hour Yoga Teacher Training Syllabus
             </h2>
             {/* Decorative Book/Scroll Icon */}
             <div className="flex items-center justify-center gap-2 mb-4">
@@ -1913,7 +1869,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
         <section className="py-20 bg-secondary/30" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1675px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-primary mb-4">
-              Daily Schedule
+              Daily Schedule of the 300 Hour Training
             </h2>
             {/* Decorative Sun Icon */}
             <div className="flex items-center justify-center gap-2 mb-4">
@@ -1965,25 +1921,6 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
               <p className="mt-12 text-center text-sm text-muted-foreground">
                 Sunday is a full day off for rest, self-study, or optional excursions.
               </p>
-
-              {/* Sunday Schedule CTA Button */}
-              <div className="flex flex-col items-center gap-6 mt-8">
-                <Button
-                  variant="default"
-                  size="lg"
-                  className="bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-semibold shadow-lg"
-                  onClick={() => window.open("https://wa.me/917895350563?text=Namaste!%20I'd%20like%20to%20claim%20the%20$450%20Bali%20Explorer%20Gift.", "_blank")}
-                >
-                  Claim $450 Bali Explorer Gift
-                </Button>
-
-                {/* Special Offer Box */}
-                <div className="bg-amber-100/95 dark:bg-amber-900/40 border border-amber-200/50 dark:border-amber-800/50 px-6 py-3 rounded-xl shadow-xl animate-bounce-subtle backdrop-blur-md text-center max-w-lg mx-auto">
-                  <p className="text-amber-900 dark:text-amber-100 text-sm font-bold leading-relaxed">
-                    {PROMO_OFFER.specialOfferBoxPrefix} <span className="text-amber-600 dark:text-amber-400">{PROMO_OFFER.specialOfferBoxHighlighted}</span>
-                  </p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -2353,7 +2290,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
               {activeInclusionTab === 'inclusions' ? (
                 <div className="animate-fade-in">
                   <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-primary mb-10">
-                    What's Included
+                    What's Included in the 300 Hour Course Fee
                   </h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                     {inclusions.map((item, index) => (
@@ -3028,7 +2965,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
                   <div className="mx-auto w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-500">
                     <RefreshCw className="w-6 h-6" />
                   </div>
-                  <h4 className="font-heading font-bold text-foreground mb-2">Lifetime Free Course Repetation</h4>
+                  <h4 className="font-heading font-bold text-foreground mb-2">Lifetime Free Course Repetition</h4>
                   <p className="text-xs text-muted-foreground">Repeat same course forever at no extra tuition cost.</p>
                 </div>
 
@@ -3073,7 +3010,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
           <div className="container mx-auto px-4 text-center relative z-10">
             {/* Main Title */}
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-[0.15em] uppercase mb-8">
-              Accommodation
+              Accommodation in Bali
             </h2>
 
             {/* Subtitle */}
@@ -3397,7 +3334,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
         <section className="py-20 bg-background" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1485px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-2">
-              300 Hour Yoga Teacher Training
+              300 Hour Yoga Teacher Training in Bali: 2027 Dates and Prices
             </h2>
             <p className="text-center text-primary font-heading text-lg tracking-[0.3em] uppercase mb-2">
               Upcoming Dates
@@ -3416,7 +3353,11 @@ This is not a transactional relationship — it is a lifelong connection.`}
               </svg>
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
             </div>
-            <div className="w-16 h-0.5 bg-primary mx-auto mb-12" />
+            <div className="w-16 h-0.5 bg-primary mx-auto mb-6" />
+            <p className="text-center text-muted-foreground mb-10">
+              Planning your month? See our{" "}
+              <Link href="/blogs/bali-weather-by-month" className="text-primary font-medium underline underline-offset-2 hover:text-primary/80">Bali weather by month guide</Link>.
+            </p>
 
             <div className="max-w-6xl mx-auto">
               <div className="grid lg:grid-cols-3 gap-8">
@@ -3550,6 +3491,10 @@ This is not a transactional relationship — it is a lifelong connection.`}
                       >
                         Enroll Now
                       </Button>
+                      <p className="text-xs text-center text-muted-foreground">
+                        Comparing budgets? Read our{" "}
+                        <Link href="/blogs/yoga-teacher-training-cost-bali" className="text-primary font-medium underline underline-offset-2 hover:text-primary/80">Bali yoga teacher training cost guide</Link>.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -3981,7 +3926,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
             {/* Section Header */}
             <div className="max-w-4xl mx-auto text-center mb-20">
               <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
-                Yogacharya Sachin’s Research on Personalized Yoga and Prakriti
+                Yogacharya Sachin Ji’s Research on Personalized Yoga and Prakriti
               </h2>
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="h-px w-20 bg-gradient-to-r from-transparent to-primary" />
@@ -4219,6 +4164,9 @@ This is not a transactional relationship — it is a lifelong connection.`}
             </div>
           </div>
         </section>
+
+        {/* ===== FAQ (same list as the FAQPage JSON-LD in page.tsx) ===== */}
+        <CourseFAQSection namespace="course300" faqs={FAQ_300_BALI} heading={FAQ_300_BALI_HEADING} />
 
         {/* ===== ALSO AVAILABLE IN RISHIKESH ===== */}
         <AlsoAvailableInRishikeshSection />
