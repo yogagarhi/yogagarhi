@@ -12,6 +12,88 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Meditation Retreat in Bali: Types, Prices & How to Choose",
+    h1Title: "Meditation Retreat in Bali: Types, Prices and How to Choose the Right One",
+    breadcrumbTitle: "Meditation Retreat in Bali",
+    excerpt: "Planning a meditation retreat in Bali? Silent, Vipassana, yoga and healing retreats explained, what a day looks like, prices, and how to choose the right one.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 6, 2026",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    image: "/images/blogs/meditation-retreat-bali-banner.webp",
+    // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
+    schemaImage: "https://www.yogagarhi.com/images/blogs/meditation-retreat-bali-banner.jpg",
+    imageAlt: "Guided meditation at a yoga and meditation retreat near Ubud, Bali",
+    slug: "meditation-retreat-bali",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "What is the best meditation retreat in Bali for beginners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For most beginners, a yoga and meditation retreat with short guided sessions is the best start. Silent and Vipassana retreats are more demanding and better once you have some experience."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a meditation retreat in Bali cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Prices range from donation-based programs to several thousand dollars a week. Many good yoga and meditation weeks cost about US$500 to US$1,500 per person, with flights and visa extra."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are there silent retreats in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Several centres in Bali offer silent and insight meditation retreats, often lasting several days to 10 days. Check the schedule and rules carefully before you book."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long should my first meditation retreat be?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three to seven days is ideal for a first retreat. A week gives you time to settle in and feel a real difference."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is the best place in Bali for a meditation retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ubud and the villages around it are the most popular. North and East Bali are quieter and more remote."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need meditation experience to join a retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not for a yoga and meditation retreat. Most welcome complete beginners. Intensive silent courses are better after some regular practice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a meditation retreat in Bali safe for women travelling alone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many women travel alone to Bali meditation retreats. Choose a retreat with on-site accommodation, airport pickup, recent reviews from women, and a clear code of conduct."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use my phone at a meditation retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the retreat. Silent retreats often ask you to hand in your phone. Yoga and meditation retreats usually allow phones in free time but ask you to keep them away during sessions."
+        }
+      }
+    ]
+  },
+  {
     title: "Bali Yoga Retreat Cost 2027: Real Prices in AUD and USD",
     h1Title: "Bali Yoga Retreat Cost 2027: What You'll Really Pay (in AUD and USD)",
     breadcrumbTitle: "Bali Yoga Retreat Cost",
@@ -2103,7 +2185,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "bali-yoga-retreat-cost") {
+    if (post.slug === "meditation-retreat-bali") {
+      CustomPostComponent = (await import("@/components/blog/MeditationRetreatBaliContent")).default;
+    } else if (post.slug === "bali-yoga-retreat-cost") {
       CustomPostComponent = (await import("@/components/blog/BaliYogaRetreatCostContent")).default;
     } else if (post.slug === "bali-vs-rishikesh-yoga-teacher-training") {
       CustomPostComponent = (await import("@/components/blog/BaliVsRishikeshContent")).default;
@@ -2347,7 +2431,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2368,7 +2452,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

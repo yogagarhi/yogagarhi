@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Meditation Retreat in Bali: Types, Prices & How to Choose",
+    excerpt: "Planning a meditation retreat in Bali? Silent, Vipassana, yoga and healing retreats explained, what a day looks like, prices, and how to choose the right one.",
+    date: "December 6, 2026",
+    image: "/images/blogs/meditation-retreat-bali-banner.webp",
+    slug: "meditation-retreat-bali",
+    imageAlt: "Guided meditation at a yoga and meditation retreat near Ubud, Bali"
+  },
+  {
     title: "Bali Yoga Retreat Cost 2027: Real Prices in AUD and USD",
     excerpt: "How much does a yoga retreat in Bali cost? Real 3, 7 and 14 day prices in AUD and USD, what's included, flights from Australia, hidden extras and red flags.",
     date: "December 6, 2026",

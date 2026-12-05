@@ -66,6 +66,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/meditation-retreat-bali',
+            lastModified: new Date('2026-12-06'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/meditation-retreat-bali-banner.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/bali-yoga-retreat-cost',
             lastModified: new Date('2026-12-06'),
             changeFrequency: 'weekly',
@@ -260,7 +267,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-06'),
             changeFrequency: 'weekly',
             priority: 0.8,
         },

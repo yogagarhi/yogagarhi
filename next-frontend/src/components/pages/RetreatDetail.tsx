@@ -815,6 +815,12 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                 <p className="text-stone-600 text-sm sm:text-base mt-1">
                   {isEn ? "Click on each day below to see the precise schedule from morning awakening to evening silence." : retreatUI.scheduleSub}
                 </p>
+                {isEn && isBali && (
+                  <p className="text-stone-600 text-sm sm:text-base mt-1">
+                    Each morning starts with pranayama and meditation. New to meditating? Read our{" "}
+                    <Link href="/blogs/meditation-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">meditation retreat in Bali guide</Link>.
+                  </p>
+                )}
               </div>
 
               {daySchedules.length > 0 ? (

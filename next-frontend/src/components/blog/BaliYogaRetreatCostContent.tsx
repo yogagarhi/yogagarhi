@@ -140,6 +140,7 @@ export default function BaliYogaRetreatCostContent() {
         <li><strong>Teachers:</strong> experienced, well-known teachers charge more than a rotating staff.</li>
         <li><strong>Location:</strong> beachfront and central tourist areas cost more than quiet countryside.</li>
         <li><strong>Extras:</strong> spa treatments, private sessions, Ayurveda and excursions all add up.</li>
+        <li><strong>Retreat style:</strong> a simple silent retreat and a healing resort week are priced very differently. Our guide explains the <Link href="/blogs/meditation-retreat-bali">types of meditation retreats in Bali</Link>.</li>
         <li><strong>Season:</strong> July, August and the Christmas holidays are usually the most expensive. See our <Link href="/blogs/bali-weather-by-month">Bali weather by month guide</Link> for quieter months.</li>
         <li><strong>Booking platform:</strong> some sites add fees; others guarantee the same price as booking direct. Compare both.</li>
       </ul>

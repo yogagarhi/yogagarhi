@@ -288,6 +288,8 @@ export default async function RetreatLocationPage({ params }: Props) {
               <p className="text-stone-600 text-sm sm:text-base mt-2">
                 Comparing prices? See our{" "}
                 <Link href="/blogs/bali-yoga-retreat-cost" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali yoga retreat cost guide</Link>.
+                {" "}New to meditation? Read our{" "}
+                <Link href="/blogs/meditation-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">guide to meditation retreats in Bali</Link>.
               </p>
             )}
           </div>
