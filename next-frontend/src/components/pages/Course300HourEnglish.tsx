@@ -217,6 +217,15 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
   );
 }
 
+/**
+ * The year a month of the call-booking calendar belongs to: this year, or next
+ * year for a month that has already passed. (It was fixed at 2026.)
+ */
+function bookingYear(month: number): number {
+  const today = new Date();
+  return month < today.getMonth() ? today.getFullYear() + 1 : today.getFullYear();
+}
+
 // Icon Highlights Section
 const iconHighlights = [
   { icon: Award, title: "Yoga Alliance Registered School (RYS 200 & RYS 300)", subtitle: "YogaGarhi" },
@@ -841,7 +850,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
   const handleBookingSubmit = async () => {
     setIsSubmittingBooking(true);
     const bookingDate = selectedDay && selectedMonth !== null
-      ? `${selectedDay} ${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][selectedMonth]} 2026`
+      ? `${selectedDay} ${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][selectedMonth]} ${bookingYear(selectedMonth)}`
       : "";
 
     try {
@@ -3643,8 +3652,9 @@ This is not a transactional relationship — it is a lifelong connection.`}
                     >
                       <ChevronDown className="w-5 h-5 rotate-90" />
                     </button>
-                    <span className="font-heading font-bold text-lg min-w-[140px] text-center">
-                      {["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][selectedMonth]} 2026
+                    {/* The year depends on the visitor's date, which the cached HTML cannot know. */}
+                    <span suppressHydrationWarning className="font-heading font-bold text-lg min-w-[140px] text-center">
+                      {["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][selectedMonth]} {bookingYear(selectedMonth)}
                     </span>
                     <button
                       onClick={() => setSelectedMonth(prev => prev < 11 ? prev + 1 : 0)}
@@ -3671,7 +3681,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
                       const isSelected = selectedDay === day;
                       // All upcoming dates (today and future) are available
                       const today = new Date();
-                      const currentYear = 2026;
+                      const currentYear = bookingYear(selectedMonth);
                       const calendarDate = new Date(currentYear, selectedMonth, day);
                       const isUpcoming = calendarDate >= new Date(today.getFullYear(), today.getMonth(), today.getDate());
                       // Check if the day exists in this month
@@ -3714,7 +3724,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
                   <div>
                     <h4 className="font-medium text-foreground mb-1">What time works best?</h4>
                     <p className="text-sm text-muted-foreground mb-4">
-                      Showing times for <span className="font-medium text-foreground">{selectedDay} {["January", "February", "March"][selectedMonth]} 2026</span>
+                      Showing times for <span className="font-medium text-foreground">{selectedDay} {["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][selectedMonth]} {bookingYear(selectedMonth)}</span>
                     </p>
 
                     {/* Timezone Dropdown */}
@@ -3780,7 +3790,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
                           <DialogTitle className="font-heading text-xl">Complete Your Booking</DialogTitle>
                           <DialogDescription className="text-sm text-muted-foreground mt-2">
                             {selectedDay && selectedTime && (
-                              <>Scheduled for {selectedDay} {["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][selectedMonth]} 2026 at {selectedTime}</>
+                              <>Scheduled for {selectedDay} {["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][selectedMonth]} {bookingYear(selectedMonth)} at {selectedTime}</>
                             )}
                           </DialogDescription>
                         </DialogHeader>

@@ -204,7 +204,7 @@ export default async function Page({
             }
         },
         "datePublished": "2026-03-22",
-        "dateModified": "2026-03-22"
+        "dateModified": isEn ? "2026-12-05" : "2026-03-22"
     };
 
     const courseSchema = {
@@ -263,7 +263,7 @@ export default async function Page({
             }))
             : {
                 "@type": "Offer",
-                "price": course.price.replace("$", ""),
+                "price": course.price.replace("$", "").replace(",", ""),
                 "priceCurrency": "USD",
                 "availability": "https://schema.org/InStock",
                 "url": pageUrl
