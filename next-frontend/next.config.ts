@@ -34,6 +34,17 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Old Bali vs Rishikesh post, replaced by the new comparison guide.
+      {
+        source: '/blogs/bali-vs-rishikesh-yttc-comparison',
+        destination: '/blogs/bali-vs-rishikesh-yoga-teacher-training',
+        permanent: true,
+      },
+      {
+        source: '/:locale(id|de|ko|ja|zh|nl|ru|it|es|fr)/blogs/bali-vs-rishikesh-yttc-comparison',
+        destination: '/blogs/bali-vs-rishikesh-yoga-teacher-training',
+        permanent: true,
+      },
       {
         source: '/italia-200-ore-formazione-insegnanti-yoga',
         destination: '/200-hour-yoga-teacher-training-in-bali',

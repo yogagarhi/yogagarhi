@@ -18,7 +18,6 @@ const BLOG_SLUGS = [
     "benefits-yttc-bali",
     "what-to-expect-200hr",
     "himalayan-roots-yoga",
-    "bali-vs-rishikesh-yttc-comparison",
 ];
 
 export function generateStaticParams() {
@@ -116,10 +115,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "himalayan-roots-yoga": {
             title: "Himalayan Roots of Authentic Yoga in Bali | YogaGarhi",
             description: "Discover why authentic Himalayan lineage matters for your yoga teacher training in Bali. Explore traditional Hatha wisdom and lineage teachings.",
-        },
-        "bali-vs-rishikesh-yttc-comparison": {
-            title: "Bali vs Rishikesh Yoga TTC Comparison | YogaGarhi",
-            description: "Comparing a Yoga Teacher Training in Bali vs Rishikesh? Discover costs, atmosphere, curriculum, weather, and spiritual vibe to choose your ideal YTTC.",
         },
     };
 

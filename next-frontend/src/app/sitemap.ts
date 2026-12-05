@@ -168,12 +168,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
-            url: 'https://www.yogagarhi.com/blogs/bali-vs-rishikesh-yttc-comparison',
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.7,
-        },
-        {
             url: 'https://www.yogagarhi.com/contact-us',
             lastModified: new Date(),
             changeFrequency: 'yearly',
