@@ -3,6 +3,7 @@ import { setRequestLocale } from "next-intl/server";
 import BlogPost from "@/components/pages/BlogPost";
 
 const BLOG_SLUGS = [
+    "bali-yoga-retreat-cost",
     "bali-vs-rishikesh-yoga-teacher-training",
     "200-vs-300-hour-yoga-teacher-training",
     "yoga-in-ubud",
@@ -32,6 +33,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
     const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+        "bali-yoga-retreat-cost": {
+            title: "Bali Yoga Retreat Cost 2027: Real Prices in AUD and USD",
+            description: "How much does a yoga retreat in Bali cost? Real 3, 7 and 14 day prices in AUD and USD, what's included, flights from Australia, hidden extras and red flags.",
+            image: "https://www.yogagarhi.com/images/blogs/bali-yoga-retreat-cost-banner.jpg",
+            imageAlt: "Retreat guest holding a Balinese offering during a blessing ceremony",
+        },
         "bali-vs-rishikesh-yoga-teacher-training": {
             title: "Bali vs Rishikesh Yoga Teacher Training: Which Is Better?",
             description: "Bali vs Rishikesh for yoga teacher training: style, weather, cost, food, daily life and travel compared by a school that teaches in both, so you can choose.",
@@ -123,16 +130,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = (slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+    const finalTitle = (slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
-    const ogWidth = (slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogWidth = (slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 1200
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 1024
             : 1200;
-    const ogHeight = (slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogHeight = (slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 630
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 537

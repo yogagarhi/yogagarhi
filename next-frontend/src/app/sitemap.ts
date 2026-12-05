@@ -66,6 +66,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/bali-yoga-retreat-cost',
+            lastModified: new Date('2026-12-06'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/bali-yoga-retreat-cost-banner.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/bali-vs-rishikesh-yoga-teacher-training',
             lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',
@@ -88,7 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/yoga-retreats-for-beginners',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-06'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/yoga-retreats-for-beginners-banner.jpg']
@@ -259,19 +266,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali/3-days',
-            lastModified: new Date('2026-12-05'),
+            lastModified: new Date('2026-12-06'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali/7-days',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-06'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali/14-days',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-06'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },

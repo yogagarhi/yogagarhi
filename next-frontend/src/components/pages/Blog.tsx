@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Bali Yoga Retreat Cost 2027: Real Prices in AUD and USD",
+    excerpt: "How much does a yoga retreat in Bali cost? Real 3, 7 and 14 day prices in AUD and USD, what's included, flights from Australia, hidden extras and red flags.",
+    date: "December 6, 2026",
+    image: "/images/blogs/bali-yoga-retreat-cost-banner.webp",
+    slug: "bali-yoga-retreat-cost",
+    imageAlt: "Retreat guest holding a Balinese offering during a blessing ceremony"
+  },
+  {
     title: "Bali vs Rishikesh Yoga Teacher Training: Which Is Better?",
     excerpt: "Bali vs Rishikesh for yoga teacher training: style, weather, cost, food, daily life and travel compared by a school that teaches in both, so you can choose.",
     date: "December 5, 2026",

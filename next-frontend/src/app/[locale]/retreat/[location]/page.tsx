@@ -284,6 +284,12 @@ export default async function RetreatLocationPage({ params }: Props) {
                 : t("packagesSub")
               }
             </p>
+            {isEn && isBali && (
+              <p className="text-stone-600 text-sm sm:text-base mt-2">
+                Comparing prices? See our{" "}
+                <Link href="/blogs/bali-yoga-retreat-cost" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali yoga retreat cost guide</Link>.
+              </p>
+            )}
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">

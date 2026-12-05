@@ -542,6 +542,12 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               <p className="text-stone-600 mt-2 text-sm sm:text-base">
                 {isEn ? "Choose the accommodation style that suits your journey. All packages include daily yoga, treatments, meals, and full campus access." : (retreatUI.pricingDescription || "Choose the accommodation style that suits your journey. All packages include daily yoga, treatments, meals, and full campus access.")}
               </p>
+              {isEn && isBali && (
+                <p className="text-stone-600 mt-2 text-sm sm:text-base">
+                  Comparing options? Read our{" "}
+                  <Link href="/blogs/bali-yoga-retreat-cost" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali yoga retreat cost guide</Link>.
+                </p>
+              )}
             </div>
 
             {/* Dates & Flexibility Banner */}

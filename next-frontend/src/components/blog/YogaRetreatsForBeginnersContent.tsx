@@ -231,7 +231,7 @@ export default function YogaRetreatsForBeginnersContent() {
         </table>
       </div>
       <p>
-        As a general rule, retreats in India tend to cost less than in Bali, and both usually cost less than similar retreats in the US or Europe. Our Bali retreats start from $650 for 7 days, and our Rishikesh retreats from $390.
+        As a general rule, retreats in India tend to cost less than in Bali, and both usually cost less than similar retreats in the US or Europe. Our Bali retreats start from $650 for 7 days, and our Rishikesh retreats from $390. For prices in AUD and USD, see our <Link href="/blogs/bali-yoga-retreat-cost">full Bali yoga retreat cost breakdown</Link>.
       </p>
       <p>
         Be wary of prices that seem far too low. They often mean large groups, basic food or hidden extras. Always ask what is included, in writing.
