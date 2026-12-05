@@ -1333,7 +1333,7 @@ export async function BaliBottomStaticSlot({ locale = "en" }: { locale?: string 
         <CourseFAQSection />
 
         {/* ===== ALSO AVAILABLE IN RISHIKESH & VARKALA ===== */}
-        <AlsoAvailableInRishikeshSection locale={locale} />
+        <AlsoAvailableInRishikeshSection locale={locale} showBaliVsRishikeshLink />
         <AlsoAvailableInVarkalaSection locale={locale} />
 
 

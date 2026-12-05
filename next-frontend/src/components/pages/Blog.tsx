@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Bali vs Rishikesh Yoga Teacher Training: Which Is Better?",
+    excerpt: "Bali vs Rishikesh for yoga teacher training: style, weather, cost, food, daily life and travel compared by a school that teaches in both, so you can choose.",
+    date: "December 5, 2026",
+    image: "/images/blogs/bali-vs-rishikesh-yoga-teacher-training-banner.webp",
+    slug: "bali-vs-rishikesh-yoga-teacher-training",
+    imageAlt: "Yoga teacher training in Bali and in Rishikesh compared"
+  },
+  {
     title: "200 vs 300 Hour Yoga Teacher Training: Which One Is Right?",
     excerpt: "200 vs 300 hour yoga teacher training explained: who each is for, what you learn, cost, time, RYT 200 vs RYT 500, and how to choose the right next step.",
     date: "December 5, 2026",

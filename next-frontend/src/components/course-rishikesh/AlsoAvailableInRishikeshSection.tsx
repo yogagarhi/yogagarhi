@@ -12,9 +12,11 @@ const warriorSequence = getCloudinaryImage("warrior-sequence.png");
 
 interface AlsoAvailableInRishikeshSectionProps {
   locale?: string;
+  /** Adds the "Bali vs Rishikesh" comparison sentence (English 200-hour Bali page). */
+  showBaliVsRishikeshLink?: boolean;
 }
 
-export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailableInRishikeshSectionProps = {}) {
+export default function AlsoAvailableInRishikeshSection({ locale, showBaliVsRishikeshLink = false }: AlsoAvailableInRishikeshSectionProps = {}) {
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -53,6 +55,15 @@ export default function AlsoAvailableInRishikeshSection({ locale }: AlsoAvailabl
                 Comparing Bali with India? See our guide to{" "}
                 <Link href="/blogs/yoga-teacher-training-in-india" className="text-primary font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
                   yoga teacher training in India
+                </Link>
+                .
+              </p>
+            )}
+            {isEn && showBaliVsRishikeshLink && (
+              <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] mx-auto mt-3">
+                Can&apos;t decide? Read our{" "}
+                <Link href="/blogs/bali-vs-rishikesh-yoga-teacher-training" className="text-primary font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+                  honest Bali vs Rishikesh comparison
                 </Link>
                 .
               </p>

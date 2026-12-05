@@ -66,6 +66,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/bali-vs-rishikesh-yoga-teacher-training',
+            lastModified: new Date('2026-12-05'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/bali-vs-rishikesh-yoga-teacher-training-banner.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/200-vs-300-hour-yoga-teacher-training',
             lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',
@@ -88,7 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-in-india',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/yoga-teacher-training-in-india-banner.jpg']
@@ -210,7 +217,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },

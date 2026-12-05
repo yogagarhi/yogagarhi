@@ -12,6 +12,88 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Bali vs Rishikesh Yoga Teacher Training: Which Is Better?",
+    h1Title: "Bali vs Rishikesh for Yoga Teacher Training: An Honest Comparison",
+    breadcrumbTitle: "Bali vs Rishikesh Yoga Teacher Training",
+    excerpt: "Bali vs Rishikesh for yoga teacher training: style, weather, cost, food, daily life and travel compared by a school that teaches in both, so you can choose.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 5, 2026",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    image: "/images/blogs/bali-vs-rishikesh-yoga-teacher-training-banner.webp",
+    // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
+    schemaImage: "https://www.yogagarhi.com/images/blogs/bali-vs-rishikesh-yoga-teacher-training-banner.jpg",
+    imageAlt: "Yoga teacher training in Bali and in Rishikesh compared",
+    slug: "bali-vs-rishikesh-yoga-teacher-training",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "Is Bali or Rishikesh better for yoga teacher training?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Neither is better for everyone. Bali suits people who want a calm, comfortable, nature-filled setting. Rishikesh suits people who want a traditional, spiritual setting and a strong focus on philosophy and meditation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is yoga teacher training cheaper in Rishikesh or Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rishikesh is usually cheaper, both for the course and for day-to-day living. Bali usually offers more comfort. Add flights, visa and insurance before you compare."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which is better for beginners, Bali or Rishikesh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both welcome committed beginners. Bali is often easier as a first trip to Asia, while Rishikesh can feel more intense at first."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the best time for yoga teacher training in Rishikesh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Spring (about February to April) and autumn (about September to November) are usually the most comfortable. Summer is very hot and July and August bring the monsoon."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the best time for yoga teacher training in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any month. The drier season is roughly May to September; the wetter months are quieter and greener."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the certificate the same in Bali and Rishikesh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the school. If both locations are registered with Yoga Alliance, the certificate lets you apply for RYT 200 either way. At YogaGarhi the syllabus is the same in both places."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Rishikesh safe for women travelling alone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many women train in Rishikesh every year. Choose a school with on-site accommodation, book airport pickup, dress modestly and use normal travel common sense."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I do my 200 hour in Bali and my 300 hour in Rishikesh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Many teachers take their two trainings in different places. If both schools are registered with Yoga Alliance at the right level, the hours add up towards RYT 500."
+        }
+      }
+    ]
+  },
+  {
     title: "200 vs 300 Hour Yoga Teacher Training: Which One Is Right?",
     h1Title: "200 vs 300 Hour Yoga Teacher Training: What's the Difference and Which Do You Need?",
     breadcrumbTitle: "200 vs 300 Hour Yoga Teacher Training",
@@ -2048,7 +2130,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "200-vs-300-hour-yoga-teacher-training") {
+    if (post.slug === "bali-vs-rishikesh-yoga-teacher-training") {
+      CustomPostComponent = (await import("@/components/blog/BaliVsRishikeshContent")).default;
+    } else if (post.slug === "200-vs-300-hour-yoga-teacher-training") {
       CustomPostComponent = (await import("@/components/blog/TwoHundredVsThreeHundredContent")).default;
     } else if (post.slug === "yoga-in-ubud") {
       CustomPostComponent = (await import("@/components/blog/YogaInUbudContent")).default;
@@ -2294,7 +2378,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2315,7 +2399,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

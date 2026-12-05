@@ -287,7 +287,8 @@ export default function YogaTeacherTrainingInIndiaContent() {
       </div>
       <p>
         If the roots of yoga matter most to you, India is hard to beat. If you want a softer landing with lush nature, look at our{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>, which teaches the same Himalayan lineage in a quiet ashram near Ubud. Either way, the teacher and the program matter more than the country.
+        <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>, which teaches the same Himalayan lineage in a quiet ashram near Ubud. Either way, the teacher and the program matter more than the country. For a side-by-side look at weather, cost, food and daily life, read{" "}
+        <Link href="/blogs/bali-vs-rishikesh-yoga-teacher-training">our full Bali vs Rishikesh comparison</Link>.
       </p>
 
       <h2>Ready to start?</h2>

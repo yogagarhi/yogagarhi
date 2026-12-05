@@ -97,6 +97,15 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
             <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
               {ui.subtitle}
             </p>
+            {isEn && currentCourse === "200-rishikesh" && (
+              <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto mt-3">
+                Weighing up Rishikesh against our Bali ashram? Our guide to{" "}
+                <Link href="/blogs/bali-vs-rishikesh-yoga-teacher-training" className="text-primary font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+                  Bali vs Rishikesh for yoga teacher training
+                </Link>{" "}
+                compares the two.
+              </p>
+            )}
             <div className="w-20 h-1 bg-primary mx-auto rounded-full mt-4" />
           </div>
 
