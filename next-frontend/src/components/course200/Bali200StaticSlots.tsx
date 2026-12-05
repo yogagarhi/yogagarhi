@@ -388,7 +388,14 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
                   >
                     300 hour yoga teacher training in Bali
                   </Link>
-                  .
+                  . Not sure which level you need? Our guide to{" "}
+                  <Link
+                    href="/blogs/200-vs-300-hour-yoga-teacher-training"
+                    className="text-primary underline underline-offset-2 font-medium"
+                  >
+                    200 vs 300 hour yoga teacher training
+                  </Link>{" "}
+                  explains the difference.
                 </p>
               )}
             </div>

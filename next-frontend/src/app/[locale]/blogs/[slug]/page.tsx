@@ -3,6 +3,7 @@ import { setRequestLocale } from "next-intl/server";
 import BlogPost from "@/components/pages/BlogPost";
 
 const BLOG_SLUGS = [
+    "200-vs-300-hour-yoga-teacher-training",
     "yoga-in-ubud",
     "yoga-retreats-for-beginners",
     "yoga-teacher-training-in-india",
@@ -31,6 +32,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
     const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+        "200-vs-300-hour-yoga-teacher-training": {
+            title: "200 vs 300 Hour Yoga Teacher Training: Which One Is Right?",
+            description: "200 vs 300 hour yoga teacher training explained: who each is for, what you learn, cost, time, RYT 200 vs RYT 500, and how to choose the right next step.",
+            image: "https://www.yogagarhi.com/images/blogs/200-vs-300-hour-yoga-teacher-training-banner.jpg",
+            imageAlt: "Yoga teacher training graduate at a fire ceremony in the shala",
+        },
         "yoga-in-ubud": {
             title: "Yoga in Ubud: Classes, Studios, Retreats & Training (2027)",
             description: "A yoga school's honest guide to yoga in Ubud, Bali: the best-known studios, drop-in class prices, retreats, teacher training, and where to stay to practise.",
@@ -114,16 +121,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = (slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+    const finalTitle = (slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
-    const ogWidth = (slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogWidth = (slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 1200
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 1024
             : 1200;
-    const ogHeight = (slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogHeight = (slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 630
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 537

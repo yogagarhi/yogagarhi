@@ -66,6 +66,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/200-vs-300-hour-yoga-teacher-training',
+            lastModified: new Date('2026-12-05'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/200-vs-300-hour-yoga-teacher-training-banner.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/yoga-in-ubud',
             lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',

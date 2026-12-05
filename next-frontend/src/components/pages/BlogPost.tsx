@@ -12,6 +12,96 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "200 vs 300 Hour Yoga Teacher Training: Which One Is Right?",
+    h1Title: "200 vs 300 Hour Yoga Teacher Training: What's the Difference and Which Do You Need?",
+    breadcrumbTitle: "200 vs 300 Hour Yoga Teacher Training",
+    excerpt: "200 vs 300 hour yoga teacher training explained: who each is for, what you learn, cost, time, RYT 200 vs RYT 500, and how to choose the right next step.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 5, 2026",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    image: "/images/blogs/200-vs-300-hour-yoga-teacher-training-banner.webp",
+    // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
+    schemaImage: "https://www.yogagarhi.com/images/blogs/200-vs-300-hour-yoga-teacher-training-banner.jpg",
+    imageAlt: "Yoga teacher training graduate at a fire ceremony in the shala",
+    slug: "200-vs-300-hour-yoga-teacher-training",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "What is the difference between a 200 and a 300 hour yoga teacher training?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A 200 hour training is the foundation course that prepares you to start teaching. A 300 hour training is advanced study for people who already hold a 200 hour certificate. It goes deeper into teaching skill, sequencing, therapeutics and philosophy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I do a 300 hour yoga teacher training without a 200 hour?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. A 200 hour certificate is the prerequisite for a 300 hour course."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a 300 hour training the same as a 500 hour training?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not quite. A 300 hour course added to your 200 hours gives you 500 hours in total. A \"500 hour training\" is a single program that covers both levels together."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a 300 hour training to teach yoga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. A 200 hour certificate is the usual requirement to begin teaching. The 300 hour level is for teachers who want more depth and skill."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long should I wait between my 200 and 300 hour trainings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no fixed rule. Many teachers get the most from a 300 hour course after six to twelve months of teaching, but you can take it sooner."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is RYT 500?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "RYT 500 is a Yoga Alliance credential for teachers who have completed 500 hours of training at registered schools, met Yoga Alliance's teaching-hours requirement, and registered."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there an RYT 300?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Completing a 300 hour course after your 200 hours makes you eligible to work towards RYT 500. There is no separate RYT 300 credential."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I do my 200 and 300 hour trainings at different schools?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Most schools accept a 200 hour certificate from another registered school. For RYT 500, both schools need to be registered with Yoga Alliance at the right level."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a 300 hour training harder than a 200 hour?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is more demanding intellectually and in teaching practice, but you arrive with experience, so most teachers find it more rewarding than overwhelming."
+        }
+      }
+    ]
+  },
+  {
     title: "Yoga in Ubud: Classes, Studios, Retreats & Training (2027)",
     h1Title: "Yoga in Ubud: A Complete Guide to Classes, Studios, Retreats and Teacher Training",
     breadcrumbTitle: "Yoga in Ubud",
@@ -797,7 +887,7 @@ const blogPosts = [
 </figure>
 <h2 id="limits">What the credential does—and does not—establish</h2>
 <p>RYT 200 documents a foundational training and registration pathway; it should not be presented as proof of competence in every yoga specialty. Yoga Alliance requires teachers to work within their education, experience, and abilities. Its Scope of Practice also prohibits using its credentials to imply expertise outside that scope. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.org/policies-priorities-progress/scope-of-practice/">yogaalliance.org</a>)</p>
-<p>For your first teaching opportunities, focus on what you can responsibly deliver rather than collecting ambitious class descriptions. Ask prospective workplaces about their own onboarding and teaching expectations. Describe your training accurately, and avoid promising outcomes you cannot substantiate. Many teachers later deepen their skills with a <a href="https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-bali">300-hour advanced training</a> after gaining some teaching experience.</p>
+<p>For your first teaching opportunities, focus on what you can responsibly deliver rather than collecting ambitious class descriptions. Ask prospective workplaces about their own onboarding and teaching expectations. Describe your training accurately, and avoid promising outcomes you cannot substantiate. Many teachers later deepen their skills with a <a href="https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-bali">300-hour advanced training</a> after gaining some teaching experience. Our guide to <a href="https://www.yogagarhi.com/blogs/200-vs-300-hour-yoga-teacher-training">the difference between 200 and 300 hour training</a> explains what changes at the next level.</p>
 <p>Professional boundaries matter in everyday instruction. Yoga Alliance requires explicit, informed consent for physical adjustments and prohibits members from offering services for which they lack appropriate credentials. A foundational yoga qualification should not be represented as authorization to diagnose or treat health conditions. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.my.site.com/s/article/What-is-the-Scope-of-Practice-and-how-do-I-apply-it-to-my-work">yogaalliance.my.site.com</a>)</p>
 <h2 id="cost">Budget for training and registration separately</h2>
 <p>Your course purchase and Yoga Alliance application are separate transactions. The published teacher registration process includes an application fee and first-year membership dues, so do not assume these are covered by tuition. Confirm any claimed inclusion directly with the school. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.org/wp-content/uploads/2025/05/Guide-to-RYT-Application-Process_NB22my-.pdf">yogaalliance.org</a>)</p>
@@ -1958,7 +2048,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "yoga-in-ubud") {
+    if (post.slug === "200-vs-300-hour-yoga-teacher-training") {
+      CustomPostComponent = (await import("@/components/blog/TwoHundredVsThreeHundredContent")).default;
+    } else if (post.slug === "yoga-in-ubud") {
       CustomPostComponent = (await import("@/components/blog/YogaInUbudContent")).default;
     } else if (post.slug === "yoga-retreats-for-beginners") {
       CustomPostComponent = (await import("@/components/blog/YogaRetreatsForBeginnersContent")).default;
@@ -2202,7 +2294,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2223,7 +2315,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

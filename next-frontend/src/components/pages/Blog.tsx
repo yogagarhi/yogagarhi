@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "200 vs 300 Hour Yoga Teacher Training: Which One Is Right?",
+    excerpt: "200 vs 300 hour yoga teacher training explained: who each is for, what you learn, cost, time, RYT 200 vs RYT 500, and how to choose the right next step.",
+    date: "December 5, 2026",
+    image: "/images/blogs/200-vs-300-hour-yoga-teacher-training-banner.webp",
+    slug: "200-vs-300-hour-yoga-teacher-training",
+    imageAlt: "Yoga teacher training graduate at a fire ceremony in the shala"
+  },
+  {
     title: "Yoga in Ubud: Classes, Studios, Retreats & Training (2027)",
     excerpt: "A yoga school's honest guide to yoga in Ubud, Bali: the best-known studios, drop-in class prices, retreats, teacher training, and where to stay to practise.",
     date: "December 5, 2026",

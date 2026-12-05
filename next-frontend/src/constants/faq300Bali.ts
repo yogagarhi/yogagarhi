@@ -30,7 +30,8 @@ export const FAQ_300_BALI: CourseFaq[] = [
   {
     question: "What is the difference between a 200 hour and a 300 hour yoga teacher training?",
     answer:
-      "A 200-hour training is the foundation for teaching. The 300-hour training is advanced: deeper asana, pranayama, philosophy, therapeutic alignment and teaching methodology. Completing both gives you 500 hours of training.",
+      "A 200-hour training is the foundation for teaching. The 300-hour training is advanced: deeper asana, pranayama, philosophy, therapeutic alignment and teaching methodology. Completing both gives you 500 hours of training. Read our full guide to 200 vs 300 hour yoga teacher training.",
+    link: { text: "200 vs 300 hour yoga teacher training", href: "/blogs/200-vs-300-hour-yoga-teacher-training" },
   },
   {
     question: "Where does the training take place?",
