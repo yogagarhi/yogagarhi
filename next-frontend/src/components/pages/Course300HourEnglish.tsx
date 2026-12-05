@@ -248,16 +248,14 @@ const whatSetsApart = [
 ];
 
 // Daily Schedule
-// TODO(owner): meal times disagree. This schedule: breakfast 9:00 AM, lunch 12:00 PM,
-// dinner 7:30 PM. foodMenu below: 7:00 AM, 12:30 PM, 6:30 PM. courses.ts ("300-hour"):
-// 9:30 AM, 12:30 PM, 7:30 PM. Waiting for the real times before changing either.
+// Meal times (9:30 AM, 12:30 PM, 7:30 PM) are the owner's; foodMenu below repeats them.
 const dailySchedule = [
   { time: "6:00 AM", activity: "Wake Up & Morning Cleansing" },
   { time: "6:30 AM", activity: "Pranayama & Meditation" },
   { time: "7:30 AM", activity: "Hatha & Vinyasa" },
-  { time: "9:00 AM", activity: "Breakfast" },
+  { time: "9:30 AM", activity: "Breakfast" },
   { time: "10:00 AM", activity: "Yoga Philosophy" },
-  { time: "12:00 PM", activity: "Lunch & Rest" },
+  { time: "12:30 PM", activity: "Lunch & Rest" },
   { time: "3:00 PM", activity: "Applied Anatomy & Bio Mechanics" },
   { time: "4:30 PM", activity: "Alignment, Adjustments & Teaching Methodology" },
   { time: "6:00 PM", activity: "Ashtanga & Iyengar with Yoga Therapy" },
@@ -488,7 +486,7 @@ const excursions = [
 const foodMenu = [
   {
     meal: "Breakfast",
-    time: "7:00 AM",
+    time: "9:30 AM",
     icon: Coffee,
     items: ["Fresh tropical fruits", "Homemade granola with coconut yogurt", "Herbal teas & fresh juices", "Balinese rice porridge"],
     image: sattvicBreakfast
@@ -502,7 +500,7 @@ const foodMenu = [
   },
   {
     meal: "Dinner",
-    time: "6:30 PM",
+    time: "7:30 PM",
     icon: Soup,
     items: ["Light sattvic soups", "Wholesome grain dishes", "Steamed vegetables", "Healing Ayurvedic preparations"],
     image: apartAyurvedicMeals
@@ -995,9 +993,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
               {/* Stats */}
               <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 pt-4">
                 <div className="text-center">
-                  {/* TODO(owner): graduate count disagrees on this page: 500+ here, 600+ in
-                      StudentStoriesSection, 2000+ in FounderSection (both shared with other pages). */}
-                  <p className="font-heading text-3xl md:text-4xl font-bold">500+</p>
+                  <p className="font-heading text-3xl md:text-4xl font-bold">600+</p>
                   <p className="text-xs md:text-sm opacity-80">Graduated Students</p>
                 </div>
                 <div className="w-px h-10 bg-primary-foreground/30 hidden sm:block" />
@@ -3330,8 +3326,8 @@ This is not a transactional relationship — it is a lifelong connection.`}
           </div>
         </section>
 
-        {/* ===== UPCOMING DATES ===== */}
-        <section className="py-20 bg-background" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1485px" }}>
+        {/* ===== UPCOMING DATES ===== (the sale banner links here on this page) */}
+        <section id="dates-and-prices" className="py-20 bg-background scroll-mt-28" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1485px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-2">
               300 Hour Yoga Teacher Training in Bali: 2027 Dates and Prices

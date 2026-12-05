@@ -122,6 +122,7 @@ export default async function Page({
     setRequestLocale(locale);
 
     const messages: any = await getMessages();
+    const isEn = locale === "en";
     const course200Shared = locale === "en" ? undefined : {
         videoStoriesBadge: messages.course200?.videoStoriesBadge,
         videoStoriesHeading: messages.course200?.videoStoriesHeading,
@@ -138,12 +139,23 @@ export default async function Page({
         readArticle: messages.course200?.readArticle,
     };
 
+    // Lifetime re-attendance applies to this course too. The shared card names the
+    // 200-hour batches; on the English 300-hour page it names this course.
+    const whyChooseSource = messages.home?.whyChoose || messages.whyChoose;
+    const whyChoose = isEn && whyChooseSource
+        ? {
+            ...whyChooseSource,
+            repeatCardDesc: String(whyChooseSource.repeatCardDesc ?? "").replace("200-hour batches", "300-hour batches"),
+            repeatDesc: String(whyChooseSource.repeatDesc ?? "").replace("200-hour batches", "300-hour batches"),
+        }
+        : whyChooseSource;
+
     const homeTrimmed = messages.home ? {
         ready: messages.home.ready,
         dosha: messages.home.dosha,
         webinar: messages.home.webinar,
         support: messages.home.support,
-        whyChoose: messages.home.whyChoose,
+        whyChoose,
         founder: messages.home.founder,
         gallery: messages.home.gallery,
         videoGallery: messages.home.videoGallery,
@@ -156,7 +168,7 @@ export default async function Page({
         course200: course200Shared,
         common: messages.common,
         dialogs: messages.dialogs,
-        whyChoose: messages.home?.whyChoose || messages.whyChoose,
+        whyChoose,
         promo: messages.promo,
         faq: messages.faq,
         reviews: messages.reviews,
@@ -168,8 +180,6 @@ export default async function Page({
     const pageUrl = locale === "en"
         ? "https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-bali"
         : `https://www.yogagarhi.com/${locale}/300-hour-yoga-teacher-training-in-bali`;
-
-    const isEn = locale === "en";
 
     const articleSchema = {
         "@context": "https://schema.org",

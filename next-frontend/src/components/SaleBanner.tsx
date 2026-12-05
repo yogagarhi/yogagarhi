@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { Clock, Sparkles } from "lucide-react";
-import { Link } from "@/i18n/routing";
+import { Link, usePathname } from "@/i18n/routing";
 import { OFFER_LABEL, getOfferTimeRemaining } from "@/lib/offer";
 import { bali200 } from "@/config/bali200";
 
@@ -13,6 +13,9 @@ interface CountdownValues {
 }
 
 export default function SaleBanner() {
+  // The offer also applies to the 300-hour Bali course: on that page the banner
+  // goes to its own dates and prices instead of leaving for the 200-hour page.
+  const on300Bali = usePathname() === "/300-hour-yoga-teacher-training-in-bali";
   const [mounted, setMounted] = useState(false);
   const [timeLeft, setTimeLeft] = useState<CountdownValues | null>(null);
 
@@ -60,7 +63,7 @@ export default function SaleBanner() {
     >
       <div className="w-full max-w-[1920px] mx-auto px-3 sm:px-4 lg:px-6 flex flex-col min-[1200px]:flex-row items-center justify-center gap-1.5 min-[1200px]:gap-5">
         <Link
-          href="/200-hour-yoga-teacher-training-in-bali"
+          href={on300Bali ? "/300-hour-yoga-teacher-training-in-bali#dates-and-prices" : "/200-hour-yoga-teacher-training-in-bali"}
           // The banner is above the fold on every page; a default prefetch pulls
           // the whole Bali 200hr route (RSC + its JS chunks) during page load.
           prefetch={false}
