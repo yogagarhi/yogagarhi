@@ -477,6 +477,15 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               {displayOverview.map((para: string, idx: number) => (
                 <p key={idx}>{para}</p>
               ))}
+              {isEn && retreatKey === "bali-3-days" && (
+                <p>
+                  Adding a few days of classes to your trip? Our{" "}
+                  <Link href="/blogs/yoga-in-ubud" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">
+                    yoga in Ubud guide
+                  </Link>{" "}
+                  covers studios, prices and where to stay.
+                </p>
+              )}
             </div>
           </section>
 

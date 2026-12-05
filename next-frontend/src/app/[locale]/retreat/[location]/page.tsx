@@ -245,6 +245,15 @@ export default async function RetreatLocationPage({ params }: Props) {
           <p className="text-base md:text-lg text-stone-700 max-w-3xl leading-relaxed mb-6 font-serif">
             {descriptionText}
           </p>
+          {isEn && loc.key === "bali" && (
+            <p className="text-sm md:text-base text-stone-700 max-w-3xl leading-relaxed mb-6">
+              New to the area? Read our guide to{" "}
+              <Link href="/blogs/yoga-in-ubud" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">
+                yoga in Ubud
+              </Link>
+              .
+            </p>
+          )}
 
           <div className="flex flex-wrap items-center gap-3">
             <a

@@ -194,6 +194,13 @@ export async function BaliWhyTrainSlot({ locale = "en" }: { locale?: string }) {
                 <p>
                   You learn in a small cohort capped at 8 to 10 students, led by Indian teachers alongside senior assistants. Every student teaches real sequences in peer practicums and leaves ready to lead a 60–90 minute class with confidence.
                 </p>
+                <p>
+                  Ubud is a short drive away for your free day; our guide to{" "}
+                  <Link href="/blogs/yoga-in-ubud" className="text-primary underline underline-offset-2 font-medium">
+                    yoga in Ubud
+                  </Link>{" "}
+                  covers its studios, cafés and quiet corners.
+                </p>
               </div>
             </div>
           </section>

@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Yoga in Ubud: Classes, Studios, Retreats & Training (2027)",
+    excerpt: "A yoga school's honest guide to yoga in Ubud, Bali: the best-known studios, drop-in class prices, retreats, teacher training, and where to stay to practise.",
+    date: "December 5, 2026",
+    image: "/images/blogs/yoga-in-ubud-banner.webp",
+    slug: "yoga-in-ubud",
+    imageAlt: "Yoga students at a waterfall on a retreat excursion"
+  },
+  {
     title: "Yoga Retreats for Beginners: A Complete First-Timer Guide",
     excerpt: "Thinking about your first yoga retreat? What to expect, how long to go, what it costs, what to pack, and how to choose a beginner-friendly retreat in Bali or India.",
     date: "December 4, 2026",

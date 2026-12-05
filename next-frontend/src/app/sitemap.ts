@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',
             priority: 1,
             images: ['https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/course-200-hour.jpg']
@@ -66,6 +66,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/yoga-in-ubud',
+            lastModified: new Date('2026-12-05'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/yoga-in-ubud-banner.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/yoga-retreats-for-beginners',
             lastModified: new Date('2026-12-04'),
             changeFrequency: 'weekly',
@@ -81,7 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/bali-weather-by-month',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/bali-weather-by-month-banner.jpg']
@@ -244,7 +251,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/retreat/bali/3-days',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-05'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },

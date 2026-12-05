@@ -12,6 +12,89 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Yoga in Ubud: Classes, Studios, Retreats & Training (2027)",
+    h1Title: "Yoga in Ubud: A Complete Guide to Classes, Studios, Retreats and Teacher Training",
+    breadcrumbTitle: "Yoga in Ubud",
+    excerpt: "A yoga school's honest guide to yoga in Ubud, Bali: the best-known studios, drop-in class prices, retreats, teacher training, and where to stay to practise.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 5, 2026",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    image: "/images/blogs/yoga-in-ubud-banner.webp",
+    // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
+    schemaImage: "https://www.yogagarhi.com/images/blogs/yoga-in-ubud-banner.jpg",
+    imageAlt: "Yoga students at a waterfall on a retreat excursion",
+    slug: "yoga-in-ubud",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "Is Ubud good for yoga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Ubud is Bali's main yoga centre, with many studios, retreats and teacher training schools in a setting of rice fields, temples and jungle."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much is a yoga class in Ubud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A drop-in class usually costs roughly 110,000 to 165,000 IDR, about US$7 to $11. Class passes bring the price per class down. Check each studio for current prices."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the most famous yoga studio in Ubud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Yoga Barn is the best known, with the largest schedule in town. Radiantly Alive, Alchemy and Intuitive Flow are also popular."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is yoga in Ubud suitable for beginners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Look for classes labelled beginners, basic, gentle or hatha, and prefer smaller studios where the teacher can help you. A beginner-friendly retreat is another good way to start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to book yoga classes in Ubud in advance?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Often you can simply turn up, but popular classes fill quickly in peak season. Check the studio's website and arrive early."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I do a yoga retreat near Ubud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There are many options around Ubud. YogaGarhi runs 3, 7 and 14 day retreats at its ashram in Gianyar, a short drive from the town."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I do yoga teacher training in Ubud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Schools in and around Ubud run 100, 200 and 300 hour courses all year. Compare group size, teachers, the written schedule and Yoga Alliance registration before you book."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it better to stay in Ubud or Canggu for yoga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ubud is quieter, greener and more traditional, and suits retreats and study. Canggu is a beach town with a surf and café scene. For a yoga-focused trip, most people choose Ubud."
+        }
+      }
+    ],
+    content: ""
+  },
+  {
     title: "Yoga Retreats for Beginners: A Complete First-Timer Guide",
     h1Title: "Yoga Retreats for Beginners: Everything to Know Before Your First Retreat",
     breadcrumbTitle: "Yoga Retreats for Beginners",
@@ -1875,7 +1958,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "yoga-retreats-for-beginners") {
+    if (post.slug === "yoga-in-ubud") {
+      CustomPostComponent = (await import("@/components/blog/YogaInUbudContent")).default;
+    } else if (post.slug === "yoga-retreats-for-beginners") {
       CustomPostComponent = (await import("@/components/blog/YogaRetreatsForBeginnersContent")).default;
     } else if (post.slug === "yoga-teacher-training-in-india") {
       CustomPostComponent = (await import("@/components/blog/YogaTeacherTrainingInIndiaContent")).default;
@@ -1964,7 +2049,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
             "@type": "BlogPosting",
             "headline": post.h1Title || post.title,
             "description": post.excerpt,
-            "image": typeof post.image === "string" ? (post.image.startsWith("http") ? post.image : `https://www.yogagarhi.com${post.image}`) : ((post.image as any)?.src || "https://www.yogagarhi.com/og-image.jpg"),
+            "image": (post as any).schemaImage || (typeof post.image === "string" ? (post.image.startsWith("http") ? post.image : `https://www.yogagarhi.com${post.image}`) : ((post.image as any)?.src || "https://www.yogagarhi.com/og-image.jpg")),
             "datePublished": (post as any).datePublished || "2025-01-05",
             "dateModified": (post as any).dateModified || "2026-03-01T00:00:00+00:00",
             "author": (post as any).author ? {
@@ -2117,7 +2202,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2138,7 +2223,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

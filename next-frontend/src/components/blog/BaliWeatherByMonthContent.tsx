@@ -207,6 +207,10 @@ export default function BaliWeatherByMonthContent() {
         <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>{" "}
         page.
       </p>
+      <p>
+        If you want to join a few classes while you are in the area, see{" "}
+        <Link href="/blogs/yoga-in-ubud">our guide to yoga in Ubud</Link>.
+      </p>
       <figure className="is-portrait">
         <div className="img-wrapper">
           <Image
