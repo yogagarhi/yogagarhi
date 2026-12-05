@@ -219,12 +219,15 @@ export default async function Page({
         "inLanguage": "en",
         "provider": {
             "@type": "Organization",
+            "@id": "https://www.yogagarhi.com/#organization",
             "name": "YogaGarhi",
             "url": "https://www.yogagarhi.com"
         },
         "hasCourseInstance": filterUpcomingBatches(BATCHES_300_HOUR).map((batch) => ({
             "@type": "CourseInstance",
             "courseMode": "onsite",
+            // Google's course info needs a workload or a schedule for each instance.
+            "courseWorkload": "PT300H",
             "startDate": batch.startDate,
             "endDate": batch.endDate,
             "duration": "P28D",
@@ -237,7 +240,7 @@ export default async function Page({
                     "addressLocality": "Gianyar",
                     "addressRegion": "Bali",
                     "postalCode": "80515",
-                    "addressCountry": "Indonesia"
+                    "addressCountry": "ID"
                 },
                 "geo": {
                     "@type": "GeoCoordinates",
@@ -257,7 +260,8 @@ export default async function Page({
                 "name": room.name,
                 "price": room.price,
                 "priceCurrency": "USD",
-                "category": "Residential package",
+                // Google accepts Free, Partially Free, Subscription or Paid here.
+                "category": "Paid",
                 "availability": "https://schema.org/InStock",
                 "url": pageUrl
             }))
