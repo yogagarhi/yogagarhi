@@ -53,8 +53,36 @@ export default function BenefitsYttcBaliContent() {
       <h3>1. Your own practice goes much deeper</h3>
       <p>This is the benefit almost every graduate mentions first. Practising twice a day for three to four weeks, with feedback from teachers, changes your practice more than months of drop-in classes. You learn why a pose is built the way it is, how to modify it for your body, and how breath and attention change the experience. Many students who never plan to teach still say this alone made the training worth it.</p>
 
+      <figure className="is-portrait">
+        <div className="img-wrapper">
+          <Image
+            src="/images/blogs/yoga-teacher-training-students-shoulder-stretch.jpg"
+            alt="Yoga teacher training students practising a standing shoulder and triceps stretch with hands clasped behind the head"
+            width={900}
+            height={1198}
+            sizes="(max-width: 768px) 100vw, 416px"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </div>
+      </figure>
+
       <h3>2. You learn how to teach, and gain confidence speaking</h3>
       <p>Teaching methodology is a core part of any 200 hour course. You learn to sequence a class, give clear verbal cues, demonstrate and observe, and hold space for a group. Then you practise teaching your classmates and get feedback. For many people this is also their first real training in public speaking, and the confidence carries over into work and everyday life.</p>
+
+      <figure className="is-portrait">
+        <div className="img-wrapper">
+          <Image
+            src="/images/blogs/yoga-teacher-training-students-practise-assists.jpg"
+            alt="Trainee yoga teachers practising assisted leg stretches on classmates while a lead teacher watches and gives feedback"
+            width={900}
+            height={1198}
+            sizes="(max-width: 768px) 100vw, 416px"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </div>
+      </figure>
 
       <h3>3. A certificate that lets you register as an RYT 200</h3>
       <p>When you complete a 200 hour course with a Yoga Alliance Registered Yoga School (RYS 200), you are eligible to register with Yoga Alliance as a Registered Yoga Teacher (RYT 200). This is the most widely recognised entry-level credential for yoga teachers, and many studios, gyms and retreats ask for it. Our guide <Link href="/blogs/what-is-ryt-200">what is RYT 200?</Link> explains how registration works and what it does and does not mean.</p>
@@ -65,8 +93,8 @@ export default function BenefitsYttcBaliContent() {
       <figure className="is-portrait">
         <div className="img-wrapper">
           <Image
-            src="/images/blogs/yoga-teacher-hands-on-adjustment-forward-fold.jpg"
-            alt="Yoga teacher giving a gentle hands-on adjustment to a student in a standing forward fold during a teacher training class"
+            src="/images/blogs/yoga-teacher-assisting-student-shoulder-stretch.jpg"
+            alt="Yoga teacher guiding a student's arms and shoulders in a standing overhead shoulder stretch during a teacher training class"
             width={900}
             height={1198}
             sizes="(max-width: 768px) 100vw, 416px"
