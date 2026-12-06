@@ -12,6 +12,88 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Couples Retreat in Bali: A Yoga Retreat for Two (2027)",
+    h1Title: "Couples Retreat in Bali: A Yoga Retreat for Two (2027 Guide)",
+    breadcrumbTitle: "Couples Retreat in Bali",
+    excerpt: "Planning a couples retreat in Bali? Yoga for two, private rooms, what a day looks like, Ubud activities for couples, real costs and when to go. 2027 guide.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 7, 2026",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    image: "/images/blogs/couples-retreat-bali-banner.webp",
+    // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
+    schemaImage: "https://www.yogagarhi.com/images/blogs/couples-retreat-bali-banner.jpg",
+    imageAlt: "Couple doing partner acro yoga together on a sunny sandy riverbank",
+    slug: "couples-retreat-bali",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "Is Bali good for a couples retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Bali combines warm weather, beautiful nature, a strong yoga culture and good-value retreats, which makes it one of the most popular places in the world for couples to travel and practise together."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can couples share a room at a yoga retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually, yes, in a private room. At YogaGarhi, couples can book a private room together."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do we both need yoga experience?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Most yoga retreats welcome complete beginners, and teachers offer options so partners at different levels can practise side by side."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a couples retreat in Bali cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the room, the length and what is included. Simple yoga retreats are far cheaper than luxury resort packages. Always check whether the price is per person or per couple."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Ubud or Seminyak better for couples?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ubud suits couples who want yoga, nature and quiet evenings. Seminyak, Canggu and Uluwatu suit couples who want beaches, sunsets and nightlife."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a yoga retreat good for a honeymoon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, for couples who want a calm, healthy start rather than a party trip. Many honeymooners combine a week of retreat in Ubud with a few beach days."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long should a couples retreat be?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Seven days is ideal for most couples. Three days works as a short reset, and fourteen days gives time for real change in habits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the best time for a couples retreat in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The drier months, roughly April to October, are the most popular. The wet season, November to March, is quieter and greener."
+        }
+      }
+    ]
+  },
+  {
     title: "Women's Retreat in Bali: Honest Guide for Solo Women 2027",
     h1Title: "Women's Retreat in Bali: An Honest Guide for Solo Women (2027)",
     breadcrumbTitle: "Women's Retreat in Bali",
@@ -2431,7 +2513,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "benefits-yttc-bali") {
+    if (post.slug === "couples-retreat-bali") {
+      CustomPostComponent = (await import("@/components/blog/CouplesRetreatBaliContent")).default;
+    } else if (post.slug === "benefits-yttc-bali") {
       CustomPostComponent = (await import("@/components/blog/BenefitsYttcBaliContent")).default;
     } else if (post.slug === "womens-retreat-bali") {
       CustomPostComponent = (await import("@/components/blog/WomensRetreatBaliContent")).default;
@@ -2677,7 +2761,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2698,7 +2782,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

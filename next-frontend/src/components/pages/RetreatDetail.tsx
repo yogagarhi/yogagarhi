@@ -579,7 +579,8 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               <p className="text-stone-600 text-sm sm:text-base mb-6">
                 Travelling alone? Shared rooms are same-gender, so women share only with women. Read more about{" "}
                 <Link href="/blogs/womens-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">female-only shared rooms</Link>{" "}
-                and safety in our women&apos;s retreat guide.
+                and safety in our women&apos;s retreat guide. If you are{" "}
+                <Link href="/blogs/couples-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">travelling as a couple</Link>, book a private room together.
               </p>
             )}
 

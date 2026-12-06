@@ -292,6 +292,8 @@ export default async function RetreatLocationPage({ params }: Props) {
                 <Link href="/blogs/meditation-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">guide to meditation retreats in Bali</Link>.
                 {" "}Travelling solo? Read our guide for{" "}
                 <Link href="/blogs/womens-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">women travelling alone in Bali</Link>.
+                {" "}Coming with your partner? Private rooms are available; see our guide to a{" "}
+                <Link href="/blogs/couples-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">couples retreat in Bali</Link>.
               </p>
             )}
             {isEn && loc.key === "rishikesh" && (

@@ -136,7 +136,7 @@ export default function BaliYogaRetreatCostContent() {
 
       <h2 id="factors">What makes one retreat cost more than another?</h2>
       <ul>
-        <li><strong>Room type:</strong> a private room or villa can add a lot compared with a shared room.</li>
+        <li><strong>Room type:</strong> a private room or villa can add a lot compared with a shared room. Travelling with a partner? See our guide to <Link href="/blogs/couples-retreat-bali">couples retreat costs</Link>.</li>
         <li><strong>Group size:</strong> small groups cost more to run, but you get far more personal attention.</li>
         <li><strong>Teachers:</strong> experienced, well-known teachers charge more than a rotating staff.</li>
         <li><strong>Location:</strong> beachfront and central tourist areas cost more than quiet countryside.</li>

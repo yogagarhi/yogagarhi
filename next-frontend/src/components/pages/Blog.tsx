@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Couples Retreat in Bali: A Yoga Retreat for Two (2027)",
+    excerpt: "Planning a couples retreat in Bali? Yoga for two, private rooms, what a day looks like, Ubud activities for couples, real costs and when to go. 2027 guide.",
+    date: "December 7, 2026",
+    image: "/images/blogs/couples-retreat-bali-banner.webp",
+    slug: "couples-retreat-bali",
+    imageAlt: "Couple doing partner acro yoga together on a sunny sandy riverbank"
+  },
+  {
     title: "Benefits of Yoga Teacher Training in Bali: 10 Reasons",
     excerpt: "Is yoga teacher training in Bali worth it? 10 real benefits, from a deeper practice to RYT 200 eligibility, plus honest downsides, costs and who it suits.",
     date: "December 6, 2026",

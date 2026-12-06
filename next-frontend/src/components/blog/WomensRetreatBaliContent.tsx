@@ -189,7 +189,7 @@ export default function WomensRetreatBaliContent() {
       </ul>
 
       <h2>Not sure Bali is right for you?</h2>
-      <p>Some women prefer India for a more traditional, spiritual experience. Our <Link href="/retreat/rishikesh">yoga retreats in Rishikesh</Link> sit on the banks of the Ganges, and our guide to <Link href="/blogs/yoga-teacher-training-retreat-abroad">yoga retreats abroad</Link> compares more destinations.</p>
+      <p>Some women prefer India for a more traditional, spiritual experience. Our <Link href="/retreat/rishikesh">yoga retreats in Rishikesh</Link> sit on the banks of the Ganges, and our guide to <Link href="/blogs/yoga-teacher-training-retreat-abroad">yoga retreats abroad</Link> compares more destinations. Coming with a partner instead? Read our guide to a <Link href="/blogs/couples-retreat-bali">Bali retreat for couples</Link>.</p>
       <p>Have questions about rooms, safety or dates? <Link href="/contact-us">Message our team</Link>, or <Link href="/apply-now">apply now</Link> to hold your place.</p>
 
       <h2 id="faq">Frequently asked questions</h2>

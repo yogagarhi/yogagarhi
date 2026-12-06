@@ -164,7 +164,8 @@ export default function YogaInUbudContent() {
         <li><Link href="/retreat/bali/14-days">14 day Bali yoga retreat</Link>: two weeks to build a lasting habit</li>
       </ul>
       <p>
-        New to all this? Our guide to <Link href="/blogs/yoga-retreats-for-beginners">yoga retreats for beginners</Link> explains what to expect and how to prepare.
+        New to all this? Our guide to <Link href="/blogs/yoga-retreats-for-beginners">yoga retreats for beginners</Link> explains what to expect and how to prepare. Planning a{" "}
+        <Link href="/blogs/couples-retreat-bali">yoga retreat for two</Link>? Our couples guide covers private rooms and what to do together.
       </p>
 
       <h2 id="training">Yoga teacher training in Ubud</h2>

@@ -66,6 +66,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/couples-retreat-bali',
+            lastModified: new Date('2026-12-07'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/couples-retreat-bali-banner.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/womens-retreat-bali',
             lastModified: new Date('2026-12-06'),
             changeFrequency: 'weekly',
