@@ -3,6 +3,7 @@ import { setRequestLocale } from "next-intl/server";
 import BlogPost from "@/components/pages/BlogPost";
 
 const BLOG_SLUGS = [
+    "best-time-to-visit-rishikesh",
     "meditation-retreat-bali",
     "bali-yoga-retreat-cost",
     "bali-vs-rishikesh-yoga-teacher-training",
@@ -34,6 +35,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
     const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+        "best-time-to-visit-rishikesh": {
+            title: "Best Time to Visit Rishikesh for Yoga: Weather by Month",
+            description: "The best time to visit Rishikesh for yoga, month by month: temperature, rain, crowds, festivals and what to pack, plus why March is a special month to train.",
+            image: "https://www.yogagarhi.com/images/blogs/best-time-to-visit-rishikesh-banner.jpg",
+            imageAlt: "Yoga class on the ghats of the Ganges by Ram Jhula in Rishikesh",
+        },
         "meditation-retreat-bali": {
             title: "Meditation Retreat in Bali: Types, Prices & How to Choose",
             description: "Planning a meditation retreat in Bali? Silent, Vipassana, yoga and healing retreats explained, what a day looks like, prices, and how to choose the right one.",
@@ -137,16 +144,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = (slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+    const finalTitle = (slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
-    const ogWidth = (slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogWidth = (slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 1200
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 1024
             : 1200;
-    const ogHeight = (slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogHeight = (slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 630
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 537

@@ -292,6 +292,13 @@ export default async function RetreatLocationPage({ params }: Props) {
                 <Link href="/blogs/meditation-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">guide to meditation retreats in Bali</Link>.
               </p>
             )}
+            {isEn && loc.key === "rishikesh" && (
+              <p className="text-stone-600 text-sm sm:text-base mt-2">
+                Choosing your dates? See our{" "}
+                <Link href="/blogs/best-time-to-visit-rishikesh" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Rishikesh weather by month</Link>{" "}
+                guide.
+              </p>
+            )}
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">

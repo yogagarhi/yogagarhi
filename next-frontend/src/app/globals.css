@@ -613,6 +613,13 @@ html {
   }
 }
 
+/* Opt-in: keep table text at 15px on mobile (used by newer guides). */
+@media (max-width: 640px) {
+  .blog-html-content .table-wrapper.table-readable table {
+    font-size: 0.9375rem;
+  }
+}
+
 .blog-html-content thead,
 .blog-html-content th {
   background-color: hsl(var(--muted) / 0.6);

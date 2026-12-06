@@ -138,7 +138,7 @@ export default function YogaTeacherTrainingInIndiaContent() {
           </tbody>
         </table>
       </div>
-      <p>These are general patterns, and weather varies from year to year. A simple rule: <strong>north in spring or autumn, south in winter</strong>. Many schools in Rishikesh run all year, but if you dislike heat, avoid May and June; if you dislike rain, avoid the monsoon months. Rishikesh in December and January is pleasant in the afternoon but cold early in the morning, so pack layers.</p>
+      <p>These are general patterns, and weather varies from year to year. A simple rule: <strong>north in spring or autumn, south in winter</strong>. Many schools in Rishikesh run all year, but if you dislike heat, avoid May and June; if you dislike rain, avoid the monsoon months. Rishikesh in December and January is pleasant in the afternoon but cold early in the morning, so pack layers. For month-by-month detail, see our guide on <Link href="/blogs/best-time-to-visit-rishikesh">when to visit Rishikesh</Link>.</p>
       <p>
         If you are comparing countries, our guide to{" "}
         <Link href="/blogs/bali-weather-by-month">Bali weather by month</Link>{" "}

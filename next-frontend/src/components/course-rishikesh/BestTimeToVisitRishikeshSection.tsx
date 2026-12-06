@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { Calendar, Sun, CloudRain, Sparkles, Thermometer } from "lucide-react";
 import { RISHIKESH_SEASONS } from "@/constants/rishikeshCourseData";
 import { useLocale } from "next-intl";
@@ -6,9 +7,11 @@ import { useLocaleRecords } from "#locale-records";
 
 interface BestTimeToVisitRishikeshSectionProps {
   locale?: string;
+  /** English 200-hour Rishikesh page only: link to the month-by-month blog guide. */
+  showBlogLink?: boolean;
 }
 
-export default function BestTimeToVisitRishikeshSection({ locale }: BestTimeToVisitRishikeshSectionProps = {}) {
+export default function BestTimeToVisitRishikeshSection({ locale, showBlogLink = false }: BestTimeToVisitRishikeshSectionProps = {}) {
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -38,6 +41,12 @@ export default function BestTimeToVisitRishikeshSection({ locale }: BestTimeToVi
             <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
               {ui.subtitleRishikesh}
             </p>
+            {isEn && showBlogLink && (
+              <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto mt-2">
+                For temperatures, rain and festivals month by month, read our guide to the{" "}
+                <Link href="/blogs/best-time-to-visit-rishikesh" className="text-primary font-semibold underline underline-offset-2">best time to visit Rishikesh</Link>.
+              </p>
+            )}
             <div className="w-20 h-1 bg-primary mx-auto rounded-full mt-4" />
           </div>
 

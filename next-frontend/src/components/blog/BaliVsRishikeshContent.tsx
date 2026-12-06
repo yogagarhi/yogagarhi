@@ -148,7 +148,8 @@ export default function BaliVsRishikeshContent() {
       </div>
       <p>
         These are general patterns; every year is a little different. The simple takeaway: <strong>if your only free month is May to August, choose Bali</strong>. If you can travel in spring or autumn, both work well. For month-by-month detail on Bali, see our{" "}
-        <Link href="/blogs/bali-weather-by-month">Bali weather by month guide</Link>.
+        <Link href="/blogs/bali-weather-by-month">Bali weather by month guide</Link>, and for Rishikesh, our{" "}
+        <Link href="/blogs/best-time-to-visit-rishikesh">month-by-month Rishikesh guide</Link>.
       </p>
 
       <h2 id="cost">Cost compared</h2>

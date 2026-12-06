@@ -12,6 +12,88 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Best Time to Visit Rishikesh for Yoga: Weather by Month",
+    h1Title: "Best Time to Visit Rishikesh for Yoga: Weather by Month (2027 Guide)",
+    breadcrumbTitle: "Best Time to Visit Rishikesh",
+    excerpt: "The best time to visit Rishikesh for yoga, month by month: temperature, rain, crowds, festivals and what to pack, plus why March is a special month to train.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 6, 2026",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    image: "/images/blogs/best-time-to-visit-rishikesh-banner.webp",
+    // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
+    schemaImage: "https://www.yogagarhi.com/images/blogs/best-time-to-visit-rishikesh-banner.jpg",
+    imageAlt: "Yoga class on the ghats of the Ganges by Ram Jhula in Rishikesh",
+    slug: "best-time-to-visit-rishikesh",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "What is the best time to visit Rishikesh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Roughly February to April and October to November. These months are dry and comfortable, with warm days and cool nights."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best month for yoga in Rishikesh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "March is a favourite: comfortable weather, the International Yoga Festival and Holi. October and November are also excellent and a little quieter."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Rishikesh too hot in summer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "May and June are very hot, with daytime highs around 36\u00b0C (97\u00b0F). Practise early and rest in the afternoon if you visit then."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I visit Rishikesh during the monsoon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can. July and August are very wet, but the town is quiet and green. Avoid mountain trips because of landslides, and expect rafting to be paused."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How cold is Rishikesh in winter?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "December and January days are pleasant at around 19 to 21\u00b0C (66 to 70\u00b0F), but nights can drop to about 6\u00b0C (43\u00b0F), and many rooms are unheated."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the International Yoga Festival in Rishikesh in 2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The organisers list 9 to 15 March 2027, at Parmarth Niketan. Confirm on the festival's website before booking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is Holi in Rishikesh in 2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Holi falls around 22 March 2027, with Holika Dahan the evening before. Dates can vary by a day, so check closer to the time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Rishikesh good for yoga all year?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Yoga schools teach all year, but the most comfortable months for long practice are February to April and October to November."
+        }
+      }
+    ]
+  },
+  {
     title: "Meditation Retreat in Bali: Types, Prices & How to Choose",
     h1Title: "Meditation Retreat in Bali: Types, Prices and How to Choose the Right One",
     breadcrumbTitle: "Meditation Retreat in Bali",
@@ -2185,7 +2267,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "meditation-retreat-bali") {
+    if (post.slug === "best-time-to-visit-rishikesh") {
+      CustomPostComponent = (await import("@/components/blog/BestTimeToVisitRishikeshContent")).default;
+    } else if (post.slug === "meditation-retreat-bali") {
       CustomPostComponent = (await import("@/components/blog/MeditationRetreatBaliContent")).default;
     } else if (post.slug === "bali-yoga-retreat-cost") {
       CustomPostComponent = (await import("@/components/blog/BaliYogaRetreatCostContent")).default;
@@ -2431,7 +2515,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2452,7 +2536,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

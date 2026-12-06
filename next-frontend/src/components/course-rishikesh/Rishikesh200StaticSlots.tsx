@@ -1036,7 +1036,7 @@ export function RishikeshBottomStaticSlot() {
         <HowToReachRishikeshSection />
 
         {/* ===== BEST TIME TO VISIT ===== */}
-        <BestTimeToVisitRishikeshSection locale="en" />
+        <BestTimeToVisitRishikeshSection locale="en" showBlogLink />
 
         {/* ===== FREQUENTLY ASKED QUESTIONS ===== */}
         <RishikeshFAQSection courseHours="200" />

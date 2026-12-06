@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Best Time to Visit Rishikesh for Yoga: Weather by Month",
+    excerpt: "The best time to visit Rishikesh for yoga, month by month: temperature, rain, crowds, festivals and what to pack, plus why March is a special month to train.",
+    date: "December 6, 2026",
+    image: "/images/blogs/best-time-to-visit-rishikesh-banner.webp",
+    slug: "best-time-to-visit-rishikesh",
+    imageAlt: "Yoga class on the ghats of the Ganges by Ram Jhula in Rishikesh"
+  },
+  {
     title: "Meditation Retreat in Bali: Types, Prices & How to Choose",
     excerpt: "Planning a meditation retreat in Bali? Silent, Vipassana, yoga and healing retreats explained, what a day looks like, prices, and how to choose the right one.",
     date: "December 6, 2026",
