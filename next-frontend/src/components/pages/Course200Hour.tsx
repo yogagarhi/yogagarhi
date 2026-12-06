@@ -16,6 +16,7 @@ import SEO, { generateCourseSchema } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { BATCHES_200_HOUR, CourseBatch, getBatchBadge } from "@/constants/courseDates";
 import { bali200, isSaleLive, getBali200Batches, getBatchSeatsBadge, getBali200Price } from "@/config/bali200";
+import { useIdText } from "#id-text";
 import { useUpcomingBatches } from "@/hooks/useUpcomingBatches";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -661,6 +662,7 @@ export default function Course200Hour({
   const tWhy = useTranslations("whyChoose");
   const tHome = useTranslations("home");
   const locale = useLocale();
+  const tx = useIdText();
 
   const localizedWorkshops = useMemo(() => {
     try {
@@ -1368,7 +1370,7 @@ export default function Course200Hour({
                       </div>
                       {saleLive && (<div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 text-sm font-bold bg-green-700 text-white rounded-full shadow-lg shadow-green-700/20 transform hover:scale-105 transition-transform max-w-full break-words">
                         <Zap className="w-3.5 h-3.5 fill-current shrink-0" />
-                        <span>{locale === "it" ? `Risparmia $${bali200.sale.discount} ora` : `Save $${bali200.sale.discount} Now`}</span>
+                        <span>{locale === "it" ? `Risparmia $${bali200.sale.discount} ora` : tx("course", "Save ${amount} Now", { amount: bali200.sale.discount })}</span>
                       </div>)}
                     </div>
                   </div>
@@ -1561,7 +1563,7 @@ export default function Course200Hour({
 
             {/* Horizontal Scrollable Cards */}
             <div className="relative">
-              <div tabIndex={0} role="region" aria-label="Course schedule and activities" className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
+              <div tabIndex={0} role="region" aria-label={tx("course", "Course schedule and activities")} className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
                 {[
                   syllabusAshtanga,
                   syllabusHathaVinyasa,
@@ -1645,9 +1647,9 @@ export default function Course200Hour({
                       onChange={(e) => setSelectedSyllabusCourse(e.target.value)}
                       className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary"
                     >
-                      <option value="100">{locale === "it" ? "Corso 100 Ore YTTC" : "100 Hour YTTC"}</option>
-                      <option value="200">{locale === "it" ? "Corso 200 Ore YTTC" : "200 Hour YTTC"}</option>
-                      <option value="300">{locale === "it" ? "Corso 300 Ore YTTC" : "300 Hour YTTC"}</option>
+                      <option value="100">{locale === "it" ? "Corso 100 Ore YTTC" : tx("forms", "100 Hour YTTC")}</option>
+                      <option value="200">{locale === "it" ? "Corso 200 Ore YTTC" : tx("forms", "200 Hour YTTC")}</option>
+                      <option value="300">{locale === "it" ? "Corso 300 Ore YTTC" : tx("forms", "300 Hour YTTC")}</option>
                     </select>
                     <input
                       type="email"
@@ -1674,7 +1676,7 @@ export default function Course200Hour({
                 </DialogContent>
               </Dialog>
               <p className="mt-4 text-base md:text-[17px] leading-[1.65] text-muted-foreground italic max-w-[70ch] mx-auto">
-                {syllabusUI.syllabusPrompt || (locale === "it" ? "Vuoi consultare la suddivisione oraria e l'elenco dei testi consigliati?" : "Want to see the hour-by-hour breakdown and reading list?")}
+                {syllabusUI.syllabusPrompt || (locale === "it" ? "Vuoi consultare la suddivisione oraria e l'elenco dei testi consigliati?" : tx("course", "Want to see the hour-by-hour breakdown and reading list?"))}
               </p>
 
               {/* Syllabus Thank You Dialog */}
@@ -1695,7 +1697,7 @@ export default function Course200Hour({
                     </div>
                     <div>
                       <DialogTitle className="font-heading text-2xl font-bold text-primary mb-2">
-                        {locale === "it" ? "Grazie! 🙏" : "Thank You! 🙏"}
+                        {locale === "it" ? "Grazie! 🙏" : tx("forms", "Thank You! 🙏")}
                       </DialogTitle>
                       <DialogDescription className="text-muted-foreground">
                         {locale === "it" ? <>Il programma del corso da {selectedSyllabusCourse} ore è in arrivo su <span className="font-medium text-foreground">{syllabusEmail}</span></> : <>Your {selectedSyllabusCourse}-hour YTTC syllabus is on its way to <span className="font-medium text-foreground">{syllabusEmail}</span></>}
@@ -1712,7 +1714,7 @@ export default function Course200Hour({
                       }}
                       className="w-full"
                     >
-                      Close
+                      {tx("forms", "Close")}
                     </Button>
                   </div>
                 </DialogContent>
@@ -1730,10 +1732,10 @@ export default function Course200Hour({
         <section id="book-now" className="py-20 bg-background scroll-mt-24" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2932px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-2">
-              {locale === "it" ? "Corso di formazione insegnanti yoga 200 ore" : "200 Hour Yoga Teacher Training"}
+              {locale === "it" ? "Corso di formazione insegnanti yoga 200 ore" : tx("course", "200 Hour Yoga Teacher Training")}
             </h2>
             <p className="text-center text-primary font-heading text-lg tracking-[0.3em] uppercase mb-2">
-              {locale === "it" ? "Prossime date" : "Upcoming Dates"}
+              {locale === "it" ? "Prossime date" : tx("course", "Upcoming Dates")}
             </p>
             {/* Decorative Calendar Icon */}
             <div className="flex items-center justify-center gap-2 mb-4">
@@ -1767,7 +1769,7 @@ export default function Course200Hour({
                           .replace(/Sep/g, "Set")
                           .replace(/Oct/g, "Ott")
                           .replace(/Dec/g, "Dic")
-                      : item.date;
+                      : tx("course", item.date);
                     return (
                       <div
                         key={index}
@@ -1781,7 +1783,7 @@ export default function Course200Hour({
                           </div>
                           {isUrgent && (
                             <span className="text-sm font-semibold text-amber-700 dark:text-amber-400 flex items-center gap-1 mt-1 animate-pulse">
-                              {locale === "it" ? "🔥 Affrettati! Posti limitati, in rapido esaurimento. Prenota subito!" : "🔥 Hurry up! Limited seats, fast filling. Book quickly!"}
+                              {locale === "it" ? "🔥 Affrettati! Posti limitati, in rapido esaurimento. Prenota subito!" : tx("course", "🔥 Hurry up! Limited seats, fast filling. Book quickly!")}
                             </span>
                           )}
                         </div>
@@ -1790,11 +1792,11 @@ export default function Course200Hour({
                         <div className="flex items-center gap-4 sm:gap-6 flex-wrap sm:flex-nowrap">
                           {isFull ? (
                             <span className="text-sm px-3 py-1.5 rounded-md whitespace-nowrap bg-muted text-muted-foreground">
-                              {locale === "it" ? "Tutto esaurito" : "Fully Booked"}
+                              {locale === "it" ? "Tutto esaurito" : tx("course", "Fully Booked")}
                             </span>
                           ) : (
                             <span className={`text-sm px-3 py-1.5 rounded-md whitespace-nowrap ${badgeColorClass}`}>
-                              {locale === "it" && badgeText === "Booking open" ? "Iscrizioni aperte" : (locale === "it" && badgeText === "Fully Booked" ? "Tutto esaurito" : badgeText)}
+                              {locale === "it" && badgeText === "Booking open" ? "Iscrizioni aperte" : (locale === "it" && badgeText === "Fully Booked" ? "Tutto esaurito" : tx("course", badgeText))}
                             </span>
                           )}
 
@@ -1802,7 +1804,7 @@ export default function Course200Hour({
                           {saleLive && (
                             <div className={`text-center ${isFull ? "opacity-40" : ""}`}>
                               <p className="font-heading font-bold text-foreground text-sm">{t("pricing.earlyBirdPrice")}</p>
-                              <p className="text-primary text-sm font-medium">{locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`}</p>
+                              <p className="text-primary text-sm font-medium">{locale === "it" ? `Risparmia $${bali200.sale.discount}` : tx("course", "Save ${amount}", { amount: bali200.sale.discount })}</p>
                             </div>
                           )}
 
@@ -1814,13 +1816,13 @@ export default function Course200Hour({
                               className="whitespace-nowrap bg-muted text-muted-foreground hover:bg-muted hover:text-muted-foreground border border-border"
                               onClick={() => {
                                 toast({
-                                  title: locale === "it" ? "Posti esauriti" : "Full Now",
-                                  description: locale === "it" ? "Questo gruppo è al completo." : "This batch is fully booked.",
+                                  title: locale === "it" ? "Posti esauriti" : tx("course", "Full Now"),
+                                  description: locale === "it" ? "Questo gruppo è al completo." : tx("course", "This batch is fully booked."),
                                   variant: "destructive",
                                 });
                               }}
                             >
-                              {locale === "it" ? "Completo" : "Full"}
+                              {locale === "it" ? "Completo" : tx("course", "Full")}
                             </Button>
                           ) : (
                             <Button
@@ -1862,7 +1864,7 @@ export default function Course200Hour({
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
                           <span className="line-through">${tuitionPricing.original.toLocaleString("en-US")}</span>
-                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
+                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : tx("course", "Save")} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
 
@@ -1874,7 +1876,7 @@ export default function Course200Hour({
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
                           <span className="line-through">${triplePricing.original.toLocaleString("en-US")}</span>
-                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
+                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : tx("course", "Save")} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
 
@@ -1886,7 +1888,7 @@ export default function Course200Hour({
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
                           <span className="line-through">${doublePricing.original.toLocaleString("en-US")}</span>
-                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
+                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : tx("course", "Save")} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
 
@@ -1898,7 +1900,7 @@ export default function Course200Hour({
                         </p>
                         {saleLive && (<p className="text-muted-foreground text-sm">
                           <span className="line-through">${privatePricing.original.toLocaleString("en-US")}</span>
-                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : "Save"} ${bali200.sale.discount})</span>
+                          <span className="ml-2 text-green-600 font-semibold">({locale === "it" ? "Risparmia" : tx("course", "Save")} ${bali200.sale.discount})</span>
                         </p>)}
                       </div>
 
@@ -2035,7 +2037,7 @@ export default function Course200Hour({
               <div className="absolute left-0 top-0 bottom-0 w-12 bg-gradient-to-r from-background to-transparent z-10 pointer-events-none" />
               <div className="absolute right-0 top-0 bottom-0 w-12 bg-gradient-to-l from-background to-transparent z-10 pointer-events-none" />
 
-              <div tabIndex={0} role="region" aria-label="What you will receive" className="overflow-x-auto scrollbar-hide pb-4 -mx-4 px-4 focus:outline-none">
+              <div tabIndex={0} role="region" aria-label={tx("course", "What you will receive")} className="overflow-x-auto scrollbar-hide pb-4 -mx-4 px-4 focus:outline-none">
                 <div className="flex gap-6" style={{ width: 'max-content' }}>
                   {localizedWhatYouWillReceive.map((item, index) => (
                     <div
@@ -2102,7 +2104,7 @@ export default function Course200Hour({
 
             <div className="relative">
               {/* Horizontal Scroll Container */}
-              <div tabIndex={0} role="region" aria-label="Special workshops" className="flex overflow-x-auto gap-4 pb-6 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
+              <div tabIndex={0} role="region" aria-label={tx("course", "Special workshops")} className="flex overflow-x-auto gap-4 pb-6 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
                 {[
                   apartGallery1, apartGallery2, apartGallery3, apartGallery4, apartGallery5,
                   apartGallery6, apartGallery7, apartGallery8, apartGallery9, apartGallery10
@@ -2113,7 +2115,7 @@ export default function Course200Hour({
                   >
                     <Image
                       src={img}
-                      alt={`Accommodation Gallery ${index + 1}`}
+                      alt={tx("course", "Accommodation Gallery {n}", { n: index + 1 })}
                       fill sizes="(max-width: 768px) 85vw, 400px"
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />
@@ -2160,7 +2162,7 @@ export default function Course200Hour({
                   originalPrice: `$${tuitionPricing.original.toLocaleString("en-US")}`,
                   price: `$${(saleLive ? tuitionPricing.sale : tuitionPricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
-                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
+                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : tx("course", "Save ${amount}", { amount: bali200.sale.discount }),
                   images: [apartGroupClass, apartSeatedTalk, apartGroupPose, apartChildPose, apartMountainPose],
                   features: locale === "it" ? ["Yoga Shala", "Manuale del corso", "Wi-Fi", "Tutte le lezioni"] : ["Yoga Shala", "TTC Manual", "Wi-Fi", "All Classes"],
                   badge: t("accommodationExtra.courseOnly"),
@@ -2173,7 +2175,7 @@ export default function Course200Hour({
                   originalPrice: `$${triplePricing.original.toLocaleString("en-US")}`,
                   price: `$${(saleLive ? triplePricing.sale : triplePricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
-                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
+                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : tx("course", "Save ${amount}", { amount: bali200.sale.discount }),
                   images: [tripleBalcony, tripleBathroom, tripleBedroom1, tripleBedroom2, tripleBedroom3],
                   features: roomFeatures,
                   badge: null,
@@ -2186,7 +2188,7 @@ export default function Course200Hour({
                   originalPrice: `$${doublePricing.original.toLocaleString("en-US")}`,
                   price: `$${(saleLive ? doublePricing.sale : doublePricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
-                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
+                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : tx("course", "Save ${amount}", { amount: bali200.sale.discount }),
                   images: [doubleBedroom1, doubleBedroom2, doubleBedroom3, doubleBedroom4, doubleBalcony],
                   features: roomFeatures,
                   badge: t("accommodationExtra.mostPopular"),
@@ -2199,7 +2201,7 @@ export default function Course200Hour({
                   originalPrice: `$${privatePricing.original.toLocaleString("en-US")}`,
                   price: `$${(saleLive ? privatePricing.sale : privatePricing.original).toLocaleString("en-US")}`,
                   showComparePrice: saleLive,
-                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : `Save $${bali200.sale.discount}`,
+                  discountText: locale === "it" ? `Risparmia $${bali200.sale.discount}` : tx("course", "Save ${amount}", { amount: bali200.sale.discount }),
                   images: [
                     privateNew2,
                     privateNew3,
@@ -2267,10 +2269,10 @@ export default function Course200Hour({
             <div className="text-center mb-16">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
                 <UtensilsCrossed className="w-4 h-4" />
-                {locale === "it" ? "Nutrimento per corpo e anima" : "Nourishment for Body & Soul"}
+                {locale === "it" ? "Nutrimento per corpo e anima" : tx("course", "Nourishment for Body & Soul")}
               </span>
               <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
-                {locale === "it" ? "Esperienza culinaria sattvica" : "Sattvic Food Experience"}
+                {locale === "it" ? "Esperienza culinaria sattvica" : tx("course", "Sattvic Food Experience")}
               </h2>
               {/* Decorative Leaf/Plant Icon */}
               <div className="flex items-center justify-center gap-2 mb-4">
@@ -2282,7 +2284,7 @@ export default function Course200Hour({
                 <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
               </div>
               <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-                {locale === "it" ? "Tre pasti al giorno preparati con amore, seguendo gli antichi princìpi yogici per sostenere la tua pratica ed elevare la consapevolezza." : "Three daily meals prepared with love, following ancient yogic principles to support your practice and elevate your consciousness."}
+                {locale === "it" ? "Tre pasti al giorno preparati con amore, seguendo gli antichi princìpi yogici per sostenere la tua pratica ed elevare la consapevolezza." : tx("course", "Three daily meals prepared with love, following ancient yogic principles to support your practice and elevate your consciousness.")}
               </p>
             </div>
 
@@ -2298,8 +2300,8 @@ export default function Course200Hour({
                     <div className="w-12 h-12 mx-auto mb-3 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors duration-300">
                       <IconComponent className="w-6 h-6 text-primary" />
                     </div>
-                    <h3 className="font-heading font-bold text-foreground mb-1">{item.title}</h3>
-                    <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">{item.description}</p>
+                    <h3 className="font-heading font-bold text-foreground mb-1">{tx("course", item.title)}</h3>
+                    <p className="text-base md:text-[17px] leading-[1.65] text-muted-foreground">{tx("course", item.description)}</p>
                   </div>
                 );
               })}
@@ -2404,8 +2406,8 @@ export default function Course200Hour({
                             <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
                               <DietIcon className="w-5 h-5 text-primary" />
                             </div>
-                            <h4 className="font-heading font-bold text-foreground text-[18px] mb-1">{diet.name}</h4>
-                            <p className="text-sm text-muted-foreground">{diet.description}</p>
+                            <h4 className="font-heading font-bold text-foreground text-[18px] mb-1">{tx("course", diet.name)}</h4>
+                            <p className="text-sm text-muted-foreground">{tx("course", diet.description)}</p>
                           </div>
                         );
                       })}
@@ -2417,15 +2419,15 @@ export default function Course200Hour({
                     <div className="inline-flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
                       <span className="flex items-center gap-2 px-4 py-2 bg-background rounded-full border border-border">
                         <Check className="w-4 h-4 text-primary" />
-                        {locale === "it" ? "Acqua di cocco fresca ogni giorno" : "Fresh coconut water daily"}
+                        {locale === "it" ? "Acqua di cocco fresca ogni giorno" : tx("course", "Fresh coconut water daily")}
                       </span>
                       <span className="flex items-center gap-2 px-4 py-2 bg-background rounded-full border border-border">
                         <Check className="w-4 h-4 text-primary" />
-                        {locale === "it" ? "Frutta tropicale di stagione" : "Seasonal tropical fruits"}
+                        {locale === "it" ? "Frutta tropicale di stagione" : tx("course", "Seasonal tropical fruits")}
                       </span>
                       <span className="flex items-center gap-2 px-4 py-2 bg-background rounded-full border border-border">
                         <Check className="w-4 h-4 text-primary" />
-                        {locale === "it" ? "Richieste particolari benvenute" : "Special requests welcome"}
+                        {locale === "it" ? "Richieste particolari benvenute" : tx("course", "Special requests welcome")}
                       </span>
                     </div>
                   </div>
@@ -2450,12 +2452,12 @@ export default function Course200Hour({
             <DialogHeader>
               <DialogTitle className="font-heading text-2xl text-center">
                 {quizStep < quizQuestions.length
-                  ? "Discover Your Yogic Energy"
+                  ? tx("forms", "Discover Your Yogic Energy")
                   : "Your Insight Awaits"}
               </DialogTitle>
               <DialogDescription className="text-center text-muted-foreground text-sm">
                 {quizStep < quizQuestions.length
-                  ? `Question ${quizStep + 1} of ${quizQuestions.length}: ${quizQuestions[quizStep].question}`
+                  ? tx("forms", "Question {n} of {total}: {question}", { n: quizStep + 1, total: quizQuestions.length, question: tx("forms", quizQuestions[quizStep].question) })
                   : "Thank you for sharing. Enter your email to receive your personalized insight."
                 }
               </DialogDescription>
@@ -2471,7 +2473,7 @@ export default function Course200Hour({
                         onClick={() => handleQuizAnswer(option)}
                         className="w-full p-4 text-left rounded-lg border border-border hover:border-primary hover:bg-primary/5 transition-colors"
                       >
-                        {option}
+                        {tx("forms", option)}
                       </button>
                     ))}
                   </div>
@@ -2543,7 +2545,7 @@ export default function Course200Hour({
                 }}
                 className="w-full"
               >
-                Close
+                {tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -2559,10 +2561,10 @@ export default function Course200Hour({
           <DialogContent className="sm:max-w-md">
             <DialogHeader>
               <DialogTitle className="font-heading text-2xl text-center">
-                Register for Free Webinar
+                {tx("forms", "Register for Free Webinar")}
               </DialogTitle>
               <DialogDescription className="text-center text-muted-foreground text-sm">
-                Fill in your details to join our live orientation session
+                {tx("forms", "Fill in your details to join our live orientation session")}
               </DialogDescription>
             </DialogHeader>
             <form onSubmit={handleWebinarSubmit} className="space-y-4 pt-4">
@@ -2570,11 +2572,11 @@ export default function Course200Hour({
               {/* Name */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  {locale === "it" ? "Nome e cognome" : "Full Name"} <span className="text-destructive">*</span>
+                  {locale === "it" ? "Nome e cognome" : tx("forms", "Full Name")} <span className="text-destructive">*</span>
                 </label>
                 <input
                   type="text"
-                  placeholder="Enter your full name"
+                  placeholder={tx("forms", "Enter your full name")}
                   required
                   value={webinarForm.name}
                   onChange={(e) => setWebinarForm(prev => ({ ...prev, name: e.target.value }))}
@@ -2585,11 +2587,11 @@ export default function Course200Hour({
               {/* Email */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  {locale === "it" ? "Indirizzo email" : "Email Address"} <span className="text-destructive">*</span>
+                  {locale === "it" ? "Indirizzo email" : tx("forms", "Email Address")} <span className="text-destructive">*</span>
                 </label>
                 <input
                   type="email"
-                  placeholder={locale === "it" ? "Inserisci la tua email" : "Enter your email"}
+                  placeholder={locale === "it" ? "Inserisci la tua email" : tx("forms", "Enter your email")}
                   required
                   value={webinarForm.email}
                   onChange={(e) => setWebinarForm(prev => ({ ...prev, email: e.target.value }))}
@@ -2600,7 +2602,7 @@ export default function Course200Hour({
               {/* Timezone */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  {locale === "it" ? "Il tuo fuso orario" : "Your Timezone"} <span className="text-destructive">*</span>
+                  {locale === "it" ? "Il tuo fuso orario" : tx("forms", "Your Timezone")} <span className="text-destructive">*</span>
                 </label>
                 <select
                   required
@@ -2609,45 +2611,45 @@ export default function Course200Hour({
                   className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary"
                 >
                   <option value="">{tDialog("selectTimezone")}</option>
-                  <option value="UTC-12:00">(UTC-12:00) Baker Island</option>
-                  <option value="UTC-11:00">(UTC-11:00) American Samoa</option>
-                  <option value="UTC-10:00">(UTC-10:00) Hawaii</option>
-                  <option value="UTC-09:00">(UTC-09:00) Alaska</option>
-                  <option value="UTC-08:00">(UTC-08:00) Pacific Time (US & Canada)</option>
-                  <option value="UTC-07:00">(UTC-07:00) Mountain Time (US & Canada)</option>
-                  <option value="UTC-06:00">(UTC-06:00) Central Time (US & Canada)</option>
-                  <option value="UTC-05:00">(UTC-05:00) Eastern Time (US & Canada)</option>
-                  <option value="UTC-04:00">(UTC-04:00) Atlantic Time (Canada)</option>
-                  <option value="UTC-03:00">(UTC-03:00) Buenos Aires, São Paulo</option>
-                  <option value="UTC-02:00">(UTC-02:00) Mid-Atlantic</option>
-                  <option value="UTC-01:00">(UTC-01:00) Azores</option>
-                  <option value="UTC+00:00">(UTC+00:00) London, Dublin, Lisbon</option>
-                  <option value="UTC+01:00">(UTC+01:00) Berlin, Paris, Rome, Madrid</option>
-                  <option value="UTC+02:00">(UTC+02:00) Cairo, Athens, Istanbul</option>
-                  <option value="UTC+03:00">(UTC+03:00) Moscow, Nairobi, Kuwait</option>
-                  <option value="UTC+03:30">(UTC+03:30) Tehran</option>
-                  <option value="UTC+04:00">(UTC+04:00) Dubai, Abu Dhabi</option>
-                  <option value="UTC+04:30">(UTC+04:30) Kabul</option>
-                  <option value="UTC+05:00">(UTC+05:00) Karachi, Tashkent</option>
-                  <option value="UTC+05:30">(UTC+05:30) Mumbai, New Delhi, Kolkata</option>
-                  <option value="UTC+05:45">(UTC+05:45) Kathmandu</option>
-                  <option value="UTC+06:00">(UTC+06:00) Dhaka, Almaty</option>
-                  <option value="UTC+06:30">(UTC+06:30) Yangon</option>
-                  <option value="UTC+07:00">(UTC+07:00) Bangkok, Jakarta, Hanoi</option>
-                  <option value="UTC+08:00">(UTC+08:00) Singapore, Kuala Lumpur, Bali</option>
-                  <option value="UTC+09:00">(UTC+09:00) Tokyo, Seoul</option>
-                  <option value="UTC+09:30">(UTC+09:30) Adelaide</option>
-                  <option value="UTC+10:00">(UTC+10:00) Sydney, Melbourne</option>
-                  <option value="UTC+11:00">(UTC+11:00) Solomon Islands</option>
-                  <option value="UTC+12:00">(UTC+12:00) Auckland, Fiji</option>
-                  <option value="UTC+13:00">(UTC+13:00) Samoa, Tonga</option>
+                  <option value="UTC-12:00">{tx("forms", "(UTC-12:00) Baker Island")}</option>
+                  <option value="UTC-11:00">{tx("forms", "(UTC-11:00) American Samoa")}</option>
+                  <option value="UTC-10:00">{tx("forms", "(UTC-10:00) Hawaii")}</option>
+                  <option value="UTC-09:00">{tx("forms", "(UTC-09:00) Alaska")}</option>
+                  <option value="UTC-08:00">{tx("forms", "(UTC-08:00) Pacific Time (US & Canada)")}</option>
+                  <option value="UTC-07:00">{tx("forms", "(UTC-07:00) Mountain Time (US & Canada)")}</option>
+                  <option value="UTC-06:00">{tx("forms", "(UTC-06:00) Central Time (US & Canada)")}</option>
+                  <option value="UTC-05:00">{tx("forms", "(UTC-05:00) Eastern Time (US & Canada)")}</option>
+                  <option value="UTC-04:00">{tx("forms", "(UTC-04:00) Atlantic Time (Canada)")}</option>
+                  <option value="UTC-03:00">{tx("forms", "(UTC-03:00) Buenos Aires, São Paulo")}</option>
+                  <option value="UTC-02:00">{tx("forms", "(UTC-02:00) Mid-Atlantic")}</option>
+                  <option value="UTC-01:00">{tx("forms", "(UTC-01:00) Azores")}</option>
+                  <option value="UTC+00:00">{tx("forms", "(UTC+00:00) London, Dublin, Lisbon")}</option>
+                  <option value="UTC+01:00">{tx("forms", "(UTC+01:00) Berlin, Paris, Rome, Madrid")}</option>
+                  <option value="UTC+02:00">{tx("forms", "(UTC+02:00) Cairo, Athens, Istanbul")}</option>
+                  <option value="UTC+03:00">{tx("forms", "(UTC+03:00) Moscow, Nairobi, Kuwait")}</option>
+                  <option value="UTC+03:30">{tx("forms", "(UTC+03:30) Tehran")}</option>
+                  <option value="UTC+04:00">{tx("forms", "(UTC+04:00) Dubai, Abu Dhabi")}</option>
+                  <option value="UTC+04:30">{tx("forms", "(UTC+04:30) Kabul")}</option>
+                  <option value="UTC+05:00">{tx("forms", "(UTC+05:00) Karachi, Tashkent")}</option>
+                  <option value="UTC+05:30">{tx("forms", "(UTC+05:30) Mumbai, New Delhi, Kolkata")}</option>
+                  <option value="UTC+05:45">{tx("forms", "(UTC+05:45) Kathmandu")}</option>
+                  <option value="UTC+06:00">{tx("forms", "(UTC+06:00) Dhaka, Almaty")}</option>
+                  <option value="UTC+06:30">{tx("forms", "(UTC+06:30) Yangon")}</option>
+                  <option value="UTC+07:00">{tx("forms", "(UTC+07:00) Bangkok, Jakarta, Hanoi")}</option>
+                  <option value="UTC+08:00">{tx("forms", "(UTC+08:00) Singapore, Kuala Lumpur, Bali")}</option>
+                  <option value="UTC+09:00">{tx("forms", "(UTC+09:00) Tokyo, Seoul")}</option>
+                  <option value="UTC+09:30">{tx("forms", "(UTC+09:30) Adelaide")}</option>
+                  <option value="UTC+10:00">{tx("forms", "(UTC+10:00) Sydney, Melbourne")}</option>
+                  <option value="UTC+11:00">{tx("forms", "(UTC+11:00) Solomon Islands")}</option>
+                  <option value="UTC+12:00">{tx("forms", "(UTC+12:00) Auckland, Fiji")}</option>
+                  <option value="UTC+13:00">{tx("forms", "(UTC+13:00) Samoa, Tonga")}</option>
                 </select>
               </div>
 
               {/* Preferred Date */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  {locale === "it" ? "Data preferita" : "Preferred Date"} <span className="text-destructive">*</span>
+                  {locale === "it" ? "Data preferita" : tx("forms", "Preferred Date")} <span className="text-destructive">*</span>
                 </label>
                 <input
                   type="date"
@@ -2661,7 +2663,7 @@ export default function Course200Hour({
               {/* Preferred Time */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  {locale === "it" ? "Orario preferito" : "Preferred Time"} <span className="text-destructive">*</span>
+                  {locale === "it" ? "Orario preferito" : tx("forms", "Preferred Time")} <span className="text-destructive">*</span>
                 </label>
                 <select
                   required
@@ -2682,11 +2684,11 @@ export default function Course200Hour({
                 size="lg"
                 disabled={!isWebinarFormComplete || isSubmittingWebinar}
               >
-                {isSubmittingWebinar ? (locale === "it" ? "Registrazione in corso..." : "Registering...") : (locale === "it" ? "Registrati ora" : "Register Now")}
+                {isSubmittingWebinar ? (locale === "it" ? "Registrazione in corso..." : tx("forms", "Registering...")) : (locale === "it" ? "Registrati ora" : tx("forms", "Register Now"))}
               </Button>
 
               <p className="text-sm text-center text-muted-foreground">
-                You'll receive a confirmation email with the webinar link
+                {tx("forms", "You'll receive a confirmation email with the webinar link")}
               </p>
             </form>
           </DialogContent>
@@ -2727,7 +2729,7 @@ export default function Course200Hour({
                 }}
                 className="w-full"
               >
-                {locale === "it" ? "Chiudi" : "Close"}
+                {locale === "it" ? "Chiudi" : tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -2750,11 +2752,11 @@ export default function Course200Hour({
 
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Full Name <span className="text-destructive">*</span>
+                  {tx("forms", "Full Name ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="text"
-                  placeholder={locale === "it" ? "Inserisci il tuo nome e cognome" : "Enter your full name"}
+                  placeholder={locale === "it" ? "Inserisci il tuo nome e cognome" : tx("forms", "Enter your full name")}
                   required
                   value={preYTTCForm.name}
                   onChange={(e) => setPreYTTCForm(prev => ({ ...prev, name: e.target.value }))}
@@ -2764,11 +2766,11 @@ export default function Course200Hour({
 
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Email Address <span className="text-destructive">*</span>
+                  {tx("forms", "Email Address ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="email"
-                  placeholder={locale === "it" ? "Inserisci la tua email" : "Enter your email"}
+                  placeholder={locale === "it" ? "Inserisci la tua email" : tx("forms", "Enter your email")}
                   required
                   value={preYTTCForm.email}
                   onChange={(e) => setPreYTTCForm(prev => ({ ...prev, email: e.target.value }))}
@@ -2805,14 +2807,14 @@ export default function Course200Hour({
               </div>
               <div>
                 <DialogTitle className="font-heading text-2xl font-bold text-primary mb-2">
-                  {locale === "it" ? "Dettagli in arrivo! 🎓" : "Details on the Way! 🎓"}
+                  {locale === "it" ? "Dettagli in arrivo! 🎓" : tx("forms", "Details on the Way! 🎓")}
                 </DialogTitle>
                 <DialogDescription className="text-muted-foreground">
                   {locale === "it" ? <>Grazie, <span className="font-medium text-foreground">{preYTTCForm.name}</span>! I dettagli del percorso propedeutico ti saranno inviati via email.</> : <>Thank you, <span className="font-medium text-foreground">{preYTTCForm.name}</span>! Your Pre-YTTC program details will be sent to your email.</>}
                 </DialogDescription>
               </div>
               <div className="bg-secondary/50 rounded-lg p-4 text-sm text-muted-foreground">
-                {locale === "it" ? "📧 Inviato a: " : "📧 Sent to: "}<span className="font-medium text-foreground">{preYTTCForm.email}</span>
+                {locale === "it" ? "📧 Inviato a: " : tx("forms", "📧 Sent to: ")}<span className="font-medium text-foreground">{preYTTCForm.email}</span>
               </div>
               <Button
                 onClick={() => {
@@ -2821,7 +2823,7 @@ export default function Course200Hour({
                 }}
                 className="w-full"
               >
-                {locale === "it" ? "Chiudi" : "Close"}
+                {locale === "it" ? "Chiudi" : tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -2834,20 +2836,20 @@ export default function Course200Hour({
           <DialogContent className="sm:max-w-md">
             <DialogHeader>
               <DialogTitle className="font-heading text-2xl text-center">
-                {locale === "it" ? "Ricevi il manuale di studio gratuito" : "Get Free Study Manual"}
+                {locale === "it" ? "Ricevi il manuale di studio gratuito" : tx("forms", "Get Free Study Manual")}
               </DialogTitle>
               <DialogDescription className="text-center text-muted-foreground text-sm">
-                {locale === "it" ? "Inserisci i tuoi dati per ricevere il nostro manuale completo di formazione yoga" : "Enter your details to receive our comprehensive yoga training manual"}
+                {locale === "it" ? "Inserisci i tuoi dati per ricevere il nostro manuale completo di formazione yoga" : tx("forms", "Enter your details to receive our comprehensive yoga training manual")}
               </DialogDescription>
             </DialogHeader>
             <form onSubmit={handleManualSubmit} className="space-y-4 pt-4">
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Full Name <span className="text-destructive">*</span>
+                  {tx("forms", "Full Name ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="text"
-                  placeholder={locale === "it" ? "Inserisci il tuo nome e cognome" : "Enter your full name"}
+                  placeholder={locale === "it" ? "Inserisci il tuo nome e cognome" : tx("forms", "Enter your full name")}
                   required
                   value={manualForm.name}
                   onChange={(e) => setManualForm(prev => ({ ...prev, name: e.target.value }))}
@@ -2856,11 +2858,11 @@ export default function Course200Hour({
               </div>
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Email Address <span className="text-destructive">*</span>
+                  {tx("forms", "Email Address ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="email"
-                  placeholder={locale === "it" ? "Inserisci la tua email" : "Enter your email"}
+                  placeholder={locale === "it" ? "Inserisci la tua email" : tx("forms", "Enter your email")}
                   required
                   value={manualForm.email}
                   onChange={(e) => setManualForm(prev => ({ ...prev, email: e.target.value }))}
@@ -2874,7 +2876,7 @@ export default function Course200Hour({
                 disabled={!manualForm.name || !manualForm.email || isSubmittingManual}
               >
                 <BookOpen className="w-4 h-4 mr-2" />
-                {isSubmittingManual ? (locale === "it" ? "Invio in corso..." : "Sending...") : (locale === "it" ? "Ricevi manuale gratuito" : "Get Free Manual")}
+                {isSubmittingManual ? (locale === "it" ? "Invio in corso..." : tx("forms", "Sending...")) : (locale === "it" ? "Ricevi manuale gratuito" : tx("forms", "Get Free Manual"))}
               </Button>
             </form>
           </DialogContent>
@@ -2893,7 +2895,7 @@ export default function Course200Hour({
               </div>
               <div>
                 <DialogTitle className="font-heading text-2xl font-bold text-primary mb-2">
-                  {locale === "it" ? "Manuale in arrivo! 📚" : "Manual on the Way! 📚"}
+                  {locale === "it" ? "Manuale in arrivo! 📚" : tx("forms", "Manual on the Way! 📚")}
                 </DialogTitle>
                 <DialogDescription className="text-muted-foreground">
                   {locale === "it" ? <>Grazie! Il manuale di studio è stato inviato a <span className="font-medium text-foreground">{manualForm.email}</span></> : <>Thank you! The study manual has been sent to <span className="font-medium text-foreground">{manualForm.email}</span></>}
@@ -2903,7 +2905,7 @@ export default function Course200Hour({
                 onClick={() => setShowManualThankYou(false)}
                 className="w-full"
               >
-                {locale === "it" ? "Chiudi" : "Close"}
+                {locale === "it" ? "Chiudi" : tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -2922,17 +2924,17 @@ export default function Course200Hour({
           <DialogContent className="max-w-md p-6 bg-card rounded-2xl border border-border shadow-2xl">
             <DialogHeader className="mb-4">
               <DialogTitle className="font-heading text-2xl font-bold text-foreground">
-                {locale === "it" ? "Prenota tour e videochiamata dal vivo" : "Book a Live Tour & Call"}
+                {locale === "it" ? "Prenota tour e videochiamata dal vivo" : tx("forms", "Book a Live Tour & Call")}
               </DialogTitle>
               <DialogDescription className="text-muted-foreground text-sm mt-1">
-                {locale === "it" ? "Guarda la scuola, la tua stanza e la yoga shala dal vivo. Inserisci i tuoi dati per concordare la visita." : "See the school, your room, and the yoga shala live. Fill in your details below to schedule."}
+                {locale === "it" ? "Guarda la scuola, la tua stanza e la yoga shala dal vivo. Inserisci i tuoi dati per concordare la visita." : tx("forms", "See the school, your room, and the yoga shala live. Fill in your details below to schedule.")}
               </DialogDescription>
             </DialogHeader>
 
             <form onSubmit={handleTourCallSubmit} className="space-y-4">
               <div className="space-y-2">
                 <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                  {locale === "it" ? "Indirizzo email" : "Email Address"}
+                  {locale === "it" ? "Indirizzo email" : tx("forms", "Email Address")}
                 </label>
                 <Input
                   type="email"
@@ -2946,7 +2948,7 @@ export default function Course200Hour({
 
               <div className="space-y-2">
                 <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                  {locale === "it" ? "Data preferita" : "Preferred Date"}
+                  {locale === "it" ? "Data preferita" : tx("forms", "Preferred Date")}
                 </label>
                 <Input
                   type="date"
@@ -2959,12 +2961,12 @@ export default function Course200Hour({
 
               <div className="space-y-2">
                 <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                  {locale === "it" ? "Orario preferito" : "Preferred Time"}
+                  {locale === "it" ? "Orario preferito" : tx("forms", "Preferred Time")}
                 </label>
                 <Input
                   type="text"
                   required
-                  placeholder={locale === "it" ? "es. ore 15:00, oppure mattina" : "e.g. 3:00 PM, or Morning call"}
+                  placeholder={locale === "it" ? "es. ore 15:00, oppure mattina" : tx("forms", "e.g. 3:00 PM, or Morning call")}
                   value={tourTime}
                   onChange={(e) => setTourTime(e.target.value)}
                   className="h-12 rounded-xl bg-background/50 border-border/80 focus:border-primary"
@@ -2973,7 +2975,7 @@ export default function Course200Hour({
 
               <div className="space-y-2">
                 <label className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                  {locale === "it" ? "Fuso orario" : "Time Zone"}
+                  {locale === "it" ? "Fuso orario" : tx("forms", "Time Zone")}
                 </label>
                 <select
                   required
@@ -2984,7 +2986,7 @@ export default function Course200Hour({
                   <option value="">{tDialog("selectTimezone")}</option>
                   {timezones.map((tz) => (
                     <option key={tz.value} value={tz.value}>
-                      {tz.label}
+                      {tx("forms", tz.label)}
                     </option>
                   ))}
                 </select>
@@ -2995,7 +2997,7 @@ export default function Course200Hour({
                 disabled={isSubmittingTour}
                 className="w-full h-auto min-h-12 py-3 bg-primary text-primary-foreground font-bold rounded-xl mt-2 transition-all hover:bg-primary/90 text-center whitespace-normal break-words"
               >
-                {isSubmittingTour ? (locale === "it" ? "Prenotazione in corso..." : "Scheduling...") : (locale === "it" ? "Conferma prenotazione" : "Submit Booking")}
+                {isSubmittingTour ? (locale === "it" ? "Prenotazione in corso..." : tx("forms", "Scheduling...")) : (locale === "it" ? "Conferma prenotazione" : tx("forms", "Submit Booking"))}
               </Button>
             </form>
           </DialogContent>
@@ -3022,7 +3024,7 @@ export default function Course200Hour({
                 <div className="flex items-center justify-center gap-4 mb-6">
                   <button
                     onClick={() => setSelectedMonth(prev => prev > 0 ? prev - 1 : 11)}
-                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label={locale === "it" ? "Mese precedente" : "Previous month"}
+                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label={locale === "it" ? "Mese precedente" : tx("forms", "Previous month")}
                   >
                     <ChevronDown className="w-5 h-5 rotate-90" />
                   </button>
@@ -3031,7 +3033,7 @@ export default function Course200Hour({
                   </span>
                   <button
                     onClick={() => setSelectedMonth(prev => prev < 11 ? prev + 1 : 0)}
-                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label={locale === "it" ? "Mese successivo" : "Next month"}
+                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label={locale === "it" ? "Mese successivo" : tx("forms", "Next month")}
                   >
                     <ChevronDown className="w-5 h-5 -rotate-90" />
                   </button>
@@ -3089,7 +3091,7 @@ export default function Course200Hour({
                 <div className="mb-8">
                   <h4 className="font-medium text-foreground mb-3">{tDialog("meetingDuration")}</h4>
                   <div className="bg-secondary/50 rounded-lg p-3 text-center text-muted-foreground">
-                    {locale === "it" ? "30 min" : "30 mins"}
+                    {locale === "it" ? "30 min" : tx("forms", "30 mins")}
                   </div>
                 </div>
 
@@ -3107,7 +3109,7 @@ export default function Course200Hour({
                       className="flex items-center gap-2 text-primary text-sm hover:underline"
                     >
                       <Clock className="w-4 h-4" />
-                      {selectedTimezone}
+                      {tx("forms", selectedTimezone)}
                       <ChevronDown className={`w-4 h-4 transition-transform ${showTimezoneDropdown ? 'rotate-180' : ''}`} />
                     </button>
 
@@ -3123,7 +3125,7 @@ export default function Course200Hour({
                             className={`w-full text-left px-4 py-2.5 text-sm hover:bg-secondary transition-colors ${selectedTimezone === tz.value ? 'bg-primary/10 text-primary font-medium' : 'text-foreground'
                               }`}
                           >
-                            {tz.label}
+                            {tx("forms", tz.label)}
                           </button>
                         ))}
                       </div>
@@ -3163,7 +3165,7 @@ export default function Course200Hour({
                     className="w-full mt-2 text-muted-foreground hover:text-foreground"
                     onClick={() => setShowCalendarDialog(false)}
                   >
-                    {locale === "it" ? "Annulla" : "Cancel"}
+                    {locale === "it" ? "Annulla" : tx("forms", "Cancel")}
                   </Button>
                 </div>
               </div>
@@ -3212,7 +3214,7 @@ export default function Course200Hour({
                     className="w-28 px-2 py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm"
                     required
                   >
-                    <option value="" disabled>Code</option>
+                    <option value="" disabled>{tx("forms", "Code")}</option>
                     {countryCodes.map((country) => (
                       <option key={`${country.country}-${country.code}`} value={country.code}>
                         {country.flag} {country.code}
@@ -3250,9 +3252,9 @@ export default function Course200Hour({
                 </label>
                 <div className="space-y-2">
                   {[
-                    { value: '100', label: locale === 'it' ? 'Corso 100 Ore YTTC' : '100 Hour YTTC' },
-                    { value: '200', label: locale === 'it' ? 'Corso 200 Ore YTTC' : '200 Hour YTTC' },
-                    { value: '300', label: locale === 'it' ? 'Corso 300 Ore YTTC' : '300 Hour YTTC' }
+                    { value: '100', label: locale === 'it' ? 'Corso 100 Ore YTTC' : tx("forms", "100 Hour YTTC") },
+                    { value: '200', label: locale === 'it' ? 'Corso 200 Ore YTTC' : tx("forms", "200 Hour YTTC") },
+                    { value: '300', label: locale === 'it' ? 'Corso 300 Ore YTTC' : tx("forms", "300 Hour YTTC") }
                   ].map((option) => (
                     <label
                       key={option.value}
@@ -3520,7 +3522,7 @@ export default function Course200Hour({
                 asChild
               >
                 <a
-                  href="https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."
+                  href={locale === "id" ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { course: "200-hour-bali", section: "bottom_cta" })}
@@ -3585,7 +3587,7 @@ export default function Course200Hour({
                   required
                   value={quickEnquiryForm.message}
                   onChange={(e) => setQuickEnquiryForm(prev => ({ ...prev, message: e.target.value }))}
-                  placeholder={locale === "it" ? "Raccontaci il tuo interesse per la formazione insegnanti yoga..." : "Tell us about your interest in yoga teacher training..."}
+                  placeholder={locale === "it" ? "Raccontaci il tuo interesse per la formazione insegnanti yoga..." : tx("forms", "Tell us about your interest in yoga teacher training...")}
                   className="min-h-[120px]"
                 />
               </div>
@@ -3615,7 +3617,7 @@ export default function Course200Hour({
                 asChild
               >
                 <a
-                  href="https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."
+                  href={locale === "id" ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { course: "200-hour-bali", section: "pre_yttc_dialog" })}
@@ -3640,7 +3642,7 @@ export default function Course200Hour({
               </Button>
             </div>
             <p className="text-center text-sm text-muted-foreground mt-6">
-              {locale === "it" ? "Rispondiamo solitamente entro poche ore per aiutarti a iniziare." : "Typically replies within a few hours to help you get started."}
+              {locale === "it" ? "Rispondiamo solitamente entro poche ore per aiutarti a iniziare." : tx("forms", "Typically replies within a few hours to help you get started.")}
             </p>
           </DialogContent>
         </Dialog>
@@ -3663,7 +3665,7 @@ export default function Course200Hour({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("fullName")} <span className="text-destructive">*</span></label>
                 <input
                   type="text"
-                  aria-label={locale === "it" ? "Nome e cognome" : "Full Name"}
+                  aria-label={locale === "it" ? "Nome e cognome" : tx("forms", "Full Name")}
                   value={enrollForm.name}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, name: e.target.value }))}
                   placeholder={tDialog("fullName")}
@@ -3674,7 +3676,7 @@ export default function Course200Hour({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("email")} <span className="text-destructive">*</span></label>
                 <input
                   type="email"
-                  aria-label={locale === "it" ? "Indirizzo email" : "Email Address"}
+                  aria-label={locale === "it" ? "Indirizzo email" : tx("forms", "Email Address")}
                   value={enrollForm.email}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, email: e.target.value }))}
                   placeholder={tDialog("email")}
@@ -3685,13 +3687,13 @@ export default function Course200Hour({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("phone")} <span className="text-destructive">*</span></label>
                 <div className="flex gap-2">
                   <select
-                    aria-label={locale === "it" ? "Prefisso internazionale" : "Country Code"}
+                    aria-label={locale === "it" ? "Prefisso internazionale" : tx("forms", "Country Code")}
                     value={enrollForm.countryCode}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, countryCode: e.target.value }))}
                     className="w-24 px-2 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                     required
                   >
-                    <option value="" disabled>Code</option>
+                    <option value="" disabled>{tx("forms", "Code")}</option>
                     {countryCodes.map((country) => (
                       <option key={`${country.country}-${country.code}`} value={country.code}>
                         {country.flag} {country.code}
@@ -3700,7 +3702,7 @@ export default function Course200Hour({
                   </select>
                   <input
                     type="tel"
-                    aria-label={locale === "it" ? "Numero di telefono" : "Phone number"}
+                    aria-label={locale === "it" ? "Numero di telefono" : tx("forms", "Phone number")}
                     value={enrollForm.contact}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, contact: e.target.value }))}
                     placeholder={tDialog("phone")}
@@ -3712,28 +3714,28 @@ export default function Course200Hour({
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{tDialog("course")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label={locale === "it" ? "Seleziona corso" : "Select Course"}
+                    aria-label={locale === "it" ? "Seleziona corso" : tx("forms", "Select Course")}
                     value={enrollForm.courseName}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, courseName: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                   >
                     <option value="">{tDialog("select")}</option>
-                    <option value="100 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 100 Ore YTTC" : "100 Hr YTTC"}</option>
-                    <option value="200 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 200 Ore YTTC" : "200 Hr YTTC"}</option>
-                    <option value="300 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 300 Ore YTTC" : "300 Hr YTTC"}</option>
+                    <option value="100 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 100 Ore YTTC" : tx("forms", "100 Hr YTTC")}</option>
+                    <option value="200 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 200 Ore YTTC" : tx("forms", "200 Hr YTTC")}</option>
+                    <option value="300 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 300 Ore YTTC" : tx("forms", "300 Hr YTTC")}</option>
                   </select>
                 </div>
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{locale === 'en' ? 'Date' : tDialog("date")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label={locale === "it" ? "Seleziona data" : "Select Date"}
+                    aria-label={locale === "it" ? "Seleziona data" : tx("forms", "Select Date")}
                     value={enrollForm.courseDate}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, courseDate: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                   >
                     <option value="">{tDialog("choose")}</option>
                     {courseDates.map((date) => (
-                      <option key={date} value={date}>{date}</option>
+                      <option key={date} value={date}>{tx("forms", date)}</option>
                     ))}
                   </select>
                 </div>
@@ -3742,7 +3744,7 @@ export default function Course200Hour({
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{locale === 'en' ? 'Room' : tDialog("room")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label={locale === "it" ? "Seleziona camera" : "Select Room"}
+                    aria-label={locale === "it" ? "Seleziona camera" : tx("forms", "Select Room")}
                     value={enrollForm.accommodation}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, accommodation: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
@@ -3756,7 +3758,7 @@ export default function Course200Hour({
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{tDialog("gender")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label={locale === "it" ? "Seleziona genere" : "Select Gender"}
+                    aria-label={locale === "it" ? "Seleziona genere" : tx("forms", "Select Gender")}
                     value={enrollForm.gender}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, gender: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
@@ -3772,7 +3774,7 @@ export default function Course200Hour({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("country")} <span className="text-destructive">*</span></label>
                 <input
                   type="text"
-                  aria-label={locale === "it" ? "Paese" : "Country"}
+                  aria-label={locale === "it" ? "Paese" : tx("forms", "Country")}
                   value={enrollForm.country}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, country: e.target.value }))}
                   placeholder={locale === 'en' ? "Your country" : tDialog("country")}
@@ -3782,7 +3784,7 @@ export default function Course200Hour({
               <div className="space-y-1.5">
                 <label className="block text-sm font-semibold text-foreground">{tDialog("howHeard")} <span className="text-destructive">*</span></label>
                 <select
-                  aria-label={locale === "it" ? "Come hai saputo di noi" : "How did you hear about us"}
+                  aria-label={locale === "it" ? "Come hai saputo di noi" : tx("forms", "How did you hear about us")}
                   value={enrollForm.source}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, source: e.target.value }))}
                   className="w-full px-4 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
@@ -3797,7 +3799,7 @@ export default function Course200Hour({
               <div className="space-y-1.5">
                 <label className="block text-sm font-semibold text-foreground">{tDialog("messageOptional")}</label>
                 <textarea
-                  aria-label={locale === "it" ? "Messaggio facoltativo" : "Optional message"}
+                  aria-label={locale === "it" ? "Messaggio facoltativo" : tx("forms", "Optional message")}
                   value={enrollForm.message}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, message: e.target.value }))}
                   placeholder={tDialog("placeholderMessage")}
@@ -3828,7 +3830,7 @@ export default function Course200Hour({
 
 
         {/* Scroll to Top Button */}
-        <ScrollToTopButton label={locale === "it" ? "Torna all'inizio" : "Scroll to top"} />
+        <ScrollToTopButton label={locale === "it" ? "Torna all'inizio" : tx("layout", "Scroll to top")} />
         </div>
       </Layout>
     </>

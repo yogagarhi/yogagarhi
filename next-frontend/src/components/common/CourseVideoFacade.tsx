@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { Play } from "lucide-react";
+import { useIdText } from "#id-text";
 
 interface CourseVideoFacadeProps {
   youtubeVideoId?: string;
@@ -14,13 +15,14 @@ export default function CourseVideoFacade({
   title = "Yoga Teacher Training in Bali - YogaGarhi Campus Tour"
 }: CourseVideoFacadeProps) {
   const [isPlaying, setIsPlaying] = useState(false);
+  const tx = useIdText();
 
   return (
     <div className="aspect-video rounded-lg overflow-hidden shadow-card bg-muted relative w-full border border-primary/10">
       {isPlaying ? (
         <iframe
           src={`https://www.youtube-nocookie.com/embed/${youtubeVideoId}?autoplay=1&mute=1&rel=0`}
-          title={title}
+          title={tx("course", title)}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
           className="w-full h-full"
@@ -29,12 +31,12 @@ export default function CourseVideoFacade({
         <button
           type="button"
           onClick={() => setIsPlaying(true)}
-          aria-label={title}
+          aria-label={tx("course", title)}
           className="w-full h-full relative block text-left group focus:outline-none"
         >
           <Image
             src={`https://i.ytimg.com/vi/${youtubeVideoId}/hqdefault.jpg`}
-            alt={title}
+            alt={tx("course", title)}
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"

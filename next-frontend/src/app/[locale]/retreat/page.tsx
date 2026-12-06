@@ -8,6 +8,7 @@ import { RETREAT_LOCATIONS, RETREATS_DATA } from "@/constants/retreats";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { idText } from "#id-text";
 
 interface Props {
   params: Promise<{
@@ -107,6 +108,7 @@ export default async function RetreatsHubPage({ params }: Props) {
     } catch (e) {}
   }
   const locations = Object.values(RETREAT_LOCATIONS);
+  const tx = idText(locale);
 
   const homeUrl = isEn ? "https://www.yogagarhi.com" : `https://www.yogagarhi.com/${locale}`;
   const retreatUrl = isEn ? "https://www.yogagarhi.com/retreat" : `https://www.yogagarhi.com/${locale}/retreat`;
@@ -247,7 +249,7 @@ export default async function RetreatsHubPage({ params }: Props) {
                     {isEn ? `${loc.name} Yoga Retreats` : `${displayName} ${t("retreatsHeading")}`}
                   </h2>
                   <p className="text-muted-foreground text-sm md:text-base mt-1">
-                    {loc.description}
+                    {tx("retreat", loc.description)}
                   </p>
                 </div>
                 <Button asChild variant="outline" className="rounded-full w-fit">

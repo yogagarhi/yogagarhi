@@ -2,9 +2,11 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { GoogleReview } from "@/constants/googleReviews";
+import { useIdText } from "#id-text";
 
 export function GoogleReviewCard({ review }: { review: GoogleReview }) {
   const tCommon = useTranslations("common");
+  const tx = useIdText();
   const [expanded, setExpanded] = useState(false);
   const isLongText = review.text.length > 150;
 
@@ -20,7 +22,7 @@ export function GoogleReviewCard({ review }: { review: GoogleReview }) {
         {/* Name & Location */}
         <div className="flex-1 min-w-0">
           <h3 className="font-medium text-foreground text-sm leading-tight">{review.name}</h3>
-          <p className="text-xs text-muted-foreground">{review.location}</p>
+          <p className="text-xs text-muted-foreground">{tx("reviews", review.location)}</p>
         </div>
 
         {/* Google Icon */}
@@ -34,12 +36,12 @@ export function GoogleReviewCard({ review }: { review: GoogleReview }) {
         <svg className="h-3.5 w-[76px]" viewBox="0 0 116 20">
           <use href="#icon-5-stars" />
         </svg>
-        <span className="text-xs text-muted-foreground">{review.date}</span>
+        <span className="text-xs text-muted-foreground">{tx("reviews", review.date)}</span>
       </div>
 
       {/* Review Text */}
       <p className="text-sm text-muted-foreground leading-relaxed break-words">
-        {review.text}
+        {tx("reviews", review.text)}
       </p>
     </div>
   );

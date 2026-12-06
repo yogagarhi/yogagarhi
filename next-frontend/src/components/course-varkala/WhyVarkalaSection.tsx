@@ -5,12 +5,14 @@ import Link from "next/link";
 import { Waves, Sparkles, MapPin, Compass, Landmark, Sun } from "lucide-react";
 import { useLocaleRecords } from "#locale-records";
 import { useLocale } from "next-intl";
+import { useIdText } from "#id-text";
 
 interface WhyVarkalaSectionProps {
   locale?: string;
 }
 
 export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {}) {
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -64,7 +66,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
               <div className="relative rounded-2xl overflow-hidden shadow-xl border border-border/80 group">
                 <Image
                   src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=800&q=80"
-                  alt="Varkala red cliffs and Arabian Sea coastline"
+                  alt={tx("course", "Varkala red cliffs and Arabian Sea coastline")}
                   width={600}
                   height={380}
                   sizes="(max-width: 1024px) 100vw, 40vw"
@@ -85,7 +87,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
                 <div className="relative rounded-2xl overflow-hidden shadow-md border border-border/80 group">
                   <Image
                     src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=600&q=80"
-                    alt="Beach yoga and meditation at Papanasam beach"
+                    alt={tx("course", "Beach yoga and meditation at Papanasam beach")}
                     width={300}
                     height={200}
                     sizes="(max-width: 1024px) 50vw, 20vw"
@@ -102,7 +104,7 @@ export default function WhyVarkalaSection({ locale }: WhyVarkalaSectionProps = {
                 <div className="relative rounded-2xl overflow-hidden shadow-md border border-border/80 group">
                   <Image
                     src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80"
-                    alt="Ayurvedic herbs and coastal sunset meditation"
+                    alt={tx("course", "Ayurvedic herbs and coastal sunset meditation")}
                     width={300}
                     height={200}
                     sizes="(max-width: 1024px) 50vw, 20vw"

@@ -1,12 +1,14 @@
 import Image from "next/image";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import WebinarButtonIsland from "./WebinarButtonIsland";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, getLocale } from "next-intl/server";
+import { idText } from "#id-text";
 
 const webinarBackground = getCloudinaryImage("webinar-background.jpg");
 
 export default async function WebinarSection() {
   const t = await getTranslations("home.webinar");
+  const tx = idText(await getLocale());
 
   return (
     <section
@@ -17,7 +19,7 @@ export default async function WebinarSection() {
       <div className="absolute inset-0 -z-10">
         <Image
           src={webinarBackground}
-          alt="Yoga meditation background"
+          alt={tx("home", "Yoga meditation background")}
           fill
           sizes="100vw"
           className="object-cover"

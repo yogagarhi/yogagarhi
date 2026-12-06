@@ -12,11 +12,13 @@ import { getCloudinaryImage } from "@/utils/cloudinary";
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 import Image from "next/image";
 import { useTextTypedBeforeHydration } from "@/hooks/useTextTypedBeforeHydration";
+import { useIdText } from "#id-text";
 
 export default function Contact() {
   const router = useRouter();
   const locale = useLocale();
   const t = useTranslations("contactUs");
+  const tx = useIdText();
   const [activeCampus, setActiveCampus] = useState<"bali" | "rishikesh">("bali");
   const [formData, setFormData] = useState({
     name: "",
@@ -75,7 +77,7 @@ export default function Contact() {
         <div className="absolute inset-0">
           <Image
             src={heroImage}
-            alt="YogaGarhi Ashram & Yoga School Contact"
+            alt={tx("pages", "YogaGarhi Ashram & Yoga School Contact")}
             fill sizes="100vw" 
             className="object-cover"
             priority
@@ -295,13 +297,13 @@ export default function Contact() {
               <MapFacade key="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
                 src="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
                 heightClass="h-full"
-                title="YogaGarhi Bali Ashram Map"
+                title={tx("pages", "YogaGarhi Bali Ashram Map")}
               />
             ) : (
               <MapFacade key="https://maps.google.com/maps?q=30.1312,78.3245&hl=en&z=15&output=embed"
                 src="https://maps.google.com/maps?q=30.1312,78.3245&hl=en&z=15&output=embed"
                 heightClass="h-full"
-                title="YogaGarhi Rishikesh Himalayan Campus Map"
+                title={tx("pages", "YogaGarhi Rishikesh Himalayan Campus Map")}
               />
             )}
           </div>

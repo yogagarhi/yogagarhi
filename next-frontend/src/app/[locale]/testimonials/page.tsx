@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Metadata } from "next";
 import AboutTestimonials from "@/components/pages/AboutTestimonials";
 import { googleReviews } from "@/constants/googleReviews";
@@ -28,7 +29,7 @@ export async function generateMetadata({
             absolute: `${title} | YogaGarhi`,
         },
         description,
-        keywords: "yoga teacher training reviews, YogaGarhi testimonials, yoga school reviews Bali, student stories, yoga certification reviews",
+        keywords: idText(locale)("meta", "yoga teacher training reviews, YogaGarhi testimonials, yoga school reviews Bali, student stories, yoga certification reviews"),
         alternates: {
             canonical: url,
             languages: getReviewedHreflang("/testimonials"),
@@ -68,6 +69,7 @@ export default async function AboutTestimonialsPage({
             support: messages.home?.support,
         },
     };
+    const tx = idText(locale);
 
     return (
         <>
@@ -83,13 +85,13 @@ export default async function AboutTestimonialsPage({
                                     {
                                         "@type": "ListItem",
                                         "position": 1,
-                                        "name": "Home",
+                                        "name": tx("jsonld", "Home"),
                                         "item": "https://www.yogagarhi.com"
                                     },
                                     {
                                         "@type": "ListItem",
                                         "position": 2,
-                                        "name": "Reviews & Testimonials",
+                                        "name": tx("jsonld", "Reviews & Testimonials"),
                                         "item": "https://www.yogagarhi.com/testimonials"
                                     }
                                 ]
@@ -111,14 +113,14 @@ export default async function AboutTestimonialsPage({
                                         "bestRating": "5",
                                         "worstRating": "1"
                                     },
-                                    "reviewBody": review.text
+                                    "reviewBody": tx("reviews", review.text)
                                 }))
                             }
                         ]
                     })
                 }}
             />
-            <NextIntlClientProvider locale={locale} messages={clientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(clientMessages, locale)}>
                 <AboutTestimonials />
             </NextIntlClientProvider>
         </>

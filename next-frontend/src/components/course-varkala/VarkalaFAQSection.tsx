@@ -9,6 +9,7 @@ import {
 } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
+import { useIdText } from "#id-text";
 import { getLocalizedFaqQuestion } from "@/constants/rvFaqQuestionTranslations";
 
 interface VarkalaFAQSectionProps {
@@ -18,6 +19,7 @@ interface VarkalaFAQSectionProps {
 
 export default function VarkalaFAQSection({ courseHours = "200", locale }: VarkalaFAQSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -62,6 +64,7 @@ export default function VarkalaFAQSection({ courseHours = "200", locale }: Varka
           <div className="space-y-4">
             {faqs.map((faq, index) => {
               const isOpen = openIndex === index;
+              const question = getLocalizedFaqQuestion(faq.question, activeLocale || "en");
               return (
                 <div
                   key={index}
@@ -72,7 +75,7 @@ export default function VarkalaFAQSection({ courseHours = "200", locale }: Varka
                     className="w-full py-5 px-6 text-left flex items-center justify-between gap-4 font-heading font-bold text-base md:text-lg text-foreground hover:text-primary transition-colors focus:outline-none"
                     aria-expanded={isOpen}
                   >
-                    <span>{getLocalizedFaqQuestion(faq.question, activeLocale || "en")}</span>
+                    <span>{question === faq.question ? tx("course", question) : question}</span>
                     <div
                       className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-transform duration-300 ${
                         isOpen ? "rotate-180 bg-primary text-primary-foreground" : "bg-muted text-muted-foreground"
@@ -84,7 +87,7 @@ export default function VarkalaFAQSection({ courseHours = "200", locale }: Varka
 
                   {isOpen && (
                     <div className="px-6 pb-6 pt-1 text-sm md:text-base text-muted-foreground leading-relaxed border-t border-border/40">
-                      <p>{faq.answer}</p>
+                      <p>{tx("course", faq.answer)}</p>
                     </div>
                   )}
                 </div>
@@ -103,7 +106,7 @@ export default function VarkalaFAQSection({ courseHours = "200", locale }: Varka
               </p>
             </div>
             <a
-              href="https://wa.me/917895350563?text=Namaste!%20I%20have%20a%20question%20about%20the%20Yoga%20Teacher%20Training%20in%20Varkala%20Kerala."
+              href={`https://wa.me/917895350563?text=${encodeURIComponent(tx("prefill", "Namaste! I have a question about the Yoga Teacher Training in Varkala Kerala."))}`}
               target="_blank"
               rel="noopener noreferrer"
               className="shrink-0 px-6 py-3 bg-[#25D366] hover:bg-[#20bd5a] text-white text-sm font-bold rounded-xl shadow-md flex items-center gap-2 transition-all hover:scale-105"

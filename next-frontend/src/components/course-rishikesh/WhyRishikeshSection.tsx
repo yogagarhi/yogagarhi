@@ -5,6 +5,7 @@ import { Mountain, Compass } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { useLocaleRecords } from "#locale-records";
 import { useLocale } from "next-intl";
+import { useIdText } from "#id-text";
 
 const rishikeshSurroundings = getCloudinaryImage("rishikesh-surroundings.png");
 const gangaCeremony = getCloudinaryImage("ceremony.png");
@@ -15,6 +16,7 @@ interface WhyRishikeshSectionProps {
 }
 
 export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps = {}) {
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -67,7 +69,7 @@ export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps
               <div className="relative rounded-2xl overflow-hidden shadow-xl border border-border/80 group">
                 <Image
                   src={rishikeshSurroundings}
-                  alt="Rishikesh Tapovan ashram serene surroundings overlooking the Himalayan foothills"
+                  alt={tx("course", "Rishikesh Tapovan ashram serene surroundings overlooking the Himalayan foothills")}
                   width={600}
                   height={400}
                   className="w-full h-56 md:h-64 object-cover transition-transform duration-500 group-hover:scale-105"
@@ -85,7 +87,7 @@ export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps
                 <div className="relative rounded-xl overflow-hidden shadow-md border border-border/80 group">
                   <Image
                     src={gangaCeremony}
-                    alt="Evening Ganga Aarti fire ceremony at Parmarth Niketan Rishikesh"
+                    alt={tx("course", "Evening Ganga Aarti fire ceremony at Parmarth Niketan Rishikesh")}
                     width={300}
                     height={220}
                     className="w-full h-36 md:h-40 object-cover transition-transform duration-500 group-hover:scale-105"
@@ -101,7 +103,7 @@ export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps
                 <div className="relative rounded-xl overflow-hidden shadow-md border border-border/80 group">
                   <Image
                     src={himalayanMountain}
-                    alt="Outdoor meditation and yoga asana in the serene Tapovan sanctuary"
+                    alt={tx("course", "Outdoor meditation and yoga asana in the serene Tapovan sanctuary")}
                     width={300}
                     height={220}
                     className="w-full h-36 md:h-40 object-cover transition-transform duration-500 group-hover:scale-105"

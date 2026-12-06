@@ -86,6 +86,10 @@
     "#locale-records": {
       "react-server": "./src/lib/locale-records/server.ts",
       "default": "./src/lib/locale-records/client.ts"
+    },
+    "#id-text": {
+      "react-server": "./src/lib/id-text/server.ts",
+      "default": "./src/lib/id-text/client.ts"
     }
   }
 }

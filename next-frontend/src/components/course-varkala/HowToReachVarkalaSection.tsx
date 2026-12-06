@@ -5,6 +5,7 @@ import { VARKALA_HOW_TO_REACH_INFO } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
 import MapFacade from "@/components/common/MapFacade";
+import { useIdText } from "#id-text";
 
 interface HowToReachVarkalaSectionProps {
   locale?: string;
@@ -12,6 +13,7 @@ interface HowToReachVarkalaSectionProps {
 
 export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSectionProps = {}) {
   const [activeTab, setActiveTab] = useState<"air" | "train" | "road">("air");
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -100,13 +102,13 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                     </div>
                     <div>
                       <h3 className="font-heading text-lg font-bold text-foreground">
-                        {item.title}
+                        {tx("course", item.title)}
                       </h3>
-                      <p className="text-xs font-semibold text-primary">{item.distance}</p>
+                      <p className="text-xs font-semibold text-primary">{tx("course", item.distance)}</p>
                     </div>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {item.description}
+                    {tx("course", item.description)}
                   </p>
                 </div>
               ))}
@@ -123,13 +125,13 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                     </div>
                     <div>
                       <h3 className="font-heading text-lg font-bold text-foreground">
-                        {item.title}
+                        {tx("course", item.title)}
                       </h3>
-                      <p className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">{item.distance}</p>
+                      <p className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">{tx("course", item.distance)}</p>
                     </div>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {item.description}
+                    {tx("course", item.description)}
                   </p>
                 </div>
               ))}
@@ -146,13 +148,13 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                     </div>
                     <div>
                       <h3 className="font-heading text-lg font-bold text-foreground">
-                        {item.title}
+                        {tx("course", item.title)}
                       </h3>
-                      <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">{item.distance}</p>
+                      <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">{tx("course", item.distance)}</p>
                     </div>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {item.description}
+                    {tx("course", item.description)}
                   </p>
                 </div>
               ))}
@@ -168,7 +170,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                 <h3 className="font-heading text-lg md:text-xl font-bold text-foreground">
                   {ui.taxiTitleVarkala || "Estimated Taxi Fares to YogaGarhi Varkala"}
                 </h3>
-                <p className="text-xs text-muted-foreground">Standard pre-negotiated driver rates direct to our coastal ashram gates</p>
+                <p className="text-xs text-muted-foreground">{tx("course", "Standard pre-negotiated driver rates direct to our coastal ashram gates")}</p>
               </div>
             </div>
 
@@ -186,7 +188,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                     <tr key={idx} className="hover:bg-muted/40 transition-colors">
                       <td className="py-3.5 px-4 font-semibold text-foreground flex items-center gap-2">
                         <Check className="w-4 h-4 text-primary shrink-0" />
-                        <span>{fare.route}</span>
+                        <span>{tx("course", fare.route)}</span>
                       </td>
                       <td className="py-3.5 px-4 font-bold text-primary">{fare.costUsd}</td>
                       <td className="py-3.5 px-4 font-bold text-foreground">{fare.costInr}</td>
@@ -205,7 +207,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                 </p>
               </div>
               <a
-                href="https://wa.me/917895350563?text=Namaste!%20I%20would%20like%20to%20request%20airport%20pickup%20information%20for%20Varkala%20Kerala."
+                href={`https://wa.me/917895350563?text=${encodeURIComponent(tx("prefill", "Namaste! I would like to request airport pickup information for Varkala Kerala."))}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="shrink-0 px-4 py-2 bg-primary text-primary-foreground text-xs font-bold rounded-lg shadow-sm hover:opacity-90 transition-opacity flex items-center gap-1.5"
@@ -226,7 +228,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                 <h3 className="font-heading text-lg md:text-xl font-bold text-foreground">
                   {ui.visaTitle || "India Visa & Arrival Advice for International Students"}
                 </h3>
-                <p className="text-xs text-muted-foreground">Essential travel tips for a smooth arrival in Kerala, India</p>
+                <p className="text-xs text-muted-foreground">{tx("course", "Essential travel tips for a smooth arrival in Kerala, India")}</p>
               </div>
             </div>
 
@@ -249,7 +251,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                 </p>
                 <p className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                  <span><strong>{ui.visaB4Title || "Check-in Timing:"}</strong> {ui.visaB4Text || "Official check-in begins at 12:00 PM on the 1st of every month, followed by an evening welcome circle and coastal sunset meditation."}</span>
+                  <span><strong>{tx("course", ui.visaB4Title || "Check-in Timing:")}</strong> {tx("course", ui.visaB4Text || "Official check-in begins at 12:00 PM on the 1st of every month, followed by an evening welcome circle and coastal sunset meditation.")}</span>
                 </p>
               </div>
             </div>
@@ -260,7 +262,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
             <div className="p-4 border-b border-border/80 flex items-center justify-between">
               <div className="flex items-center gap-2 text-xs font-bold text-foreground">
                 <MapPin className="w-4 h-4 text-primary" />
-                <span>YogaGarhi Ashram, Varkala Cliff, Kerala 695141, India (8.7333, 76.7167)</span>
+                <span>{tx("course", "YogaGarhi Ashram, Varkala Cliff, Kerala 695141, India (8.7333, 76.7167)")}</span>
               </div>
               <a
                 href="https://maps.google.com/?q=8.7333,76.7167"
@@ -273,10 +275,10 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
               </a>
             </div>
             <MapFacade
-              title="YogaGarhi Ashram Varkala Kerala Google Map"
+              title={tx("course", "YogaGarhi Ashram Varkala Kerala Google Map")}
               src="https://maps.google.com/maps?q=8.7333,76.7167&hl=en&z=15&output=embed"
               heightClass="h-72 md:h-80"
-              addressLabel="YogaGarhi Ashram, Varkala Cliff, Kerala"
+              addressLabel={tx("course", "YogaGarhi Ashram, Varkala Cliff, Kerala")}
             />
           </div>
         </div>

@@ -8,6 +8,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } f
 import { Phone, BookOpen, Sparkles, Video, Calendar, GraduationCap, Check } from "lucide-react";
 import { useEnrollment } from "@/components/EnrollmentDialog";
 import { useBooking } from "@/components/BookingDialog";
+import { useIdText } from "#id-text";
 
 export default function ReadyToBeginActionsIsland() {
   const locale = useLocale();
@@ -17,6 +18,7 @@ export default function ReadyToBeginActionsIsland() {
   const tDosha = useTranslations("home.dosha");
   const tWebinar = useTranslations("home.webinar");
   const tSupport = useTranslations("home.support");
+  const tx = useIdText();
 
   const { setShowEnrollDialog } = useEnrollment();
   const { setShowBookingDialog } = useBooking();
@@ -242,20 +244,20 @@ YogaGarhi Team`,
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
             <DialogTitle className="font-heading text-2xl text-center">
-              Get Your Free Study Manual
+              {tx("forms", "Get Your Free Study Manual")}
             </DialogTitle>
             <DialogDescription className="text-center text-muted-foreground text-sm">
-              Enter your details to receive our comprehensive YTTC Study Manual.
+              {tx("forms", "Enter your details to receive our comprehensive YTTC Study Manual.")}
             </DialogDescription>
           </DialogHeader>
 
           <form onSubmit={handleManualSubmit} className="space-y-4 mt-4">
             <div>
-              <label className="text-sm font-medium text-foreground">Your Name *</label>
+              <label className="text-sm font-medium text-foreground">{tx("forms", "Your Name *")}</label>
               <input
                 type="text"
                 required
-                placeholder="Full Name"
+                placeholder={tx("forms", "Full Name")}
                 className="w-full mt-1 px-4 py-2.5 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground"
                 value={manualForm.name}
                 onChange={(e) => setManualForm({ ...manualForm, name: e.target.value })}
@@ -263,7 +265,7 @@ YogaGarhi Team`,
             </div>
 
             <div>
-              <label className="text-sm font-medium text-foreground">Your Email *</label>
+              <label className="text-sm font-medium text-foreground">{tx("forms", "Your Email *")}</label>
               <input
                 type="email"
                 required
@@ -275,7 +277,7 @@ YogaGarhi Team`,
             </div>
 
             <div className="bg-secondary/30 p-3 rounded-lg text-xs text-muted-foreground">
-              <p>📖 Includes: Yoga Philosophy, Anatomy Basics, Asana Alignment & Daily Schedule preview.</p>
+              <p>{tx("forms", "📖 Includes: Yoga Philosophy, Anatomy Basics, Asana Alignment & Daily Schedule preview.")}</p>
             </div>
 
             <Button
@@ -283,7 +285,7 @@ YogaGarhi Team`,
               className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold py-2.5"
               disabled={isSubmittingManual || !isManualFormComplete}
             >
-              {isSubmittingManual ? "Sending..." : "Download Free Manual"}
+              {isSubmittingManual ? tx("forms", "Sending...") : tx("forms", "Download Free Manual")}
             </Button>
           </form>
         </DialogContent>
@@ -294,20 +296,20 @@ YogaGarhi Team`,
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
             <DialogTitle className="font-heading text-2xl text-center">
-              Register for Free Webinar
+              {tx("forms", "Register for Free Webinar")}
             </DialogTitle>
             <DialogDescription className="text-center text-muted-foreground text-sm">
-              Join our live orientation session and get your questions answered.
+              {tx("forms", "Join our live orientation session and get your questions answered.")}
             </DialogDescription>
           </DialogHeader>
 
           <form onSubmit={handleWebinarSubmit} className="space-y-4 mt-4">
             <div>
-              <label className="text-sm font-medium text-foreground">Your Name *</label>
+              <label className="text-sm font-medium text-foreground">{tx("forms", "Your Name *")}</label>
               <input
                 type="text"
                 required
-                placeholder="Full Name"
+                placeholder={tx("forms", "Full Name")}
                 className="w-full mt-1 px-4 py-2.5 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground"
                 value={webinarForm.name}
                 onChange={(e) => setWebinarForm({ ...webinarForm, name: e.target.value })}
@@ -315,7 +317,7 @@ YogaGarhi Team`,
             </div>
 
             <div>
-              <label className="text-sm font-medium text-foreground">Your Email *</label>
+              <label className="text-sm font-medium text-foreground">{tx("forms", "Your Email *")}</label>
               <input
                 type="email"
                 required
@@ -327,30 +329,30 @@ YogaGarhi Team`,
             </div>
 
             <div>
-              <label className="text-sm font-medium text-foreground">Your Timezone *</label>
+              <label className="text-sm font-medium text-foreground">{tx("forms", "Your Timezone *")}</label>
               <select
                 required
                 className="w-full mt-1 px-4 py-2.5 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground"
                 value={webinarForm.timezone}
                 onChange={(e) => setWebinarForm({ ...webinarForm, timezone: e.target.value })}
               >
-                <option value="">Select your timezone</option>
-                <option value="America/New_York">Eastern Time (US & Canada)</option>
-                <option value="America/Los_Angeles">Pacific Time (US & Canada)</option>
-                <option value="America/Chicago">Central Time (US & Canada)</option>
-                <option value="Europe/London">London (GMT/BST)</option>
-                <option value="Europe/Paris">Central European Time (CET)</option>
-                <option value="Asia/Dubai">Gulf Standard Time (GST)</option>
-                <option value="Asia/Kolkata">India Standard Time (IST)</option>
-                <option value="Asia/Singapore">Singapore Time (SGT)</option>
-                <option value="Australia/Sydney">Sydney (AEST)</option>
-                <option value="Pacific/Auckland">New Zealand (NZST)</option>
+                <option value="">{tx("forms", "Select your timezone")}</option>
+                <option value="America/New_York">{tx("forms", "Eastern Time (US & Canada)")}</option>
+                <option value="America/Los_Angeles">{tx("forms", "Pacific Time (US & Canada)")}</option>
+                <option value="America/Chicago">{tx("forms", "Central Time (US & Canada)")}</option>
+                <option value="Europe/London">{tx("forms", "London (GMT/BST)")}</option>
+                <option value="Europe/Paris">{tx("forms", "Central European Time (CET)")}</option>
+                <option value="Asia/Dubai">{tx("forms", "Gulf Standard Time (GST)")}</option>
+                <option value="Asia/Kolkata">{tx("forms", "India Standard Time (IST)")}</option>
+                <option value="Asia/Singapore">{tx("forms", "Singapore Time (SGT)")}</option>
+                <option value="Australia/Sydney">{tx("forms", "Sydney (AEST)")}</option>
+                <option value="Pacific/Auckland">{tx("forms", "New Zealand (NZST)")}</option>
               </select>
             </div>
 
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="text-sm font-medium text-foreground">Preferred Date *</label>
+                <label className="text-sm font-medium text-foreground">{tx("forms", "Preferred Date *")}</label>
                 <input
                   type="date"
                   required
@@ -361,14 +363,14 @@ YogaGarhi Team`,
                 />
               </div>
               <div>
-                <label className="text-sm font-medium text-foreground">Preferred Time *</label>
+                <label className="text-sm font-medium text-foreground">{tx("forms", "Preferred Time *")}</label>
                 <select
                   required
                   className="w-full mt-1 px-3 py-2.5 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground text-sm"
                   value={webinarForm.time}
                   onChange={(e) => setWebinarForm({ ...webinarForm, time: e.target.value })}
                 >
-                  <option value="">Select time</option>
+                  <option value="">{tx("forms", "Select time")}</option>
                   <option value="10:00 AM">10:00 AM</option>
                   <option value="02:00 PM">02:00 PM</option>
                   <option value="06:00 PM">06:00 PM</option>
@@ -380,9 +382,9 @@ YogaGarhi Team`,
             <div className="bg-secondary/30 p-3 rounded-lg text-xs text-muted-foreground space-y-1">
               <p className="flex items-center gap-1.5 font-medium text-foreground">
                 <Calendar className="w-3.5 h-3.5 text-primary" />
-                Live 45-Min Session on Zoom
+                {tx("forms", "Live 45-Min Session on Zoom")}
               </p>
-              <p>Includes Q&A with Lead Teachers, Virtual Ashram Tour & Special Early Bird Offer.</p>
+              <p>{tx("forms", "Includes Q&A with Lead Teachers, Virtual Ashram Tour & Special Early Bird Offer.")}</p>
             </div>
 
             <Button
@@ -390,7 +392,7 @@ YogaGarhi Team`,
               className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold py-2.5"
               disabled={isSubmittingWebinar || !isWebinarFormComplete}
             >
-              {isSubmittingWebinar ? "Registering..." : "Confirm Webinar Spot"}
+              {isSubmittingWebinar ? tx("forms", "Registering...") : tx("forms", "Confirm Webinar Spot")}
             </Button>
           </form>
         </DialogContent>
@@ -401,20 +403,20 @@ YogaGarhi Team`,
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
             <DialogTitle className="font-heading text-2xl text-center">
-              Pre-YTTC Preparation Program
+              {tx("forms", "Pre-YTTC Preparation Program")}
             </DialogTitle>
             <DialogDescription className="text-center text-muted-foreground text-sm">
-              Receive full details of our exclusive preparation phase included free with all courses.
+              {tx("forms", "Receive full details of our exclusive preparation phase included free with all courses.")}
             </DialogDescription>
           </DialogHeader>
 
           <form onSubmit={handlePreYTTCSubmit} className="space-y-4 mt-4">
             <div>
-              <label className="text-sm font-medium text-foreground">Your Name *</label>
+              <label className="text-sm font-medium text-foreground">{tx("forms", "Your Name *")}</label>
               <input
                 type="text"
                 required
-                placeholder="Full Name"
+                placeholder={tx("forms", "Full Name")}
                 className="w-full mt-1 px-4 py-2.5 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground"
                 value={preYTTCForm.name}
                 onChange={(e) => setPreYTTCForm({ ...preYTTCForm, name: e.target.value })}
@@ -422,7 +424,7 @@ YogaGarhi Team`,
             </div>
 
             <div>
-              <label className="text-sm font-medium text-foreground">Your Email *</label>
+              <label className="text-sm font-medium text-foreground">{tx("forms", "Your Email *")}</label>
               <input
                 type="email"
                 required
@@ -434,18 +436,18 @@ YogaGarhi Team`,
             </div>
 
             <div className="bg-secondary/30 p-3 rounded-lg text-xs text-muted-foreground space-y-1.5">
-              <p className="font-medium text-foreground">What you receive:</p>
+              <p className="font-medium text-foreground">{tx("forms", "What you receive:")}</p>
               <p className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-primary shrink-0" />
-                4-week pre-arrival video curriculum & study materials
+                {tx("forms", "4-week pre-arrival video curriculum & study materials")}
               </p>
               <p className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-primary shrink-0" />
-                Basic Sanskrit terminology & pronunciation guide
+                {tx("forms", "Basic Sanskrit terminology & pronunciation guide")}
               </p>
               <p className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-primary shrink-0" />
-                Foundational asana prep sequences for physical readiness
+                {tx("forms", "Foundational asana prep sequences for physical readiness")}
               </p>
             </div>
 
@@ -454,7 +456,7 @@ YogaGarhi Team`,
               className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold py-2.5"
               disabled={isSubmittingPreYTTC || !isPreYTTCFormComplete}
             >
-              {isSubmittingPreYTTC ? "Sending..." : 'Get "Before You Join" Details'}
+              {isSubmittingPreYTTC ? tx("forms", "Sending...") : tx("forms", 'Get "Before You Join" Details')}
             </Button>
           </form>
         </DialogContent>

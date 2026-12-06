@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Metadata } from "next";
 
 export const revalidate = 86400;
@@ -70,7 +71,7 @@ export async function generateMetadata({
       absolute: title,
     },
     description,
-    keywords: "yoga teacher training Bali, YTTC Ubud, 200 hour yoga certification, yoga alliance certified, yoga retreat Bali, yoga school Indonesia, RYT 200, yoga ashram Bali, meditation training, pranayama course, YogaGarhi",
+    keywords: idText(locale)("meta", "yoga teacher training Bali, YTTC Ubud, 200 hour yoga certification, yoga alliance certified, yoga retreat Bali, yoga school Indonesia, RYT 200, yoga ashram Bali, meditation training, pranayama course, YogaGarhi"),
     alternates: {
       canonical: `https://www.yogagarhi.com/${locale}`,
       languages: getReviewedHreflang(""),
@@ -128,40 +129,41 @@ export default async function Page({
     navDropdown: messages.navDropdown,
   };
 
+  const tx = idText(locale);
   const homeFaqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Is YogaGarhi accredited with Yoga Alliance?",
+        "name": tx("jsonld", "Is YogaGarhi accredited with Yoga Alliance?"),
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, YogaGarhi is a Registered Yoga School (RYS 200) with Yoga Alliance. Upon successful completion of our courses, you receive an internationally recognized certificate to register as an RYT."
+          "text": tx("jsonld", "Yes, YogaGarhi is a Registered Yoga School (RYS 200) with Yoga Alliance. Upon successful completion of our courses, you receive an internationally recognized certificate to register as an RYT.")
         }
       },
       {
         "@type": "Question",
-        "name": "Can beginners join the 200 Hour Yoga Teacher Training?",
+        "name": tx("jsonld", "Can beginners join the 200 Hour Yoga Teacher Training?"),
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, our 200-hour YTTC is designed for beginner to intermediate practitioners. We provide pre-training preparation and teach foundational asana, alignment, and philosophy from the ground up."
+          "text": tx("jsonld", "Yes, our 200-hour YTTC is designed for beginner to intermediate practitioners. We provide pre-training preparation and teach foundational asana, alignment, and philosophy from the ground up.")
         }
       },
       {
         "@type": "Question",
-        "name": "Where are YogaGarhi ashrams located?",
+        "name": tx("jsonld", "Where are YogaGarhi ashrams located?"),
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our primary ashrams and training centers are located in Gianyar / Ubud (Bali, Indonesia) and Tapovan / Laxman Jhula (Rishikesh, India)."
+          "text": tx("jsonld", "Our primary ashrams and training centers are located in Gianyar / Ubud (Bali, Indonesia) and Tapovan / Laxman Jhula (Rishikesh, India).")
         }
       },
       {
         "@type": "Question",
-        "name": "What yoga styles are taught during the teacher training?",
+        "name": tx("jsonld", "What yoga styles are taught during the teacher training?"),
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We specialize in authentic Multi-Style training including Traditional Classical Hatha, Ashtanga Vinyasa Primary Series, Iyengar-informed Alignment with Props, Pranayama, and Meditation."
+          "text": tx("jsonld", "We specialize in authentic Multi-Style training including Traditional Classical Hatha, Ashtanga Vinyasa Primary Series, Iyengar-informed Alignment with Props, Pranayama, and Meditation.")
         }
       }
     ]
@@ -170,8 +172,8 @@ export default async function Page({
   const homeVideoSchema = {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "Yoga Teacher Training Student Experience & Review at YogaGarhi Bali",
-    "description": "Watch graduates share their authentic transformation and training experience at YogaGarhi Ashram in Ubud, Bali.",
+    "name": tx("jsonld", "Yoga Teacher Training Student Experience & Review at YogaGarhi Bali"),
+    "description": tx("jsonld", "Watch graduates share their authentic transformation and training experience at YogaGarhi Ashram in Ubud, Bali."),
     "thumbnailUrl": "https://img.youtube.com/vi/aM3Qx1fHk88/hqdefault.jpg",
     "uploadDate": "2025-01-15",
     "contentUrl": "https://www.youtube.com/watch?v=aM3Qx1fHk88",
@@ -234,7 +236,7 @@ export default async function Page({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeVideoSchema) }}
       />
-      <NextIntlClientProvider locale={locale} messages={pageMessages}>
+      <NextIntlClientProvider locale={locale} messages={withIdText(pageMessages, locale)}>
         <Index />
       </NextIntlClientProvider>
     </>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { idText } from "#id-text";
 import { Button } from "@/components/ui/button";
 import { LOCALIZED_POST_SUPPORT } from "@/constants/courseCardTranslations";
 import { YOGA_ALLIANCE_PROFILE } from "@/constants/course200Data";
@@ -132,6 +133,7 @@ function BaliReviewCard({ review, locale }: { review: { name: string; location: 
     ? { ...review, ...ITALIAN_REVIEWS_MAP[review.name] }
     : review;
   const isLongText = activeReview.text.length > 120;
+  const tx = idText(locale);
 
   return (
     <div className="bg-card p-6 rounded-xl border border-border hover:shadow-card transition-shadow duration-300">
@@ -145,7 +147,7 @@ function BaliReviewCard({ review, locale }: { review: { name: string; location: 
         {/* Name & Location */}
         <div className="flex-1 min-w-0">
           <h3 className="font-medium text-foreground text-[20px] md:text-[22px]">{review.name}</h3>
-          <p className="text-sm text-muted-foreground">{activeReview.location}</p>
+          <p className="text-sm text-muted-foreground">{tx("reviews", activeReview.location)}</p>
         </div>
 
         {/* Google Icon */}
@@ -164,12 +166,12 @@ function BaliReviewCard({ review, locale }: { review: { name: string; location: 
             <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
           ))}
         </div>
-        <span className="text-sm text-muted-foreground">{activeReview.date}</span>
+        <span className="text-sm text-muted-foreground">{tx("reviews", activeReview.date)}</span>
       </div>
 
       {/* Review Text */}
       <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] max-w-[70ch] break-words">
-        {activeReview.text}
+        {tx("reviews", activeReview.text)}
       </p>
     </div>
   );
@@ -212,6 +214,7 @@ export async function BaliWhyTrainSlot({ locale = "en" }: { locale?: string }) {
 }
 
 export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { locale?: string }) {
+  const tx = idText(locale);
   const t = await getTranslations({ locale, namespace: "course200" });
   const tWhy = await getTranslations({ locale, namespace: "whyChoose" });
   let localizedWorkshops = workshops;
@@ -237,7 +240,7 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
         <section className="py-20 bg-secondary/30" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2426px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-4">
-              {locale === "it" ? "Seminari speciali inclusi" : "Special Workshops Included"}
+              {locale === "it" ? "Seminari speciali inclusi" : tx("course", "Special Workshops Included")}
             </h2>
             {/* Decorative Hands/Mudra Icon */}
             <div className="flex items-center justify-center gap-2 mb-4">
@@ -249,7 +252,7 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
             </div>
             <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-              {locale === "it" ? "Arricchisci la tua formazione con questi seminari intensivi inclusi gratuitamente" : "Enhance your training with these exclusive bonus workshops — all included free"}
+              {locale === "it" ? "Arricchisci la tua formazione con questi seminari intensivi inclusi gratuitamente" : tx("course", "Enhance your training with these exclusive bonus workshops — all included free")}
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -303,7 +306,7 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
             {/* Section Header */}
             <div className="text-center mb-16">
               <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
-                {locale === "it" ? "Supporto post-formazione" : "Post-Program Support"}
+                {locale === "it" ? "Supporto post-formazione" : tx("course", "Post-Program Support")}
               </h2>
               {/* Decorative Flourish */}
               <div className="flex items-center justify-center gap-2">
@@ -504,7 +507,7 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
                 {/* Special Offer Box */}
                 <div className="bg-amber-100/95 dark:bg-amber-900/40 border border-amber-200/50 dark:border-amber-800/50 px-6 py-3 rounded-xl shadow-xl animate-bounce-subtle backdrop-blur-md text-center max-w-lg mx-auto">
                   <p className="text-amber-900 dark:text-amber-100 text-base font-bold leading-[1.65]">
-                    {locale === "it" ? <>Prenota il tuo corso da marzo a luglio 2027 e ricevi servizio fotografico professionale, tour dei templi sacri, trasferimento dall'aeroporto e attività culturali – <span className="text-amber-700 dark:text-amber-400">tutto incluso gratuitamente.</span></> : <>Book your March to July 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities – <span className="text-amber-700 dark:text-amber-400">all included for free.</span></>}
+                    {locale === "it" ? <>Prenota il tuo corso da marzo a luglio 2027 e ricevi servizio fotografico professionale, tour dei templi sacri, trasferimento dall'aeroporto e attività culturali – <span className="text-amber-700 dark:text-amber-400">tutto incluso gratuitamente.</span></> : <>{tx("course", "Book your March to July 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities – ")}<span className="text-amber-700 dark:text-amber-400">{tx("course", "all included for free.")}</span></>}
                   </p>
                 </div>
               </div>
@@ -550,6 +553,7 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
 }
 
 export async function BaliCarryTimelineAccomSlot({ locale = "en" }: { locale?: string }) {
+  const tx = idText(locale);
   const t = await getTranslations({ locale, namespace: "course200" });
   return (
     <>
@@ -698,7 +702,7 @@ export async function BaliCarryTimelineAccomSlot({ locale = "en" }: { locale?: s
         <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 750px" }}>
           {/* Background Image */}
           <div className="absolute inset-0 -z-10">
-            <Image src={apartPoolVilla} alt="Bali yoga retreat accommodation" fill sizes="100vw" className="object-cover" loading="lazy" />
+            <Image src={apartPoolVilla} alt={tx("course", "Bali yoga retreat accommodation")} fill sizes="100vw" className="object-cover" loading="lazy" />
             <div className="absolute inset-0 bg-foreground/60" />
           </div>
 
@@ -766,6 +770,7 @@ export async function BaliCarryTimelineAccomSlot({ locale = "en" }: { locale?: s
 }
 
 export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }) {
+  const tx = idText(locale);
   const t = await getTranslations({ locale, namespace: "course200" });
   const tCommon = await getTranslations({ locale, namespace: "common" });
   let localizedExcursions = excursions;
@@ -936,7 +941,7 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
         >
           <Image
             src={apartYogaAllianceGraduates}
-            alt="Yoga Alliance USA Certified School in Bali"
+            alt={tx("course", "Yoga Alliance USA Certified School in Bali")}
             fill
             sizes="100vw"
             loading="lazy"
@@ -949,7 +954,7 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
             <div className="max-w-4xl mx-auto text-center">
               {/* Subtitle */}
               <p className="text-white/90 text-lg mb-2 font-medium">
-                {locale === "it" ? '"YOGAGARHI – YTTC 200 ORE"' : '"YOGAGARHI – 200 Hour YTTC"'}
+                {locale === "it" ? '"YOGAGARHI – YTTC 200 ORE"' : tx("course", '"YOGAGARHI – 200 Hour YTTC"')}
               </p>
 
               {/* Main Title */}
@@ -1119,7 +1124,7 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
                   <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
                 </svg>
                 <span className="font-heading text-xl font-semibold text-foreground">
-                  {locale === "it" ? "Recensioni Google" : "Google Reviews"}
+                  {locale === "it" ? "Recensioni Google" : tx("reviews", "Google Reviews")}
                 </span>
               </div>
               <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -1224,6 +1229,7 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
 }
 
 export async function BaliBottomStaticSlot({ locale = "en" }: { locale?: string }) {
+  const tx = idText(locale);
   const t = await getTranslations({ locale, namespace: "course200" });
   const tCommon = await getTranslations({ locale, namespace: "common" });
   return (
@@ -1270,7 +1276,7 @@ export async function BaliBottomStaticSlot({ locale = "en" }: { locale?: string 
                   src="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
                   heightClass="h-full"
                   addressLabel="YogaGarhi, Gianyar, Bali 80515, Indonesia"
-                  title={locale === "it" ? "Sede Yogagarhi - Gianyar, Bali" : "Yogagarhi Location - Gianyar, Bali"}
+                  title={locale === "it" ? "Sede Yogagarhi - Gianyar, Bali" : tx("course", "Yogagarhi Location - Gianyar, Bali")}
                 />
               </div>
 

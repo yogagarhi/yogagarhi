@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Metadata } from "next";
 import SundaySchedule from "@/components/pages/SundaySchedule";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
@@ -27,7 +28,7 @@ export async function generateMetadata({
             absolute: `${title} | YogaGarhi`,
         },
         description,
-        keywords: "Sunday yoga schedule, Bali excursions, Monkey Forest, Beach Yoga Bali, Yogagarhi activities",
+        keywords: idText(locale)("meta", "Sunday yoga schedule, Bali excursions, Monkey Forest, Beach Yoga Bali, Yogagarhi activities"),
         alternates: {
             canonical: url,
             languages: getReviewedHreflang("/sunday-schedule"),
@@ -67,6 +68,7 @@ export default async function SundaySchedulePage({
         },
     };
 
+    const tx = idText(locale);
     return (
         <>
             <script
@@ -79,20 +81,20 @@ export default async function SundaySchedulePage({
                             {
                                 "@type": "ListItem",
                                 "position": 1,
-                                "name": "Home",
+                                "name": tx("jsonld", "Home"),
                                 "item": "https://www.yogagarhi.com"
                             },
                             {
                                 "@type": "ListItem",
                                 "position": 2,
-                                "name": "Sunday Schedule",
+                                "name": tx("jsonld", "Sunday Schedule"),
                                 "item": "https://www.yogagarhi.com/sunday-schedule"
                             }
                         ]
                     })
                 }}
             />
-            <NextIntlClientProvider locale={locale} messages={clientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(clientMessages, locale)}>
                 <SundaySchedule />
             </NextIntlClientProvider>
         </>

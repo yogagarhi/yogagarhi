@@ -4,6 +4,7 @@ import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { cosDeg, sinDeg } from "@/utils/ornament";
 import { getPreferredStartMonths } from "@/utils/monthHelper";
 import { useLocaleRecords } from "#locale-records";
+import { useIdText } from "#id-text";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { useState, useEffect, useRef, useMemo } from "react";
@@ -202,6 +203,7 @@ const sattvicDinner = getCloudinaryImage("sattvic-dinner-new.jpg");
 
 function ReviewCard({ review }: { review: { name: string; location: string; avatar: string; rating: number; date: string; text: string } }) {
   const tCommon = useTranslations("common");
+  const tx = useIdText();
   const [expanded, setExpanded] = useState(false);
   const isLongText = review.text.length > 120;
 
@@ -217,7 +219,7 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
         {/* Name & Location */}
         <div className="flex-1 min-w-0">
           <h3 className="font-medium text-foreground text-sm">{review.name}</h3>
-          <p className="text-xs text-muted-foreground">{review.location}</p>
+          <p className="text-xs text-muted-foreground">{tx("reviews", review.location)}</p>
         </div>
 
         {/* Google Icon */}
@@ -236,12 +238,12 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
             <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
           ))}
         </div>
-        <span className="text-xs text-muted-foreground">{review.date}</span>
+        <span className="text-xs text-muted-foreground">{tx("reviews", review.date)}</span>
       </div>
 
       {/* Review Text */}
       <p className="text-sm text-muted-foreground leading-relaxed break-words">
-        {review.text}
+        {tx("reviews", review.text)}
       </p>
     </div>
   );
@@ -634,6 +636,7 @@ export default function CoursePageTemplate({
   const tHome = useTranslations("home");
   const locale = useLocale();
   const isEn = !locale || locale === "en";
+  const tx = useIdText();
   const { HOW_TO_REACH_UI, LOCALIZED_POST_SUPPORT, LOCALIZED_ACCOMMODATION_NOTICE, YOGA_ALLIANCE_UI } = useLocaleRecords();
   const yaUI = (YOGA_ALLIANCE_UI[locale || "en"] || YOGA_ALLIANCE_UI.en);
   const startingPrice = pricingConfig.heroStartingPrice || pricingConfig.tuition || pricingConfig.triple;
@@ -1544,7 +1547,7 @@ export default function CoursePageTemplate({
                             {story.country}
                           </p>
                           <span className="text-[10px] text-primary/80 font-medium">
-                            • Google Review
+                            {tx("reviews", "• Google Review")}
                           </span>
                         </div>
                       </div>
@@ -1665,7 +1668,7 @@ export default function CoursePageTemplate({
             {/* Horizontal Scrollable Cards */}
             {courseKey.includes("200") && (
               <div className="relative">
-              <div tabIndex={0} role="region" aria-label="Course schedule and activities" className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
+              <div tabIndex={0} role="region" aria-label={tx("course", "Course schedule and activities")} className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
                 {[
                   syllabusAshtanga,
                   syllabusHathaVinyasa,
@@ -1754,9 +1757,9 @@ export default function CoursePageTemplate({
                       onChange={(e) => setSelectedSyllabusCourse(e.target.value)}
                       className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary"
                     >
-                      <option value="100">100 Hour YTTC</option>
-                      <option value="200">200 Hour YTTC</option>
-                      <option value="300">300 Hour YTTC</option>
+                      <option value="100">{tx("forms", "100 Hour YTTC")}</option>
+                      <option value="200">{tx("forms", "200 Hour YTTC")}</option>
+                      <option value="300">{tx("forms", "300 Hour YTTC")}</option>
                     </select>
                     <input
                       type="email"
@@ -1820,7 +1823,7 @@ export default function CoursePageTemplate({
                       }}
                       className="w-full"
                     >
-                      Close
+                      {tx("forms", "Close")}
                     </Button>
                   </div>
                 </DialogContent>
@@ -1839,7 +1842,7 @@ export default function CoursePageTemplate({
         <section className="py-20 bg-secondary/30" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2426px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-4">
-              Special Workshops Included
+              {tx("course", "Special Workshops Included")}
             </h2>
             {/* Decorative Hands/Mudra Icon */}
             <div className="flex items-center justify-center gap-2 mb-4">
@@ -1851,7 +1854,7 @@ export default function CoursePageTemplate({
               <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
             </div>
             <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-              Enhance your training with these exclusive bonus workshops — all included free
+              {tx("course", "Enhance your training with these exclusive bonus workshops — all included free")}
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -1905,7 +1908,7 @@ export default function CoursePageTemplate({
             {/* Section Header */}
             <div className="text-center mb-16">
               <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
-                Post-Program Support
+                {tx("course", "Post-Program Support")}
               </h2>
               {/* Decorative Flourish */}
               <div className="flex items-center justify-center gap-2">
@@ -2089,10 +2092,10 @@ export default function CoursePageTemplate({
         <section id="book-now" className="py-20 bg-background scroll-mt-24" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2932px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-2">
-              {courseKey.includes("100") ? "100" : courseKey.includes("300") ? "300" : "200"} Hour Yoga Teacher Training
+              {locale === "id" ? tx("course", "{hours} Hour Yoga Teacher Training", { hours: courseKey.includes("100") ? "100" : courseKey.includes("300") ? "300" : "200" }) : <>{courseKey.includes("100") ? "100" : courseKey.includes("300") ? "300" : "200"} Hour Yoga Teacher Training</>}
             </h2>
             <p className="text-center text-primary font-heading text-lg tracking-[0.3em] uppercase mb-2">
-              Upcoming Dates
+              {tx("course", "Upcoming Dates")}
             </p>
             {/* Decorative Calendar Icon */}
             <div className="flex items-center justify-center gap-2 mb-4">
@@ -2125,11 +2128,11 @@ export default function CoursePageTemplate({
                         <div className="flex flex-col gap-1 min-w-[200px]">
                           <div className="flex items-center gap-3">
                             <Calendar className="w-5 h-5 text-primary flex-shrink-0" />
-                            <span className="font-medium text-foreground">{item.date}</span>
+                            <span className="font-medium text-foreground">{tx("course", item.date)}</span>
                           </div>
                           {isUrgent && (
                             <span className="text-xs font-semibold text-amber-600 dark:text-amber-500 flex items-center gap-1 mt-1 animate-pulse">
-                              🔥 Hurry up! Limited seats, fast filling. Book quickly!
+                              {tx("course", "🔥 Hurry up! Limited seats, fast filling. Book quickly!")}
                             </span>
                           )}
                         </div>
@@ -2138,11 +2141,11 @@ export default function CoursePageTemplate({
                         <div className="flex items-center gap-4 sm:gap-6 flex-wrap sm:flex-nowrap">
                           {isFull ? (
                             <span className="text-sm px-3 py-1.5 rounded-md whitespace-nowrap bg-muted text-muted-foreground">
-                              Fully Booked
+                              {tx("course", "Fully Booked")}
                             </span>
                           ) : (
                             <span className={`text-sm px-3 py-1.5 rounded-md whitespace-nowrap ${badgeColorClass}`}>
-                              {badgeText}
+                              {tx("course", badgeText)}
                             </span>
                           )}
 
@@ -2375,7 +2378,7 @@ export default function CoursePageTemplate({
               <div className="absolute left-0 top-0 bottom-0 w-12 bg-gradient-to-r from-background to-transparent z-10 pointer-events-none" />
               <div className="absolute right-0 top-0 bottom-0 w-12 bg-gradient-to-l from-background to-transparent z-10 pointer-events-none" />
 
-              <div tabIndex={0} role="region" aria-label="What you will receive" className="overflow-x-auto scrollbar-hide pb-4 -mx-4 px-4 focus:outline-none">
+              <div tabIndex={0} role="region" aria-label={tx("course", "What you will receive")} className="overflow-x-auto scrollbar-hide pb-4 -mx-4 px-4 focus:outline-none">
                 <div className="flex gap-6" style={{ width: 'max-content' }}>
                   {localizedWhatYouWillReceive.map((item, index) => (
                     <div
@@ -2577,7 +2580,7 @@ export default function CoursePageTemplate({
         <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden">
           {/* Background Image */}
           <div className="absolute inset-0 -z-10">
-            <Image src={apartPoolVilla} alt="Bali yoga retreat accommodation" fill sizes="100vw" className="object-cover" loading="lazy" />
+            <Image src={apartPoolVilla} alt={tx("course", "Bali yoga retreat accommodation")} fill sizes="100vw" className="object-cover" loading="lazy" />
             <div className="absolute inset-0 bg-foreground/60" />
           </div>
 
@@ -2648,7 +2651,7 @@ export default function CoursePageTemplate({
 
             <div className="relative">
               {/* Horizontal Scroll Container */}
-              <div tabIndex={0} role="region" aria-label="Special workshops" className="flex overflow-x-auto gap-4 pb-6 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
+              <div tabIndex={0} role="region" aria-label={tx("course", "Special workshops")} className="flex overflow-x-auto gap-4 pb-6 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0 focus:outline-none">
                 {[
                   apartGallery1, apartGallery2, apartGallery3, apartGallery4, apartGallery5,
                   apartGallery6, apartGallery7, apartGallery8, apartGallery9, apartGallery10
@@ -2659,7 +2662,7 @@ export default function CoursePageTemplate({
                   >
                     <Image
                       src={img}
-                      alt={`Accommodation Gallery ${index + 1}`}
+                      alt={tx("course", "Accommodation Gallery {n}", { n: index + 1 })}
                       fill sizes="(max-width: 768px) 85vw, 400px"
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />
@@ -2795,10 +2798,10 @@ export default function CoursePageTemplate({
             <div className="text-center mb-16">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
                 <UtensilsCrossed className="w-4 h-4" />
-                Nourishment for Body & Soul
+                {tx("course", "Nourishment for Body & Soul")}
               </span>
               <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
-                Sattvic Food Experience
+                {tx("course", "Sattvic Food Experience")}
               </h2>
               {/* Decorative Leaf/Plant Icon */}
               <div className="flex items-center justify-center gap-2 mb-4">
@@ -2810,8 +2813,7 @@ export default function CoursePageTemplate({
                 <div className="h-px w-12 bg-gradient-to-l from-transparent to-primary/60" />
               </div>
               <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-                Three daily meals prepared with love, following ancient yogic principles
-                to support your practice and elevate your consciousness.
+                {tx("course", "Three daily meals prepared with love, following ancient yogic principles to support your practice and elevate your consciousness.")}
               </p>
             </div>
 
@@ -2827,8 +2829,8 @@ export default function CoursePageTemplate({
                     <div className="w-12 h-12 mx-auto mb-3 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors duration-300">
                       <IconComponent className="w-6 h-6 text-primary" />
                     </div>
-                    <h3 className="font-heading font-bold text-foreground mb-1">{item.title}</h3>
-                    <p className="text-sm text-muted-foreground">{item.description}</p>
+                    <h3 className="font-heading font-bold text-foreground mb-1">{tx("course", item.title)}</h3>
+                    <p className="text-sm text-muted-foreground">{tx("course", item.description)}</p>
                   </div>
                 );
               })}
@@ -2933,8 +2935,8 @@ export default function CoursePageTemplate({
                             <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
                               <DietIcon className="w-5 h-5 text-primary" />
                             </div>
-                            <h4 className="font-heading font-bold text-foreground text-sm mb-1">{diet.name}</h4>
-                            <p className="text-xs text-muted-foreground">{diet.description}</p>
+                            <h4 className="font-heading font-bold text-foreground text-sm mb-1">{tx("course", diet.name)}</h4>
+                            <p className="text-xs text-muted-foreground">{tx("course", diet.description)}</p>
                           </div>
                         );
                       })}
@@ -2946,15 +2948,15 @@ export default function CoursePageTemplate({
                     <div className="inline-flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
                       <span className="flex items-center gap-2 px-4 py-2 bg-background rounded-full border border-border">
                         <Check className="w-4 h-4 text-primary" />
-                        Fresh coconut water daily
+                        {tx("course", "Fresh coconut water daily")}
                       </span>
                       <span className="flex items-center gap-2 px-4 py-2 bg-background rounded-full border border-border">
                         <Check className="w-4 h-4 text-primary" />
-                        Seasonal tropical fruits
+                        {tx("course", "Seasonal tropical fruits")}
                       </span>
                       <span className="flex items-center gap-2 px-4 py-2 bg-background rounded-full border border-border">
                         <Check className="w-4 h-4 text-primary" />
-                        Special requests welcome
+                        {tx("course", "Special requests welcome")}
                       </span>
                     </div>
                   </div>
@@ -3119,7 +3121,7 @@ export default function CoursePageTemplate({
         >
           <Image
             src={apartYogaAllianceGraduates}
-            alt="Yoga Alliance USA Certified School in Bali"
+            alt={tx("course", "Yoga Alliance USA Certified School in Bali")}
             fill
             sizes="100vw"
             loading="lazy"
@@ -3152,7 +3154,7 @@ export default function CoursePageTemplate({
                 ) : (
                   <>
                     {yaUI.descLead}
-                    <span className="text-white font-medium">{yaUI.rytText}</span>
+                    <span className="text-white font-medium">{tx("course", yaUI.rytText)}</span>
                     {courseKey.includes("300") ? yaUI.desc300 : yaUI.descStandard}
                   </>
                 )}
@@ -3162,7 +3164,7 @@ export default function CoursePageTemplate({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto mb-8 text-left">
                 <div className="bg-black/40 backdrop-blur-md rounded-xl p-4 border border-white/10">
                   <span className="text-amber-400 font-bold text-xs uppercase tracking-wider block mb-1">
-                    {isEn ? "RYS (Registered Yoga School)" : yaUI.rysTitle}
+                    {isEn ? "RYS (Registered Yoga School)" : tx("course", yaUI.rysTitle)}
                   </span>
                   <p className="text-xs text-white/80 leading-relaxed">
                     {isEn ? "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards." : yaUI.rysDesc}
@@ -3170,7 +3172,7 @@ export default function CoursePageTemplate({
                 </div>
                 <div className="bg-black/40 backdrop-blur-md rounded-xl p-4 border border-white/10">
                   <span className="text-amber-400 font-bold text-xs uppercase tracking-wider block mb-1">
-                    {isEn ? "RYT (Registered Yoga Teacher)" : yaUI.rytTitle}
+                    {isEn ? "RYT (Registered Yoga Teacher)" : tx("course", yaUI.rytTitle)}
                   </span>
                   <p className="text-xs text-white/80 leading-relaxed">
                     {isEn ? "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide." : yaUI.rytDesc}
@@ -3285,16 +3287,16 @@ export default function CoursePageTemplate({
                   <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
                   <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
                 </svg>
-                <span className="font-heading text-xl font-semibold text-foreground">Google Reviews</span>
+                <span className="font-heading text-xl font-semibold text-foreground">{tx("reviews", "Google Reviews")}</span>
               </div>
               <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">
-                {(isRishikesh || isVarkala) ? "What Our Bali Graduates Say" : t("ethicsExtra.reviewsHeading")}
+                {(isRishikesh || isVarkala) ? tx("course", "What Our Bali Graduates Say") : t("ethicsExtra.reviewsHeading")}
               </h2>
               {(isRishikesh || isVarkala) && (
                 <p className="text-base text-muted-foreground max-w-2xl mx-auto mb-6">
                   {isRishikesh
-                    ? "Our Rishikesh campus opens in March 2027. These reviews are from students who trained with the same founder, Yogacharya Sachin, and the same teaching method at our Bali school."
-                    : "Our Varkala campus opens in July 2027. These reviews are from students who trained with the same founder, Yogacharya Sachin, and the same teaching method at our Bali school."}
+                    ? tx("course", "Our Rishikesh campus opens in March 2027. These reviews are from students who trained with the same founder, Yogacharya Sachin, and the same teaching method at our Bali school.")
+                    : tx("course", "Our Varkala campus opens in July 2027. These reviews are from students who trained with the same founder, Yogacharya Sachin, and the same teaching method at our Bali school.")}
                 </p>
               )}
 
@@ -3399,12 +3401,12 @@ export default function CoursePageTemplate({
             <DialogHeader>
               <DialogTitle className="font-heading text-2xl text-center">
                 {quizStep < quizQuestions.length
-                  ? "Discover Your Yogic Energy"
+                  ? tx("forms", "Discover Your Yogic Energy")
                   : "Your Insight Awaits"}
               </DialogTitle>
               <DialogDescription className="text-center text-muted-foreground text-sm">
                 {quizStep < quizQuestions.length
-                  ? `Question ${quizStep + 1} of ${quizQuestions.length}: ${quizQuestions[quizStep].question}`
+                  ? tx("forms", "Question {n} of {total}: {question}", { n: quizStep + 1, total: quizQuestions.length, question: tx("forms", quizQuestions[quizStep].question) })
                   : "Thank you for sharing. Enter your email to receive your personalized insight."
                 }
               </DialogDescription>
@@ -3420,7 +3422,7 @@ export default function CoursePageTemplate({
                         onClick={() => handleQuizAnswer(option)}
                         className="w-full p-4 text-left rounded-lg border border-border hover:border-primary hover:bg-primary/5 transition-colors"
                       >
-                        {option}
+                        {tx("forms", option)}
                       </button>
                     ))}
                   </div>
@@ -3490,7 +3492,7 @@ export default function CoursePageTemplate({
                 }}
                 className="w-full"
               >
-                Close
+                {tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -3504,10 +3506,10 @@ export default function CoursePageTemplate({
           <DialogContent className="sm:max-w-md">
             <DialogHeader>
               <DialogTitle className="font-heading text-2xl text-center">
-                Register for Free Webinar
+                {tx("forms", "Register for Free Webinar")}
               </DialogTitle>
               <DialogDescription className="text-center text-muted-foreground text-sm">
-                Fill in your details to join our live orientation session
+                {tx("forms", "Fill in your details to join our live orientation session")}
               </DialogDescription>
             </DialogHeader>
             <form onSubmit={handleWebinarSubmit} className="space-y-4 pt-4">
@@ -3515,11 +3517,11 @@ export default function CoursePageTemplate({
               {/* Name */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Full Name <span className="text-destructive">*</span>
+                  {tx("forms", "Full Name ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="text"
-                  placeholder="Enter your full name"
+                  placeholder={tx("forms", "Enter your full name")}
                   required
                   value={webinarForm.name}
                   onChange={(e) => setWebinarForm(prev => ({ ...prev, name: e.target.value }))}
@@ -3530,11 +3532,11 @@ export default function CoursePageTemplate({
               {/* Email */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Email Address <span className="text-destructive">*</span>
+                  {tx("forms", "Email Address ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="email"
-                  placeholder="Enter your email"
+                  placeholder={tx("forms", "Enter your email")}
                   required
                   value={webinarForm.email}
                   onChange={(e) => setWebinarForm(prev => ({ ...prev, email: e.target.value }))}
@@ -3545,7 +3547,7 @@ export default function CoursePageTemplate({
               {/* Timezone */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Your Timezone <span className="text-destructive">*</span>
+                  {tx("forms", "Your Timezone ")}<span className="text-destructive">*</span>
                 </label>
                 <select
                   required
@@ -3554,45 +3556,45 @@ export default function CoursePageTemplate({
                   className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary"
                 >
                   <option value="">{tDialog("selectTimezone")}</option>
-                  <option value="UTC-12:00">(UTC-12:00) Baker Island</option>
-                  <option value="UTC-11:00">(UTC-11:00) American Samoa</option>
-                  <option value="UTC-10:00">(UTC-10:00) Hawaii</option>
-                  <option value="UTC-09:00">(UTC-09:00) Alaska</option>
-                  <option value="UTC-08:00">(UTC-08:00) Pacific Time (US & Canada)</option>
-                  <option value="UTC-07:00">(UTC-07:00) Mountain Time (US & Canada)</option>
-                  <option value="UTC-06:00">(UTC-06:00) Central Time (US & Canada)</option>
-                  <option value="UTC-05:00">(UTC-05:00) Eastern Time (US & Canada)</option>
-                  <option value="UTC-04:00">(UTC-04:00) Atlantic Time (Canada)</option>
-                  <option value="UTC-03:00">(UTC-03:00) Buenos Aires, São Paulo</option>
-                  <option value="UTC-02:00">(UTC-02:00) Mid-Atlantic</option>
-                  <option value="UTC-01:00">(UTC-01:00) Azores</option>
-                  <option value="UTC+00:00">(UTC+00:00) London, Dublin, Lisbon</option>
-                  <option value="UTC+01:00">(UTC+01:00) Berlin, Paris, Rome, Madrid</option>
-                  <option value="UTC+02:00">(UTC+02:00) Cairo, Athens, Istanbul</option>
-                  <option value="UTC+03:00">(UTC+03:00) Moscow, Nairobi, Kuwait</option>
-                  <option value="UTC+03:30">(UTC+03:30) Tehran</option>
-                  <option value="UTC+04:00">(UTC+04:00) Dubai, Abu Dhabi</option>
-                  <option value="UTC+04:30">(UTC+04:30) Kabul</option>
-                  <option value="UTC+05:00">(UTC+05:00) Karachi, Tashkent</option>
-                  <option value="UTC+05:30">(UTC+05:30) Mumbai, New Delhi, Kolkata</option>
-                  <option value="UTC+05:45">(UTC+05:45) Kathmandu</option>
-                  <option value="UTC+06:00">(UTC+06:00) Dhaka, Almaty</option>
-                  <option value="UTC+06:30">(UTC+06:30) Yangon</option>
-                  <option value="UTC+07:00">(UTC+07:00) Bangkok, Jakarta, Hanoi</option>
-                  <option value="UTC+08:00">(UTC+08:00) Singapore, Kuala Lumpur, Bali</option>
-                  <option value="UTC+09:00">(UTC+09:00) Tokyo, Seoul</option>
-                  <option value="UTC+09:30">(UTC+09:30) Adelaide</option>
-                  <option value="UTC+10:00">(UTC+10:00) Sydney, Melbourne</option>
-                  <option value="UTC+11:00">(UTC+11:00) Solomon Islands</option>
-                  <option value="UTC+12:00">(UTC+12:00) Auckland, Fiji</option>
-                  <option value="UTC+13:00">(UTC+13:00) Samoa, Tonga</option>
+                  <option value="UTC-12:00">{tx("forms", "(UTC-12:00) Baker Island")}</option>
+                  <option value="UTC-11:00">{tx("forms", "(UTC-11:00) American Samoa")}</option>
+                  <option value="UTC-10:00">{tx("forms", "(UTC-10:00) Hawaii")}</option>
+                  <option value="UTC-09:00">{tx("forms", "(UTC-09:00) Alaska")}</option>
+                  <option value="UTC-08:00">{tx("forms", "(UTC-08:00) Pacific Time (US & Canada)")}</option>
+                  <option value="UTC-07:00">{tx("forms", "(UTC-07:00) Mountain Time (US & Canada)")}</option>
+                  <option value="UTC-06:00">{tx("forms", "(UTC-06:00) Central Time (US & Canada)")}</option>
+                  <option value="UTC-05:00">{tx("forms", "(UTC-05:00) Eastern Time (US & Canada)")}</option>
+                  <option value="UTC-04:00">{tx("forms", "(UTC-04:00) Atlantic Time (Canada)")}</option>
+                  <option value="UTC-03:00">{tx("forms", "(UTC-03:00) Buenos Aires, São Paulo")}</option>
+                  <option value="UTC-02:00">{tx("forms", "(UTC-02:00) Mid-Atlantic")}</option>
+                  <option value="UTC-01:00">{tx("forms", "(UTC-01:00) Azores")}</option>
+                  <option value="UTC+00:00">{tx("forms", "(UTC+00:00) London, Dublin, Lisbon")}</option>
+                  <option value="UTC+01:00">{tx("forms", "(UTC+01:00) Berlin, Paris, Rome, Madrid")}</option>
+                  <option value="UTC+02:00">{tx("forms", "(UTC+02:00) Cairo, Athens, Istanbul")}</option>
+                  <option value="UTC+03:00">{tx("forms", "(UTC+03:00) Moscow, Nairobi, Kuwait")}</option>
+                  <option value="UTC+03:30">{tx("forms", "(UTC+03:30) Tehran")}</option>
+                  <option value="UTC+04:00">{tx("forms", "(UTC+04:00) Dubai, Abu Dhabi")}</option>
+                  <option value="UTC+04:30">{tx("forms", "(UTC+04:30) Kabul")}</option>
+                  <option value="UTC+05:00">{tx("forms", "(UTC+05:00) Karachi, Tashkent")}</option>
+                  <option value="UTC+05:30">{tx("forms", "(UTC+05:30) Mumbai, New Delhi, Kolkata")}</option>
+                  <option value="UTC+05:45">{tx("forms", "(UTC+05:45) Kathmandu")}</option>
+                  <option value="UTC+06:00">{tx("forms", "(UTC+06:00) Dhaka, Almaty")}</option>
+                  <option value="UTC+06:30">{tx("forms", "(UTC+06:30) Yangon")}</option>
+                  <option value="UTC+07:00">{tx("forms", "(UTC+07:00) Bangkok, Jakarta, Hanoi")}</option>
+                  <option value="UTC+08:00">{tx("forms", "(UTC+08:00) Singapore, Kuala Lumpur, Bali")}</option>
+                  <option value="UTC+09:00">{tx("forms", "(UTC+09:00) Tokyo, Seoul")}</option>
+                  <option value="UTC+09:30">{tx("forms", "(UTC+09:30) Adelaide")}</option>
+                  <option value="UTC+10:00">{tx("forms", "(UTC+10:00) Sydney, Melbourne")}</option>
+                  <option value="UTC+11:00">{tx("forms", "(UTC+11:00) Solomon Islands")}</option>
+                  <option value="UTC+12:00">{tx("forms", "(UTC+12:00) Auckland, Fiji")}</option>
+                  <option value="UTC+13:00">{tx("forms", "(UTC+13:00) Samoa, Tonga")}</option>
                 </select>
               </div>
 
               {/* Preferred Date */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Preferred Date <span className="text-destructive">*</span>
+                  {tx("forms", "Preferred Date ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="date"
@@ -3606,7 +3608,7 @@ export default function CoursePageTemplate({
               {/* Preferred Time */}
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Preferred Time <span className="text-destructive">*</span>
+                  {tx("forms", "Preferred Time ")}<span className="text-destructive">*</span>
                 </label>
                 <select
                   required
@@ -3627,11 +3629,11 @@ export default function CoursePageTemplate({
                 size="lg"
                 disabled={!isWebinarFormComplete || isSubmittingWebinar}
               >
-                {isSubmittingWebinar ? "Registering..." : "Register Now"}
+                {isSubmittingWebinar ? "Registering..." : tx("forms", "Register Now")}
               </Button>
 
               <p className="text-xs text-center text-muted-foreground">
-                You'll receive a confirmation email with the webinar link
+                {tx("forms", "You'll receive a confirmation email with the webinar link")}
               </p>
             </form>
           </DialogContent>
@@ -3670,7 +3672,7 @@ export default function CoursePageTemplate({
                 }}
                 className="w-full"
               >
-                Close
+                {tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -3691,11 +3693,11 @@ export default function CoursePageTemplate({
 
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Full Name <span className="text-destructive">*</span>
+                  {tx("forms", "Full Name ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="text"
-                  placeholder="Enter your full name"
+                  placeholder={tx("forms", "Enter your full name")}
                   required
                   value={preYTTCForm.name}
                   onChange={(e) => setPreYTTCForm(prev => ({ ...prev, name: e.target.value }))}
@@ -3705,11 +3707,11 @@ export default function CoursePageTemplate({
 
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Email Address <span className="text-destructive">*</span>
+                  {tx("forms", "Email Address ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="email"
-                  placeholder="Enter your email"
+                  placeholder={tx("forms", "Enter your email")}
                   required
                   value={preYTTCForm.email}
                   onChange={(e) => setPreYTTCForm(prev => ({ ...prev, email: e.target.value }))}
@@ -3760,7 +3762,7 @@ export default function CoursePageTemplate({
                 }}
                 className="w-full"
               >
-                Close
+                {tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -3771,20 +3773,20 @@ export default function CoursePageTemplate({
           <DialogContent className="sm:max-w-md">
             <DialogHeader>
               <DialogTitle className="font-heading text-2xl text-center">
-                Get Free Study Manual
+                {tx("forms", "Get Free Study Manual")}
               </DialogTitle>
               <DialogDescription className="text-center text-muted-foreground text-sm">
-                Enter your details to receive our comprehensive yoga training manual
+                {tx("forms", "Enter your details to receive our comprehensive yoga training manual")}
               </DialogDescription>
             </DialogHeader>
             <form onSubmit={handleManualSubmit} className="space-y-4 pt-4">
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Full Name <span className="text-destructive">*</span>
+                  {tx("forms", "Full Name ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="text"
-                  placeholder="Enter your full name"
+                  placeholder={tx("forms", "Enter your full name")}
                   required
                   value={manualForm.name}
                   onChange={(e) => setManualForm(prev => ({ ...prev, name: e.target.value }))}
@@ -3793,11 +3795,11 @@ export default function CoursePageTemplate({
               </div>
               <div>
                 <label className="text-sm font-medium text-foreground mb-1 block">
-                  Email Address <span className="text-destructive">*</span>
+                  {tx("forms", "Email Address ")}<span className="text-destructive">*</span>
                 </label>
                 <input
                   type="email"
-                  placeholder="Enter your email"
+                  placeholder={tx("forms", "Enter your email")}
                   required
                   value={manualForm.email}
                   onChange={(e) => setManualForm(prev => ({ ...prev, email: e.target.value }))}
@@ -3811,7 +3813,7 @@ export default function CoursePageTemplate({
                 disabled={!manualForm.name || !manualForm.email || isSubmittingManual}
               >
                 <BookOpen className="w-4 h-4 mr-2" />
-                {isSubmittingManual ? "Sending..." : "Get Free Manual"}
+                {isSubmittingManual ? "Sending..." : tx("forms", "Get Free Manual")}
               </Button>
             </form>
           </DialogContent>
@@ -3838,7 +3840,7 @@ export default function CoursePageTemplate({
                 onClick={() => setShowManualThankYou(false)}
                 className="w-full"
               >
-                Close
+                {tx("forms", "Close")}
               </Button>
             </div>
           </DialogContent>
@@ -3856,17 +3858,17 @@ export default function CoursePageTemplate({
           <DialogContent className="max-w-md p-6 bg-card rounded-2xl border border-border shadow-2xl">
             <DialogHeader className="mb-4">
               <DialogTitle className="font-heading text-2xl font-bold text-foreground">
-                Book a Live Tour & Call
+                {tx("forms", "Book a Live Tour & Call")}
               </DialogTitle>
               <DialogDescription className="text-muted-foreground text-sm mt-1">
-                See the school, your room, and the yoga shala live. Fill in your details below to schedule.
+                {tx("forms", "See the school, your room, and the yoga shala live. Fill in your details below to schedule.")}
               </DialogDescription>
             </DialogHeader>
 
             <form onSubmit={handleTourCallSubmit} className="space-y-4">
               <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                  Email Address
+                  {tx("forms", "Email Address")}
                 </label>
                 <Input
                   type="email"
@@ -3880,7 +3882,7 @@ export default function CoursePageTemplate({
 
               <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                  Preferred Date
+                  {tx("forms", "Preferred Date")}
                 </label>
                 <Input
                   type="date"
@@ -3893,12 +3895,12 @@ export default function CoursePageTemplate({
 
               <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                  Preferred Time
+                  {tx("forms", "Preferred Time")}
                 </label>
                 <Input
                   type="text"
                   required
-                  placeholder="e.g. 3:00 PM, or Morning call"
+                  placeholder={tx("forms", "e.g. 3:00 PM, or Morning call")}
                   value={tourTime}
                   onChange={(e) => setTourTime(e.target.value)}
                   className="h-12 rounded-xl bg-background/50 border-border/80 focus:border-primary"
@@ -3907,7 +3909,7 @@ export default function CoursePageTemplate({
 
               <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                  Time Zone
+                  {tx("forms", "Time Zone")}
                 </label>
                 <select
                   required
@@ -3918,7 +3920,7 @@ export default function CoursePageTemplate({
                   <option value="">{tDialog("selectTimezone")}</option>
                   {timezones.map((tz) => (
                     <option key={tz.value} value={tz.value}>
-                      {tz.label}
+                      {tx("forms", tz.label)}
                     </option>
                   ))}
                 </select>
@@ -3929,7 +3931,7 @@ export default function CoursePageTemplate({
                 disabled={isSubmittingTour}
                 className="w-full h-auto min-h-12 py-3 bg-primary text-primary-foreground font-bold rounded-xl mt-2 transition-all hover:bg-primary/90 text-center whitespace-normal break-words"
               >
-                {isSubmittingTour ? "Scheduling..." : "Submit Booking"}
+                {isSubmittingTour ? "Scheduling..." : tx("forms", "Submit Booking")}
               </Button>
             </form>
           </DialogContent>
@@ -3956,7 +3958,7 @@ export default function CoursePageTemplate({
                 <div className="flex items-center justify-center gap-4 mb-6">
                   <button
                     onClick={() => setSelectedMonth(prev => prev > 0 ? prev - 1 : 11)}
-                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label="Previous month"
+                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label={tx("forms", "Previous month")}
                   >
                     <ChevronDown className="w-5 h-5 rotate-90" />
                   </button>
@@ -3965,7 +3967,7 @@ export default function CoursePageTemplate({
                   </span>
                   <button
                     onClick={() => setSelectedMonth(prev => prev < 11 ? prev + 1 : 0)}
-                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label="Next month"
+                    className="p-1 hover:bg-primary-foreground/10 rounded transition-colors" aria-label={tx("forms", "Next month")}
                   >
                     <ChevronDown className="w-5 h-5 -rotate-90" />
                   </button>
@@ -4023,7 +4025,7 @@ export default function CoursePageTemplate({
                 <div className="mb-8">
                   <h4 className="font-medium text-foreground mb-3">{tDialog("meetingDuration")}</h4>
                   <div className="bg-secondary/50 rounded-lg p-3 text-center text-muted-foreground">
-                    30 mins
+                    {tx("forms", "30 mins")}
                   </div>
                 </div>
 
@@ -4041,7 +4043,7 @@ export default function CoursePageTemplate({
                       className="flex items-center gap-2 text-primary text-sm hover:underline"
                     >
                       <Clock className="w-4 h-4" />
-                      {selectedTimezone}
+                      {tx("forms", selectedTimezone)}
                       <ChevronDown className={`w-4 h-4 transition-transform ${showTimezoneDropdown ? 'rotate-180' : ''}`} />
                     </button>
 
@@ -4057,7 +4059,7 @@ export default function CoursePageTemplate({
                             className={`w-full text-left px-4 py-2.5 text-sm hover:bg-secondary transition-colors ${selectedTimezone === tz.value ? 'bg-primary/10 text-primary font-medium' : 'text-foreground'
                               }`}
                           >
-                            {tz.label}
+                            {tx("forms", tz.label)}
                           </button>
                         ))}
                       </div>
@@ -4097,7 +4099,7 @@ export default function CoursePageTemplate({
                     className="w-full mt-2 text-muted-foreground hover:text-foreground"
                     onClick={() => setShowCalendarDialog(false)}
                   >
-                    Cancel
+                    {tx("forms", "Cancel")}
                   </Button>
                 </div>
               </div>
@@ -4146,7 +4148,7 @@ export default function CoursePageTemplate({
                     className="w-28 px-2 py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm"
                     required
                   >
-                    <option value="" disabled>Code</option>
+                    <option value="" disabled>{tx("forms", "Code")}</option>
                     {countryCodes.map((country) => (
                       <option key={`${country.country}-${country.code}`} value={country.code}>
                         {country.flag} {country.code}
@@ -4203,7 +4205,7 @@ export default function CoursePageTemplate({
                         onChange={(e) => setBookingForm(prev => ({ ...prev, course: e.target.value }))}
                         className="w-4 h-4 text-primary"
                       />
-                      <span className="text-foreground">{option.label}</span>
+                      <span className="text-foreground">{tx("forms", option.label)}</span>
                     </label>
                   ))}
                 </div>
@@ -4403,7 +4405,7 @@ export default function CoursePageTemplate({
                     <MapFacade
                       src="https://maps.google.com/maps?q=-8.4982,115.3051&hl=en&z=15&output=embed"
                       heightClass="h-full"
-                      title="Yogagarhi Location - Gianyar, Bali"
+                      title={tx("course", "Yogagarhi Location - Gianyar, Bali")}
                     />
                   </div>
 
@@ -4526,7 +4528,7 @@ export default function CoursePageTemplate({
                 asChild
               >
                 <a
-                  href="https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."
+                  href={locale === "id" ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { course: "200-hour-bali", section: "bottom_cta" })}
@@ -4620,7 +4622,7 @@ export default function CoursePageTemplate({
                 asChild
               >
                 <a
-                  href="https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."
+                  href={locale === "id" ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { course: "200-hour-bali", section: "pre_yttc_dialog" })}
@@ -4668,7 +4670,7 @@ export default function CoursePageTemplate({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("fullName")} <span className="text-destructive">*</span></label>
                 <input
                   type="text"
-                  aria-label="Full Name"
+                  aria-label={tx("forms", "Full Name")}
                   value={enrollForm.name}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, name: e.target.value }))}
                   placeholder={tDialog("fullName")}
@@ -4679,7 +4681,7 @@ export default function CoursePageTemplate({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("email")} <span className="text-destructive">*</span></label>
                 <input
                   type="email"
-                  aria-label="Email Address"
+                  aria-label={tx("forms", "Email Address")}
                   value={enrollForm.email}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, email: e.target.value }))}
                   placeholder={tDialog("email")}
@@ -4690,13 +4692,13 @@ export default function CoursePageTemplate({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("phone")} <span className="text-destructive">*</span></label>
                 <div className="flex gap-2">
                   <select
-                    aria-label="Country Code"
+                    aria-label={tx("forms", "Country Code")}
                     value={enrollForm.countryCode}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, countryCode: e.target.value }))}
                     className="w-24 px-2 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                     required
                   >
-                    <option value="" disabled>Code</option>
+                    <option value="" disabled>{tx("forms", "Code")}</option>
                     {countryCodes.map((country) => (
                       <option key={`${country.country}-${country.code}`} value={country.code}>
                         {country.flag} {country.code}
@@ -4705,7 +4707,7 @@ export default function CoursePageTemplate({
                   </select>
                   <input
                     type="tel"
-                    aria-label="Phone number"
+                    aria-label={tx("forms", "Phone number")}
                     value={enrollForm.contact}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, contact: e.target.value }))}
                     placeholder={tDialog("phone")}
@@ -4717,28 +4719,28 @@ export default function CoursePageTemplate({
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{tDialog("course")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label="Select Course"
+                    aria-label={tx("forms", "Select Course")}
                     value={enrollForm.courseName}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, courseName: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                   >
                     <option value="">{tDialog("select")}</option>
-                    <option value="100 Hour Yoga Teacher Training Course in Bali">100 Hr YTTC</option>
-                    <option value="200 Hour Yoga Teacher Training Course in Bali">200 Hr YTTC</option>
-                    <option value="300 Hour Yoga Teacher Training Course in Bali">300 Hr YTTC</option>
+                    <option value="100 Hour Yoga Teacher Training Course in Bali">{tx("forms", "100 Hr YTTC")}</option>
+                    <option value="200 Hour Yoga Teacher Training Course in Bali">{tx("forms", "200 Hr YTTC")}</option>
+                    <option value="300 Hour Yoga Teacher Training Course in Bali">{tx("forms", "300 Hr YTTC")}</option>
                   </select>
                 </div>
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{locale === 'en' ? 'Date' : tDialog("date")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label="Select Date"
+                    aria-label={tx("forms", "Select Date")}
                     value={enrollForm.courseDate}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, courseDate: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                   >
                     <option value="">{tDialog("choose")}</option>
                     {courseDates.map((date) => (
-                      <option key={date} value={date}>{date}</option>
+                      <option key={date} value={date}>{tx("forms", date)}</option>
                     ))}
                   </select>
                 </div>
@@ -4747,7 +4749,7 @@ export default function CoursePageTemplate({
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{locale === 'en' ? 'Room' : tDialog("room")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label="Select Room"
+                    aria-label={tx("forms", "Select Room")}
                     value={enrollForm.accommodation}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, accommodation: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
@@ -4761,7 +4763,7 @@ export default function CoursePageTemplate({
                 <div className="space-y-1.5">
                   <label className="block text-sm font-semibold text-foreground">{tDialog("gender")} <span className="text-destructive">*</span></label>
                   <select
-                    aria-label="Select Gender"
+                    aria-label={tx("forms", "Select Gender")}
                     value={enrollForm.gender}
                     onChange={(e) => setEnrollForm(prev => ({ ...prev, gender: e.target.value }))}
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
@@ -4777,7 +4779,7 @@ export default function CoursePageTemplate({
                 <label className="block text-sm font-semibold text-foreground">{tDialog("country")} <span className="text-destructive">*</span></label>
                 <input
                   type="text"
-                  aria-label="Country"
+                  aria-label={tx("forms", "Country")}
                   value={enrollForm.country}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, country: e.target.value }))}
                   placeholder={locale === 'en' ? "Your country" : tDialog("country")}
@@ -4787,7 +4789,7 @@ export default function CoursePageTemplate({
               <div className="space-y-1.5">
                 <label className="block text-sm font-semibold text-foreground">{tDialog("howHeard")} <span className="text-destructive">*</span></label>
                 <select
-                  aria-label="How did you hear about us"
+                  aria-label={tx("forms", "How did you hear about us")}
                   value={enrollForm.source}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, source: e.target.value }))}
                   className="w-full px-4 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
@@ -4802,7 +4804,7 @@ export default function CoursePageTemplate({
               <div className="space-y-1.5">
                 <label className="block text-sm font-semibold text-foreground">{tDialog("messageOptional")}</label>
                 <textarea
-                  aria-label="Optional message"
+                  aria-label={tx("forms", "Optional message")}
                   value={enrollForm.message}
                   onChange={(e) => setEnrollForm(prev => ({ ...prev, message: e.target.value }))}
                   placeholder={tDialog("placeholderMessage")}
@@ -4833,7 +4835,7 @@ export default function CoursePageTemplate({
 
 
         {/* Scroll to Top Button */}
-        <ScrollToTopButton label="Scroll to top" />
+        <ScrollToTopButton label={tx("layout", "Scroll to top")} />
       </Layout >
     </>
   );

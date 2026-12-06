@@ -1,0 +1,57 @@
+/**
+ * Indonesian-only text layer ("#id-text").
+ *
+ * Some visible text on /id/ pages is still hardcoded English (components, data
+ * files, metadata, JSON-LD). Wrap such a string with `tx(group, "English text")`:
+ *  - for every locale except "id" it returns the English text unchanged, so the
+ *    other locales render exactly as before;
+ *  - for "id" it returns `idAudit.<group>.<key>` from src/messages/id.json, and
+ *    falls back to the English text when that entry is missing.
+ * The key is derived from the English text, so call sites only carry the text.
+ */
+export type IdTextVars = Record<string, string | number>;
+export type IdTextTable = Record<string, Record<string, string>>;
+export type Tx = (group: string, text: string, vars?: IdTextVars) => string;
+
+/** Key under which pages pass the id table through NextIntlClientProvider. */
+export const ID_TEXT_KEY = "__idText";
+
+const norm = (text: string) => text.replace(/\s+/g, " ").trim();
+
+function hash(text: string): string {
+  let h = 5381;
+  for (let i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) >>> 0;
+  return h.toString(36).slice(0, 5);
+}
+
+/** Stable key for an English text: up to 5 words in camelCase + a short hash. */
+export function idTextKey(text: string): string {
+  const n = norm(text);
+  const words = (n.toLowerCase().match(/[a-z0-9]+/g) || []).slice(0, 5);
+  const base = words.map((w, i) => (i ? w[0].toUpperCase() + w.slice(1) : w)).join("") || "k";
+  return `${base}_${hash(n)}`;
+}
+
+function fill(text: string, vars?: IdTextVars): string {
+  if (!vars) return text;
+  return text.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
+}
+
+declare global {
+  // Set only by the audit crawler to list texts that have no id entry yet.
+  var __ID_TEXT_COLLECT: Set<string> | undefined;
+}
+
+export function makeTx(locale: string, table: IdTextTable | undefined): Tx {
+  if (locale !== "id") return (_group, text, vars) => fill(text, vars);
+  return (group, text, vars) => {
+    if (typeof text !== "string" || !text) return text;
+    const hit = table?.[group]?.[idTextKey(text)];
+    if (hit === undefined) {
+      const sink = globalThis.__ID_TEXT_COLLECT;
+      if (sink) sink.add(JSON.stringify([group, text]));
+      else if (typeof process !== "undefined" && process.env?.ID_TEXT_COLLECT) console.log("[id-text-miss] " + JSON.stringify([group, text]));
+    }
+    return fill(hit ?? text, vars);
+  };
+}

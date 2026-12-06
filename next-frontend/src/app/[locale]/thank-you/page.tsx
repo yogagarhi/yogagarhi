@@ -1,3 +1,4 @@
+import { withIdText } from "#id-text";
 import { Metadata } from "next";
 import ThankYou from "@/components/pages/ThankYou";
 import { applyQualityGate } from "@/utils/seoQualityGate";
@@ -72,7 +73,7 @@ export default async function Page({
   };
 
   return (
-    <NextIntlClientProvider locale={locale} messages={thankYouClientMessages}>
+    <NextIntlClientProvider locale={locale} messages={withIdText(thankYouClientMessages, locale)}>
       <ThankYou />
     </NextIntlClientProvider>
   );

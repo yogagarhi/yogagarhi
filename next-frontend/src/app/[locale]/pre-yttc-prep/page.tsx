@@ -1,3 +1,4 @@
+import { withIdText } from "#id-text";
 import { Metadata } from "next";
 import PreYTTCPrep from "@/components/pages/PreYTTCPrep";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
@@ -67,7 +68,7 @@ export default async function PreYTTCPrepPage({
     };
 
     return (
-        <NextIntlClientProvider locale={locale} messages={pageMessages}>
+        <NextIntlClientProvider locale={locale} messages={withIdText(pageMessages, locale)}>
             <PreYTTCPrep locale={locale} />
         </NextIntlClientProvider>
     );

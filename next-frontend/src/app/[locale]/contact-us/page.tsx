@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Metadata } from "next";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import Contact from "@/components/pages/Contact";
@@ -27,7 +28,7 @@ export async function generateMetadata({
             absolute: `${title} | YogaGarhi`,
         },
         description,
-        keywords: "contact YogaGarhi, yoga training inquiry, YTTC questions, yoga school contact Bali",
+        keywords: idText(locale)("meta", "contact YogaGarhi, yoga training inquiry, YTTC questions, yoga school contact Bali"),
         alternates: {
             canonical: url,
             languages: getReviewedHreflang("/contact-us"),
@@ -62,6 +63,7 @@ export default async function ContactPage({
         contactUs: messages.contactUs,
     };
 
+    const tx = idText(locale);
     return (
         <>
             <script
@@ -74,20 +76,20 @@ export default async function ContactPage({
                             {
                                 "@type": "ListItem",
                                 "position": 1,
-                                "name": "Home",
+                                "name": tx("jsonld", "Home"),
                                 "item": "https://www.yogagarhi.com"
                             },
                             {
                                 "@type": "ListItem",
                                 "position": 2,
-                                "name": "Contact",
+                                "name": tx("jsonld", "Contact"),
                                 "item": "https://www.yogagarhi.com/contact-us"
                             }
                         ]
                     })
                 }}
             />
-            <NextIntlClientProvider locale={locale} messages={contactMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(contactMessages, locale)}>
                 <Contact />
             </NextIntlClientProvider>
         </>

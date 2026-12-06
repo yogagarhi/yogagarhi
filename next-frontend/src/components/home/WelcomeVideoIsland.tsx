@@ -3,8 +3,10 @@
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { Play } from "lucide-react";
+import { useIdText } from "#id-text";
 
 export default function WelcomeVideoIsland({ youtubeVideoId = "U1r2mQRmWXM" }: { youtubeVideoId?: string }) {
+  const tx = useIdText();
   const [isNearViewport, setIsNearViewport] = useState(false);
   const [isManualPlay, setIsManualPlay] = useState(false);
   const videoContainerRef = useRef<HTMLDivElement>(null);
@@ -42,7 +44,7 @@ export default function WelcomeVideoIsland({ youtubeVideoId = "U1r2mQRmWXM" }: {
           <iframe
             className="absolute inset-0 w-full h-full"
             src={`https://www.youtube-nocookie.com/embed/${youtubeVideoId}?autoplay=1&mute=1&rel=0`}
-            title="Yoga Teacher Training In Bali | Awaken Your Teacher Within"
+            title={tx("home", "Yoga Teacher Training In Bali | Awaken Your Teacher Within")}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
           />
@@ -50,13 +52,13 @@ export default function WelcomeVideoIsland({ youtubeVideoId = "U1r2mQRmWXM" }: {
           <button
             type="button"
             onClick={() => setIsManualPlay(true)}
-            aria-label="Play Welcome Video"
+            aria-label={tx("home", "Play Welcome Video")}
             className="absolute inset-0 w-full h-full text-left group focus:outline-none"
           >
             {isNearViewport && (
               <Image
                 src={`https://i.ytimg.com/vi/${youtubeVideoId}/hqdefault.jpg`}
-                alt="Yoga Teacher Training In Bali - Welcome Video"
+                alt={tx("home", "Yoga Teacher Training In Bali - Welcome Video")}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover opacity-90 transition-transform duration-500 group-hover:scale-105"

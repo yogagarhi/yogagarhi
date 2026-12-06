@@ -1,3 +1,4 @@
+import { idText, withIdText } from "#id-text";
 import { pickLocaleRecords } from "@/lib/locale-records/server";
 import { LOCALE_RECORDS_KEY } from "@/lib/locale-records/types";
 import { Metadata } from "next";
@@ -24,6 +25,7 @@ export async function generateMetadata({
     } catch (e) {
         messages = (await import(`@/messages/en.json`)).default;
     }
+    const tx = idText(locale);
 
     if (locale === "en") {
         const title = "100 Hour Yoga Teacher Training Bali – 12 Days for Beginners | YogaGarhi";
@@ -73,10 +75,10 @@ export async function generateMetadata({
         };
     }
 
-    const title = messages.course100?.metaTitle || "100 Hour Yoga Teacher Training Bali – 12 Days for Beginners | YogaGarhi";
+    const title = messages.course100?.metaTitle || tx("meta", "100 Hour Yoga Teacher Training Bali – 12 Days for Beginners | YogaGarhi");
     const description =
         messages.course100?.metaDesc ||
-        "12-day beginner-friendly 100-hour yoga foundation course near Ubud, Bali. Small groups, multi-style yoga, pranayama & philosophy. From $599.";
+        tx("meta", "12-day beginner-friendly 100-hour yoga foundation course near Ubud, Bali. Small groups, multi-style yoga, pranayama & philosophy. From $599.");
     const url = `https://www.yogagarhi.com/${locale}/100-hour-yoga-teacher-training-in-bali`;
 
     return applyQualityGate({
@@ -86,12 +88,12 @@ export async function generateMetadata({
         },
         description,
         keywords: [
-            "100 hour yoga teacher training in bali",
-            "100 hour yoga TTC bali",
-            "beginner yoga teacher training bali",
-            "short yoga teacher training bali",
-            "yoga certification bali",
-            "yoga training ubud"
+            tx("meta", "100 hour yoga teacher training in bali"),
+            tx("meta", "100 hour yoga TTC bali"),
+            tx("meta", "beginner yoga teacher training bali"),
+            tx("meta", "short yoga teacher training bali"),
+            tx("meta", "yoga certification bali"),
+            tx("meta", "yoga training ubud")
         ],
         alternates: {
             canonical: url,
@@ -135,6 +137,7 @@ export default async function Page({
 }) {
     const { locale } = await params;
     setRequestLocale(locale);
+    const tx = idText(locale);
 
     const messages: any = await getMessages();
     const course200Shared = locale === "en" ? undefined : {
@@ -195,10 +198,10 @@ export default async function Page({
         "@type": "Article",
         "headline": isEn
             ? "100 Hour Yoga Teacher Training in Bali"
-            : messages.course100?.metaTitle || "100 Hour Yoga Teacher Training in Bali",
+            : messages.course100?.metaTitle || tx("jsonld", "100 Hour Yoga Teacher Training in Bali"),
         "description": isEn
             ? fullDescription
-            : messages.course100?.metaDesc || fullDescription,
+            : messages.course100?.metaDesc || tx("jsonld", fullDescription),
         "image": "https://www.yogagarhi.com/og-image.jpg",
         "author": {
             "@type": "Organization",
@@ -224,13 +227,13 @@ export default async function Page({
         "@type": "Course",
         "name": isEn
             ? "100 Hour Yoga Teacher Training in Bali"
-            : messages.course100?.metaTitle || "100 Hour Yoga Teacher Training in Bali",
+            : messages.course100?.metaTitle || tx("jsonld", "100 Hour Yoga Teacher Training in Bali"),
         "description": isEn
             ? fullDescription
-            : messages.course100?.metaDesc || fullDescription,
+            : messages.course100?.metaDesc || tx("jsonld", fullDescription),
         "inLanguage": "en",
         "educationalCredentialAwarded":
-            "Certificate of Completion – 100 Hour Yoga Teacher Training",
+            tx("jsonld", "Certificate of Completion – 100 Hour Yoga Teacher Training"),
         "provider": {
             "@type": "Organization",
             "name": "YogaGarhi",
@@ -238,9 +241,9 @@ export default async function Page({
         },
         "audience": {
             "@type": "Audience",
-            "audienceType": "Beginner yoga practitioners"
+            "audienceType": tx("jsonld", "Beginner yoga practitioners")
         },
-        "coursePrerequisites": "No prior teaching experience required",
+        "coursePrerequisites": tx("jsonld", "No prior teaching experience required"),
         "hasCourseInstance": filterUpcomingBatches(BATCHES_100_HOUR).map((batch) => ({
             "@type": "CourseInstance",
             "courseMode": "onsite",
@@ -284,13 +287,13 @@ export default async function Page({
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": "Home",
+                "name": tx("jsonld", "Home"),
                 "item": "https://www.yogagarhi.com"
             },
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "100 Hour Yoga Teacher Training in Bali",
+                "name": tx("jsonld", "100 Hour Yoga Teacher Training in Bali"),
                 "item": pageUrl
             }
         ]
@@ -303,14 +306,14 @@ export default async function Page({
     const eventSchemas = upcomingBatches.map((batch: any) => ({
         "@context": "https://schema.org",
         "@type": "Event",
-        "name": `100 Hour Yoga Teacher Training Bali - ${batch.date}`,
+        "name": tx("jsonld", "100 Hour Yoga Teacher Training Bali - {date}", { date: tx("course", batch.date) }),
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "location": {
             "@type": "Place",
-            "name": "YogaGarhi Bali Campus",
+            "name": tx("jsonld", "YogaGarhi Bali Campus"),
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Banjar Dinas Petak Kaja",
@@ -339,59 +342,59 @@ export default async function Page({
         "@type": "FAQPage",
         "mainEntity": [{
             "@type": "Question",
-            "name": "Where is Yoga Garhi located in Bali?",
+            "name": tx("jsonld", "Where is Yoga Garhi located in Bali?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yoga Garhi is in Gianyar, Bali, surrounded by nature and local village life. We are only about 15 km from Ubud, so you enjoy a peaceful setting with easy access to Bali’s main yoga, culture, and cafe scene."
+                "text": tx("jsonld", "Yoga Garhi is in Gianyar, Bali, surrounded by nature and local village life. We are only about 15 km from Ubud, so you enjoy a peaceful setting with easy access to Bali’s main yoga, culture, and cafe scene.")
             }
         }, {
             "@type": "Question",
-            "name": "Is this course suitable for beginners?",
+            "name": tx("jsonld", "Is this course suitable for beginners?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, the 100-hour YTTC is suitable for beginners with some regular practice and for intermediate students. You do not need to be very flexible or advanced, you just need an open mind, a willing body, and readiness to learn."
+                "text": tx("jsonld", "Yes, the 100-hour YTTC is suitable for beginners with some regular practice and for intermediate students. You do not need to be very flexible or advanced, you just need an open mind, a willing body, and readiness to learn.")
             }
         }, {
             "@type": "Question",
-            "name": "Can I teach yoga after completing the 100 hour YTTC?",
+            "name": tx("jsonld", "Can I teach yoga after completing the 100 hour YTTC?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The 100 hour course gives you a strong base and basic teaching skills, but by itself it is not a full teaching qualification. Many students use it as their first step and later complete another 100 hours (or a full 200 hour YTTC) to become fully certified teachers."
+                "text": tx("jsonld", "The 100 hour course gives you a strong base and basic teaching skills, but by itself it is not a full teaching qualification. Many students use it as their first step and later complete another 100 hours (or a full 200 hour YTTC) to become fully certified teachers.")
             }
         }, {
             "@type": "Question",
-            "name": "What style of yoga do you teach in this 100 hour Yoga TTC?",
+            "name": tx("jsonld", "What style of yoga do you teach in this 100 hour Yoga TTC?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We mainly teach traditional Hatha yoga with simple Vinyasa-style flows. The focus is on safe alignment, breath awareness, and building a balanced, mindful practice rather than very advanced or fast sequences."
+                "text": tx("jsonld", "We mainly teach traditional Hatha yoga with simple Vinyasa-style flows. The focus is on safe alignment, breath awareness, and building a balanced, mindful practice rather than very advanced or fast sequences.")
             }
         }, {
             "@type": "Question",
-            "name": "What will I learn during the 100 hours yoga teacher training course in bali?",
+            "name": tx("jsonld", "What will I learn during the 100 hours yoga teacher training course in bali?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "You will learn correct alignment for key asanas, basic pranayama techniques, simple meditation practices, an introduction to yoga philosophy (including the 8 limbs of yoga), basic anatomy related to yoga, and foundations of teaching like cueing and structuring a class."
+                "text": tx("jsonld", "You will learn correct alignment for key asanas, basic pranayama techniques, simple meditation practices, an introduction to yoga philosophy (including the 8 limbs of yoga), basic anatomy related to yoga, and foundations of teaching like cueing and structuring a class.")
             }
         }, {
             "@type": "Question",
-            "name": "What does a typical day in the training look like?",
+            "name": tx("jsonld", "What does a typical day in the training look like?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A normal day usually includes morning pranayama, meditation, and asana practice, followed by theory classes like philosophy or anatomy, and afternoon workshops on teaching methods, adjustments, or gentle practice. Evenings may include relaxation, mantra chanting, or sharing circles."
+                "text": tx("jsonld", "A normal day usually includes morning pranayama, meditation, and asana practice, followed by theory classes like philosophy or anatomy, and afternoon workshops on teaching methods, adjustments, or gentle practice. Evenings may include relaxation, mantra chanting, or sharing circles.")
             }
         }, {
             "@type": "Question",
-            "name": "Is accommodation and food included in the 100 hour yoga teacher training course?",
+            "name": tx("jsonld", "Is accommodation and food included in the 100 hour yoga teacher training course?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We offer different package options. Private rooms, dual sharing, and triple sharing rooms. So, please contact us directly for current details about rooms, food, and prices for your chosen batch."
+                "text": tx("jsonld", "We offer different package options. Private rooms, dual sharing, and triple sharing rooms. So, please contact us directly for current details about rooms, food, and prices for your chosen batch.")
             }
         }, {
             "@type": "Question",
-            "name": "How big are the groups at Yoga Garhi?",
+            "name": tx("jsonld", "How big are the groups at Yoga Garhi?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We keep our groups small so each student gets personal attention, alignment correction, and enough time with the teachers. This creates a safe, friendly, and non-competitive learning space."
+                "text": tx("jsonld", "We keep our groups small so each student gets personal attention, alignment correction, and enough time with the teachers. This creates a safe, friendly, and non-competitive learning space.")
             }
         }]
     };
@@ -457,7 +460,7 @@ export default async function Page({
             />
 
             {/* Page Content */}
-            <NextIntlClientProvider locale={locale} messages={courseClientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(courseClientMessages, locale)}>
                 <Course100Hour
                     locale={locale}
                     initialBatches={upcomingBatches}

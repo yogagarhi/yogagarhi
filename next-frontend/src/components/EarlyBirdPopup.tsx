@@ -4,6 +4,7 @@ import { X, Sparkles } from "lucide-react";
 import { useQuickEnquiry } from "./QuickEnquiryDialog";
 import { useTranslations } from "next-intl";
 import { bali200, isSaleLive } from "@/config/bali200";
+import { useIdText } from "#id-text";
 
 const EarlyBirdPopup = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -12,6 +13,7 @@ const EarlyBirdPopup = () => {
   const { setShowQuickEnquiry } = useQuickEnquiry();
   const tPromo = useTranslations("promo");
   const tCommon = useTranslations("common");
+  const tx = useIdText();
 
   // Check sessionStorage and live sale status only in browser after mount
   useEffect(() => {
@@ -86,20 +88,20 @@ const EarlyBirdPopup = () => {
             <Sparkles className="absolute top-2 right-2 w-3.5 h-3.5 md:w-4 md:h-4 text-yellow-300 animate-pulse" />
 
             <h3 className="text-white font-heading text-lg md:text-xl font-bold tracking-tight leading-tight">
-              {bali200.sale.label} 🎉
+              {tx("layout", bali200.sale.label)} 🎉
             </h3>
 
             {/* Bird Banner */}
             <div className="relative -mx-4 md:-mx-6 my-1.5 md:my-2">
               <div className="bg-primary py-1.5 md:py-2 px-3 md:px-4 transform -rotate-1 md:-rotate-2">
                 <span className="text-primary-foreground font-heading text-xs sm:text-sm md:text-base font-bold">
-                  {bali200.sale.headline}
+                  {tx("layout", bali200.sale.headline)}
                 </span>
               </div>
             </div>
 
             <p className="text-white font-heading text-base md:text-lg font-semibold">
-              Save ${bali200.sale.discount} USD
+              {tx("layout", "Save ${amount} USD", { amount: bali200.sale.discount })}
             </p>
 
             {/* Decorative line */}

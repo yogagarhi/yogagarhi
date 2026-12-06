@@ -5,6 +5,7 @@ import { RETREAT_DETAIL_METADATA } from "@/constants/retreatMetadataTranslations
 import RetreatDetail from "@/components/pages/RetreatDetail";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import { setRequestLocale } from "next-intl/server";
+import { idText } from "#id-text";
 
 interface Props {
   params: Promise<{
@@ -44,6 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? { title: retreat.seoTitle, description: retreat.seoDescription }
     : RETREAT_DETAIL_METADATA[locale || "en"][retreatKey];
 
+  const tx = idText(locale || "en");
   const pageTitle = metaItem.title;
   const pageDescription = metaItem.description;
 
@@ -57,7 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       absolute: pageTitle,
     },
     description: pageDescription,
-    keywords: retreat.keywords,
+    keywords: retreat.keywords.map((k) => tx("meta", k)),
     alternates: {
       canonical: canonicalUrl,
       languages: getReviewedHreflang(`/retreat/${retreat.locationKey}/${retreat.slug}`),
@@ -84,7 +86,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           url: retreat.heroImage,
           width: 1200,
           height: 630,
-          alt: retreat.heroImageAlt,
+          alt: tx("meta", retreat.heroImageAlt),
         },
       ],
     },

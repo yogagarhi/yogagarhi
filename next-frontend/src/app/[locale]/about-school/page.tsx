@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Metadata } from "next";
 import AboutAshram from "@/components/pages/AboutAshram";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
@@ -27,7 +28,7 @@ export async function generateMetadata({
             absolute: `${title} | YogaGarhi`,
         },
         description,
-        keywords: "about YogaGarhi, yoga school Bali, yoga ashram story, yoga teacher training mission, Ubud yoga center",
+        keywords: idText(locale)("meta", "about YogaGarhi, yoga school Bali, yoga ashram story, yoga teacher training mission, Ubud yoga center"),
         alternates: {
             canonical: url,
             languages: getReviewedHreflang("/about-school"),
@@ -68,7 +69,7 @@ export default async function AboutPage({
     };
 
     return (
-        <NextIntlClientProvider locale={locale} messages={clientMessages}>
+        <NextIntlClientProvider locale={locale} messages={withIdText(clientMessages, locale)}>
             <AboutAshram />
         </NextIntlClientProvider>
     );

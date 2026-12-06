@@ -11,6 +11,7 @@ import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getLocalizedLocationName } from "../page";
+import { idText } from "#id-text";
 
 interface Props {
   params: Promise<{
@@ -43,8 +44,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? RETREAT_LOCATION_METADATA.en[locKey]
     : RETREAT_LOCATION_METADATA[locale][locKey];
 
-  const title = metaItem.title;
-  const description = metaItem.description;
+  const txMeta = idText(locale);
+  const title = txMeta("meta", metaItem.title);
+  const description = txMeta("meta", metaItem.description);
 
   if (locale === "en") {
     return {
@@ -145,7 +147,7 @@ export default async function RetreatLocationPage({ params }: Props) {
     : loc.heroSubtitle;
 
   const descriptionText = (!isEn && locDescriptions[locale]?.[loc.key])
-    ? locDescriptions[locale][loc.key]
+    ? idText(locale)("retreat", locDescriptions[locale][loc.key])
     : (isEn ? loc.description : (t("heroSub") || loc.description));
 
   const displayName = getLocalizedLocationName(loc.key, loc.name, locale);

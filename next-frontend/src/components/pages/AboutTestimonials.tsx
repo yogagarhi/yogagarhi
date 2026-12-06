@@ -11,10 +11,12 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 import Image from "next/image";
 import { googleReviews, GoogleReview } from "@/constants/googleReviews";
 import { useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 export default function AboutTestimonials() {
   const { setShowEnrollDialog } = useEnrollment();
   const t = useTranslations("testimonials");
+  const tx = useIdText();
 
   return (
     <>
@@ -23,7 +25,7 @@ export default function AboutTestimonials() {
         <div className="absolute inset-0">
           <Image
             src={heroImage}
-            alt="Hero Background"
+            alt={tx("pages", "Hero Background")}
             fill sizes="100vw" 
             className="object-cover"
             priority
@@ -114,6 +116,7 @@ export default function AboutTestimonials() {
 
 function TestimonialCard({ review, index, t }: { review: GoogleReview; index: number; t: any }) {
   const [expanded, setExpanded] = useState(false);
+  const tx = useIdText();
 
   return (
     <div
@@ -130,7 +133,7 @@ function TestimonialCard({ review, index, t }: { review: GoogleReview; index: nu
         <Quote className="w-8 h-8 text-primary/20 mb-4 flex-shrink-0" />
         <div className="flex-1 mb-6">
           <p className={`text-foreground/80 leading-relaxed italic ${!expanded ? 'line-clamp-6 md:line-clamp-none' : ''}`}>
-            "{review.text}"
+            "{tx("reviews", review.text)}"
           </p>
           <button
             type="button"
@@ -146,7 +149,7 @@ function TestimonialCard({ review, index, t }: { review: GoogleReview; index: nu
               <h3 className="font-semibold text-foreground">{review.name}</h3>
               <div className="flex items-center gap-1 text-sm text-muted-foreground">
                 <MapPin className="w-3 h-3" />
-                {review.location}
+                {tx("reviews", review.location)}
               </div>
             </div>
             <div className="flex gap-0.5">
@@ -156,7 +159,7 @@ function TestimonialCard({ review, index, t }: { review: GoogleReview; index: nu
             </div>
           </div>
           <div className="inline-block bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-medium">
-            {review.date}
+            {tx("reviews", review.date)}
           </div>
         </div>
       </div>

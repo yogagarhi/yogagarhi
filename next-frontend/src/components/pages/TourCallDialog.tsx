@@ -6,6 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Video } from "lucide-react";
 import { timezones, countryCodes } from "@/constants/formOptions";
+import { useIdText } from "#id-text";
 
 interface TourCallDialogProps {
   open: boolean;
@@ -52,22 +53,23 @@ export default function TourCallDialog({
   tourSubmitting,
   onSubmit
 }: TourCallDialogProps) {
+  const tx = useIdText();
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-md p-6 bg-card rounded-2xl border border-border shadow-2xl">
         <DialogHeader className="mb-4">
           <DialogTitle className="font-heading text-2xl font-bold text-foreground">
-            Book a Live Tour & Call
+            {tx("forms", "Book a Live Tour & Call")}
           </DialogTitle>
           <DialogDescription className="text-muted-foreground text-sm mt-1">
-            See the school, your room, and the yoga shala live. Fill in your details below to schedule.
+            {tx("forms", "See the school, your room, and the yoga shala live. Fill in your details below to schedule.")}
           </DialogDescription>
         </DialogHeader>
 
         <form onSubmit={onSubmit} className="space-y-4">
           <div className="space-y-2">
             <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Email Address
+              {tx("forms", "Email Address")}
             </label>
             <Input
               type="email"
@@ -81,7 +83,7 @@ export default function TourCallDialog({
 
           <div className="space-y-2">
             <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Preferred Date
+              {tx("forms", "Preferred Date")}
             </label>
             <Input
               type="date"
@@ -94,7 +96,7 @@ export default function TourCallDialog({
 
           <div className="space-y-2">
             <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Preferred Time
+              {tx("forms", "Preferred Time")}
             </label>
             <Input
               type="time"
@@ -107,7 +109,7 @@ export default function TourCallDialog({
 
           <div className="space-y-2">
             <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Your Timezone
+              {tx("forms", "Your Timezone")}
             </label>
             <select
               value={tourTimezone}
@@ -116,7 +118,7 @@ export default function TourCallDialog({
             >
               {timezones.map((tz) => (
                 <option key={tz.value} value={tz.value}>
-                  {tz.label}
+                  {tx("forms", tz.label)}
                 </option>
               ))}
             </select>
@@ -124,7 +126,7 @@ export default function TourCallDialog({
 
           <div className="space-y-2">
             <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Phone / WhatsApp Number
+              {tx("forms", "Phone / WhatsApp Number")}
             </label>
             <div className="flex gap-2">
               <select
@@ -151,26 +153,26 @@ export default function TourCallDialog({
 
           <div className="space-y-2">
             <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Room Preference
+              {tx("forms", "Room Preference")}
             </label>
             <select
               value={tourRoomPreference}
               onChange={(e) => setTourRoomPreference(e.target.value)}
               className="w-full h-12 px-3 rounded-xl bg-background/50 border border-border/80 focus:border-primary text-sm focus:outline-none"
             >
-              <option value="triple">Shared Room</option>
-              <option value="double">Private Room</option>
-              <option value="private">Deluxe Private Room</option>
-              <option value="vip">VIP Suite</option>
+              <option value="triple">{tx("forms", "Shared Room")}</option>
+              <option value="double">{tx("forms", "Private Room")}</option>
+              <option value="private">{tx("forms", "Deluxe Private Room")}</option>
+              <option value="vip">{tx("forms", "VIP Suite")}</option>
             </select>
           </div>
 
           <div className="space-y-2">
             <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Specific Questions or Areas to Focus (Optional)
+              {tx("forms", "Specific Questions or Areas to Focus (Optional)")}
             </label>
             <Textarea
-              placeholder="e.g. Can we look at the study hall, food area, or double room bathrooms?"
+              placeholder={tx("forms", "e.g. Can we look at the study hall, food area, or double room bathrooms?")}
               value={tourQuestions}
               onChange={(e) => setTourQuestions(e.target.value)}
               className="min-h-[80px] rounded-xl bg-background/50 border-border/80 focus:border-primary resize-none"
@@ -183,7 +185,7 @@ export default function TourCallDialog({
             className="w-full h-12 bg-primary hover:bg-primary/90 text-primary-foreground font-bold rounded-xl mt-2 flex items-center justify-center gap-2 shadow-lg"
           >
             <Video className="w-4 h-4" />
-            <span>{tourSubmitting ? "Submitting..." : "Schedule My Tour"}</span>
+            <span>{tourSubmitting ? tx("forms", "Submitting...") : tx("forms", "Schedule My Tour")}</span>
           </Button>
         </form>
       </DialogContent>

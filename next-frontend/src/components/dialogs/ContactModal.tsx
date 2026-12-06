@@ -8,9 +8,11 @@ import {
 } from "@/components/ui/dialog";
 import { Phone, Mail } from "lucide-react";
 import { useContactDialog } from "../ContactDialog";
+import { useIdText } from "#id-text";
 
 export default function ContactModal() {
   const { showContactDialog, setShowContactDialog } = useContactDialog();
+  const tx = useIdText();
 
   const handleOpenChange = (open: boolean) => {
     setShowContactDialog(open);
@@ -21,17 +23,17 @@ export default function ContactModal() {
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
           <DialogTitle className="text-center font-heading text-2xl text-primary">
-            Get Personalized Guidance
+            {tx("forms", "Get Personalized Guidance")}
           </DialogTitle>
           <p className="text-center text-muted-foreground text-sm mt-2">
-            Choose your preferred way to connect with us
+            {tx("forms", "Choose your preferred way to connect with us")}
           </p>
         </DialogHeader>
 
         <div className="grid gap-4 py-4">
           {/* WhatsApp */}
           <a
-            href="https://wa.me/+917895350563?text=Hi%2C%20I%20need%20help%20choosing%20the%20right%20YTTC%20program."
+            href={"https://wa.me/+917895350563?text=" + encodeURIComponent(tx("prefill", "Hi, I need help choosing the right YTTC program."))}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-4 p-4 bg-card rounded-xl border border-border hover:border-[#25D366] hover:shadow-md transition-all duration-300 group"
@@ -44,10 +46,10 @@ export default function ContactModal() {
             </div>
             <div className="flex-1">
               <p className="font-semibold text-foreground">WhatsApp</p>
-              <p className="text-sm text-muted-foreground">Chat with us instantly</p>
+              <p className="text-sm text-muted-foreground">{tx("forms", "Chat with us instantly")}</p>
             </div>
             <span className="text-xs bg-[#25D366]/10 text-[#25D366] px-2 py-1 rounded-full font-medium">
-              Fastest
+              {tx("forms", "Fastest")}
             </span>
           </a>
 
@@ -61,14 +63,14 @@ export default function ContactModal() {
               <Phone className="w-7 h-7 text-primary group-hover:text-primary-foreground transition-colors" />
             </div>
             <div className="flex-1">
-              <p className="font-semibold text-foreground">Call Us</p>
+              <p className="font-semibold text-foreground">{tx("forms", "Call Us")}</p>
               <p className="text-sm text-muted-foreground">+91-7895350563</p>
             </div>
           </a>
 
           {/* Email */}
           <a
-            href="mailto:yogagarhi@gmail.com?subject=Help%20Choosing%20YTTC%20Program"
+            href={"mailto:yogagarhi@gmail.com?subject=" + encodeURIComponent(tx("prefill", "Help Choosing YTTC Program"))}
             className="flex items-center gap-4 p-4 bg-card rounded-xl border border-border hover:border-primary hover:shadow-md transition-all duration-300 group"
             onClick={() => setShowContactDialog(false)}
           >
@@ -76,7 +78,7 @@ export default function ContactModal() {
               <Mail className="w-7 h-7 text-primary group-hover:text-primary-foreground transition-colors" />
             </div>
             <div className="flex-1">
-              <p className="font-semibold text-foreground">Email Us</p>
+              <p className="font-semibold text-foreground">{tx("forms", "Email Us")}</p>
               <p className="text-sm text-muted-foreground">yogagarhi@gmail.com</p>
             </div>
           </a>
@@ -85,7 +87,7 @@ export default function ContactModal() {
         {/* Trust Message */}
         <div className="bg-secondary/50 rounded-lg p-4 text-center">
           <p className="text-sm text-muted-foreground">
-            🧘 Our team responds within <span className="font-medium text-foreground">2 hours</span> during business hours
+            {tx("forms", "🧘 Our team responds within") + " "}<span className="font-medium text-foreground">{tx("forms", "2 hours")}</span>{" " + tx("forms", "during business hours")}
           </p>
         </div>
       </DialogContent>

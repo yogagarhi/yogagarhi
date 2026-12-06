@@ -16,6 +16,7 @@ import { useToast } from "@/hooks/use-toast";
 import { CheckCircle, GraduationCap, ChevronDown } from "lucide-react";
 import { countryCodes } from "@/constants/formOptions";
 import { useEnrollment } from "../EnrollmentDialog";
+import { useIdText } from "#id-text";
 
 const courses = [
   { value: "100hr", label: "100-Hour YTTC" },
@@ -28,6 +29,7 @@ export default function EnrollmentModal() {
   const tCommon = useTranslations("common");
   const tPricing = useTranslations("course200.pricing");
   const locale = useLocale();
+  const tx = useIdText();
   const { showEnrollDialog, setShowEnrollDialog } = useEnrollment();
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
@@ -82,8 +84,8 @@ export default function EnrollmentModal() {
     } catch (error: any) {
       console.error("Error submitting enrollment:", error);
       toast({
-        title: "Submission Failed",
-        description: error.message || "Please check your internet connection and try again.",
+        title: tx("forms", "Submission Failed"),
+        description: error.message || tx("forms", "Please check your internet connection and try again."),
         variant: "destructive"
       });
     } finally {
@@ -174,7 +176,7 @@ export default function EnrollmentModal() {
               </p>
               <p className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-primary" />
-                🎓 <span className="font-semibold text-foreground">{courses.find(c => c.value === formData.course)?.label}</span>
+                🎓 <span className="font-semibold text-foreground">{tx("forms", courses.find(c => c.value === formData.course)?.label || "")}</span>
               </p>
             </div>
             <Button 
@@ -225,7 +227,7 @@ export default function EnrollmentModal() {
                     className="w-28 px-2 h-12 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm cursor-pointer"
                     required
                   >
-                    <option value="" disabled>{locale === 'de' ? 'Vorwahl' : locale === 'fr' ? 'Indicatif' : locale === 'ja' ? '国番号' : 'Code'}</option>
+                    <option value="" disabled>{locale === 'de' ? 'Vorwahl' : locale === 'fr' ? 'Indicatif' : locale === 'ja' ? '国番号' : tx("forms", "Code")}</option>
                     {countryCodes.map((country) => (
                       <option key={`${country.code}-${country.country}`} value={country.code}>
                         {country.flag} {country.code}
@@ -259,7 +261,7 @@ export default function EnrollmentModal() {
                       <option value="">{t("select")} {t("course")}</option>
                       {courses.map((course) => (
                         <option key={course.value} value={course.value}>
-                          {course.label}
+                          {tx("forms", course.label)}
                         </option>
                       ))}
                     </select>
@@ -278,17 +280,17 @@ export default function EnrollmentModal() {
                       required
                     >
                       <option value="">{t("choose")}</option>
-                      <option value="February 2026">Feb 2026</option>
-                      <option value="March 2026">Mar 2026</option>
-                      <option value="April 2026">Apr 2026</option>
-                      <option value="May 2026">May 2026</option>
-                      <option value="June 2026">June 2026</option>
-                      <option value="July 2026">July 2026</option>
-                      <option value="August 2026">Aug 2026</option>
-                      <option value="September 2026">Sep 2026</option>
-                      <option value="October 2026">Oct 2026</option>
-                      <option value="November 2026">Nov 2026</option>
-                      <option value="December 2026">Dec 2026</option>
+                      <option value="February 2026">{tx("forms", "Feb 2026")}</option>
+                      <option value="March 2026">{tx("forms", "Mar 2026")}</option>
+                      <option value="April 2026">{tx("forms", "Apr 2026")}</option>
+                      <option value="May 2026">{tx("forms", "May 2026")}</option>
+                      <option value="June 2026">{tx("forms", "June 2026")}</option>
+                      <option value="July 2026">{tx("forms", "July 2026")}</option>
+                      <option value="August 2026">{tx("forms", "Aug 2026")}</option>
+                      <option value="September 2026">{tx("forms", "Sep 2026")}</option>
+                      <option value="October 2026">{tx("forms", "Oct 2026")}</option>
+                      <option value="November 2026">{tx("forms", "Nov 2026")}</option>
+                      <option value="December 2026">{tx("forms", "Dec 2026")}</option>
                     </select>
                     <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                   </div>
@@ -308,9 +310,9 @@ export default function EnrollmentModal() {
                       required
                     >
                       <option value="">{t("select")}</option>
-                      <option value="Triple Sharing">{tPricing("tripleSharing") || "Triple Sharing"}</option>
-                      <option value="Double Sharing">{tPricing("doubleSharing") || "Double Sharing"}</option>
-                      <option value="Private Room">{tPricing("privateRoom") || "Private Room"}</option>
+                      <option value="Triple Sharing">{locale === "id" ? tx("forms", "Triple Sharing") : tPricing("tripleSharing") || "Triple Sharing"}</option>
+                      <option value="Double Sharing">{locale === "id" ? tx("forms", "Double Sharing") : tPricing("doubleSharing") || "Double Sharing"}</option>
+                      <option value="Private Room">{locale === "id" ? tx("forms", "Private Room") : tPricing("privateRoom") || "Private Room"}</option>
                     </select>
                     <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                   </div>

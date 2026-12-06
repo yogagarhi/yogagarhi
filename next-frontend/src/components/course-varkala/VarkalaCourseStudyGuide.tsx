@@ -3,12 +3,14 @@ import React from "react";
 import { BookOpen, Brain, Activity, HeartHandshake, Compass, CheckCircle2, Clock, Leaf, Waves, Sun, Sparkles } from "lucide-react";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
+import { useIdText } from "#id-text";
 
 interface VarkalaCourseStudyGuideProps {
   locale?: string;
 }
 
 export default function VarkalaCourseStudyGuide({ locale }: VarkalaCourseStudyGuideProps = {}) {
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -42,13 +44,13 @@ export default function VarkalaCourseStudyGuide({ locale }: VarkalaCourseStudyGu
           <div className="text-center mb-16">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-3">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>{data.badge}</span>
+              <span>{tx("course", data.badge)}</span>
             </span>
             <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 leading-tight">
-              {data.title}
+              {tx("course", data.title)}
             </h2>
             <p className="text-muted-foreground text-base md:text-lg max-w-3xl mx-auto">
-              {data.subtitle}
+              {tx("course", data.subtitle)}
             </p>
             <div className="w-20 h-1 bg-primary mx-auto rounded-full mt-4" />
           </div>
@@ -71,17 +73,17 @@ export default function VarkalaCourseStudyGuide({ locale }: VarkalaCourseStudyGu
                     <div className="space-y-2 flex-1">
                       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
                         <h3 className="font-heading text-xl md:text-2xl font-bold text-foreground">
-                          {mod.title}
+                          {tx("course", mod.title)}
                         </h3>
                         <span className={`text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full self-start ${isSpecial ? 'bg-primary/20 text-primary border border-primary/30' : 'bg-primary/10 text-primary'}`}>
-                          {isSpecial ? (data.specialBadge || data.coreBadge) : data.coreBadge}
+                          {tx("course", isSpecial ? (data.specialBadge || data.coreBadge) : data.coreBadge)}
                         </span>
                       </div>
                       <p className="text-sm font-semibold text-muted-foreground">
                         {mod.subtitle}
                       </p>
                       <p className="text-sm md:text-base text-muted-foreground leading-relaxed pt-2">
-                        {mod.description}
+                        {tx("course", mod.description)}
                       </p>
                     </div>
                   </div>
@@ -94,13 +96,13 @@ export default function VarkalaCourseStudyGuide({ locale }: VarkalaCourseStudyGu
           <div className="bg-secondary/20 rounded-3xl p-8 md:p-12 border border-border/80 shadow-lg">
             <div className="max-w-3xl mb-8">
               <span className="text-xs font-bold uppercase tracking-wider text-primary block mb-1">
-                {data.dailyBadge}
+                {tx("course", data.dailyBadge)}
               </span>
               <h3 className="font-heading text-2xl md:text-3xl font-bold text-foreground mb-3">
-                {data.dailyTitle}
+                {tx("course", data.dailyTitle)}
               </h3>
               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                {data.dailyDesc}
+                {tx("course", data.dailyDesc)}
               </p>
             </div>
 
@@ -121,7 +123,7 @@ export default function VarkalaCourseStudyGuide({ locale }: VarkalaCourseStudyGu
                   </div>
                   <div className="mt-4 pt-3 border-t border-border/50 flex items-center gap-1.5 text-[11px] font-semibold text-muted-foreground">
                     <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-                    <span>{data.scheduleTag}</span>
+                    <span>{tx("course", data.scheduleTag)}</span>
                   </div>
                 </div>
               ))}

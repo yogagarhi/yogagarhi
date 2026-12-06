@@ -1,3 +1,4 @@
+import { idText, withIdText } from "#id-text";
 import { pickLocaleRecords } from "@/lib/locale-records/server";
 import { LOCALE_RECORDS_KEY } from "@/lib/locale-records/types";
 import { Metadata } from "next";
@@ -20,6 +21,7 @@ export async function generateMetadata({
     params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
     const { locale } = await params;
+    const tx = idText(locale);
     let messages: any;
     try {
         messages = (await import(`@/messages/${locale}.json`)).default;
@@ -67,8 +69,8 @@ export async function generateMetadata({
         };
     }
 
-    const title = messages.course100Varkala?.metaTitle || "100 Hour Yoga Teacher Training in Varkala | YogaGarhi";
-    const description = messages.course100Varkala?.metaDesc || "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance certified, small group. Apply today.";
+    const title = messages.course100Varkala?.metaTitle || tx("meta", "100 Hour Yoga Teacher Training in Varkala | YogaGarhi");
+    const description = messages.course100Varkala?.metaDesc || tx("meta", "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance certified, small group. Apply today.");
     const url = `https://www.yogagarhi.com/${locale}/100-hour-yoga-teacher-training-in-varkala`;
 
     return applyQualityGate({
@@ -77,7 +79,7 @@ export async function generateMetadata({
             absolute: title,
         },
         description,
-        keywords: ["100 hour yoga teacher training in varkala","short yoga course varkala kerala","yttc varkala","yoga teacher training kerala"],
+        keywords: [tx("meta", "100 hour yoga teacher training in varkala"),tx("meta", "short yoga course varkala kerala"),tx("meta", "yttc varkala"),tx("meta", "yoga teacher training kerala")],
         alternates: {
             canonical: url,
             languages: getReviewedHreflang("/100-hour-yoga-teacher-training-in-varkala"),
@@ -119,6 +121,7 @@ export default async function Page({
     params: Promise<{ locale: string }>;
 }) {
     const { locale } = await params;
+    const tx = idText(locale);
     setRequestLocale(locale);
     const messages = await getMessages({ locale }) as any;
 
@@ -199,20 +202,20 @@ export default async function Page({
         "@type": "Course",
         "name": isEn
             ? "100 Hour Yoga Teacher Training in Varkala, Kerala"
-            : messages.course100Varkala?.metaTitle || "100 Hour Yoga Teacher Training in Varkala, Kerala",
+            : messages.course100Varkala?.metaTitle || tx("jsonld", "100 Hour Yoga Teacher Training in Varkala, Kerala"),
         "description": isEn
             ? course.welcomeText
-            : messages.course100Varkala?.metaDesc || course.welcomeText,
+            : messages.course100Varkala?.metaDesc || tx("jsonld", course.welcomeText),
         "inLanguage": "en",
-        "educationalCredentialAwarded": "YogaGarhi 100-Hour Foundation Yoga Immersion Certificate",
+        "educationalCredentialAwarded": tx("jsonld", "YogaGarhi 100-Hour Foundation Yoga Immersion Certificate"),
         "provider": {
             "@id": "https://www.yogagarhi.com/#organization"
         },
         "audience": {
             "@type": "Audience",
-            "audienceType": "Beginner to advanced yoga practitioners"
+            "audienceType": tx("jsonld", "Beginner to advanced yoga practitioners")
         },
-        "coursePrerequisites": "Basic yoga practice recommended but not mandatory",
+        "coursePrerequisites": tx("jsonld", "Basic yoga practice recommended but not mandatory"),
         ...(courseInstances.length > 0 ? { "hasCourseInstance": courseInstances } : {}),
         "offers": {
             "@type": "Offer",
@@ -232,10 +235,10 @@ export default async function Page({
         "@type": "FAQPage",
         "mainEntity": VARKALA_FAQS_100_HOUR.map((faq) => ({
             "@type": "Question",
-            "name": faq.question,
+            "name": tx("jsonld", faq.question),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": faq.answer
+                "text": tx("jsonld", faq.answer)
             }
         }))
     };
@@ -250,13 +253,13 @@ export default async function Page({
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": "Home",
+                "name": tx("jsonld", "Home"),
                 "item": "https://www.yogagarhi.com"
             },
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "100 Hour Yoga Teacher Training in Varkala, Kerala",
+                "name": tx("jsonld", "100 Hour Yoga Teacher Training in Varkala, Kerala"),
                 "item": pageUrl
             }
         ]
@@ -269,13 +272,13 @@ export default async function Page({
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "@id": "https://www.yogagarhi.com/#localbusiness-varkala",
-        "name": "YogaGarhi Yoga School - Varkala",
+        "name": tx("jsonld", "YogaGarhi Yoga School - Varkala"),
         "parentOrganization": {
             "@id": "https://www.yogagarhi.com/#organization"
         },
         "url": pageUrl,
         "image": "https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/beach-yoga.jpg",
-        "description": "Yoga Alliance certified yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India.",
+        "description": tx("jsonld", "Yoga Alliance certified yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India."),
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Varkala Cliff, Papanasam Beach",
@@ -346,7 +349,7 @@ export default async function Page({
             />
 
             {/* Page Content */}
-            <NextIntlClientProvider locale={locale} messages={courseClientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(courseClientMessages, locale)}>
                 <Course100HourVarkala
                     locale={locale}
                     initialBatches={upcomingBatches}

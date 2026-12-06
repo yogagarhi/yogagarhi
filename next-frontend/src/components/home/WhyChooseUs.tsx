@@ -27,9 +27,11 @@ const LotusDecor = ({ className }: { className?: string }) => (
 );
 
 import { useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 export default function WhyChooseUs() {
   const t = useTranslations("home.whyChoose");
+  const tx = useIdText();
   return (
     <section
       className="py-24 bg-gradient-to-b from-background via-muted/30 to-background relative overflow-hidden"
@@ -95,7 +97,7 @@ export default function WhyChooseUs() {
                     </div>
 
                     <a
-                      href="https://wa.me/917895350563?text=Hello%20Yogagarhi%2C%20I%20would%20like%20to%20join%20the%20free%20Preparation%20for%20YTTC%20Program.%20Please%20guide%20me."
+                      href={"https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hello Yogagarhi, I would like to join the free Preparation for YTTC Program. Please guide me."))}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-2 h-10 px-6 rounded-xl bg-[#25D366] text-white hover:bg-[#20ba5a] text-sm font-bold shadow-md transition-all duration-300 w-fit self-start sm:self-auto"

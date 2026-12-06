@@ -4,12 +4,14 @@ import { Check, ArrowRight, TableProperties } from "lucide-react";
 import { COMPARE_COURSES_DATA } from "@/constants/rishikeshCourseData";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
+import { useIdText } from "#id-text";
 
 interface CompareCoursesTableProps {
   locale?: string;
 }
 
 export default function CompareCoursesTable({ locale }: CompareCoursesTableProps = {}) {
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -70,19 +72,19 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
                     <span className="text-xs font-extrabold uppercase tracking-wider text-muted-foreground block mb-1">
                       {ui.immersion}
                     </span>
-                    100-Hour YTT
+                    {tx("course", "100-Hour YTT")}
                   </th>
                   <th className="py-5 px-6 font-heading font-bold text-base w-1/4 text-center bg-primary/5 border-x border-primary/20">
                     <span className="text-xs font-extrabold uppercase tracking-wider text-primary block mb-1">
                       {ui.mostPopular}
                     </span>
-                    200-Hour YTT
+                    {tx("course", "200-Hour YTT")}
                   </th>
                   <th className="py-5 px-6 font-heading font-bold text-base w-1/4 text-center">
                     <span className="text-xs font-extrabold uppercase tracking-wider text-amber-600 dark:text-amber-400 block mb-1">
                       {ui.masterLevel}
                     </span>
-                    300-Hour YTT
+                    {tx("course", "300-Hour YTT")}
                   </th>
                 </tr>
               </thead>
@@ -90,11 +92,11 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
                 {rows.map((row, idx) => (
                   <tr key={idx} className="hover:bg-muted/30 transition-colors">
                     <td className="py-4 px-6 font-bold text-foreground">{getFeatureLabel(row.feature || COMPARE_COURSES_DATA[idx]?.feature || "")}</td>
-                    <td className="py-4 px-6 text-center text-muted-foreground">{row.c100}</td>
+                    <td className="py-4 px-6 text-center text-muted-foreground">{tx("course", row.c100 as string)}</td>
                     <td className="py-4 px-6 text-center font-bold text-foreground bg-primary/5 border-x border-primary/20">
-                      {row.c200}
+                      {tx("course", row.c200 as string)}
                     </td>
-                    <td className="py-4 px-6 text-center text-muted-foreground">{row.c300}</td>
+                    <td className="py-4 px-6 text-center text-muted-foreground">{tx("course", row.c300 as string)}</td>
                   </tr>
                 ))}
 
@@ -140,24 +142,24 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
               <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground block mb-1">
                 {ui.immersion}
               </span>
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-2">100-Hour YTT</h3>
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-2">{tx("course", "100-Hour YTT")}</h3>
               <p className="text-primary font-bold text-lg mb-4">{ui.from} $599</p>
               <ul className="space-y-2 text-sm text-muted-foreground mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_duration}: {rows[0]?.c100 || "12 Days (11 Nights)"}</span>
+                  <span>{ui.f_duration}: {tx("course", rows[0]?.c100 || "12 Days (11 Nights)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_level}: {rows[1]?.c100 || "Beginner & Personal Immersion"}</span>
+                  <span>{ui.f_level}: {tx("course", rows[1]?.c100 || "Beginner & Personal Immersion")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_cert}: {rows[3]?.c100 || "YogaGarhi Foundation"}</span>
+                  <span>{ui.f_cert}: {tx("course", rows[3]?.c100 || "YogaGarhi Foundation")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_batch}: {rows[5]?.c100 || "8–10 Students Max"}</span>
+                  <span>{ui.f_batch}: {tx("course", rows[5]?.c100 || "8–10 Students Max")}</span>
                 </li>
               </ul>
               <Link
@@ -177,24 +179,24 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
               <span className="text-xs font-bold uppercase tracking-wider text-primary block mb-1">
                 {ui.mostPopular}
               </span>
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-2">200-Hour YTT</h3>
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-2">{tx("course", "200-Hour YTT")}</h3>
               <p className="text-primary font-bold text-lg mb-4">{ui.from} $999</p>
               <ul className="space-y-2 text-sm text-foreground/90 mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_duration}: {rows[0]?.c200 || "28 Days (27 Nights)"}</span>
+                  <span>{ui.f_duration}: {tx("course", rows[0]?.c200 || "28 Days (27 Nights)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_level}: {rows[1]?.c200 || "All Levels (Beginner to Intermediate)"}</span>
+                  <span>{ui.f_level}: {tx("course", rows[1]?.c200 || "All Levels (Beginner to Intermediate)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_cert}: {rows[3]?.c200 || "Yoga Alliance RYT 200"}</span>
+                  <span>{ui.f_cert}: {tx("course", rows[3]?.c200 || "Yoga Alliance RYT 200")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_batch}: {rows[5]?.c100 || "8–10 Students Max"}</span>
+                  <span>{ui.f_batch}: {tx("course", rows[5]?.c100 || "8–10 Students Max")}</span>
                 </li>
               </ul>
               <Link
@@ -211,24 +213,24 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
               <span className="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 block mb-1">
                 {ui.masterLevel}
               </span>
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-2">300-Hour YTT</h3>
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-2">{tx("course", "300-Hour YTT")}</h3>
               <p className="text-primary font-bold text-lg mb-4">{ui.from} $1,099</p>
               <ul className="space-y-2 text-sm text-muted-foreground mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_duration}: {rows[0]?.c200 || "28 Days (27 Nights)"}</span>
+                  <span>{ui.f_duration}: {tx("course", rows[0]?.c200 || "28 Days (27 Nights)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_level}: {rows[1]?.c300 || "Intermediate to Advanced"}</span>
+                  <span>{ui.f_level}: {tx("course", rows[1]?.c300 || "Intermediate to Advanced")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_cert}: 300-Hour Certificate</span>
+                  <span>{ui.f_cert}{tx("course", ": 300-Hour Certificate")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_prereq}: 200-Hour YTT Certificate</span>
+                  <span>{ui.f_prereq}{tx("course", ": 200-Hour YTT Certificate")}</span>
                 </li>
               </ul>
               <Link

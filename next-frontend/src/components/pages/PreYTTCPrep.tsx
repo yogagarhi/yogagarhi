@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 import {
     Heart, Sparkles, CheckCircle2, Star, Mail, Send
 } from "lucide-react";
@@ -33,6 +34,7 @@ export default function PreYTTCPrep({ locale: propLocale }: PreYTTCPrepProps) {
     const locale = propLocale || hookLocale || "en";
     const isEn = locale === "en";
     const t = useTranslations("preYttc");
+    const tx = useIdText();
 
     const router = useRouter();
     const [email, setEmail] = useState('');
@@ -114,7 +116,7 @@ export default function PreYTTCPrep({ locale: propLocale }: PreYTTCPrepProps) {
                                 YOGAGARHI
                             </span>
                             <span className="text-[10px] text-muted-foreground tracking-[0.2em] uppercase hidden sm:block">
-                                {isEn ? "Transform Within" : t("nav.transformWithin")}
+                                {isEn ? "Transform Within" : tx("layout", t("nav.transformWithin"))}
                             </span>
                         </div>
                     </Link>

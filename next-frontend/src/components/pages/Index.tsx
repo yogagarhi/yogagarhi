@@ -1,4 +1,5 @@
 import dynamic from "next/dynamic";
+import { useLocale } from "next-intl";
 import Hero from "@/components/home/Hero";
 import WelcomeSection from "@/components/home/WelcomeSection";
 import CoursesSection from "@/components/home/CoursesSection";
@@ -17,6 +18,9 @@ const FAQSection = dynamic(() => import("@/components/home/FAQSection"));
 
 
 const Index = () => {
+  const locale = useLocale();
+  // id only: these server sections default to "en"; other locales keep that default.
+  const idLocale = locale === "id" ? "id" : undefined;
   return (
     <>
       <Hero />
@@ -28,9 +32,9 @@ const Index = () => {
       <StudentStoriesSection />
       <FounderSection />
       <WhyOneStyleSection />
-      <HomeVideoGallerySection />
+      <HomeVideoGallerySection locale={idLocale} />
       <WebinarSection />
-      <HomeGallerySection />
+      <HomeGallerySection locale={idLocale} />
       <ReadyToBeginSection />
       <FAQSection />
     </>

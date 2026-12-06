@@ -8,6 +8,7 @@ import { useEnrollment } from "@/components/EnrollmentDialog";
 import ReadyToBeginSection from "@/components/home/ReadyToBeginSection";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { useLocale, useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 const gallery1 = getCloudinaryImage("gallery-1.png");
@@ -225,6 +226,7 @@ export default function AboutAshram() {
   const { setShowEnrollDialog } = useEnrollment();
   const t = useTranslations("aboutSchool");
   const locale = useLocale();
+  const tx = useIdText();
 
   const experiences = [
     { icon: Leaf, title: t("exp1Title"), desc: t("exp1Desc") },
@@ -301,7 +303,7 @@ export default function AboutAshram() {
         <div className="absolute inset-0">
           <Image
             src={heroImage}
-            alt="Hero Background"
+            alt={tx("pages", "Hero Background")}
             fill sizes="100vw" 
             className="object-cover"
             priority
@@ -331,15 +333,15 @@ export default function AboutAshram() {
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-4">
                 <div className="h-48 rounded-2xl overflow-hidden relative">
-                  <Image src={aboutYoga1} alt="YogaGarhi Practice" fill sizes="(max-width: 768px) 100vw, 33vw"  className="object-cover" />
+                  <Image src={aboutYoga1} alt={tx("pages", "YogaGarhi Practice")} fill sizes="(max-width: 768px) 100vw, 33vw"  className="object-cover" />
                 </div>
                 <div className="h-32 rounded-2xl overflow-hidden relative">
-                  <Image src={aboutYoga2} alt="YogaGarhi Environment" fill sizes="(max-width: 768px) 100vw, 33vw"  className="object-cover" />
+                  <Image src={aboutYoga2} alt={tx("pages", "YogaGarhi Environment")} fill sizes="(max-width: 768px) 100vw, 33vw"  className="object-cover" />
                 </div>
               </div>
               <div className="pt-8">
                 <div className="h-64 rounded-2xl overflow-hidden relative">
-                  <Image src={aboutYoga3} alt="YogaGarhi Ashram" fill sizes="(max-width: 768px) 100vw, 33vw"  className="object-cover" />
+                  <Image src={aboutYoga3} alt={tx("pages", "YogaGarhi Ashram")} fill sizes="(max-width: 768px) 100vw, 33vw"  className="object-cover" />
                 </div>
               </div>
             </div>
@@ -650,16 +652,16 @@ export default function AboutAshram() {
           {/* Gallery */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
             <div className="aspect-square rounded-2xl overflow-hidden relative">
-              <Image src={gallery1} alt="Yoga teacher training students practicing asana at YogaGarhi Ashram Bali" fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
+              <Image src={gallery1} alt={tx("pages", "Yoga teacher training students practicing asana at YogaGarhi Ashram Bali")} fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
             </div>
             <div className="aspect-square rounded-2xl overflow-hidden relative">
-              <Image src={gallery2} alt="Morning meditation and breathwork session in open-air shala Gianyar Ubud" fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
+              <Image src={gallery2} alt={tx("pages", "Morning meditation and breathwork session in open-air shala Gianyar Ubud")} fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
             </div>
             <div className="aspect-square rounded-2xl overflow-hidden relative">
-              <Image src={gallery4} alt="Traditional fire ceremony and mantra chanting at YogaGarhi Ashram" fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
+              <Image src={gallery4} alt={tx("pages", "Traditional fire ceremony and mantra chanting at YogaGarhi Ashram")} fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
             </div>
             <div className="aspect-square rounded-2xl overflow-hidden relative">
-              <Image src={seatedMeditation} alt="Seated meditation and mindfulness practice in tropical Bali nature" fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
+              <Image src={seatedMeditation} alt={tx("pages", "Seated meditation and mindfulness practice in tropical Bali nature")} fill sizes="(max-width: 768px) 100vw, 25vw"  className="object-cover hover:scale-105 transition-transform duration-500" />
             </div>
           </div>
 

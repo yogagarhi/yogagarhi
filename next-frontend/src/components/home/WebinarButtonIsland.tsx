@@ -1,11 +1,13 @@
 "use client";
 import { useState } from "react";
 import { useLocale } from "next-intl";
+import { useIdText } from "#id-text";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/lazy-dialog";
 
 export default function WebinarButtonIsland() {
   const locale = useLocale();
+  const tx = useIdText();
   const [showWebinarDialog, setShowWebinarDialog] = useState(false);
   const [showWebinarThankYou, setShowWebinarThankYou] = useState(false);
   const [webinarForm, setWebinarForm] = useState({
@@ -45,7 +47,7 @@ export default function WebinarButtonIsland() {
       }
     } catch (error) {
       console.error(error);
-      alert("Something went wrong. Please try again.");
+      alert(tx("forms", "Something went wrong. Please try again."));
     } finally {
       setIsSubmitting(false);
     }
@@ -56,16 +58,16 @@ export default function WebinarButtonIsland() {
       <Dialog open={showWebinarDialog} onOpenChange={setShowWebinarDialog}>
         <DialogTrigger asChild>
           <Button size="lg" className="bg-primary-foreground text-foreground hover:bg-primary-foreground/90">
-            Register for Free Webinar
+            {tx("forms", "Register for Free Webinar")}
           </Button>
         </DialogTrigger>
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
             <DialogTitle className="font-heading text-2xl text-center">
-              Register for Free Webinar
+              {tx("forms", "Register for Free Webinar")}
             </DialogTitle>
             <DialogDescription className="text-center text-muted-foreground text-sm">
-              Fill in your details to join our live orientation session
+              {tx("forms", "Fill in your details to join our live orientation session")}
             </DialogDescription>
           </DialogHeader>
           <form onSubmit={handleSubmit} className="space-y-4 pt-4">
@@ -73,13 +75,13 @@ export default function WebinarButtonIsland() {
             {/* Name */}
             <div>
               <label htmlFor="webinar-name" className="text-sm font-medium text-foreground mb-1 block">
-                Full Name <span className="text-destructive">*</span>
+                {tx("forms", "Full Name") + " "}<span className="text-destructive">*</span>
               </label>
               <input
                 id="webinar-name"
                 type="text"
-                placeholder="Enter your full name"
-                aria-label="Full Name"
+                placeholder={tx("forms", "Enter your full name")}
+                aria-label={tx("forms", "Full Name")}
                 required
                 value={webinarForm.name}
                 onChange={(e) => setWebinarForm(prev => ({ ...prev, name: e.target.value }))}
@@ -90,13 +92,13 @@ export default function WebinarButtonIsland() {
             {/* Email */}
             <div>
               <label htmlFor="webinar-email" className="text-sm font-medium text-foreground mb-1 block">
-                Email Address <span className="text-destructive">*</span>
+                {tx("forms", "Email Address") + " "}<span className="text-destructive">*</span>
               </label>
               <input
                 id="webinar-email"
                 type="email"
-                placeholder="Enter your email"
-                aria-label="Email Address"
+                placeholder={tx("forms", "Enter your email")}
+                aria-label={tx("forms", "Email Address")}
                 required
                 value={webinarForm.email}
                 onChange={(e) => setWebinarForm(prev => ({ ...prev, email: e.target.value }))}
@@ -107,56 +109,56 @@ export default function WebinarButtonIsland() {
             {/* Timezone */}
             <div>
               <label htmlFor="webinar-timezone" className="text-sm font-medium text-foreground mb-1 block">
-                Your Timezone <span className="text-destructive">*</span>
+                {tx("forms", "Your Timezone") + " "}<span className="text-destructive">*</span>
               </label>
               <select
                 id="webinar-timezone"
-                aria-label="Your Timezone"
+                aria-label={tx("forms", "Your Timezone")}
                 required
                 value={webinarForm.timezone}
                 onChange={(e) => setWebinarForm(prev => ({ ...prev, timezone: e.target.value }))}
                 className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary"
               >
-                <option value="">Select your timezone</option>
-                <option value="UTC-12:00">(UTC-12:00) Baker Island</option>
-                <option value="UTC-11:00">(UTC-11:00) American Samoa</option>
-                <option value="UTC-10:00">(UTC-10:00) Hawaii</option>
-                <option value="UTC-09:00">(UTC-09:00) Alaska</option>
-                <option value="UTC-08:00">(UTC-08:00) Pacific Time (US & Canada)</option>
-                <option value="UTC-07:00">(UTC-07:00) Mountain Time (US & Canada)</option>
-                <option value="UTC-06:00">(UTC-06:00) Central Time (US & Canada)</option>
-                <option value="UTC-05:00">(UTC-05:00) Eastern Time (US & Canada)</option>
-                <option value="UTC-04:00">(UTC-04:00) Atlantic Time (Canada)</option>
-                <option value="UTC-03:00">(UTC-03:00) Buenos Aires, São Paulo</option>
-                <option value="UTC-02:00">(UTC-02:00) Mid-Atlantic</option>
-                <option value="UTC-01:00">(UTC-01:00) Azores</option>
-                <option value="UTC+00:00">(UTC+00:00) London, Dublin, Lisbon</option>
-                <option value="UTC+01:00">(UTC+01:00) Berlin, Paris, Rome, Madrid</option>
-                <option value="UTC+02:00">(UTC+02:00) Cairo, Athens, Istanbul</option>
-                <option value="UTC+03:00">(UTC+03:00) Moscow, Nairobi, Kuwait</option>
-                <option value="UTC+03:30">(UTC+03:30) Tehran</option>
-                <option value="UTC+04:00">(UTC+04:00) Dubai, Abu Dhabi</option>
-                <option value="UTC+04:30">(UTC+04:30) Kabul</option>
-                <option value="UTC+05:00">(UTC+05:00) Karachi, Tashkent</option>
-                <option value="UTC+05:30">(UTC+05:30) Mumbai, New Delhi, Kolkata</option>
-                <option value="UTC+05:45">(UTC+05:45) Kathmandu</option>
-                <option value="UTC+06:00">(UTC+06:00) Dhaka, Almaty</option>
-                <option value="UTC+06:30">(UTC+06:30) Yangon</option>
-                <option value="UTC+07:00">(UTC+07:00) Bangkok, Jakarta, Hanoi</option>
-                <option value="UTC+08:00">(UTC+08:00) Singapore, Kuala Lumpur, Bali</option>
-                <option value="UTC+09:00">(UTC+09:00) Tokyo, Seoul</option>
-                <option value="UTC+09:30">(UTC+09:30) Adelaide</option>
-                <option value="UTC+10:00">(UTC+10:00) Sydney, Melbourne</option>
-                <option value="UTC+11:00">(UTC+11:00) Solomon Islands</option>
-                <option value="UTC+12:00">(UTC+12:00) Auckland, Fiji</option>
-                <option value="UTC+13:00">(UTC+13:00) Samoa, Tonga</option>
+                <option value="">{tx("forms", "Select your timezone")}</option>
+                <option value="UTC-12:00">{tx("forms", "(UTC-12:00) Baker Island")}</option>
+                <option value="UTC-11:00">{tx("forms", "(UTC-11:00) American Samoa")}</option>
+                <option value="UTC-10:00">{tx("forms", "(UTC-10:00) Hawaii")}</option>
+                <option value="UTC-09:00">{tx("forms", "(UTC-09:00) Alaska")}</option>
+                <option value="UTC-08:00">{tx("forms", "(UTC-08:00) Pacific Time (US & Canada)")}</option>
+                <option value="UTC-07:00">{tx("forms", "(UTC-07:00) Mountain Time (US & Canada)")}</option>
+                <option value="UTC-06:00">{tx("forms", "(UTC-06:00) Central Time (US & Canada)")}</option>
+                <option value="UTC-05:00">{tx("forms", "(UTC-05:00) Eastern Time (US & Canada)")}</option>
+                <option value="UTC-04:00">{tx("forms", "(UTC-04:00) Atlantic Time (Canada)")}</option>
+                <option value="UTC-03:00">{tx("forms", "(UTC-03:00) Buenos Aires, São Paulo")}</option>
+                <option value="UTC-02:00">{tx("forms", "(UTC-02:00) Mid-Atlantic")}</option>
+                <option value="UTC-01:00">{tx("forms", "(UTC-01:00) Azores")}</option>
+                <option value="UTC+00:00">{tx("forms", "(UTC+00:00) London, Dublin, Lisbon")}</option>
+                <option value="UTC+01:00">{tx("forms", "(UTC+01:00) Berlin, Paris, Rome, Madrid")}</option>
+                <option value="UTC+02:00">{tx("forms", "(UTC+02:00) Cairo, Athens, Istanbul")}</option>
+                <option value="UTC+03:00">{tx("forms", "(UTC+03:00) Moscow, Nairobi, Kuwait")}</option>
+                <option value="UTC+03:30">{tx("forms", "(UTC+03:30) Tehran")}</option>
+                <option value="UTC+04:00">{tx("forms", "(UTC+04:00) Dubai, Abu Dhabi")}</option>
+                <option value="UTC+04:30">{tx("forms", "(UTC+04:30) Kabul")}</option>
+                <option value="UTC+05:00">{tx("forms", "(UTC+05:00) Karachi, Tashkent")}</option>
+                <option value="UTC+05:30">{tx("forms", "(UTC+05:30) Mumbai, New Delhi, Kolkata")}</option>
+                <option value="UTC+05:45">{tx("forms", "(UTC+05:45) Kathmandu")}</option>
+                <option value="UTC+06:00">{tx("forms", "(UTC+06:00) Dhaka, Almaty")}</option>
+                <option value="UTC+06:30">{tx("forms", "(UTC+06:30) Yangon")}</option>
+                <option value="UTC+07:00">{tx("forms", "(UTC+07:00) Bangkok, Jakarta, Hanoi")}</option>
+                <option value="UTC+08:00">{tx("forms", "(UTC+08:00) Singapore, Kuala Lumpur, Bali")}</option>
+                <option value="UTC+09:00">{tx("forms", "(UTC+09:00) Tokyo, Seoul")}</option>
+                <option value="UTC+09:30">{tx("forms", "(UTC+09:30) Adelaide")}</option>
+                <option value="UTC+10:00">{tx("forms", "(UTC+10:00) Sydney, Melbourne")}</option>
+                <option value="UTC+11:00">{tx("forms", "(UTC+11:00) Solomon Islands")}</option>
+                <option value="UTC+12:00">{tx("forms", "(UTC+12:00) Auckland, Fiji")}</option>
+                <option value="UTC+13:00">{tx("forms", "(UTC+13:00) Samoa, Tonga")}</option>
               </select>
             </div>
 
             {/* Preferred Date */}
             <div>
               <label className="text-sm font-medium text-foreground mb-1 block">
-                Preferred Date <span className="text-destructive">*</span>
+                {tx("forms", "Preferred Date") + " "}<span className="text-destructive">*</span>
               </label>
               <input
                 type="date"
@@ -170,7 +172,7 @@ export default function WebinarButtonIsland() {
             {/* Preferred Time */}
             <div>
               <label className="text-sm font-medium text-foreground mb-1 block">
-                Preferred Time <span className="text-destructive">*</span>
+                {tx("forms", "Preferred Time") + " "}<span className="text-destructive">*</span>
               </label>
               <select
                 required
@@ -178,10 +180,10 @@ export default function WebinarButtonIsland() {
                 onChange={(e) => setWebinarForm(prev => ({ ...prev, time: e.target.value }))}
                 className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary"
               >
-                <option value="">Select preferred time</option>
-                <option value="morning">Morning (8:00 AM - 12:00 PM)</option>
-                <option value="afternoon">Afternoon (12:00 PM - 4:00 PM)</option>
-                <option value="evening">Evening (4:00 PM - 8:00 PM)</option>
+                <option value="">{tx("forms", "Select preferred time")}</option>
+                <option value="morning">{tx("forms", "Morning (8:00 AM - 12:00 PM)")}</option>
+                <option value="afternoon">{tx("forms", "Afternoon (12:00 PM - 4:00 PM)")}</option>
+                <option value="evening">{tx("forms", "Evening (4:00 PM - 8:00 PM)")}</option>
               </select>
             </div>
 
@@ -191,11 +193,11 @@ export default function WebinarButtonIsland() {
               size="lg"
               disabled={!isWebinarFormComplete || isSubmitting}
             >
-              {isSubmitting ? "Registering..." : "Register Now"}
+              {isSubmitting ? tx("forms", "Registering...") : tx("forms", "Register Now")}
             </Button>
 
             <p className="text-xs text-center text-muted-foreground">
-              You'll receive a confirmation email with the webinar link
+              {tx("forms", "You'll receive a confirmation email with the webinar link")}
             </p>
           </form>
         </DialogContent>
@@ -217,15 +219,15 @@ export default function WebinarButtonIsland() {
             </div>
             <div>
               <DialogTitle className="font-heading text-2xl font-bold text-primary mb-2">
-                You're Registered! 🎉
+                {tx("forms", "You're Registered! 🎉")}
               </DialogTitle>
               <DialogDescription className="text-muted-foreground">
-                Thank you, <span className="font-medium text-foreground">{webinarForm.name}</span>! Your webinar registration is confirmed.
+                {tx("forms", "Thank you,") + " "}<span className="font-medium text-foreground">{webinarForm.name}</span>{"! " + tx("forms", "Your webinar registration is confirmed.")}
               </DialogDescription>
             </div>
             <div className="bg-secondary/50 rounded-lg p-4 text-sm text-muted-foreground space-y-2">
-              <p>📧 Confirmation sent to: <span className="font-medium text-foreground">{webinarForm.email}</span></p>
-              <p>📅 We'll send you the webinar link before your selected date.</p>
+              <p>{tx("forms", "📧 Confirmation sent to:") + " "}<span className="font-medium text-foreground">{webinarForm.email}</span></p>
+              <p>{tx("forms", "📅 We'll send you the webinar link before your selected date.")}</p>
             </div>
             <Button
               onClick={() => {
@@ -234,7 +236,7 @@ export default function WebinarButtonIsland() {
               }}
               className="w-full"
             >
-              Close
+              {tx("forms", "Close")}
             </Button>
           </div>
         </DialogContent>

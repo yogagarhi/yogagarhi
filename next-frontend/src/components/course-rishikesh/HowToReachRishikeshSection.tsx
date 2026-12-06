@@ -5,6 +5,7 @@ import { RISHIKESH_HOW_TO_REACH_INFO } from "@/constants/rishikeshCourseData";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
 import MapFacade from "@/components/common/MapFacade";
+import { useIdText } from "#id-text";
 
 interface HowToReachRishikeshSectionProps {
   locale?: string;
@@ -12,6 +13,7 @@ interface HowToReachRishikeshSectionProps {
 
 export default function HowToReachRishikeshSection({ locale }: HowToReachRishikeshSectionProps = {}) {
   const [activeTab, setActiveTab] = useState<"air" | "train" | "road">("air");
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -97,13 +99,13 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
                     </div>
                     <div>
                       <h3 className="font-heading font-bold text-base md:text-lg text-foreground">
-                        {item.title}
+                        {tx("course", item.title)}
                       </h3>
-                      <p className="text-xs font-semibold text-primary">{item.distance}</p>
+                      <p className="text-xs font-semibold text-primary">{tx("course", item.distance)}</p>
                     </div>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {item.description}
+                    {tx("course", item.description)}
                   </p>
                 </div>
               ))}
@@ -117,13 +119,13 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
                     </div>
                     <div>
                       <h3 className="font-heading font-bold text-base md:text-lg text-foreground">
-                        {item.title}
+                        {tx("course", item.title)}
                       </h3>
-                      <p className="text-xs font-semibold text-primary">{item.distance}</p>
+                      <p className="text-xs font-semibold text-primary">{tx("course", item.distance)}</p>
                     </div>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {item.description}
+                    {tx("course", item.description)}
                   </p>
                 </div>
               ))}
@@ -137,13 +139,13 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
                     </div>
                     <div>
                       <h3 className="font-heading font-bold text-base md:text-lg text-foreground">
-                        {item.title}
+                        {tx("course", item.title)}
                       </h3>
-                      <p className="text-xs font-semibold text-primary">{item.distance}</p>
+                      <p className="text-xs font-semibold text-primary">{tx("course", item.distance)}</p>
                     </div>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {item.description}
+                    {tx("course", item.description)}
                   </p>
                 </div>
               ))}
@@ -157,7 +159,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
               </div>
               <div>
                 <h3 className="font-heading text-lg md:text-xl font-bold text-foreground">
-                  {ui.taxiTitleRishikesh || "Estimated Taxi Fares to YogaGarhi Ashram"}
+                  {tx("course", ui.taxiTitleRishikesh || "Estimated Taxi Fares to YogaGarhi Ashram")}
                 </h3>
                 <p className="text-xs text-muted-foreground">{ui.taxiSubRishikesh || "Pre-negotiated standard driver rates to Tapovan"}</p>
               </div>
@@ -177,7 +179,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
                     <tr key={idx} className="hover:bg-muted/40 transition-colors">
                       <td className="py-3.5 px-4 font-semibold text-foreground flex items-center gap-2">
                         <Check className="w-4 h-4 text-primary shrink-0" />
-                        <span>{fare.route}</span>
+                        <span>{tx("course", fare.route)}</span>
                       </td>
                       <td className="py-3.5 px-4 font-bold text-primary">{fare.costUsd}</td>
                       <td className="py-3.5 px-4 font-bold text-foreground">{fare.costInr}</td>
@@ -196,7 +198,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
                 </p>
               </div>
               <a
-                href="https://wa.me/917895350563?text=Namaste!%20I%20would%20like%20to%20request%20airport%20pickup%20information%20for%20Rishikesh."
+                href={`https://wa.me/917895350563?text=${encodeURIComponent(tx("prefill", "Namaste! I would like to request airport pickup information for Rishikesh."))}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="shrink-0 px-4 py-2 bg-primary text-primary-foreground text-xs font-bold rounded-lg shadow-sm hover:opacity-90 transition-opacity flex items-center gap-1.5"
@@ -240,7 +242,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
                 </p>
                 <p className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                  <span><strong>{ui.visaB4Title || "Check-in Timing:"}</strong> {ui.visaB4Text || "Official ashram check-in is from 12:00 PM on the 1st of every batch, followed by an evening orientation circle and opening fire ceremony (Havan)."}</span>
+                  <span><strong>{tx("course", ui.visaB4Title || "Check-in Timing:")}</strong> {tx("course", ui.visaB4Text || "Official ashram check-in is from 12:00 PM on the 1st of every batch, followed by an evening orientation circle and opening fire ceremony (Havan).")}</span>
                 </p>
               </div>
             </div>
@@ -251,7 +253,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
             <div className="p-4 border-b border-border/80 flex items-center justify-between">
               <div className="flex items-center gap-2 text-xs font-bold text-foreground">
                 <MapPin className="w-4 h-4 text-primary" />
-                <span>YogaGarhi Ashram, Tapovan, Rishikesh 249192, Uttarakhand, India (30.1312, 78.3245)</span>
+                <span>{tx("course", "YogaGarhi Ashram, Tapovan, Rishikesh 249192, Uttarakhand, India (30.1312, 78.3245)")}</span>
               </div>
               <a
                 href="https://maps.google.com/?q=30.1312,78.3245"
@@ -264,7 +266,7 @@ export default function HowToReachRishikeshSection({ locale }: HowToReachRishike
               </a>
             </div>
             <MapFacade
-              title="YogaGarhi Ashram Tapovan Rishikesh Google Map"
+              title={tx("course", "YogaGarhi Ashram Tapovan Rishikesh Google Map")}
               src="https://maps.google.com/maps?q=30.1312,78.3245&hl=en&z=15&output=embed"
               heightClass="h-72 md:h-80"
               addressLabel="YogaGarhi Ashram, Tapovan, Rishikesh"

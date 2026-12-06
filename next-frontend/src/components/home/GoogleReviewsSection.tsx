@@ -2,9 +2,11 @@ import Link from "next/link";
 import { googleReviews } from "@/constants/googleReviews";
 import { GoogleReviewCard } from "./GoogleReviewCard";
 import { useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 export default function GoogleReviewsSection() {
   const t = useTranslations("home.googleReviews");
+  const tx = useIdText();
   return (
     <section
       className="py-16 md:py-20 bg-gradient-to-b from-background via-secondary/5 to-background relative overflow-hidden"
@@ -26,7 +28,7 @@ export default function GoogleReviewsSection() {
             <svg className="h-4 w-[92px]" viewBox="0 0 116 20">
               <use href="#icon-5-stars" />
             </svg>
-            <span className="text-muted-foreground text-xs border-l border-border pl-2">100+ Reviews</span>
+            <span className="text-muted-foreground text-xs border-l border-border pl-2">{tx("reviews", "100+ Reviews")}</span>
           </div>
 
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-3">

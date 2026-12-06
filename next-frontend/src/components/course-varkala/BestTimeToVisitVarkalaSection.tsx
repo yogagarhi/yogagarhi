@@ -4,12 +4,14 @@ import { Calendar, Sun, CloudRain, Sparkles, Thermometer } from "lucide-react";
 import { VARKALA_SEASONS } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
+import { useIdText } from "#id-text";
 
 interface BestTimeToVisitVarkalaSectionProps {
   locale?: string;
 }
 
 export default function BestTimeToVisitVarkalaSection({ locale }: BestTimeToVisitVarkalaSectionProps = {}) {
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -52,7 +54,7 @@ export default function BestTimeToVisitVarkalaSection({ locale }: BestTimeToVisi
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <span className={`px-2.5 py-1 rounded-full text-xs font-bold border ${season.badgeColor}`}>
-                      {season.badge}
+                      {tx("course", season.badge)}
                     </span>
                     <span className="text-xs font-semibold text-muted-foreground flex items-center gap-1">
                       <Thermometer className="w-3.5 h-3.5 text-primary" />
@@ -61,14 +63,14 @@ export default function BestTimeToVisitVarkalaSection({ locale }: BestTimeToVisi
                   </div>
 
                   <h3 className="font-heading text-xl font-bold text-foreground mb-1">
-                    {season.period}
+                    {tx("course", season.period)}
                   </h3>
                   <p className="text-xs font-bold text-primary mb-3">
-                    {season.climate}
+                    {tx("course", season.climate)}
                   </p>
 
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {season.description}
+                    {tx("course", season.description)}
                   </p>
                 </div>
 

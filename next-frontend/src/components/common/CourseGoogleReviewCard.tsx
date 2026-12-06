@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Star } from "lucide-react";
+import { useIdText } from "#id-text";
 
 export interface CourseGoogleReview {
   name: string;
@@ -14,6 +15,7 @@ export interface CourseGoogleReview {
 
 export default function CourseGoogleReviewCard({ review }: { review: CourseGoogleReview }) {
   const [expanded, setExpanded] = useState(false);
+  const tx = useIdText();
   const isLongText = review.text.length > 120;
 
   return (
@@ -24,7 +26,7 @@ export default function CourseGoogleReviewCard({ review }: { review: CourseGoogl
         </div>
         <div className="flex-1 min-w-0">
           <h3 className="font-medium text-foreground text-sm">{review.name}</h3>
-          <p className="text-xs text-muted-foreground">{review.location}</p>
+          <p className="text-xs text-muted-foreground">{tx("reviews", review.location)}</p>
         </div>
         <svg className="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24">
           <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
@@ -40,11 +42,11 @@ export default function CourseGoogleReviewCard({ review }: { review: CourseGoogl
             <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
           ))}
         </div>
-        <span className="text-xs text-muted-foreground">{review.date}</span>
+        <span className="text-xs text-muted-foreground">{tx("reviews", review.date)}</span>
       </div>
 
       <p className={`text-sm text-muted-foreground leading-relaxed ${!expanded && isLongText ? 'line-clamp-4' : ''}`}>
-        {review.text}
+        {tx("reviews", review.text)}
       </p>
       {isLongText && (
         <button
@@ -52,7 +54,7 @@ export default function CourseGoogleReviewCard({ review }: { review: CourseGoogl
           onClick={() => setExpanded(!expanded)}
           className="text-sm text-primary hover:text-primary/80 font-medium mt-2 transition-colors"
         >
-          {expanded ? "Read less" : "Read more"}
+          {expanded ? tx("reviews", "Read less") : tx("reviews", "Read more")}
         </button>
       )}
     </div>

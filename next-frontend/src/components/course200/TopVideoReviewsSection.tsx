@@ -3,6 +3,7 @@ import { Video, Calendar, Star } from "lucide-react";
 import CourseVideoFacade from "@/components/common/CourseVideoFacade";
 import { Button } from "@/components/ui/button";
 import { useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 interface TopVideoReviewsSectionProps {
   onBookCall: () => void;
@@ -10,6 +11,7 @@ interface TopVideoReviewsSectionProps {
 
 export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSectionProps) {
   const t = useTranslations("course200");
+  const tx = useIdText();
   const reviews = [
     {
       id: "OGmWr_aC4WA",
@@ -70,7 +72,7 @@ export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSe
                 <div className="relative aspect-video w-full bg-black">
                   <CourseVideoFacade
                     youtubeVideoId={rev.id}
-                    title={`${rev.name} - YogaGarhi 200 Hour Graduate Review`}
+                    title={tx("reviews", "{name} - YogaGarhi 200 Hour Graduate Review", { name: rev.name })}
                   />
                 </div>
 
@@ -83,7 +85,7 @@ export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSe
                       ))}
                     </div>
                     <p className="text-base md:text-[17px] text-muted-foreground italic leading-[1.65] max-w-[70ch]">
-                      &ldquo;{rev.quote}&rdquo;
+                      &ldquo;{tx("reviews", rev.quote)}&rdquo;
                     </p>
                   </div>
 
@@ -93,7 +95,7 @@ export default function TopVideoReviewsSection({ onBookCall }: TopVideoReviewsSe
                         {rev.name}
                       </h3>
                       <p className="text-sm text-muted-foreground">
-                        {rev.country} • {rev.role}
+                        {tx("reviews", rev.country)} • {tx("reviews", rev.role)}
                       </p>
                     </div>
                     <span className="text-sm uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-full bg-green-500/10 text-green-800 border border-green-600/20">

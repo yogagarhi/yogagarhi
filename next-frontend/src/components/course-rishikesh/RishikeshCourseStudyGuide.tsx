@@ -2,12 +2,14 @@ import React from "react";
 import { BookOpen, Brain, Activity, HeartHandshake, Compass, CheckCircle2, Clock } from "lucide-react";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
+import { useIdText } from "#id-text";
 
 interface RishikeshCourseStudyGuideProps {
   locale?: string;
 }
 
 export default function RishikeshCourseStudyGuide({ locale }: RishikeshCourseStudyGuideProps = {}) {
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -66,7 +68,7 @@ export default function RishikeshCourseStudyGuide({ locale }: RishikeshCourseStu
                         {mod.subtitle}
                       </p>
                       <p className="text-sm md:text-base text-muted-foreground leading-relaxed pt-2">
-                        {mod.description}
+                        {tx("course", mod.description)}
                       </p>
                     </div>
                   </div>
@@ -101,7 +103,7 @@ export default function RishikeshCourseStudyGuide({ locale }: RishikeshCourseStu
                       {item.title}
                     </h4>
                     <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
-                      {item.description}
+                      {tx("course", item.description)}
                     </p>
                   </div>
                   <div className="mt-4 pt-3 border-t border-border/50 flex items-center gap-1.5 text-[11px] font-semibold text-muted-foreground">

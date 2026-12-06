@@ -1,3 +1,4 @@
+import { idText, withIdText } from "#id-text";
 import { pickLocaleRecords } from "@/lib/locale-records/server";
 import { LOCALE_RECORDS_KEY } from "@/lib/locale-records/types";
 import { Metadata } from "next";
@@ -19,6 +20,7 @@ export async function generateMetadata({
     params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
     const { locale } = await params;
+    const tx = idText(locale);
     let messages: any;
     try {
         messages = (await import(`@/messages/${locale}.json`)).default;
@@ -71,10 +73,10 @@ export async function generateMetadata({
         };
     }
 
-    const title = messages.course300Rishikesh?.metaTitle || "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi";
+    const title = messages.course300Rishikesh?.metaTitle || tx("meta", "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi");
     const description =
         messages.course300Rishikesh?.metaDesc ||
-        "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now.";
+        tx("meta", "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now.");
     const url = `https://www.yogagarhi.com/${locale}/300-hour-yoga-teacher-training-in-rishikesh`;
 
     return applyQualityGate({
@@ -124,6 +126,7 @@ export default async function Page({
     params: Promise<{ locale: string }>;
 }) {
     const { locale } = await params;
+    const tx = idText(locale);
     setRequestLocale(locale);
 
     let messages: any;
@@ -205,10 +208,10 @@ export default async function Page({
         "@type": "Course",
         "name": isEn
             ? "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi"
-            : messages.course300Rishikesh?.metaTitle || "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi",
+            : messages.course300Rishikesh?.metaTitle || tx("jsonld", "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi"),
         "description": isEn
             ? "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now."
-            : messages.course300Rishikesh?.metaDesc || "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now.",
+            : messages.course300Rishikesh?.metaDesc || tx("jsonld", "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now."),
         "inLanguage": "en",
         "provider": {
             "@type": "Organization",
@@ -217,9 +220,9 @@ export default async function Page({
         },
         "audience": {
             "@type": "Audience",
-            "audienceType": "Certified 200-Hour Yoga Teachers"
+            "audienceType": tx("jsonld", "Certified 200-Hour Yoga Teachers")
         },
-        "coursePrerequisites": "200-Hour Yoga Teacher Training (RYT 200) certification required",
+        "coursePrerequisites": tx("jsonld", "200-Hour Yoga Teacher Training (RYT 200) certification required"),
         ...(courseInstances.length > 0 ? { "hasCourseInstance": courseInstances } : {}),
         "offers": {
             "@type": "Offer",
@@ -228,7 +231,7 @@ export default async function Page({
             "availability": "https://schema.org/PreOrder",
             "url": pageUrl
         },
-        "educationalCredentialAwarded": "300-Hour Certificate of Completion from YogaGarhi"
+        "educationalCredentialAwarded": tx("jsonld", "300-Hour Certificate of Completion from YogaGarhi")
     };
 
     /* =========================
@@ -240,10 +243,10 @@ export default async function Page({
         "@type": "FAQPage",
         "mainEntity": RISHIKESH_FAQS_300_HOUR.map((faq) => ({
             "@type": "Question",
-            "name": faq.question,
+            "name": tx("jsonld", faq.question),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": faq.answer
+                "text": tx("jsonld", faq.answer)
             }
         }))
     };
@@ -255,13 +258,13 @@ export default async function Page({
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": "Home",
+                "name": tx("jsonld", "Home"),
                 "item": "https://www.yogagarhi.com"
             },
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "300 Hour Yoga Teacher Training in Rishikesh",
+                "name": tx("jsonld", "300 Hour Yoga Teacher Training in Rishikesh"),
                 "item": pageUrl
             }
         ]
@@ -311,7 +314,7 @@ export default async function Page({
                 fetchPriority="high"
             />
 
-            <NextIntlClientProvider locale={locale} messages={courseClientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(courseClientMessages, locale)}>
                 <Course300HourRishikesh
                     locale={locale}
                     initialBatches={filterUpcomingBatches(BATCHES_300_HOUR_RISHIKESH)}

@@ -5,6 +5,7 @@ import { ArrowRight, Clock, Award, MapPin, Sparkles } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
+import { useIdText } from "#id-text";
 
 const rishikeshSurroundings = getCloudinaryImage("rishikesh-surroundings.png");
 const groupPose = getCloudinaryImage("group-pose.png");
@@ -17,6 +18,7 @@ interface ExploreMoreCoursesSectionProps {
 }
 
 export default function ExploreMoreCoursesSection({ currentCourse = "200-rishikesh", locale }: ExploreMoreCoursesSectionProps) {
+  const tx = useIdText();
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -121,7 +123,7 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
                   <div className="relative h-48 w-full overflow-hidden">
                     <Image
                       src={course.image}
-                      alt={course.title}
+                      alt={tx("course", course.title)}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                       sizes="(max-width: 768px) 100vw, 33vw"
@@ -141,21 +143,21 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
                       <span>•</span>
                       <span className="flex items-center gap-1">
                         <Clock className="w-3.5 h-3.5 text-primary" />
-                        {course.duration.split("(")[0]}
+                        {tx("course", course.duration).split("(")[0]}
                       </span>
                     </div>
 
                     <h3 className="font-heading text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors line-clamp-2">
-                      {course.title}
+                      {tx("course", course.title)}
                     </h3>
 
                     <p className="text-xs font-semibold text-primary uppercase tracking-wider mb-3 flex items-center gap-1">
                       <Award className="w-3.5 h-3.5" />
-                      {course.certification}
+                      {tx("course", course.certification)}
                     </p>
 
                     <p className="text-sm text-muted-foreground line-clamp-3 leading-relaxed">
-                      {course.description}
+                      {tx("course", course.description)}
                     </p>
                   </div>
                 </div>

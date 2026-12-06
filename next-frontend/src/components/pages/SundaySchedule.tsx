@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { useEnrollment } from "@/components/EnrollmentDialog";
 import ReadyToBeginSection from "@/components/home/ReadyToBeginSection";
 import { useLocale, useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 import { getCloudinaryImage } from "@/utils/cloudinary";
 
@@ -29,6 +30,7 @@ export default function SundaySchedule() {
     const { setShowEnrollDialog } = useEnrollment();
     const t = useTranslations("sundaySchedule");
     const locale = useLocale();
+    const tx = useIdText();
 
     const [selectedImageIndex, setSelectedImageIndex] = useState<{ [key: string]: number }>({
         "sunday-1": 0,
@@ -167,7 +169,7 @@ export default function SundaySchedule() {
                                             >
                                                 <Image
                                                     src={img}
-                                                    alt={`View ${i + 1}`}
+                                                    alt={tx("pages", "View {n}", { n: i + 1 })}
                                                     fill
                                                     sizes="(max-width: 768px) 33vw, 150px"
                                                     className="object-cover"

@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Metadata } from "next";
 import Gallery from "@/components/pages/Gallery";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
@@ -27,7 +28,7 @@ export async function generateMetadata({
             absolute: `${title} | YogaGarhi`,
         },
         description,
-        keywords: "yoga training photos, YTTC gallery, yoga ashram pictures, Bali yoga images, Ubud retreat photos",
+        keywords: idText(locale)("meta", "yoga training photos, YTTC gallery, yoga ashram pictures, Bali yoga images, Ubud retreat photos"),
         alternates: {
             canonical: url,
             languages: getReviewedHreflang("/gallery"),
@@ -68,6 +69,7 @@ export default async function GalleryPage({
         },
     };
 
+    const tx = idText(locale);
     return (
         <>
             <script
@@ -80,20 +82,20 @@ export default async function GalleryPage({
                             {
                                 "@type": "ListItem",
                                 "position": 1,
-                                "name": "Home",
+                                "name": tx("jsonld", "Home"),
                                 "item": "https://www.yogagarhi.com"
                             },
                             {
                                 "@type": "ListItem",
                                 "position": 2,
-                                "name": "Gallery",
+                                "name": tx("jsonld", "Gallery"),
                                 "item": "https://www.yogagarhi.com/gallery"
                             }
                         ]
                     })
                 }}
             />
-            <NextIntlClientProvider locale={locale} messages={clientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(clientMessages, locale)}>
                 <Gallery />
             </NextIntlClientProvider>
         </>

@@ -1,3 +1,4 @@
+import { withIdText } from "#id-text";
 import { Metadata } from "next";
 import Blog from "@/components/pages/Blog";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
@@ -86,7 +87,7 @@ export default async function BlogPage({
                     })
                 }}
             />
-            <NextIntlClientProvider locale={locale} messages={blogMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(blogMessages, locale)}>
                 <Blog locale={locale} />
             </NextIntlClientProvider>
         </>

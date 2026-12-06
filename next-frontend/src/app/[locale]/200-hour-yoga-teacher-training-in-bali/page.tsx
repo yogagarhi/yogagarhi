@@ -1,3 +1,4 @@
+import { idText, withIdText } from "#id-text";
 import { pickLocaleRecords } from "@/lib/locale-records/server";
 import { LOCALE_RECORDS_KEY } from "@/lib/locale-records/types";
 import { Metadata } from "next";
@@ -35,10 +36,11 @@ export async function generateMetadata({
     }
 
     if (locale !== "en") {
-        const title = messages.course200?.metaTitle || "200 Hour Yoga Teacher Training Bali – 24 Days, from $999 | YogaGarhi";
+        const tx = idText(locale);
+        const title = messages.course200?.metaTitle || tx("meta", "200 Hour Yoga Teacher Training Bali – 24 Days, from $999 | YogaGarhi");
         const description =
             messages.course200?.metaDesc ||
-            "24-day Yoga Alliance RYT 200 course near Ubud, Bali. Small groups of 8–10, Hatha, Vinyasa & Ashtanga, 1-year mentorship. 5★ on Google. From $999.";
+            tx("meta", "24-day Yoga Alliance RYT 200 course near Ubud, Bali. Small groups of 8–10, Hatha, Vinyasa & Ashtanga, 1-year mentorship. 5★ on Google. From $999.");
         const url = `https://www.yogagarhi.com/${locale}/200-hour-yoga-teacher-training-in-bali`;
 
         return applyQualityGate({
@@ -140,6 +142,7 @@ export default async function Page({
 }) {
     const { locale } = await params;
     setRequestLocale(locale);
+    const tx = idText(locale);
 
     const messages: any = await getMessages();
     const courseClientMessages = {
@@ -176,10 +179,10 @@ export default async function Page({
         "@type": "Article",
         "headline": isEn
             ? "200 Hour Yoga Teacher Training in Bali | Yogagarhi"
-            : messages.course200?.metaTitle || "200 Hour Yoga Teacher Training in Bali | Yogagarhi",
+            : messages.course200?.metaTitle || tx("jsonld", "200 Hour Yoga Teacher Training in Bali | Yogagarhi"),
         "description": isEn
             ? "Join our residential 200 Hour Yoga Teacher Training in Bali, a Yoga Alliance RYT 200 course offering authentic yoga, asana, pranayama, and meditation."
-            : messages.course200?.metaDesc || "Join our residential 200 Hour Yoga Teacher Training in Bali, a Yoga Alliance RYT 200 course offering authentic yoga, asana, pranayama, and meditation.",
+            : messages.course200?.metaDesc || tx("jsonld", "Join our residential 200 Hour Yoga Teacher Training in Bali, a Yoga Alliance RYT 200 course offering authentic yoga, asana, pranayama, and meditation."),
         "inLanguage": isEn ? "en" : locale,
         "image": "https://www.yogagarhi.com/og-image.jpg",
         "author": {
@@ -204,14 +207,14 @@ export default async function Page({
     const courseSchema = {
         "@context": "https://schema.org",
         "@type": "Course",
-        "name": locale === "it" ? "Corso di Formazione Insegnanti Yoga 200 Ore a Bali" : "200 Hour Yoga Teacher Training in Bali",
+        "name": locale === "it" ? "Corso di Formazione Insegnanti Yoga 200 Ore a Bali" : tx("jsonld", "200 Hour Yoga Teacher Training in Bali"),
         "description": locale === "it"
             ? "Corso residenziale intensivo di 24 giorni certificato Yoga Alliance RYT 200 a Gianyar, Bali, che comprende Hatha autentico, Vinyasa, Ashtanga, pranayama, meditazione, filosofia, anatomia e metodologia didattica."
-            : "Comprehensive 24-day Yoga Alliance RYT 200 residential course in Gianyar, Bali covering authentic Hatha, Vinyasa, Ashtanga, pranayama, meditation, philosophy, anatomy, and teaching methodology.",
+            : tx("jsonld", "Comprehensive 24-day Yoga Alliance RYT 200 residential course in Gianyar, Bali covering authentic Hatha, Vinyasa, Ashtanga, pranayama, meditation, philosophy, anatomy, and teaching methodology."),
         "inLanguage": locale === "it" ? "it" : "en",
         "educationalCredentialAwarded": locale === "it"
             ? "Certificazione Yoga Alliance RYT 200"
-            : "RYT 200 Yoga Alliance Certification",
+            : tx("jsonld", "RYT 200 Yoga Alliance Certification"),
         "provider": {
             "@type": "Organization",
             "name": "YogaGarhi",
@@ -219,11 +222,11 @@ export default async function Page({
         },
         "audience": {
             "@type": "Audience",
-            "audienceType": locale === "it" ? "Praticanti di yoga da principianti a intermedi" : "Beginner to intermediate yoga practitioners"
+            "audienceType": locale === "it" ? "Praticanti di yoga da principianti a intermedi" : tx("jsonld", "Beginner to intermediate yoga practitioners")
         },
         "coursePrerequisites": locale === "it"
             ? "Pratica yoga di base consigliata ma non obbligatoria"
-            : "Basic yoga practice recommended but not mandatory",
+            : tx("jsonld", "Basic yoga practice recommended but not mandatory"),
         "hasCourseInstance": initialBatches.map((batch) => ({
             "@type": "CourseInstance",
             "courseMode": "onsite",
@@ -251,7 +254,7 @@ export default async function Page({
         })),
         "offers": bali200.prices.map((pkg) => ({
             "@type": "Offer",
-            "name": `${pkg.name} Package`,
+            "name": tx("jsonld", `${pkg.name} Package`),
             "price": (isSaleLive() ? pkg.sale : pkg.original).toString(),
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
@@ -266,14 +269,14 @@ export default async function Page({
     const eventSchemas = initialBatches.map((batch) => ({
         "@context": "https://schema.org",
         "@type": "Event",
-        "name": locale === "it" ? `Corso Insegnanti Yoga 200 Ore Bali - ${batch.date}` : `200 Hour Yoga Teacher Training Bali - ${batch.date}`,
+        "name": locale === "it" ? `Corso Insegnanti Yoga 200 Ore Bali - ${batch.date}` : tx("jsonld", "200 Hour Yoga Teacher Training Bali - {date}", { date: tx("course", batch.date) }),
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "location": {
             "@type": "Place",
-            "name": "YogaGarhi Bali Campus",
+            "name": tx("jsonld", "YogaGarhi Bali Campus"),
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Ds Madangan Kaja, Desa Petak, Petak Kaja",
@@ -324,13 +327,13 @@ export default async function Page({
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": "Home",
+                "name": tx("jsonld", "Home"),
                 "item": "https://www.yogagarhi.com"
             },
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": locale === "it" ? "Corso Insegnanti Yoga 200 Ore a Bali" : "200 Hour Yoga Teacher Training in Bali",
+                "name": locale === "it" ? "Corso Insegnanti Yoga 200 Ore a Bali" : tx("jsonld", "200 Hour Yoga Teacher Training in Bali"),
                 "item": pageUrl
             }
         ]
@@ -346,7 +349,7 @@ export default async function Page({
         "name": "YogaGarhi Bali",
         "description": locale === "it"
             ? "Scuola residenziale per insegnanti di yoga certificata Yoga Alliance a Gianyar, Bali."
-            : "Yoga Alliance certified residential Yoga Teacher Training School in Gianyar, Bali.",
+            : tx("jsonld", "Yoga Alliance certified residential Yoga Teacher Training School in Gianyar, Bali."),
         "image": "https://www.yogagarhi.com/logo.png",
         "url": pageUrl,
         "telephone": "+917895350563",
@@ -434,7 +437,7 @@ export default async function Page({
                 }}
             />
 
-            <NextIntlClientProvider locale={locale} messages={courseClientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(courseClientMessages, locale)}>
                 <Course200Hour
                     initialBatches={initialBatches}
                     syllabusSlot={<CourseSyllabusDetails courseKey="200-hour" />}

@@ -6,6 +6,7 @@ import { useEnrollment } from "@/components/EnrollmentDialog";
 import ReadyToBeginSection from "@/components/home/ReadyToBeginSection";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
@@ -103,6 +104,7 @@ function TeacherCard({ teacher, t }: { teacher: Teacher; t: any }) {
 export default function AboutTeachers() {
   const { setShowEnrollDialog } = useEnrollment();
   const t = useTranslations("teachers");
+  const tx = useIdText();
   const sectionRef = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
   const [founderExpanded, setFounderExpanded] = useState(false);
@@ -126,7 +128,7 @@ export default function AboutTeachers() {
 
   const founderAchievements = [
     { icon: Users, label: t("achieveStudents") },
-    { icon: Award, label: t("achieveCert") },
+    { icon: Award, label: tx("pages", t("achieveCert")) },
     { icon: Clock, label: t("achieveExp") },
     { icon: Heart, label: t("achieveSpec") },
   ];
@@ -197,11 +199,11 @@ export default function AboutTeachers() {
     },
     {
       name: "Gaurav",
-      role: t("gauravRole"),
+      role: tx("pages", t("gauravRole")),
       image: gauravJiImg,
-      shortDesc: t("gauravShort"),
-      fullDesc: t("gauravFull"),
-      specialties: [t("gauravSpec1"), t("gauravSpec2"), t("gauravSpec3")],
+      shortDesc: tx("pages", t("gauravShort")),
+      fullDesc: tx("pages", t("gauravFull")),
+      specialties: [tx("pages", t("gauravSpec1")), tx("pages", t("gauravSpec2")), tx("pages", t("gauravSpec3"))],
     },
   ];
 
@@ -212,7 +214,7 @@ export default function AboutTeachers() {
         <div className="absolute inset-0">
           <Image
             src={heroImage}
-            alt="Hero Background"
+            alt={tx("pages", "Hero Background")}
             fill sizes="100vw" 
             className="object-cover"
             priority
@@ -264,7 +266,7 @@ export default function AboutTeachers() {
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                   <Image
                     src={sachinJiImg}
-                    alt="Yogacharya Sachin - Founder of YogaGarhi"
+                    alt={tx("pages", "Yogacharya Sachin - Founder of YogaGarhi")}
                     width={864}
                     height={1184}
                     sizes="(max-width: 1024px) 100vw, 50vw"

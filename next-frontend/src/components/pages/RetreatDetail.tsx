@@ -36,6 +36,7 @@ import { getCloudinaryUrl } from "@/utils/cloudinary";
 import { RETREAT_EXTRA_UI } from "@/constants/courseSectionsTranslations";
 import { getRetreatUI, getLocalizedRoomFeature, getLocalizedRoomType, getLocalizedScheduleActivity } from "@/constants/retreatUiTranslations";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
+import { idText } from "#id-text";
 
 interface RetreatDetailProps {
   retreat: RetreatPackage;
@@ -134,6 +135,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
   const linkPrefix = isEn ? "" : `/${currentLocale}`;
   const extraUI = isEn ? RETREAT_EXTRA_UI.en : (RETREAT_EXTRA_UI[currentLocale] || RETREAT_EXTRA_UI.en);
   const retreatUI = getRetreatUI(currentLocale);
+  const tx = idText(currentLocale);
 
   const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
   const pkg = !isEn && messages?.packages ? messages.packages[retreatKey] : null;
@@ -175,9 +177,9 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
     "@graph": [
       {
         "@type": "TouristTrip",
-        "name": retreat.title,
-        "description": retreat.seoDescription,
-        "touristType": ["Yoga Enthusiast", "Wellness Traveler", "Solo Traveler"],
+        "name": tx("jsonld", retreat.title),
+        "description": tx("jsonld", retreat.seoDescription),
+        "touristType": [tx("jsonld", "Yoga Enthusiast"), tx("jsonld", "Wellness Traveler"), tx("jsonld", "Solo Traveler")],
         "provider": {
           "@type": "Organization",
           "@id": "https://www.yogagarhi.com/#organization",
@@ -199,8 +201,8 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           "itemListElement": retreat.schedule.map((item, index) => ({
             "@type": "ListItem",
             "position": index + 1,
-            "name": `${item.time} - ${item.activity}`,
-            "description": item.description
+            "name": tx("jsonld", `${item.time} - ${item.activity}`),
+            "description": tx("jsonld", item.description)
           }))
         }
       },
@@ -210,13 +212,13 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": tx("jsonld", "Home"),
             "item": isEn ? "https://www.yogagarhi.com" : `https://www.yogagarhi.com/${currentLocale}`
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Retreats",
+            "name": tx("jsonld", "Retreats"),
             "item": isEn ? "https://www.yogagarhi.com/retreat" : `https://www.yogagarhi.com/${currentLocale}/retreat`
           },
           {
@@ -228,7 +230,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {
             "@type": "ListItem",
             "position": 4,
-            "name": `${retreat.durationDays} Days`,
+            "name": tx("jsonld", "{days} Days", { days: retreat.durationDays }),
             "item": isEn ? `https://www.yogagarhi.com/retreat/${retreat.locationKey}/${retreat.slug}` : `https://www.yogagarhi.com/${currentLocale}/retreat/${retreat.locationKey}/${retreat.slug}`
           }
         ]
@@ -237,10 +239,10 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
         "@type": "FAQPage",
         "mainEntity": retreat.faqs.map((faq) => ({
           "@type": "Question",
-          "name": faq.question,
+          "name": tx("jsonld", faq.question),
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": faq.answer
+            "text": tx("jsonld", faq.answer)
           }
         }))
       }
@@ -903,7 +905,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                     </p>
                     <div className="text-xs font-semibold text-stone-700 space-y-1">
                       {(isEn ? ["✓ King Bed or Twin Bed options", "✓ Semi-open Balinese hot shower bath", "✓ Peaceful jungle view patio"] : retreatUI.campusOneFeatures).map((f, fIdx) => (
-                        <div key={fIdx}>{f}</div>
+                        <div key={fIdx}>{tx("retreat", f)}</div>
                       ))}
                     </div>
                   </div>
@@ -916,7 +918,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                     </p>
                     <div className="text-xs font-semibold text-stone-700 space-y-1">
                       {(isEn ? ["✓ Direct swimming pool steps", "✓ Modern rainfall shower suite", "✓ Private sun deck and lounger area"] : retreatUI.campusTwoFeatures).map((f, fIdx) => (
-                        <div key={fIdx}>{f}</div>
+                        <div key={fIdx}>{tx("retreat", f)}</div>
                       ))}
                     </div>
                   </div>
@@ -1180,7 +1182,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                       : currentLocale === 'ru'
                       ? "Выберите подходящую продолжительность: 3-дневная перезагрузка, фирменный 7-дневный ретрит или глубокая 14-дневная трансформация."
                       : currentLocale === 'id'
-                      ? "Pilih durasi yang sesuai: reset akhir pekan 3 hari, peremajaan 7 hari, atau transformasi mendalam 14 hari."
+                      ? tx("retreat", "Pilih durasi yang sesuai: reset akhir pekan 3 hari, peremajaan 7 hari, atau transformasi mendalam 14 hari.")
                       : "Choose the timeframe that matches your life. Whether a quick 3-day weekend reset, our signature 7-day rejuvenation, or an immersive 14-day transformation.")}
               </p>
               <div className="flex flex-wrap gap-3">

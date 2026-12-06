@@ -1,5 +1,6 @@
 import StudentStoriesInteractiveIsland, { VideoTestimonial } from "./StudentStoriesInteractiveIsland";
 import { useTranslations, useLocale } from "next-intl";
+import { useIdText } from "#id-text";
 
 const videoTestimonials: VideoTestimonial[] = [
   { id: "OGmWr_aC4WA", name: "Fernanda", country: "Australia", quote: "Life-changing experience" },
@@ -26,10 +27,12 @@ interface StudentStoriesSectionProps {
 export default function StudentStoriesSection({ initialVisibleCount }: StudentStoriesSectionProps = {}) {
   const t = useTranslations("home.studentStories");
   const locale = useLocale();
+  const tx = useIdText();
 
   const activeVideos = videoTestimonials.map((v, i) => ({
     ...v,
-    quote: LOCALIZED_TESTIMONIAL_QUOTES[locale]?.[i] || v.quote
+    country: tx("reviews", v.country),
+    quote: LOCALIZED_TESTIMONIAL_QUOTES[locale]?.[i] || tx("reviews", v.quote)
   }));
   const extraContent = (
     <>
@@ -60,7 +63,7 @@ export default function StudentStoriesSection({ initialVisibleCount }: StudentSt
           <svg className="w-5 h-5 text-amber-500 fill-amber-500" viewBox="0 0 24 24">
             <use href="#icon-star" />
           </svg>
-          <span className="text-sm font-medium text-foreground">{locale === 'it' ? "Valutazione Google 5.0" : "5.0 Google Rating"}</span>
+          <span className="text-sm font-medium text-foreground">{locale === 'it' ? "Valutazione Google 5.0" : tx("reviews", "5.0 Google Rating")}</span>
         </div>
       </div>
 

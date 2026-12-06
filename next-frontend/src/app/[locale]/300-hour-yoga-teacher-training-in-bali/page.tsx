@@ -1,3 +1,4 @@
+import { idText, withIdText } from "#id-text";
 import { pickLocaleRecords } from "@/lib/locale-records/server";
 import { LOCALE_RECORDS_KEY } from "@/lib/locale-records/types";
 import { Metadata } from "next";
@@ -25,6 +26,7 @@ export async function generateMetadata({
     } catch (e) {
         messages = (await import(`@/messages/en.json`)).default;
     }
+    const tx = idText(locale);
 
     if (locale === "en") {
         const title = "300 Hour Yoga Teacher Training in Bali | Advanced YTT | YogaGarhi";
@@ -66,10 +68,10 @@ export async function generateMetadata({
         };
     }
 
-    const title = messages.course300?.metaTitle || "300 Hour Yoga Teacher Training Bali – Advanced Immersion | YogaGarhi";
+    const title = messages.course300?.metaTitle || tx("meta", "300 Hour Yoga Teacher Training Bali – Advanced Immersion | YogaGarhi");
     const description =
         messages.course300?.metaDesc ||
-        "28-day advanced 300-hour training near Ubud, Bali for RYT 200 graduates. Deepen teaching, philosophy & therapeutic yoga. Small groups of 8–10.";
+        tx("meta", "28-day advanced 300-hour training near Ubud, Bali for RYT 200 graduates. Deepen teaching, philosophy & therapeutic yoga. Small groups of 8–10.");
     const url = `https://www.yogagarhi.com/${locale}/300-hour-yoga-teacher-training-in-bali`;
 
     return applyQualityGate({
@@ -120,6 +122,7 @@ export default async function Page({
 }) {
     const { locale } = await params;
     setRequestLocale(locale);
+    const tx = idText(locale);
 
     const messages: any = await getMessages();
     const isEn = locale === "en";
@@ -186,10 +189,10 @@ export default async function Page({
         "@type": "Article",
         "headline": isEn
             ? "300 Hour Yoga Teacher Training in Bali | Yogagarhi"
-            : messages.course300?.metaTitle || "300 Hour Yoga Teacher Training in Bali | Yogagarhi",
+            : messages.course300?.metaTitle || tx("jsonld", "300 Hour Yoga Teacher Training in Bali | Yogagarhi"),
         "description": isEn
             ? "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."
-            : messages.course300?.metaDesc || "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT.",
+            : messages.course300?.metaDesc || tx("jsonld", "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."),
         "image": "https://www.yogagarhi.com/og-image.jpg",
         "author": {
             "@type": "Organization",
@@ -212,10 +215,10 @@ export default async function Page({
         "@type": "Course",
         "name": isEn
             ? "300 Hour Yoga Teacher Training in Bali"
-            : messages.course300?.metaTitle || "300 Hour Yoga Teacher Training in Bali | Yogagarhi",
+            : messages.course300?.metaTitle || tx("jsonld", "300 Hour Yoga Teacher Training in Bali | Yogagarhi"),
         "description": isEn
             ? "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."
-            : messages.course300?.metaDesc || "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT.",
+            : messages.course300?.metaDesc || tx("jsonld", "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."),
         "inLanguage": "en",
         "provider": {
             "@type": "Organization",
@@ -274,11 +277,11 @@ export default async function Page({
             },
         "educationalCredentialAwarded": isEn
             ? "300-Hour Yoga Teacher Training Certificate (Yoga Alliance RYS 300)"
-            : "300-Hour Certificate of Completion from YogaGarhi",
+            : tx("jsonld", "300-Hour Certificate of Completion from YogaGarhi"),
         "coursePrerequisites": [
             {
                 "@type": "Course",
-                "name": isEn ? "200-Hour Yoga Teacher Training" : "RYT-200 Certification"
+                "name": isEn ? "200-Hour Yoga Teacher Training" : tx("jsonld", "RYT-200 Certification")
             }
         ]
     };
@@ -290,13 +293,13 @@ export default async function Page({
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": "Home",
+                "name": tx("jsonld", "Home"),
                 "item": "https://www.yogagarhi.com"
             },
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "300 Hour Yoga Teacher Training in Bali",
+                "name": tx("jsonld", "300 Hour Yoga Teacher Training in Bali"),
                 "item": pageUrl
             }
         ]
@@ -306,14 +309,14 @@ export default async function Page({
     const eventSchemas = upcomingBatches.map((batch: any) => ({
         "@context": "https://schema.org",
         "@type": "Event",
-        "name": `300 Hour Yoga Teacher Training Bali - ${batch.date}`,
+        "name": tx("jsonld", "300 Hour Yoga Teacher Training Bali - {date}", { date: tx("course", batch.date) }),
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "location": {
             "@type": "Place",
-            "name": "YogaGarhi Bali Campus",
+            "name": tx("jsonld", "YogaGarhi Bali Campus"),
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Banjar Dinas Petak Kaja",
@@ -356,45 +359,45 @@ export default async function Page({
         "@type": "FAQPage",
         "mainEntity": [{
             "@type": "Question",
-            "name": "Who can join the 300 hour YTTC?",
+            "name": tx("jsonld", "Who can join the 300 hour YTTC?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "This 300 hour yoga teacher training course in Bali is for students who already hold a 200 hour yoga teacher training certificate (from Yoga Garhi or any other recognized school). It is best suited for teachers or serious practitioners who want to grow further in both practice and teaching."
+                "text": tx("jsonld", "This 300 hour yoga teacher training course in Bali is for students who already hold a 200 hour yoga teacher training certificate (from Yoga Garhi or any other recognized school). It is best suited for teachers or serious practitioners who want to grow further in both practice and teaching.")
             }
         }, {
             "@type": "Question",
-            "name": "How is the 300 hour course different from the 200 hour course?",
+            "name": tx("jsonld", "How is the 300 hour course different from the 200 hour course?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The 200 hour course gives you a strong foundation and basic teaching skills. The 300 hour course goes deeper into advanced asanas, pranayama, meditation, philosophy, sequencing, adjustments, and specialized topics. It focuses more on teaching experience, refinement, and personal transformation."
+                "text": tx("jsonld", "The 200 hour course gives you a strong foundation and basic teaching skills. The 300 hour course goes deeper into advanced asanas, pranayama, meditation, philosophy, sequencing, adjustments, and specialized topics. It focuses more on teaching experience, refinement, and personal transformation.")
             }
         }, {
             "@type": "Question",
-            "name": "What will I learn in the 300 hours yttc in Bali?",
+            "name": tx("jsonld", "What will I learn in the 300 hours yttc in Bali?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "You will study advanced asana variations and biomechanics, deeper pranayama and meditation techniques, detailed yoga philosophy and texts, applied anatomy, intelligent class sequencing for different levels, hands-on adjustments and assists, teaching skills for workshops and retreats, and how to hold space for different kinds of students."
+                "text": tx("jsonld", "You will study advanced asana variations and biomechanics, deeper pranayama and meditation techniques, detailed yoga philosophy and texts, applied anatomy, intelligent class sequencing for different levels, hands-on adjustments and assists, teaching skills for workshops and retreats, and how to hold space for different kinds of students.")
             }
         }, {
             "@type": "Question",
-            "name": "Can I join if I have not been teaching after my 200 hours?",
+            "name": tx("jsonld", "Can I join if I have not been teaching after my 200 hours?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Even if you haven’t been actively teaching, you can still join, as long as you have a 200 hour certificate and some ongoing personal practice. The course will help you build or rebuild confidence and skills as a teacher."
+                "text": tx("jsonld", "Yes. Even if you haven’t been actively teaching, you can still join, as long as you have a 200 hour certificate and some ongoing personal practice. The course will help you build or rebuild confidence and skills as a teacher.")
             }
         }, {
             "@type": "Question",
-            "name": "Will there be exams or assessments?",
+            "name": tx("jsonld", "Will there be exams or assessments?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. There will be practical teaching assessments and simple written or oral evaluations. These are used to check your understanding and skills, and to help you grow. Our teachers support you throughout and give constructive feedback."
+                "text": tx("jsonld", "Yes. There will be practical teaching assessments and simple written or oral evaluations. These are used to check your understanding and skills, and to help you grow. Our teachers support you throughout and give constructive feedback.")
             }
         }, {
             "@type": "Question",
-            "name": "What certification will I receive after the 300 hours?",
+            "name": tx("jsonld", "What certification will I receive after the 300 hours?"),
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "After completing all requirements, you will receive a 300 Hour Yoga Teacher Training certificate from Yoga Garhi. Combined with your 200 hours, this gives you a total of 500 hours of training, showing a higher level of education and experience."
+                "text": tx("jsonld", "After completing all requirements, you will receive a 300 Hour Yoga Teacher Training certificate from Yoga Garhi. Combined with your 200 hours, this gives you a total of 500 hours of training, showing a higher level of education and experience.")
             }
         }]
     };
@@ -435,7 +438,7 @@ export default async function Page({
             />
 
             {/* Page Content */}
-            <NextIntlClientProvider locale={locale} messages={courseClientMessages}>
+            <NextIntlClientProvider locale={locale} messages={withIdText(courseClientMessages, locale)}>
                 <Course300Hour
                     locale={locale}
                     initialBatches={upcomingBatches}

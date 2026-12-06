@@ -24,6 +24,7 @@ import {
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import FoundationEnrollmentDialog from "@/components/FoundationEnrollmentDialog";
+import { useIdText } from "#id-text";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 const founderImage = getCloudinaryImage("founder-image.png");
@@ -167,6 +168,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
     const locale = propLocale || hookLocale || "en";
     const isEn = locale === "en";
     const t = useTranslations("foundation");
+    const tx = useIdText();
 
     const [showFoundationForm, setShowFoundationForm] = useState(false);
     const [expandedReview, setExpandedReview] = useState<number | null>(null);
@@ -277,7 +279,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                             <div className="relative w-12 h-12 md:w-16 md:h-16">
                                 <Image
                                     src={logoImage}
-                                    alt="Yogagarhi Logo"
+                                    alt={tx("pages", "Yogagarhi Logo")}
                                     fill
                                     sizes="(max-width: 768px) 48px, 64px"
                                     className="object-contain"
@@ -324,7 +326,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                             </div>
 
                             <div className="flex flex-col items-center gap-1 md:gap-2 mb-6 md:mb-8">
-                                <span className="text-5xl md:text-7xl font-bold text-foreground tracking-tight">FREE</span>
+                                <span className="text-5xl md:text-7xl font-bold text-foreground tracking-tight">{tx("pages", "FREE")}</span>
                                 <span className="text-lg md:text-xl text-muted-foreground line-through opacity-70">
                                     {isEn ? "Regular Price $99" : t("hero.priceRegular")}
                                 </span>
@@ -351,7 +353,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                                 <div className="flex flex-col items-center">
                                     <span className="text-primary font-bold text-lg md:text-xl">5/5</span>
                                     <span className="text-[10px] text-muted-foreground uppercase tracking-widest leading-tight">
-                                        {isEn ? "Rating" : t("hero.statRatingLabel")}
+                                        {isEn ? "Rating" : tx("pages", t("hero.statRatingLabel"))}
                                     </span>
                                 </div>
                             </div>
@@ -445,7 +447,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                                 <div className="relative aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
                                     <Image
                                         src={curriculumImage}
-                                        alt="Yoga Curriculum Journey"
+                                        alt={tx("pages", "Yoga Curriculum Journey")}
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
                                         className="object-cover"
@@ -537,7 +539,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                                                     <Check className="w-5 h-5 md:w-6 md:h-6" />
                                                 </div>
                                                 <span className="text-primary font-bold text-[10px] md:text-xs uppercase tracking-widest bg-primary/10 px-2.5 md:px-3 py-1 rounded-full whitespace-nowrap">
-                                                    Worth {bonus.value}
+                                                    {tx("pages", "Worth") + " "}{bonus.value}
                                                 </span>
                                             </div>
                                             <h3 className="font-heading text-lg md:text-xl font-bold mb-2 md:mb-3 text-foreground">{bonus.title}</h3>
@@ -603,7 +605,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                                 <div className="relative aspect-square rounded-[3rem] overflow-hidden shadow-2xl">
                                     <Image
                                         src={founderImage}
-                                        alt="YogaGarhi Founder"
+                                        alt={tx("pages", "YogaGarhi Founder")}
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
                                         className="object-cover"
@@ -617,7 +619,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                                         {isEn ? "\"Our mission is to bring people back to the roots of Yoga, where every breath becomes a doorway to inner stillness.\"" : t("legacy.quote")}
                                     </p>
                                     <p className="font-bold text-xs md:text-base text-foreground">Sachin Ji</p>
-                                    <p className="text-[10px] md:text-xs text-muted-foreground">Founder, YogaGarhi</p>
+                                    <p className="text-[10px] md:text-xs text-muted-foreground">{tx("pages", "Founder, YogaGarhi")}</p>
                                 </div>
                             </div>
 
@@ -751,8 +753,9 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                     >
                         {testimonials.map((tItem, idx) => {
                             const isExpanded = expandedReview === idx;
-                            const isLong = tItem.text.length > 200;
-                            const displayText = isLong && !isExpanded ? tItem.text.slice(0, 200) + "..." : tItem.text;
+                            const itemText = tx("reviews", tItem.text);
+                            const isLong = itemText.length > 200;
+                            const displayText = isLong && !isExpanded ? itemText.slice(0, 200) + "..." : itemText;
 
                             return (
                                 <div
@@ -768,13 +771,13 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                                                 onClick={() => setExpandedReview(isExpanded ? null : idx)}
                                                 className="text-primary font-bold text-sm hover:underline mb-6 block not-italic"
                                             >
-                                                {isExpanded ? "Read Less" : "Read More"}
+                                                {isExpanded ? tx("pages", "Read Less") : tx("pages", "Read More")}
                                             </button>
                                         )}
                                     </div>
                                     <div className="mt-auto pt-6 border-t border-border/50">
                                         <p className="font-bold text-sm md:text-base text-foreground not-italic">{tItem.name}</p>
-                                        <p className="text-[10px] md:text-sm text-muted-foreground not-italic">{tItem.role}</p>
+                                        <p className="text-[10px] md:text-sm text-muted-foreground not-italic">{tx("reviews", tItem.role)}</p>
                                     </div>
                                 </div>
                             );
@@ -1023,7 +1026,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                 <div className="container mx-auto max-w-6xl flex items-center justify-between gap-4">
                     <div className="flex flex-col">
                         <div className="flex items-center gap-2">
-                            <span className="text-xl md:text-3xl font-bold text-foreground">FREE</span>
+                            <span className="text-xl md:text-3xl font-bold text-foreground">{tx("pages", "FREE")}</span>
                             <span className="text-sm md:text-lg text-muted-foreground/60 line-through">$99</span>
                         </div>
                         <span className="text-[10px] md:text-xs text-red-500 font-bold tracking-tight md:tracking-normal animate-pulse">

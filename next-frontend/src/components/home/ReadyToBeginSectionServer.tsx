@@ -1,12 +1,14 @@
 import Image from "next/image";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import ReadyToBeginActionsIsland from "./ReadyToBeginActionsIsland";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, getLocale } from "next-intl/server";
+import { idText } from "#id-text";
 
 const readyToBeginBg = getCloudinaryImage("ready-to-begin-bg.png");
 
 const ReadyToBeginSectionServer = async () => {
   const t = await getTranslations("home.ready");
+  const tx = idText(await getLocale());
 
   return (
     <section
@@ -17,7 +19,7 @@ const ReadyToBeginSectionServer = async () => {
       <div className="absolute inset-0">
         <Image
           src={readyToBeginBg}
-          alt="Yoga students practicing meditation at YogaGarhi Ashram"
+          alt={tx("home", "Yoga students practicing meditation at YogaGarhi Ashram")}
           fill
           sizes="100vw"
           className="object-cover"

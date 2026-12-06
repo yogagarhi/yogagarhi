@@ -1,3 +1,4 @@
+import { withIdText } from "#id-text";
 import type { Metadata } from "next";
 import YogicEnergyLanding from "@/components/pages/YogicEnergyLanding";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
@@ -74,7 +75,7 @@ export default async function YogicEnergyPage({
     };
 
     return (
-        <NextIntlClientProvider locale={locale} messages={pageMessages}>
+        <NextIntlClientProvider locale={locale} messages={withIdText(pageMessages, locale)}>
             <YogicEnergyLanding locale={locale} initialYear={new Date().getFullYear()} />
         </NextIntlClientProvider>
     );

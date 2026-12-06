@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "../globals.css";
 import type { Metadata } from "next";
@@ -42,11 +43,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isReviewed = isLocaleReviewed(locale);
+  const tx = idText(locale);
 
   const baseMetadata: Metadata = {
     metadataBase: new URL("https://www.yogagarhi.com"),
     title: {
-      default: "YogaGarhi - Yoga Teacher Training Bali",
+      default: tx("meta", "YogaGarhi - Yoga Teacher Training Bali"),
       template: "%s | YogaGarhi",
     },
     alternates: {
@@ -54,22 +56,22 @@ export async function generateMetadata({
       languages: isReviewed ? getReviewedHreflang("") : undefined,
     },
     description:
-      "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs at YogaGarhi.",
+      tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs at YogaGarhi."),
     keywords: [
-      "yoga teacher training Bali",
-      "YTTC Ubud",
-      "200 hour yoga certification",
-      "yoga alliance certified",
-      "yoga retreat Bali",
-      "yoga school Indonesia",
+      tx("meta", "yoga teacher training Bali"),
+      tx("meta", "YTTC Ubud"),
+      tx("meta", "200 hour yoga certification"),
+      tx("meta", "yoga alliance certified"),
+      tx("meta", "yoga retreat Bali"),
+      tx("meta", "yoga school Indonesia"),
       "RYT 200",
-      "yoga ashram Bali",
-      "meditation training",
-      "pranayama course",
+      tx("meta", "yoga ashram Bali"),
+      tx("meta", "meditation training"),
+      tx("meta", "pranayama course"),
       "YogaGarhi",
-      "100 hour YTTC",
-      "300 hour YTTC",
-      "yoga teacher training Gianyar",
+      tx("meta", "100 hour YTTC"),
+      tx("meta", "300 hour YTTC"),
+      tx("meta", "yoga teacher training Gianyar"),
     ],
     authors: [{ name: "YogaGarhi" }],
     creator: "YogaGarhi",
@@ -92,23 +94,23 @@ export async function generateMetadata({
       locale: locale === "en" ? "en_US" : locale,
       url: locale === "en" ? "https://www.yogagarhi.com" : `https://www.yogagarhi.com/${locale}`,
       siteName: "YogaGarhi",
-      title: "YogaGarhi - Yoga Teacher Training in Bali, Ubud",
+      title: tx("meta", "YogaGarhi - Yoga Teacher Training in Bali, Ubud"),
       description:
-        "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs at YogaGarhi.",
+        tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs at YogaGarhi."),
       images: [
         {
           url: "https://www.yogagarhi.com/og-image.jpg",
           width: 1200,
           height: 630,
-          alt: "YogaGarhi - Yoga Teacher Training Bali",
+          alt: tx("meta", "YogaGarhi - Yoga Teacher Training Bali"),
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "YogaGarhi - Yoga Teacher Training in Bali, Ubud",
+      title: tx("meta", "YogaGarhi - Yoga Teacher Training in Bali, Ubud"),
       description:
-        "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs.",
+        tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs."),
       images: ["https://www.yogagarhi.com/og-image.jpg"],
       creator: "@YogaGarhi",
       site: "@YogaGarhi",
@@ -160,6 +162,7 @@ export default async function LocaleLayout({
   }
 
   setRequestLocale(locale);
+  const tx = idText(locale);
   const messages: any = await getMessages();
   const docLang = locale;
 
@@ -212,7 +215,7 @@ export default async function LocaleLayout({
                   "url": "https://www.yogagarhi.com",
                   "logo": "https://www.yogagarhi.com/yogagarhi-logo-hd-preview.png",
                   "image": "https://www.yogagarhi.com/og-image.jpg",
-                  "description": "Yoga Alliance certified 100, 200 & 300 Hour Yoga Teacher Training school and spiritual ashram in Gianyar Bali, Rishikesh & Varkala Kerala India.",
+                  "description": tx("jsonld", "Yoga Alliance certified 100, 200 & 300 Hour Yoga Teacher Training school and spiritual ashram in Gianyar Bali, Rishikesh & Varkala Kerala India."),
                   "telephone": "+91-7895350563",
                   "email": "yogagarhi@gmail.com",
                   "address": {
@@ -243,12 +246,12 @@ export default async function LocaleLayout({
                     "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali",
                     "https://en.wikipedia.org/wiki/Yoga_Alliance"
                   ],
-                  "slogan": "Authentic Himalayan Yoga Teacher Training in Bali & Rishikesh"
+                  "slogan": tx("jsonld", "Authentic Himalayan Yoga Teacher Training in Bali & Rishikesh")
                 },
                 {
                   "@type": "LocalBusiness",
                   "@id": "https://www.yogagarhi.com/#localbusiness-bali",
-                  "name": "YogaGarhi Ashram & Yoga School - Bali",
+                  "name": tx("jsonld", "YogaGarhi Ashram & Yoga School - Bali"),
                   "image": "https://www.yogagarhi.com/hero-yoga-group.jpg",
                   "url": "https://www.yogagarhi.com/100-hour-yoga-teacher-training-in-bali",
                   "telephone": "+91-7895350563",
@@ -290,7 +293,7 @@ export default async function LocaleLayout({
                 {
                   "@type": "LocalBusiness",
                   "@id": "https://www.yogagarhi.com/#localbusiness-rishikesh",
-                  "name": "YogaGarhi Yoga School - Rishikesh",
+                  "name": tx("jsonld", "YogaGarhi Yoga School - Rishikesh"),
                   "image": "https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/rishikesh-surroundings.png",
                   "url": "https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh",
                   "telephone": "+91-7895350563",
@@ -334,7 +337,7 @@ export default async function LocaleLayout({
                   "@id": "https://www.yogagarhi.com/#website",
                   "url": "https://www.yogagarhi.com",
                   "name": "YogaGarhi",
-                  "description": "Authentic Yoga Teacher Training & Yoga Retreats in Bali & Rishikesh",
+                  "description": tx("jsonld", "Authentic Yoga Teacher Training & Yoga Retreats in Bali & Rishikesh"),
                   "publisher": {
                     "@id": "https://www.yogagarhi.com/#organization"
                   },
@@ -405,7 +408,7 @@ export default async function LocaleLayout({
 })();`
           }}
         />
-        <NextIntlClientProvider locale={docLang} messages={layoutMessages}>
+        <NextIntlClientProvider locale={docLang} messages={withIdText(layoutMessages, docLang)}>
           <Providers>
             <MainLayout footerSlot={<><PartnershipsSection /><Footer /></>}>
               {children}

@@ -7,6 +7,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } f
 import { Button } from "@/components/ui/button";
 import { Check, Clock, ChevronDown, Calendar, Phone } from "lucide-react";
 import { countryCodes, timezones } from "@/constants/formOptions";
+import { useIdText } from "#id-text";
 
 interface BookingModalProps {
   source: string;
@@ -26,6 +27,7 @@ export default function BookingModal({
   const t = useTranslations("dialogs");
   const tCommon = useTranslations("common");
   const locale = useLocale();
+  const tx = useIdText();
   const router = useRouter();
 
   // Calendar state: initialize dynamically to current month and year
@@ -105,7 +107,7 @@ export default function BookingModal({
       }
     } catch (error) {
       console.error("Booking submission error:", error);
-      alert("Something went wrong. Please try again or contact us directly on WhatsApp.");
+      alert(tx("forms", "Something went wrong. Please try again or contact us directly on WhatsApp."));
       setIsSubmitting(false);
     }
   };
@@ -153,7 +155,7 @@ export default function BookingModal({
               <DialogDescription className={`text-sm text-muted-foreground mt-2 ${step === 'calendar' ? 'sr-only' : ''}`}>
                 {step === 'calendar'
                   ? t("bookingDesc")
-                  : `Scheduled for ${selectedDay} ${new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(new Date(selectedYear, selectedMonth, 1))} at ${selectedTime}`
+                  : tx("forms", "Scheduled for {day} {monthYear} at {time}", { day: String(selectedDay), monthYear: new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(new Date(selectedYear, selectedMonth, 1)), time: String(selectedTime) })
                 }
               </DialogDescription>
             </DialogHeader>
@@ -238,7 +240,7 @@ export default function BookingModal({
                   <div className="mb-4">
                     <h4 className="font-medium text-foreground mb-2 text-sm">{t("meetingDuration")}</h4>
                     <div className="bg-secondary/50 rounded-lg p-2.5 text-center text-muted-foreground text-sm font-medium">
-                      {locale === 'de' ? '20 - 30 Min.' : locale === 'fr' ? '20 - 30 min' : locale === 'ja' ? '20〜30分' : locale === 'ko' ? '20 - 30분' : locale === 'zh' ? '20 - 30分钟' : locale === 'ru' ? '20 - 30 мин.' : '20 - 30 mins'}
+                      {locale === 'de' ? '20 - 30 Min.' : locale === 'fr' ? '20 - 30 min' : locale === 'ja' ? '20〜30分' : locale === 'ko' ? '20 - 30분' : locale === 'zh' ? '20 - 30分钟' : locale === 'ru' ? '20 - 30 мин.' : tx("forms", "20 - 30 mins")}
                     </div>
                   </div>
 
@@ -257,7 +259,7 @@ export default function BookingModal({
                         className="flex items-center gap-1.5 text-primary text-xs hover:underline"
                       >
                         <Clock className="w-3.5 h-3.5" />
-                        {timezones.find(tz => tz.value === selectedTimezone)?.label || selectedTimezone}
+                        {tx("forms", timezones.find(tz => tz.value === selectedTimezone)?.label || selectedTimezone)}
                         <ChevronDown className={`w-3.5 h-3.5 transition-transform ${showTimezoneDropdown ? 'rotate-180' : ''}`} />
                       </button>
 
@@ -273,7 +275,7 @@ export default function BookingModal({
                               className={`w-full text-left px-3 py-2 text-xs hover:bg-secondary transition-colors ${selectedTimezone === tz.value ? 'bg-primary/10 text-primary font-medium' : 'text-foreground'
                                 }`}
                             >
-                              {tz.label}
+                              {tx("forms", tz.label)}
                             </button>
                           ))}
                         </div>
@@ -350,7 +352,7 @@ export default function BookingModal({
                       className="w-24 px-2 py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm"
                       required
                     >
-                      <option value="" disabled>{locale === 'de' ? 'Vorwahl' : locale === 'fr' ? 'Indicatif' : locale === 'ja' ? '国番号' : 'Code'}</option>
+                      <option value="" disabled>{locale === 'de' ? 'Vorwahl' : locale === 'fr' ? 'Indicatif' : locale === 'ja' ? '国番号' : tx("forms", "Code")}</option>
                       {countryCodes.map((country) => (
                         <option key={`${country.country}-${country.code}`} value={country.code}>
                           {country.flag} {country.code}
@@ -423,7 +425,7 @@ export default function BookingModal({
                 </DialogDescription>
               </div>
               <div className="bg-secondary/50 rounded-lg p-4 text-sm text-muted-foreground space-y-2">
-                <p>📅 <span className="font-medium text-foreground">{selectedDay} {new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(new Date(selectedYear, selectedMonth, 1))}</span> at <span className="font-medium text-foreground">{selectedTime}</span></p>
+                <p>📅 <span className="font-medium text-foreground">{selectedDay} {new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(new Date(selectedYear, selectedMonth, 1))}</span>{" " + tx("forms", "at") + " "}<span className="font-medium text-foreground">{selectedTime}</span></p>
                 <p>📧 <span className="font-medium text-foreground">{bookingForm.email}</span></p>
                 <p>📱 <span className="font-medium text-foreground">{bookingForm.countryCode} {bookingForm.phone}</span></p>
               </div>

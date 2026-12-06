@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Award, Heart, Users } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { useTranslations } from "next-intl";
+import { useIdText } from "#id-text";
 
 const founderImage = getCloudinaryImage("founder-image.png");
 
@@ -16,11 +17,12 @@ export default function FounderSection({
 }: FounderSectionProps) {
   const t = useTranslations("home.founder");
   const tCommon = useTranslations("common");
+  const tx = useIdText();
 
   const achievements = [
     { icon: Users, label: t("trainedCount") },
     { icon: Award, label: "E-RYT 500" },
-    { icon: Award, label: "Master in Yoga" },
+    { icon: Award, label: tx("home", "Master in Yoga") },
     { icon: Heart, label: t("experienceYears") },
     { icon: Award, label: t("armyTherapy") },
   ];

@@ -4,6 +4,7 @@ import { Clock, Sparkles } from "lucide-react";
 import { Link, usePathname } from "@/i18n/routing";
 import { OFFER_LABEL, getOfferTimeRemaining } from "@/lib/offer";
 import { bali200 } from "@/config/bali200";
+import { useIdText } from "#id-text";
 
 interface CountdownValues {
   days: number;
@@ -16,6 +17,7 @@ export default function SaleBanner() {
   // The offer also applies to the 300-hour Bali course: on that page the banner
   // goes to its own dates and prices instead of leaving for the 200-hour page.
   const on300Bali = usePathname() === "/300-hour-yoga-teacher-training-in-bali";
+  const tx = useIdText();
   const [mounted, setMounted] = useState(false);
   const [timeLeft, setTimeLeft] = useState<CountdownValues | null>(null);
 
@@ -74,8 +76,8 @@ export default function SaleBanner() {
               className="w-4 h-4 text-[#FFD43B] inline-block mr-1.5 -mt-0.5 shrink-0"
               aria-hidden="true"
             />
-            <span className="text-white">{bali200.sale.label} 🎉</span>{" "}
-            <span className="text-[#FFD43B] font-extrabold">{bali200.sale.headline}</span>
+            <span className="text-white">{tx("layout", bali200.sale.label)} 🎉</span>{" "}
+            <span className="text-[#FFD43B] font-extrabold">{tx("layout", bali200.sale.headline)}</span>
           </span>
         </Link>
 
@@ -86,7 +88,7 @@ export default function SaleBanner() {
           <div className="flex items-center gap-1.5 whitespace-nowrap">
             <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#FFD43B] shrink-0" aria-hidden="true" />
             <span className="text-sm min-[1200px]:text-xs font-bold uppercase tracking-wider text-white">
-              {OFFER_LABEL}
+              {tx("layout", OFFER_LABEL)}
             </span>
           </div>
 
@@ -108,7 +110,7 @@ export default function SaleBanner() {
                     </span>
                   </div>
                   <span className="text-[9px] font-semibold text-white/75 uppercase tracking-wider leading-none mt-0.5">
-                    {unit.label}
+                    {tx("layout", unit.label)}
                   </span>
                 </div>
               </div>

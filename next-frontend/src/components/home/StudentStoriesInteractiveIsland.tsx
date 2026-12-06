@@ -3,6 +3,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { Play, Quote } from "lucide-react";
 import { useLocale } from "next-intl";
+import { useIdText } from "#id-text";
 import { getStudentStoriesUI } from "@/constants/homeUiTranslations";
 
 export interface VideoTestimonial {
@@ -30,14 +31,16 @@ const VideoPlayer = ({
   onPlay: () => void;
   videoKey: string;
   locale?: string;
-}) => (
+}) => {
+  const tx = useIdText();
+  return (
   <div className="relative rounded-2xl overflow-hidden shadow-elevated bg-muted">
     <div className="aspect-video">
       {isPlaying ? (
         <iframe
           key={videoKey}
           src={`https://www.youtube.com/embed/${video.id}?rel=0&autoplay=1&enablejsapi=1`}
-          title={`${video.name} testimonial`}
+          title={tx("reviews", "{name} testimonial", { name: video.name })}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
           className="w-full h-full"
@@ -63,7 +66,7 @@ const VideoPlayer = ({
           <button
             type="button"
             onClick={onPlay}
-            aria-label={locale === "it" ? `Riproduci la testimonianza di ${video.name}` : `Play testimonial video by ${video.name}`}
+            aria-label={locale === "it" ? `Riproduci la testimonianza di ${video.name}` : tx("reviews", "Play testimonial video by {name}", { name: video.name })}
             className="absolute inset-0 flex items-center justify-center group/play"
           >
             <div className="w-20 h-20 rounded-full bg-primary-foreground/95 flex items-center justify-center shadow-xl transform group-hover/play:scale-110 transition-transform duration-300">
@@ -77,14 +80,15 @@ const VideoPlayer = ({
               {video.name}
             </p>
             <p className="text-primary-foreground/70 text-sm">
-              {video.country} • {locale === "it" ? "Clicca per riprodurre" : "Click to play"}
+              {video.country} • {locale === "it" ? "Clicca per riprodurre" : tx("reviews", "Click to play")}
             </p>
           </div>
         </div>
       )}
     </div>
   </div>
-);
+  );
+};
 
 export default function StudentStoriesInteractiveIsland({
   videos,
@@ -93,6 +97,7 @@ export default function StudentStoriesInteractiveIsland({
 }: StudentStoriesInteractiveIslandProps) {
   const currentLocale = useLocale();
   const storiesUI = getStudentStoriesUI(currentLocale);
+  const tx = useIdText();
   const [activeVideo, setActiveVideo] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [showAll, setShowAll] = useState(false);
@@ -140,7 +145,7 @@ export default function StudentStoriesInteractiveIsland({
               <button
                 key={index}
                 type="button"
-                aria-label={currentLocale === "it" ? `Seleziona testimonianza di ${video.name}` : `Select testimonial video by ${video.name}`}
+                aria-label={currentLocale === "it" ? `Seleziona testimonianza di ${video.name}` : tx("reviews", "Select testimonial video by {name}", { name: video.name })}
                 onClick={() => handleVideoChange(index)}
                 className={`w-full ${isHidden ? 'hidden' : 'flex'} items-center gap-4 p-3 rounded-xl transition-all duration-300 text-left group ${activeVideo === index
                   ? 'bg-primary/10 border-l-4 border-primary'

@@ -1,3 +1,4 @@
+import { withIdText, idText } from "#id-text";
 import { Metadata } from "next";
 import TeacherTrainingFoundation from "@/components/pages/TeacherTrainingFoundation";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
@@ -37,6 +38,7 @@ export async function generateMetadata({
         ? "https://www.yogagarhi.com/teacher-training-foundation"
         : `https://www.yogagarhi.com/${locale}/teacher-training-foundation`;
 
+    const tx = idText(locale);
     const metadata: Metadata = {
         metadataBase: new URL("https://www.yogagarhi.com"),
         title: {
@@ -44,11 +46,11 @@ export async function generateMetadata({
         },
         description,
         keywords: [
-            "yoga teacher training foundation",
-            "2 day yoga workshop",
-            "become yoga teacher",
-            "yoga career path",
-            "YogaGarhi masterclass"
+            tx("meta", "yoga teacher training foundation"),
+            tx("meta", "2 day yoga workshop"),
+            tx("meta", "become yoga teacher"),
+            tx("meta", "yoga career path"),
+            tx("meta", "YogaGarhi masterclass")
         ],
         alternates: {
             canonical: canonicalUrl,
@@ -64,7 +66,7 @@ export async function generateMetadata({
                     url: "https://www.yogagarhi.com/og-image.jpg",
                     width: 1200,
                     height: 630,
-                    alt: "Yoga Teacher Foundation",
+                    alt: tx("meta", "Yoga Teacher Foundation"),
                 },
             ],
         },
@@ -95,7 +97,7 @@ export default async function TeacherTrainingFoundationPage({
     };
 
     return (
-        <NextIntlClientProvider locale={locale} messages={pageMessages}>
+        <NextIntlClientProvider locale={locale} messages={withIdText(pageMessages, locale)}>
             <TeacherTrainingFoundation locale={locale} />
         </NextIntlClientProvider>
     );
