@@ -189,7 +189,8 @@ export default function YogaInUbudContent() {
         <li><Link href="/100-hour-yoga-teacher-training-in-bali">100 hour yoga teacher training in Bali</Link>: a shorter course if you cannot take a full month</li>
       </ul>
       <p>
-        Curious what the days look like? See our <Link href="/blogs/yoga-teacher-training-schedule">sample teacher training schedule</Link>.
+        Curious what the days look like? See our <Link href="/blogs/yoga-teacher-training-schedule">sample teacher training schedule</Link>. Wondering whether a month of training is worth it? Read about the{" "}
+        <Link href="/blogs/benefits-yttc-bali">benefits of yoga teacher training in Bali</Link>.
       </p>
 
       <h2 id="where">Central Ubud or the quiet countryside?</h2>

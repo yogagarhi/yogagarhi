@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Benefits of Yoga Teacher Training in Bali: 10 Reasons",
+    excerpt: "Is yoga teacher training in Bali worth it? 10 real benefits, from a deeper practice to RYT 200 eligibility, plus honest downsides, costs and who it suits.",
+    date: "December 6, 2026",
+    image: "/images/blogs/benefits-yttc-bali-banner.webp",
+    slug: "benefits-yttc-bali",
+    imageAlt: "Yoga teacher giving a hands-on adjustment to a student in a standing forward fold during a yoga teacher training class"
+  },
+  {
     title: "Women's Retreat in Bali: Honest Guide for Solo Women 2027",
     excerpt: "Planning a women's retreat in Bali? Women-only vs mixed retreats, safety tips for solo women, Ubud vs the beach, real costs in AUD and USD, and what to ask.",
     date: "December 6, 2026",
@@ -135,13 +143,6 @@ const blogPosts = [
     image: "/images/blogs/yoga-instructor-certification-bali-poster.png",
     slug: "yoga-instructor-certification-bali",
     imageAlt: "Students practising yoga in an open-air shala in Bali during a yoga instructor certification course"
-  },
-  {
-    title: "Benefits of Yoga Teacher Training in Bali",
-    excerpt: "Discover why Bali has become the world's premier destination for yoga teacher training and how it can transform your practice.",
-    date: "January 5, 2025",
-    image: heroImage,
-    slug: "benefits-yttc-bali",
   },
   {
     title: "What to Expect in Your 200 Hour YTTC",

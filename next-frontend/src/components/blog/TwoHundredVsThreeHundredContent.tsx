@@ -12,7 +12,8 @@ export default function TwoHundredVsThreeHundredContent() {
         If you are looking at yoga teacher trainings, you will quickly meet three numbers: 200, 300 and 500. They look like a ladder, but they are often misunderstood. Can you start with 300? Is 500 a separate course? Do you need 300 hours to teach?
       </p>
       <p>
-        Short version: a <strong>200 hour yoga teacher training</strong> is the foundation that qualifies you to start teaching. A <strong>300 hour training</strong> is advanced study for people who already have their 200 hours. Together they make 500. We teach both levels in Bali and India, so this guide explains the real differences and helps you decide which one fits you now.
+        Short version: a <strong>200 hour yoga teacher training</strong> is the foundation that qualifies you to start teaching. A <strong>300 hour training</strong> is advanced study for people who already have their 200 hours. Together they make 500. We teach both levels in Bali and India, so this guide explains the real differences and helps you decide which one fits you now. Still deciding whether a training is right for you at all? Start with the{" "}
+        <Link href="/blogs/benefits-yttc-bali">benefits of yoga teacher training in Bali</Link>.
       </p>
 
       <div className="quick-answer">

@@ -133,8 +133,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             imageAlt: "Students practising yoga in an open-air shala in Bali during a yoga instructor certification course",
         },
         "benefits-yttc-bali": {
-            title: "Benefits of Yoga Teacher Training in Bali | YogaGarhi",
-            description: "Discover why Bali is the premier yoga training hub. Learn how a Yoga TTC transforms practice, mindset & teaching skills. Read our guide!",
+            title: "Benefits of Yoga Teacher Training in Bali: 10 Reasons",
+            description: "Is yoga teacher training in Bali worth it? 10 real benefits, from a deeper practice to RYT 200 eligibility, plus honest downsides, costs and who it suits.",
+            image: "https://www.yogagarhi.com/images/blogs/benefits-yttc-bali-banner.jpg",
+            imageAlt: "Yoga teacher giving a hands-on adjustment to a student in a standing forward fold during a yoga teacher training class",
         },
         "what-to-expect-200hr": {
             title: "What to Expect in 200-Hour Yoga TTC Bali | YogaGarhi",
@@ -151,16 +153,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = (slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+    const finalTitle = (slug === "benefits-yttc-bali" || slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
-    const ogWidth = (slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogWidth = (slug === "benefits-yttc-bali" || slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 1200
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 1024
             : 1200;
-    const ogHeight = (slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
+    const ogHeight = (slug === "benefits-yttc-bali" || slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month")
         ? 630
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 537

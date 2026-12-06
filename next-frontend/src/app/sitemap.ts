@@ -179,9 +179,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/benefits-yttc-bali',
-            lastModified: new Date(),
+            lastModified: new Date('2026-12-06'),
             changeFrequency: 'monthly',
-            priority: 0.7,
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/benefits-yttc-bali-banner.jpg']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/what-to-expect-200hr',

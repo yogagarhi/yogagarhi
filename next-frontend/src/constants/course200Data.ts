@@ -65,7 +65,7 @@ export const HELPFUL_GUIDES: HelpfulGuide[] = [
   {
     title: "Benefits of Yoga Teacher Training in Bali",
     slug: "benefits-yttc-bali",
-    excerpt: "Discover why Bali is the world's premier yoga training hub and how a Yoga TTC transforms your practice, mindset, and teaching skills."
+    excerpt: "10 real benefits of training in Bali, from a deeper practice to RYT 200 eligibility, plus the honest downsides and who it suits."
   },
   {
     title: "What to Expect in a 200 Hour YTTC in Bali",
