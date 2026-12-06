@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function BestTimeToVisitRishikeshContent() {
   return (
@@ -102,6 +103,19 @@ export default function BestTimeToVisitRishikeshContent() {
 
       <h3>Rishikesh in December</h3>
       <p>Cool days and cold nights. Quieter, except around Christmas and New Year. Pack properly and it is a beautiful, peaceful time to practise.</p>
+      <figure>
+        <div className="img-wrapper">
+          <Image
+            src="/images/blogs/rishikesh-yoga-group-ganges-riverbank.jpg"
+            alt="Yoga group with hands in prayer on the banks of the Ganges in Rishikesh"
+            width={982}
+            height={657}
+            sizes="(max-width: 768px) 100vw, 672px"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </div>
+      </figure>
 
       <h2 id="march">Why March is a special month for yoga in Rishikesh</h2>
       <ul>
@@ -131,6 +145,19 @@ export default function BestTimeToVisitRishikeshContent() {
 
       <h2 id="yoga">The best time for yoga teacher training in Rishikesh</h2>
       <p>A teacher training means long days on the mat, so comfort matters more than on a short holiday.</p>
+      <figure className="is-portrait">
+        <div className="img-wrapper">
+          <Image
+            src="/images/blogs/yoga-teacher-adjusting-cobra-pose-shala.jpg"
+            alt="Teacher adjusting a student's cobra pose in a sunlit yoga hall"
+            width={1502}
+            height={2000}
+            sizes="(max-width: 768px) 100vw, 416px"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </div>
+      </figure>
       <div className="table-wrapper table-readable">
       <table>
        <thead><tr><th>Training month</th><th>Why choose it</th><th>Keep in mind</th></tr></thead>
