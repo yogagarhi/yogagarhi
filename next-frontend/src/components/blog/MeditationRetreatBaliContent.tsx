@@ -179,6 +179,7 @@ export default function MeditationRetreatBaliContent() {
       <li>Ask about <strong>room options</strong>: women-only shared rooms or private rooms.</li>
       <li>Make sure there is a clear <strong>code of conduct</strong> and that hands-on adjustments are always optional.</li>
       </ul>
+      <p>For more on safety, rooms and costs, read our <Link href="/blogs/womens-retreat-bali">guide for solo women in Bali</Link>.</p>
 
       <h2 id="choose">How to choose a meditation retreat in Bali</h2>
       <ol>

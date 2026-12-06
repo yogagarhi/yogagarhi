@@ -286,7 +286,7 @@ export default function YogaRetreatsForBeginnersContent() {
       <h3>&ldquo;I&apos;ll be the only beginner.&rdquo;</h3>
       <p>Very unlikely. Most retreat groups are a mix of levels, and many guests are trying a retreat for the first time.</p>
       <h3>&ldquo;I&apos;m going alone and won&apos;t know anyone.&rdquo;</h3>
-      <p>Most people on retreats travel solo. Shared meals and classes make it easy to connect, and you can be as social or as private as you like.</p>
+      <p>Most people on retreats travel solo. Shared meals and classes make it easy to connect, and you can be as social or as private as you like. Going as a woman on your own? Read our guide to a <Link href="/blogs/womens-retreat-bali">women&apos;s retreat in Bali</Link>.</p>
       <h3>&ldquo;I can&apos;t sit still and meditate.&rdquo;</h3>
       <p>Nobody can at first. Beginner meditation starts with a few minutes and simple breathing. It gets easier each day. For more on the different styles, read <Link href="/blogs/meditation-retreat-bali">our guide to meditation retreats in Bali</Link>.</p>
       <h3>&ldquo;What if I don&apos;t like the food?&rdquo;</h3>

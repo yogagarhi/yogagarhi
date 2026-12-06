@@ -72,7 +72,8 @@ export default function BaliYogaRetreatCostContent() {
         </table>
       </div>
       <p>
-        These are general ranges for 2026 to 2027, per person. Prices change with season, room type and exchange rates, so always check the retreat&apos;s own page.
+        These are general ranges for 2026 to 2027, per person. Prices change with season, room type and exchange rates, so always check the retreat&apos;s own page. Women-only villa programs usually sit in the higher bands; our guide to{" "}
+        <Link href="/blogs/womens-retreat-bali">women&apos;s retreats in Bali</Link> compares them with mixed retreats.
       </p>
 
       <h2 id="by-length">Cost by length: 3, 7 or 14 days</h2>

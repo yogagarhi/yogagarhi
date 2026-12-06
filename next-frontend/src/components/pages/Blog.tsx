@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Women's Retreat in Bali: Honest Guide for Solo Women 2027",
+    excerpt: "Planning a women's retreat in Bali? Women-only vs mixed retreats, safety tips for solo women, Ubud vs the beach, real costs in AUD and USD, and what to ask.",
+    date: "December 6, 2026",
+    image: "/images/blogs/womens-retreat-bali-banner.webp",
+    slug: "womens-retreat-bali",
+    imageAlt: "Women holding Balinese offerings and marigold garlands at a blessing ceremony during a retreat in Bali"
+  },
+  {
     title: "Best Time to Visit Rishikesh for Yoga: Weather by Month",
     excerpt: "The best time to visit Rishikesh for yoga, month by month: temperature, rain, crowds, festivals and what to pack, plus why March is a special month to train.",
     date: "December 6, 2026",

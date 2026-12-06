@@ -575,6 +575,14 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               </a>
             </div>
 
+            {isEn && isBali && retreat.slug === "7-days" && (
+              <p className="text-stone-600 text-sm sm:text-base mb-6">
+                Travelling alone? Shared rooms are same-gender, so women share only with women. Read more about{" "}
+                <Link href="/blogs/womens-retreat-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">female-only shared rooms</Link>{" "}
+                and safety in our women&apos;s retreat guide.
+              </p>
+            )}
+
             {/* Pricing Cards Grid (Bali Yoga School 3-Option Structure) */}
             {retreat.campusPricing && retreat.campusPricing.length > 0 ? (
               <div className="grid md:grid-cols-3 gap-6">

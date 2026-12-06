@@ -12,6 +12,88 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Women's Retreat in Bali: Honest Guide for Solo Women 2027",
+    h1Title: "Women's Retreat in Bali: An Honest Guide for Solo Women (2027)",
+    breadcrumbTitle: "Women's Retreat in Bali",
+    excerpt: "Planning a women's retreat in Bali? Women-only vs mixed retreats, safety tips for solo women, Ubud vs the beach, real costs in AUD and USD, and what to ask.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 6, 2026",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    image: "/images/blogs/womens-retreat-bali-banner.webp",
+    // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
+    schemaImage: "https://www.yogagarhi.com/images/blogs/womens-retreat-bali-banner.jpg",
+    imageAlt: "Women holding Balinese offerings and marigold garlands at a blessing ceremony during a retreat in Bali",
+    slug: "womens-retreat-bali",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "Is Bali safe for a woman travelling alone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Generally yes. Most risks are the same for everyone: road accidents, unsafe alcohol, theft and strong currents. Use ride-hailing apps at night, watch your drinks and check your government's latest travel advice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are there women-only retreats in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, many are run as small groups in private villas, usually on fixed dates. Mixed yoga retreats with female-only shared rooms are another option, often with more dates and lower prices."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does YogaGarhi offer female-only rooms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our retreats are mixed, but shared rooms are female-only for women, so you only share with other women."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a women's retreat in Bali cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "From about US$650 (around A$975) for a 7-day shared-room yoga retreat at our ashram, to A$3,000 or more for small luxury villa retreats. Flights are extra."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I join a women's retreat in Bali as a complete beginner?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Most yoga and wellness retreats welcome beginners and adapt the practice to each person."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Ubud or Canggu better for a women's retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ubud suits yoga, meditation and culture, with calm evenings. Canggu and the coast suit beach time, fitness and a more social scene."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the best time to go?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The drier months, roughly April to October, are the most popular. November to March is wetter but greener and quieter."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long should a women's retreat be?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three days is a reset, seven days lets you settle into a routine, and fourteen days gives time for deeper change."
+        }
+      }
+    ]
+  },
+  {
     title: "Best Time to Visit Rishikesh for Yoga: Weather by Month",
     h1Title: "Best Time to Visit Rishikesh for Yoga: Weather by Month (2027 Guide)",
     breadcrumbTitle: "Best Time to Visit Rishikesh",
@@ -2267,7 +2349,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "best-time-to-visit-rishikesh") {
+    if (post.slug === "womens-retreat-bali") {
+      CustomPostComponent = (await import("@/components/blog/WomensRetreatBaliContent")).default;
+    } else if (post.slug === "best-time-to-visit-rishikesh") {
       CustomPostComponent = (await import("@/components/blog/BestTimeToVisitRishikeshContent")).default;
     } else if (post.slug === "meditation-retreat-bali") {
       CustomPostComponent = (await import("@/components/blog/MeditationRetreatBaliContent")).default;
@@ -2515,7 +2599,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2536,7 +2620,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>
