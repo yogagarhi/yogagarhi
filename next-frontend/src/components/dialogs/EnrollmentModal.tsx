@@ -25,9 +25,16 @@ const locationFromPath = (path: string | null) =>
   locations.find((l) => (path || "").toLowerCase().includes(l.toLowerCase())) || "";
 
 const courses = [
-  { value: "100hr", label: "100-Hour YTTC" },
-  { value: "200hr", label: "200-Hour YTTC" },
-  { value: "300hr", label: "300-Hour YTTC" },
+  { value: "100hr", label: "100-Hour YTTC", group: "yttc" },
+  { value: "200hr", label: "200-Hour YTTC", group: "yttc" },
+  { value: "300hr", label: "300-Hour YTTC", group: "yttc" },
+  { value: "3 Days Yoga Retreat", label: "3 Days Retreat", group: "retreat" },
+  { value: "7 Days Yoga Retreat", label: "7 Days Retreat", group: "retreat" },
+  { value: "14 Days Yoga Retreat", label: "14 Days Retreat", group: "retreat" },
+];
+const courseGroups = [
+  { id: "yttc", label: "Yoga Teacher Training" },
+  { id: "retreat", label: "Retreat" },
 ];
 
 export default function EnrollmentModal() {
@@ -289,10 +296,14 @@ export default function EnrollmentModal() {
                       required
                     >
                       <option value="">{t("select")} {t("course")}</option>
-                      {courses.map((course) => (
-                        <option key={course.value} value={course.value}>
-                          {tx("forms", course.label)}
-                        </option>
+                      {courseGroups.map((g) => (
+                        <optgroup key={g.id} label={tx("forms", g.label)}>
+                          {courses.filter((c) => c.group === g.id).map((course) => (
+                            <option key={course.value} value={course.value}>
+                              {tx("forms", course.label)}
+                            </option>
+                          ))}
+                        </optgroup>
                       ))}
                     </select>
                     <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />

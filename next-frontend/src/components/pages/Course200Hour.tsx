@@ -3728,9 +3728,16 @@ export default function Course200Hour({
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                   >
                     <option value="">{tDialog("select")}</option>
-                    <option value="100 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 100 Ore YTTC" : tx("forms", "100 Hr YTTC")}</option>
-                    <option value="200 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 200 Ore YTTC" : tx("forms", "200 Hr YTTC")}</option>
-                    <option value="300 Hour Yoga Teacher Training Course in Bali">{locale === "it" ? "Corso 300 Ore YTTC" : tx("forms", "300 Hr YTTC")}</option>
+                    <optgroup label={tx("forms", "Yoga Teacher Training")}>
+                      <option value="100 Hour Yoga Teacher Training">{locale === "it" ? "Corso 100 Ore YTTC" : tx("forms", "100 Hr YTTC")}</option>
+                      <option value="200 Hour Yoga Teacher Training">{locale === "it" ? "Corso 200 Ore YTTC" : tx("forms", "200 Hr YTTC")}</option>
+                      <option value="300 Hour Yoga Teacher Training">{locale === "it" ? "Corso 300 Ore YTTC" : tx("forms", "300 Hr YTTC")}</option>
+                    </optgroup>
+                    <optgroup label={tx("forms", "Retreat")}>
+                      <option value="3 Days Yoga Retreat">{tx("forms", "3 Days Retreat")}</option>
+                      <option value="7 Days Yoga Retreat">{tx("forms", "7 Days Retreat")}</option>
+                      <option value="14 Days Yoga Retreat">{tx("forms", "14 Days Retreat")}</option>
+                    </optgroup>
                   </select>
                 </div>
                 <div className="space-y-1.5">

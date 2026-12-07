@@ -4229,9 +4229,16 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                   <label className="block text-sm font-semibold text-foreground">Course <span className="text-destructive">*</span></label>
                   <select aria-label="Select Course" value={enrollForm.courseName} onChange={(e) => setEnrollForm(prev => ({ ...prev, courseName: e.target.value }))} className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm">
                     <option value="">Select</option>
-                    <option value="100 Hour Yoga Teacher Training Course in Varkala">100 Hr YTTC</option>
-                    <option value="200 Hour Yoga Teacher Training Course in Varkala">200 Hr YTTC</option>
-                    <option value="300 Hour Yoga Teacher Training Course in Varkala">300 Hr YTTC</option>
+                    <optgroup label="Yoga Teacher Training">
+                      <option value="100 Hour Yoga Teacher Training">100 Hr YTTC</option>
+                      <option value="200 Hour Yoga Teacher Training">200 Hr YTTC</option>
+                      <option value="300 Hour Yoga Teacher Training">300 Hr YTTC</option>
+                    </optgroup>
+                    <optgroup label="Retreat">
+                      <option value="3 Days Yoga Retreat">3 Days Retreat</option>
+                      <option value="7 Days Yoga Retreat">7 Days Retreat</option>
+                      <option value="14 Days Yoga Retreat">14 Days Retreat</option>
+                    </optgroup>
                   </select>
                 </div>
                 <div className="space-y-1.5">
