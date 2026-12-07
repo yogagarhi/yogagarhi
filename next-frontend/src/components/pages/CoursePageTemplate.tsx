@@ -2092,7 +2092,7 @@ export default function CoursePageTemplate({
         <section id="book-now" className="py-20 bg-background scroll-mt-24" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 2932px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-2">
-              {locale === "id" ? tx("course", "{hours} Hour Yoga Teacher Training", { hours: courseKey.includes("100") ? "100" : courseKey.includes("300") ? "300" : "200" }) : <>{courseKey.includes("100") ? "100" : courseKey.includes("300") ? "300" : "200"} Hour Yoga Teacher Training</>}
+              {tx.has("course", "{hours} Hour Yoga Teacher Training") ? tx("course", "{hours} Hour Yoga Teacher Training", { hours: courseKey.includes("100") ? "100" : courseKey.includes("300") ? "300" : "200" }) : <>{courseKey.includes("100") ? "100" : courseKey.includes("300") ? "300" : "200"} Hour Yoga Teacher Training</>}
             </h2>
             <p className="text-center text-primary font-heading text-lg tracking-[0.3em] uppercase mb-2">
               {tx("course", "Upcoming Dates")}
@@ -4528,7 +4528,7 @@ export default function CoursePageTemplate({
                 asChild
               >
                 <a
-                  href={locale === "id" ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
+                  href={tx.has("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.") ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { course: "200-hour-bali", section: "bottom_cta" })}
@@ -4622,7 +4622,7 @@ export default function CoursePageTemplate({
                 asChild
               >
                 <a
-                  href={locale === "id" ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
+                  href={tx.has("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.") ? "https://wa.me/917895350563?text=" + encodeURIComponent(tx("prefill", "Hi YogaGarhi, I'm interested in the 200 Hour Yoga Teacher Training in Bali. Please share details.")) : "https://wa.me/917895350563?text=Hi%20YogaGarhi,%20I'm%20interested%20in%20the%20200%20Hour%20Yoga%20Teacher%20Training%20in%20Bali.%20Please%20share%20details."}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { course: "200-hour-bali", section: "pre_yttc_dialog" })}

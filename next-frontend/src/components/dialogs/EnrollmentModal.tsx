@@ -310,9 +310,9 @@ export default function EnrollmentModal() {
                       required
                     >
                       <option value="">{t("select")}</option>
-                      <option value="Triple Sharing">{locale === "id" ? tx("forms", "Triple Sharing") : tPricing("tripleSharing") || "Triple Sharing"}</option>
-                      <option value="Double Sharing">{locale === "id" ? tx("forms", "Double Sharing") : tPricing("doubleSharing") || "Double Sharing"}</option>
-                      <option value="Private Room">{locale === "id" ? tx("forms", "Private Room") : tPricing("privateRoom") || "Private Room"}</option>
+                      <option value="Triple Sharing">{tx.has("forms", "Triple Sharing") ? tx("forms", "Triple Sharing") : tPricing("tripleSharing") || "Triple Sharing"}</option>
+                      <option value="Double Sharing">{tx.has("forms", "Double Sharing") ? tx("forms", "Double Sharing") : tPricing("doubleSharing") || "Double Sharing"}</option>
+                      <option value="Private Room">{tx.has("forms", "Private Room") ? tx("forms", "Private Room") : tPricing("privateRoom") || "Private Room"}</option>
                     </select>
                     <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                   </div>

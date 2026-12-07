@@ -19,8 +19,6 @@ const FAQSection = dynamic(() => import("@/components/home/FAQSection"));
 
 const Index = () => {
   const locale = useLocale();
-  // id only: these server sections default to "en"; other locales keep that default.
-  const idLocale = locale === "id" ? "id" : undefined;
   return (
     <>
       <Hero />
@@ -32,9 +30,9 @@ const Index = () => {
       <StudentStoriesSection />
       <FounderSection />
       <WhyOneStyleSection />
-      <HomeVideoGallerySection locale={idLocale} />
+      <HomeVideoGallerySection locale={locale} />
       <WebinarSection />
-      <HomeGallerySection locale={idLocale} />
+      <HomeGallerySection locale={locale} />
       <ReadyToBeginSection />
       <FAQSection />
     </>

@@ -3,6 +3,13 @@ import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
 
 import { cn } from "@/lib/utils";
+import { useIdText } from "#id-text";
+
+/** Screen-reader label of the close button, in the page locale when it has one. */
+function CloseLabel() {
+  const tx = useIdText();
+  return <span className="sr-only">{tx("forms", "Close")}</span>;
+}
 
 const Dialog = DialogPrimitive.Root;
 
@@ -44,7 +51,7 @@ const DialogContent = React.forwardRef<
       {children}
       <DialogPrimitive.Close className="absolute right-4 top-4 rounded-full p-1.5 bg-background/80 backdrop-blur-sm text-foreground hover:bg-background transition-all shadow-md z-50 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none">
         <X className="h-4.5 w-4.5" />
-        <span className="sr-only">Close</span>
+        <CloseLabel />
       </DialogPrimitive.Close>
     </DialogPrimitive.Content>
   </DialogPortal>

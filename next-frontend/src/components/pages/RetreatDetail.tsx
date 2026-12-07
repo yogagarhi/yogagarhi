@@ -130,7 +130,8 @@ const CAMPUS_GALLERY = [
 export default function RetreatDetail({ retreat, locale = "en", messages = {} }: RetreatDetailProps) {
   const currentLocale = locale || "en";
   const isEn = currentLocale === "en";
-  const isId = currentLocale === "id";
+  // Locale-specific retreat texts: used when the locale's messages have them, English otherwise.
+  const isId = !isEn;
   const displayName = getLocalizedLocName(retreat.locationKey, retreat.locationName, currentLocale);
   const linkPrefix = isEn ? "" : `/${currentLocale}`;
   const extraUI = isEn ? RETREAT_EXTRA_UI.en : (RETREAT_EXTRA_UI[currentLocale] || RETREAT_EXTRA_UI.en);
