@@ -10893,7 +10893,12 @@
       "yourName_1nuy1": "Ваше имя *",
       "yourTimezone_1bqum": "Ваш часовой пояс",
       "yourTimezone_lk2yx": "Ваш часовой пояс *",
-      "yourWebinarRegistrationIsConfirmed_akh06": "Ваша регистрация на вебинар подтверждена."
+      "yourWebinarRegistrationIsConfirmed_akh06": "Ваша регистрация на вебинар подтверждена.",
+      "location_1tz7u": "Место",
+      "rishikesh_1eyb3": "Ришикеш",
+      "bali_yjpjs": "Бали",
+      "varkala_1k5gd": "Варкала",
+      "selectLocation_8m0h2": "Выберите место"
     },
     "home": {
       "masterInYoga_1vav1": "Магистр йоги",

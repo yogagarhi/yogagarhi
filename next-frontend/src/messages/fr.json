@@ -10865,7 +10865,9 @@
       "yourName_1nuy1": "Votre nom *",
       "yourTimezone_1bqum": "Votre fuseau horaire",
       "yourTimezone_lk2yx": "Votre fuseau horaire *",
-      "yourWebinarRegistrationIsConfirmed_akh06": "Votre inscription au webinaire est confirmée."
+      "yourWebinarRegistrationIsConfirmed_akh06": "Votre inscription au webinaire est confirmée.",
+      "location_1tz7u": "Lieu",
+      "selectLocation_8m0h2": "Choisir le lieu"
     },
     "home": {
       "masterInYoga_1vav1": "Master en yoga",

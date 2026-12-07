@@ -10843,7 +10843,9 @@
       "yourName_1nuy1": "Dein Name *",
       "yourTimezone_1bqum": "Deine Zeitzone",
       "yourTimezone_lk2yx": "Deine Zeitzone *",
-      "yourWebinarRegistrationIsConfirmed_akh06": "Deine Anmeldung zum Webinar ist bestätigt."
+      "yourWebinarRegistrationIsConfirmed_akh06": "Deine Anmeldung zum Webinar ist bestätigt.",
+      "location_1tz7u": "Standort",
+      "selectLocation_8m0h2": "Standort wählen"
     },
     "home": {
       "playWelcomeVideo_1mzkb": "Willkommensvideo abspielen",

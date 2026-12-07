@@ -669,6 +669,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
     email: '',
     countryCode: '',
     contact: '',
+    location: 'Rishikesh',
     courseName: '',
     courseDate: '',
     accommodation: '',
@@ -680,7 +681,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
 
   const isEnrollFormComplete = enrollForm.name && enrollForm.email && enrollForm.contact &&
     enrollForm.countryCode &&
-    enrollForm.courseName && enrollForm.courseDate && enrollForm.accommodation &&
+    enrollForm.location && enrollForm.courseName && enrollForm.courseDate && enrollForm.accommodation &&
     enrollForm.gender && enrollForm.country && enrollForm.source;
 
   const courseDates = getPreferredStartMonths("rishikesh");
@@ -4202,6 +4203,13 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                   </select>
                   <input type="tel" aria-label="Phone number" value={enrollForm.contact} onChange={(e) => setEnrollForm(prev => ({ ...prev, contact: e.target.value }))} placeholder="Phone number" className="flex-1 px-4 py-3 rounded-xl border-2 border-border bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors text-sm" />
                 </div>
+              </div>
+              <div className="space-y-1.5">
+                <label className="block text-sm font-semibold text-foreground">Location <span className="text-destructive">*</span></label>
+                <select aria-label="Select Location" value={enrollForm.location} onChange={(e) => setEnrollForm(prev => ({ ...prev, location: e.target.value }))} className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm">
+                  <option value="">Select</option>
+                  {["Rishikesh", "Bali", "Varkala"].map((l) => (<option key={l} value={l}>{l}</option>))}
+                </select>
               </div>
               <div className="grid grid-cols-2 gap-3">
                 <div className="space-y-1.5">

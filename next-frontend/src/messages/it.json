@@ -11220,7 +11220,9 @@
       "yourName_1nuy1": "Il tuo nome *",
       "yourTimezone_1bqum": "Il tuo fuso orario",
       "yourTimezone_lk2yx": "Il tuo fuso orario *",
-      "yourWebinarRegistrationIsConfirmed_akh06": "La tua iscrizione al webinar è confermata."
+      "yourWebinarRegistrationIsConfirmed_akh06": "La tua iscrizione al webinar è confermata.",
+      "location_1tz7u": "Località",
+      "selectLocation_8m0h2": "Seleziona località"
     },
     "home": {
       "playWelcomeVideo_1mzkb": "Riproduci il video di benvenuto",

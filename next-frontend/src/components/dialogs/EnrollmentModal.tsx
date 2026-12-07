@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import {
   Dialog,
   DialogContent,
@@ -17,6 +17,12 @@ import { CheckCircle, GraduationCap, ChevronDown } from "lucide-react";
 import { countryCodes } from "@/constants/formOptions";
 import { useEnrollment } from "../EnrollmentDialog";
 import { useIdText } from "#id-text";
+
+const locations = ["Rishikesh", "Bali", "Varkala"];
+
+// Pre-select the location when the form is opened from a Rishikesh, Bali or Varkala page.
+const locationFromPath = (path: string | null) =>
+  locations.find((l) => (path || "").toLowerCase().includes(l.toLowerCase())) || "";
 
 const courses = [
   { value: "100hr", label: "100-Hour YTTC" },
@@ -35,6 +41,7 @@ export default function EnrollmentModal() {
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
   const router = useRouter();
+  const pathname = usePathname();
 
   const [formData, setFormData] = useState({
     name: "",
@@ -42,6 +49,7 @@ export default function EnrollmentModal() {
     countryCode: "",
     phone: "",
     country: "",
+    location: locationFromPath(pathname),
     course: "200hr",
     courseDate: "",
     accommodation: "",
@@ -107,6 +115,7 @@ export default function EnrollmentModal() {
         countryCode: "",
         phone: "",
         country: "",
+        location: locationFromPath(pathname),
         course: "200hr",
         courseDate: "",
         accommodation: "",
@@ -123,6 +132,7 @@ export default function EnrollmentModal() {
     formData.phone.trim() &&
     formData.countryCode &&
     formData.country &&
+    formData.location &&
     formData.course &&
     formData.courseDate &&
     formData.accommodation &&
@@ -176,7 +186,7 @@ export default function EnrollmentModal() {
               </p>
               <p className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-primary" />
-                🎓 <span className="font-semibold text-foreground">{tx("forms", courses.find(c => c.value === formData.course)?.label || "")}</span>
+                🎓 <span className="font-semibold text-foreground">{tx("forms", courses.find(c => c.value === formData.course)?.label || "")}{formData.location ? ` · ${tx("forms", formData.location)}` : ""}</span>
               </p>
             </div>
             <Button 
@@ -243,6 +253,26 @@ export default function EnrollmentModal() {
                     className="flex-1 h-12 rounded-xl border-2 border-border bg-background text-foreground focus:border-primary focus-visible:ring-0 transition-colors"
                     required
                   />
+                </div>
+              </div>
+
+              {/* Location */}
+              <div className="space-y-1.5">
+                <Label htmlFor="enroll-location" className="text-sm font-semibold text-foreground">{tx("forms", "Location")} <span className="text-destructive">*</span></Label>
+                <div className="relative">
+                  <select
+                    id="enroll-location"
+                    value={formData.location}
+                    onChange={(e) => handleChange("location", e.target.value)}
+                    className="w-full h-12 px-4 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors appearance-none cursor-pointer text-sm"
+                    required
+                  >
+                    <option value="">{t("select")}</option>
+                    {locations.map((l) => (
+                      <option key={l} value={l}>{tx("forms", l)}</option>
+                    ))}
+                  </select>
+                  <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                 </div>
               </div>
 
