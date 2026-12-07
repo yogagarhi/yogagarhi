@@ -424,7 +424,7 @@ export default async function LocaleLayout({
           src="https://api.20-207-206-183.sslip.io/widget.js"
           data-bot="b_VlkGju8QPD6XMlos"
           data-bottom="90"
-          data-mobile-bottom="90"
+          data-mobile-bottom="20"
           strategy="lazyOnload"
         />
         <ChatBranding />
