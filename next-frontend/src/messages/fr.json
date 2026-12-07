@@ -7017,6 +7017,7 @@
     "section1Text": "Des informations telles que votre nom, votre adresse e-mail et votre numéro de téléphone lorsque vous remplissez nos formulaires de contact ou de réservation.",
     "section2Title": "Utilisation des Données",
     "section2Text": "Pour échanger avec vous au sujet de la formation souhaitée, vous transmettre les informations relatives à votre session et vous communiquer les actualités de l'ashram.",
+    "chatAssistantText": "L'assistant de chat de notre site traite les messages (et, si vous utilisez la voix, l'audio) que vous envoyez par son intermédiaire afin de répondre à vos questions.",
     "section3Title": "Consentement",
     "section3Text": "En navigant sur notre site, vous consentez à notre politique de confidentialité. Pour toute question, veuillez nous contacter à l'adresse {email}."
   },

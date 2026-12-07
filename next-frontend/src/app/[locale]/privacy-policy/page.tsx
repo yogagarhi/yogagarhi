@@ -97,6 +97,11 @@ export default async function PrivacyPolicy({
             ? "To communicate with you about your requested training, updates on your chosen batch, and relevant ashram news."
             : p.section2Text}
         </p>
+        <p className="text-muted-foreground">
+          {isEn
+            ? "Our website chat assistant processes the messages (and, if you use voice, the audio) you send through it to answer your questions."
+            : p.chatAssistantText}
+        </p>
         <h2 className="text-2xl font-semibold mt-8 mb-4">
           {isEn ? "Consent" : p.section3Title}
         </h2>

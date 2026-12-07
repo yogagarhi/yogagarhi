@@ -5304,6 +5304,7 @@
     "section1Text": "Information such as your name, email address, and phone number when you fill out contact or booking forms.",
     "section2Title": "How We Use It",
     "section2Text": "To communicate with you about your requested training, updates on your chosen batch, and relevant ashram news.",
+    "chatAssistantText": "Our website chat assistant processes the messages (and, if you use voice, the audio) you send through it to answer your questions.",
     "section3Title": "Consent",
     "section3Text": "By using our site, you consent to our privacy policy. If you have any questions, please contact us at {email}."
   },

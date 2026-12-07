@@ -9,6 +9,8 @@ import { Providers } from "@/components/Providers";
 import UtmTracker from "@/components/UtmTracker";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import SvgSprite from "@/components/SvgSprite";
+import ChatBranding from "@/components/ChatBranding";
+import Script from "next/script";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -416,6 +418,16 @@ export default async function LocaleLayout({
             <WhatsAppButton />
           </Providers>
         </NextIntlClientProvider>
+        {/* Website chat assistant (site-wide, loaded once, after page load) */}
+        <Script
+          id="yg-chat-widget"
+          src="https://api.20-207-206-183.sslip.io/widget.js"
+          data-bot="b_VlkGju8QPD6XMlos"
+          data-bottom="90"
+          data-mobile-bottom="90"
+          strategy="lazyOnload"
+        />
+        <ChatBranding />
       </body>
     </html>
   );
