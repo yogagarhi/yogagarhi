@@ -44,8 +44,13 @@ import {
 import { getCloudinaryUrl, getCloudinaryImage } from "@/utils/cloudinary";
 import { getUpcomingSunday, type UpcomingSunday } from "@/lib/upcoming-sunday";
 import { useCurrentYear } from "@/hooks/useCurrentYear";
+import { useIdText } from "#id-text";
+import { useLocale } from "next-intl";
 
 const logo = getCloudinaryImage("yogagarhi-logo-hd-preview.png");
+
+// Marks module-level English text for extraction; translated at render with tx("masterclass", …).
+const m = (s: string) => s;
 
 interface YogaAnatomyMasterclassProps {
   /**
@@ -80,33 +85,33 @@ const videoTestimonials = [
   {
     id: "KFnHagVMDtI",
     name: "Fernanda",
-    country: "Australia",
-    role: "RYT 200 Teacher",
-    quote: "Sachin Ji transformed my understanding of spine & hip alignment completely.",
+    country: m("Australia"),
+    role: m("RYT 200 Teacher"),
+    quote: m("Sachin Ji transformed my understanding of spine & hip alignment completely."),
     thumb: "https://img.youtube.com/vi/KFnHagVMDtI/hqdefault.jpg"
   },
   {
     id: "3_mJI4flz_4",
     name: "Gana",
-    country: "India",
-    role: "Yoga Instructor",
-    quote: "The clinical biomechanics perspective is something you will never get in standard TTCs.",
+    country: m("India"),
+    role: m("Yoga Instructor"),
+    quote: m("The clinical biomechanics perspective is something you will never get in standard TTCs."),
     thumb: "https://img.youtube.com/vi/3_mJI4flz_4/hqdefault.jpg"
   },
   {
     id: "ta-5jHBCpKY",
     name: "Joss",
-    country: "France",
-    role: "Dedicated Practitioner",
-    quote: "Rotator cuff safety in Chaturanga finally made practical sense without medical jargon.",
+    country: m("France"),
+    role: m("Dedicated Practitioner"),
+    quote: m("Rotator cuff safety in Chaturanga finally made practical sense without medical jargon."),
     thumb: "https://img.youtube.com/vi/ta-5jHBCpKY/hqdefault.jpg"
   },
   {
     id: "9uGW2o3jTGM",
     name: "Aarzu",
-    country: "Germany",
-    role: "Vinyasa Teacher",
-    quote: "I went from being terrified of student injuries to teaching with total clinical precision.",
+    country: m("Germany"),
+    role: m("Vinyasa Teacher"),
+    quote: m("I went from being terrified of student injuries to teaching with total clinical precision."),
     thumb: "https://img.youtube.com/vi/9uGW2o3jTGM/hqdefault.jpg"
   },
 ];
@@ -115,27 +120,27 @@ const videoTestimonials = [
 const whatsappReviews = [
   {
     sender: "Pooja Mehta (Mumbai)",
-    time: "Yesterday at 7:42 PM",
-    message: "Sachin Sir, the explanation of SI joint torsion in twists was pure gold 🙏! I applied your pelvic stabilizing cues in my morning 7 AM batch and 3 students with chronic lower back pain said they felt completely supported for the first time!",
-    tag: "Verified Yoga Teacher"
+    time: m("Yesterday at 7:42 PM"),
+    message: m("Sachin Sir, the explanation of SI joint torsion in twists was pure gold 🙏! I applied your pelvic stabilizing cues in my morning 7 AM batch and 3 students with chronic lower back pain said they felt completely supported for the first time!"),
+    tag: m("Verified Yoga Teacher")
   },
   {
     sender: "Daniel K. (London)",
-    time: "Sunday at 1:15 PM",
-    message: "Just finished the live masterclass session. Outstanding clarity. The way he explained shoulder packing vs impingement in Downward Dog is worth 100x the registration fee. Thank you YogaGarhi team!",
-    tag: "Studio Instructor"
+    time: m("Sunday at 1:15 PM"),
+    message: m("Just finished the live masterclass session. Outstanding clarity. The way he explained shoulder packing vs impingement in Downward Dog is worth 100x the registration fee. Thank you YogaGarhi team!"),
+    tag: m("Studio Instructor")
   },
   {
     sender: "Ananya Roy (Bengaluru)",
-    time: "Monday at 11:20 AM",
-    message: "Sachin Ji breaks down anatomy in such relatable English. No dry memorization, just pure functional movement. The bonus sequencing PDF is also super practical!",
-    tag: "TTC Graduate"
+    time: m("Monday at 11:20 AM"),
+    message: m("Sachin Ji breaks down anatomy in such relatable English. No dry memorization, just pure functional movement. The bonus sequencing PDF is also super practical!"),
+    tag: m("TTC Graduate")
   },
   {
     sender: "Elena Petrova (Moscow)",
-    time: "2 days ago",
-    message: "The distinction between bone compression and tissue tension saved my knees in Lotus posture. Truly grateful for this authentic Himalayan teaching.",
-    tag: "International Student"
+    time: m("2 days ago"),
+    message: m("The distinction between bone compression and tissue tension saved my knees in Lotus posture. Truly grateful for this authentic Himalayan teaching."),
+    tag: m("International Student")
   }
 ];
 
@@ -144,6 +149,12 @@ const whatsappReviews = [
 export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: YogaAnatomyMasterclassProps = {}) {
   const [sundayInfo, setSundayInfo] = useState(() => initialSunday ?? getUpcomingSunday());
   const currentYear = useCurrentYear(initialYear);
+  const tx = useIdText();
+  // Visible date in the page locale; English keeps the original "Sunday, 13th Dec" text.
+  const locale = useLocale();
+  const displayDate = locale === "en"
+    ? sundayInfo.ordinalDate
+    : new Intl.DateTimeFormat(locale, { weekday: "long", day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(sundayInfo.isoDate + "T00:00:00Z"));
 
   // Countdown timer: 14 mins 59 secs
   const [timeLeft, setTimeLeft] = useState({ minutes: 14, seconds: 59 });
@@ -207,7 +218,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
 
     const isLoaded = await loadRazorpayScript();
     if (!isLoaded) {
-      alert("Razorpay payment gateway failed to load. Please check your internet connection.");
+      alert(tx("masterclass", "Razorpay payment gateway failed to load. Please check your internet connection."));
       setBookingStep("form");
       return;
     }
@@ -340,14 +351,14 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
     try {
       const rzp = new (window as any).Razorpay(options);
       rzp.on("payment.failed", function (failResponse: any) {
-        alert("Payment failed: " + (failResponse.error?.description || "Transaction declined"));
+        alert(tx("masterclass", "Payment failed: {reason}", { reason: failResponse.error?.description || tx("masterclass", "Transaction declined") }));
         setBookingStep("form");
       });
       rzp.open();
     } catch (err) {
       console.error("Razorpay launch error:", err);
       setBookingStep("form");
-      alert("Unable to open Razorpay checkout. Please check your details and try again.");
+      alert(tx("masterclass", "Unable to open Razorpay checkout. Please check your details and try again."));
     }
   };
 
@@ -366,7 +377,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             <div className="relative w-10 h-10 sm:w-12 sm:h-12 flex-shrink-0 flex items-center justify-center">
               <Image
                 src="/yogagarhi-logo-hd-preview.png"
-                alt="YogaGarhi Official Logo"
+                alt={tx("masterclass", "YogaGarhi Official Logo")}
                 width={48}
                 height={48}
                 className="object-contain w-full h-full"
@@ -380,7 +391,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 </span>
               </div>
               <span className="text-[10px] md:text-[11px] text-[#78716C] tracking-wide font-medium">
-                Learn what most yoga schools never teach
+                {tx("masterclass", "Learn what most yoga schools never teach")}
               </span>
             </div>
           </div>
@@ -390,7 +401,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               onClick={openBookingModal}
               className="bg-[#D97706] hover:bg-[#B45309] active:scale-95 text-white shadow-md text-xs sm:text-sm font-bold py-2.5 px-5 sm:px-7 rounded-xl shadow-lg hover:shadow-orange-500/20 transition-all"
             >
-              Book Now — ₹99
+              {tx("masterclass", "Book Now — ₹99")}
             </button>
           </div>
         </div>
@@ -406,7 +417,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
           <div className="absolute inset-0 z-0 overflow-hidden">
             <Image
               src="/sachin-anatomy-projection.jpg"
-              alt="Acharya Sachin Kotiyal live yoga anatomy projection mapping on student"
+              alt={tx("masterclass", "Acharya Sachin Kotiyal live yoga anatomy projection mapping on student")}
               fill sizes="100vw" 
               className="object-cover object-[72%_center] md:object-[80%_center] scale-100"
               priority
@@ -426,38 +437,38 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               {/* Eyebrow Label */}
               <div className="flex items-center gap-2 mb-2.5">
                 <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#F59E0B] md:text-[#B45309] font-mono drop-shadow-sm md:drop-shadow-none">
-                  YOGAGARHI — 2-HOUR LIVE ONLINE MASTERCLASS
+                  {tx("masterclass", "YOGAGARHI — 2-HOUR LIVE ONLINE MASTERCLASS")}
                 </span>
               </div>
 
               {/* Main Heading (H1) Matching Screenshot */}
               <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[2.85rem] font-bold text-white md:text-[#1C1917] leading-[1.18] tracking-tight mb-3.5 drop-shadow-[0_2px_12px_rgba(0,0,0,0.85)] md:drop-shadow-none">
-                Master{" "}
+                {tx("masterclass", "Master")}{" "}
                 <span className="text-[#FBBF24] md:text-[#B45309] font-bold">
-                  Yoga Anatomy
+                  {tx("masterclass", "Yoga Anatomy")}
                 </span>{" "}
                 <br className="hidden sm:inline" />
-                & Learn How to{" "}
+                {tx("masterclass", "& Learn How to")}{" "}
                 <span className="text-[#FBBF24] md:text-[#B45309] font-bold">
-                  Apply It
+                  {tx("masterclass", "Apply It")}
                 </span>{" "}
-                in Every Pose
+                {tx("masterclass", "in Every Pose")}
               </h1>
 
               {/* Subheading Matching Screenshot */}
               <p className="text-sm sm:text-base md:text-lg font-semibold text-stone-200 md:text-[#44403C] leading-relaxed mb-2.5 drop-shadow-md md:drop-shadow-none">
-                Understand movement, alignment, mobility, and injury prevention.
+                {tx("masterclass", "Understand movement, alignment, mobility, and injury prevention.")}
               </p>
 
               {/* Tagline / Formats with Highlighted 2-Hour Tag */}
               <div className="flex items-center flex-wrap gap-2 text-xs sm:text-sm text-stone-300 md:text-[#78716C] mb-6 font-medium tracking-wide drop-shadow-sm md:drop-shadow-none">
-                <span>Live on Zoom</span>
+                <span>{tx("masterclass", "Live on Zoom")}</span>
                 <span>·</span>
                 <span className="text-[#FBBF24] md:text-[#B45309] font-bold bg-amber-500/20 md:bg-amber-100 px-2 py-0.5 rounded-md border border-amber-500/30 md:border-amber-300">
-                  2-Hour Intensive
+                  {tx("masterclass", "2-Hour Intensive")}
                 </span>
                 <span>·</span>
-                <span>Interactive Q&A</span>
+                <span>{tx("masterclass", "Interactive Q&A")}</span>
               </div>
 
               {/* Action Buttons & Highly Visible Date / Time Badge */}
@@ -466,16 +477,16 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   onClick={openBookingModal}
                   className="bg-[#D97706] hover:bg-[#B45309] active:scale-95 text-white font-bold text-xs sm:text-sm py-3.5 px-6 sm:px-7 rounded-xl shadow-lg hover:shadow-orange-500/20 transition-all flex items-center gap-2 shrink-0"
                 >
-                  <span>Book Workshop — ₹99</span>
+                  <span>{tx("masterclass", "Book Workshop — ₹99")}</span>
                   <span className="text-base">→</span>
                 </button>
 
                 {/* Prominent Variable Date & Time Pill (Every Sunday 11:00 AM IST + 2 Hours) */}
                 <div className="inline-flex items-center gap-2 bg-black/75 md:bg-white border-2 border-[#F59E0B]/60 md:border-[#F59E0B]/40 backdrop-blur-md px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold shadow-lg">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#22c55e] animate-pulse shrink-0" />
-                  <span className="text-white md:text-[#1C1917] tracking-tight">{sundayInfo.ordinalDate} · 11:00 AM IST</span>
+                  <span className="text-white md:text-[#1C1917] tracking-tight">{tx("masterclass", "{date} · 11:00 AM IST", { date: displayDate })}</span>
                   <span className="bg-[#D97706]/30 md:bg-[#D97706]/15 text-[#FBBF24] md:text-[#B45309] font-bold text-[10px] sm:text-xs px-2 py-0.5 rounded-md border border-[#D97706]/30 shrink-0">
-                    2 Hours
+                    {tx("masterclass", "2 Hours")}
                   </span>
                 </div>
               </div>
@@ -493,8 +504,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     📜
                   </div>
                   <div>
-                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">Certified</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">Yoga Alliance Continuing Ed</p>
+                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">{tx("masterclass", "Certified")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{tx("masterclass", "Yoga Alliance Continuing Ed")}</p>
                   </div>
                 </div>
 
@@ -503,8 +514,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     🌍
                   </div>
                   <div>
-                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">Ashram Hubs</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">Rishikesh & Bali Campuses</p>
+                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">{tx("masterclass", "Ashram Hubs")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{tx("masterclass", "Rishikesh & Bali Campuses")}</p>
                   </div>
                 </div>
 
@@ -513,8 +524,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     🎓
                   </div>
                   <div>
-                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">Alumni</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">5,000+ Students Trained</p>
+                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">{tx("masterclass", "Alumni")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{tx("masterclass", "5,000+ Students Trained")}</p>
                   </div>
                 </div>
 
@@ -523,8 +534,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     🔬
                   </div>
                   <div>
-                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">Expertise</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">10+ Years Biomechanics</p>
+                    <p className="text-[10px] text-[#A89482] uppercase font-bold tracking-wider">{tx("masterclass", "Expertise")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{tx("masterclass", "10+ Years Biomechanics")}</p>
                   </div>
                 </div>
 
@@ -551,21 +562,21 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="flex -space-x-2 sm:-space-x-2.5 overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80"
-                    alt="Yoga Teacher Alumni"
+                    alt={tx("masterclass", "Yoga Teacher Alumni")}
                     width={36}
                     height={36}
                     className="inline-block h-8 w-8 sm:h-9 sm:w-9 rounded-full ring-2 ring-white object-cover"
                   />
                   <Image
                     src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80"
-                    alt="Yoga Teacher Alumni"
+                    alt={tx("masterclass", "Yoga Teacher Alumni")}
                     width={36}
                     height={36}
                     className="inline-block h-8 w-8 sm:h-9 sm:w-9 rounded-full ring-2 ring-white object-cover"
                   />
                   <Image
                     src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&h=120&q=80"
-                    alt="Yoga Teacher Alumni"
+                    alt={tx("masterclass", "Yoga Teacher Alumni")}
                     width={36}
                     height={36}
                     className="inline-block h-8 w-8 sm:h-9 sm:w-9 rounded-full ring-2 ring-white object-cover"
@@ -590,11 +601,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
                       <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
                     </svg>
-                    <span>Google Reviews</span>
+                    <span>{tx("masterclass", "Google Reviews")}</span>
                   </span>
                 </div>
                 <p className="text-xs sm:text-sm font-bold text-[#1C1917] tracking-tight mt-0.5 truncate">
-                  Trusted by 5,000+ Yoga Teachers
+                  {tx("masterclass", "Trusted by 5,000+ Yoga Teachers")}
                 </p>
               </div>
             </div>
@@ -610,7 +621,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               >
                 <Image
                   src="https://img.youtube.com/vi/9uGW2o3jTGM/hqdefault.jpg"
-                  alt="Student Review - Acharya Sachin Kotiyal Yoga Anatomy Masterclass"
+                  alt={tx("masterclass", "Student Review - Acharya Sachin Kotiyal Yoga Anatomy Masterclass")}
                   fill sizes="(max-width: 768px) 100vw, 50vw" 
                   className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
                 />
@@ -634,9 +645,9 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             >
               <div className="flex items-center gap-2">
                 <span className="text-lg text-[#b45309]">»</span>
-                <span>Become a confident, injury-free Yoga Teacher now!</span>
+                <span>{tx("masterclass", "Become a confident, injury-free Yoga Teacher now!")}</span>
                 <span className="text-xs sm:text-sm font-bold text-[#b45309]">
-                  (Only <span className="line-through text-red-700">₹499</span> <strong className="text-[#0E0A07]">₹99</strong>)
+                  ({tx("masterclass", "Only")}{" "}<span className="line-through text-red-700">₹499</span> <strong className="text-[#0E0A07]">₹99</strong>)
                 </span>
               </div>
               <span className="text-xl group-hover:translate-x-1 transition-transform">→</span>
@@ -653,15 +664,15 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="bg-white border border-[#E7E5E4] p-3 rounded-2xl flex items-center gap-3 shadow-sm">
                   <span className="text-xl">📅</span>
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">DATE</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{sundayInfo.ordinalDate}</p>
+                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">{tx("masterclass", "DATE")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{displayDate}</p>
                   </div>
                 </div>
 
                 <div className="bg-white border border-[#E7E5E4] p-3 rounded-2xl flex items-center gap-3 shadow-sm">
                   <span className="text-xl">⏰</span>
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">TIME</p>
+                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">{tx("masterclass", "TIME")}</p>
                     <p className="text-xs sm:text-sm font-bold text-[#1C1917]">11:00 AM IST</p>
                   </div>
                 </div>
@@ -669,24 +680,24 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="bg-white border border-[#E7E5E4] p-3 rounded-2xl flex items-center gap-3 shadow-sm">
                   <span className="text-xl">⏳</span>
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">DURATION</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">2 Hours Live</p>
+                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">{tx("masterclass", "DURATION")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{tx("masterclass", "2 Hours Live")}</p>
                   </div>
                 </div>
 
                 <div className="bg-white border border-[#E7E5E4] p-3 rounded-2xl flex items-center gap-3 shadow-sm">
                   <span className="text-xl">📺</span>
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">PLATFORM</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">Live on Zoom</p>
+                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">{tx("masterclass", "PLATFORM")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{tx("masterclass", "Live on Zoom")}</p>
                   </div>
                 </div>
 
                 <div className="bg-white border border-[#E7E5E4] p-3 rounded-2xl flex items-center gap-3 shadow-sm sm:col-span-2 lg:col-span-1">
                   <span className="text-xl">🌐</span>
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">LANGUAGE</p>
-                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">English Only</p>
+                    <p className="text-[10px] uppercase font-bold text-[#78716C] tracking-wider">{tx("masterclass", "LANGUAGE")}</p>
+                    <p className="text-xs sm:text-sm font-bold text-[#1C1917]">{tx("masterclass", "English Only")}</p>
                   </div>
                 </div>
 
@@ -698,11 +709,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               <div className="border-t border-[#E7E5E4] pt-6 mb-6">
                 <div className="mb-4">
                   <h2 className="font-serif text-lg sm:text-xl md:text-2xl font-bold text-[#1C1917] flex items-center gap-2 flex-wrap">
-                    <span>Is This Workshop Right</span>
+                    <span>{tx("masterclass", "Is This Workshop Right")}</span>
                     <span className="inline-flex items-center justify-center bg-emerald-100 text-emerald-700 text-xs sm:text-sm px-2 py-0.5 rounded-lg border border-emerald-300 font-bold">
                       ✅
                     </span>
-                    <span>For You If...</span>
+                    <span>{tx("masterclass", "For You If...")}</span>
                   </h2>
                 </div>
 
@@ -713,7 +724,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ✓
                     </div>
                     <p className="text-xs sm:text-sm md:text-[15px] text-[#1C1917] font-semibold leading-snug">
-                      You want to <strong className="text-[#1C1917] font-bold">apply anatomy</strong>, not just learn it.
+                      {tx("masterclass", "You want to")}{" "}<strong className="text-[#1C1917] font-bold">{tx("masterclass", "apply anatomy")}</strong>{tx("masterclass", ", not just learn it.")}
                     </p>
                   </div>
 
@@ -723,7 +734,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ✓
                     </div>
                     <p className="text-xs sm:text-sm md:text-[15px] text-[#1C1917] font-semibold leading-snug">
-                      You know anatomy, but <strong className="text-[#1C1917] font-bold">don't know how to use it</strong> in class.
+                      {tx("masterclass", "You know anatomy, but")}{" "}<strong className="text-[#1C1917] font-bold">{tx("masterclass", "don't know how to use it")}</strong>{" "}{tx("masterclass", "in class.")}
                     </p>
                   </div>
 
@@ -733,7 +744,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ✓
                     </div>
                     <p className="text-xs sm:text-sm md:text-[15px] text-[#1C1917] font-semibold leading-snug">
-                      You want to <strong className="text-[#1C1917] font-bold">become a yoga teacher</strong> one day.
+                      {tx("masterclass", "You want to")}{" "}<strong className="text-[#1C1917] font-bold">{tx("masterclass", "become a yoga teacher")}</strong>{" "}{tx("masterclass", "one day.")}
                     </p>
                   </div>
 
@@ -743,7 +754,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ✓
                     </div>
                     <p className="text-xs sm:text-sm md:text-[15px] text-[#1C1917] font-semibold leading-snug">
-                      You want to <strong className="text-[#1C1917] font-bold">help people with pain</strong> & become a yoga therapist.
+                      {tx("masterclass", "You want to")}{" "}<strong className="text-[#1C1917] font-bold">{tx("masterclass", "help people with pain")}</strong>{" "}{tx("masterclass", "& become a yoga therapist.")}
                     </p>
                   </div>
 
@@ -753,7 +764,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ✓
                     </div>
                     <p className="text-xs sm:text-sm md:text-[15px] text-[#1C1917] font-semibold leading-snug">
-                      You've completed your 200 or 300-hour training, or a bachelor's or master's in yoga, and want to take your understanding to a <strong className="text-[#1C1917] font-bold">deeper, more practical & Applied level</strong>.
+                      {tx("masterclass", "You've completed your 200 or 300-hour training, or a bachelor's or master's in yoga, and want to take your understanding to a")}{" "}<strong className="text-[#1C1917] font-bold">{tx("masterclass", "deeper, more practical & Applied level")}</strong>.
                     </p>
                   </div>
 
@@ -763,7 +774,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ✓
                     </div>
                     <p className="text-xs sm:text-sm md:text-[15px] text-[#1C1917] font-semibold leading-snug">
-                      You want to teach but don't have confidence & knowledge — <strong className="text-[#1C1917] font-bold">this will be your first step</strong>.
+                      {tx("masterclass", "You want to teach but don't have confidence & knowledge —")}{" "}<strong className="text-[#1C1917] font-bold">{tx("masterclass", "this will be your first step")}</strong>.
                     </p>
                   </div>
 
@@ -773,7 +784,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ✓
                     </div>
                     <p className="text-xs sm:text-sm md:text-[15px] text-[#1C1917] font-semibold leading-snug">
-                      You want to <strong className="text-[#1C1917] font-bold">earn more money</strong> as a yoga teacher.
+                      {tx("masterclass", "You want to")}{" "}<strong className="text-[#1C1917] font-bold">{tx("masterclass", "earn more money")}</strong>{" "}{tx("masterclass", "as a yoga teacher.")}
                     </p>
                   </div>
 
@@ -783,7 +794,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       ★
                     </div>
                     <p className="text-xs sm:text-sm md:text-base text-[#1C1917] font-extrabold leading-snug">
-                      ✨ And most of all, if you want to teach yoga to <span className="text-[#B45309] underline decoration-[#B45309] decoration-2 underline-offset-2">heal, not just to stretch</span>.
+                      ✨ {tx("masterclass", "And most of all, if you want to teach yoga to")}{" "}<span className="text-[#B45309] underline decoration-[#B45309] decoration-2 underline-offset-2">{tx("masterclass", "heal, not just to stretch")}</span>.
                     </p>
                   </div>
                 </div>
@@ -792,11 +803,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               {/* Pricing & CTA Button Row */}
               <div className="bg-white p-4 rounded-2xl border border-[#E7E5E4] shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
-                  <p className="text-[11px] text-[#78716C]">Regular Price: <span className="line-through">₹499</span></p>
+                  <p className="text-[11px] text-[#78716C]">{tx("masterclass", "Regular Price:")}{" "}<span className="line-through">₹499</span></p>
                   <div className="flex items-center gap-2 mt-0.5">
                     <span className="font-serif text-3xl font-extrabold text-[#D97706]">₹99</span>
                     <span className="bg-white border border-[#E7E5E4] text-[#B45309] text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider shadow-2xs">
-                      Limited Time Offer
+                      {tx("masterclass", "Limited Time Offer")}
                     </span>
                   </div>
                 </div>
@@ -805,7 +816,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   onClick={openBookingModal}
                   className="bg-[#D97706] hover:bg-[#B45309] active:scale-95 text-white shadow-md font-extrabold text-sm sm:text-base py-3 px-6 sm:px-8 rounded-xl shadow-lg hover:shadow-orange-500/30 transition-all flex items-center justify-center gap-2"
                 >
-                  <span>Book My Seat — ₹99</span>
+                  <span>{tx("masterclass", "Book My Seat — ₹99")}</span>
                   <span>→</span>
                 </button>
               </div>
@@ -832,13 +843,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             {/* Header */}
             <div className="text-center max-w-2xl mx-auto mb-10">
               <span className="inline-block text-[11px] sm:text-xs uppercase tracking-widest font-extrabold text-[#D97706] bg-[#FEF3C7] px-4 py-1.5 rounded-full border border-[#FDE68A] mb-3">
-                ALIGNMENT QUIZ
+                {tx("masterclass", "ALIGNMENT QUIZ")}
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#1C1917] leading-tight mb-3">
-                Which Alignment Is Correct?
+                {tx("masterclass", "Which Alignment Is Correct?")}
               </h2>
               <p className="text-sm sm:text-base text-[#78716C]">
-                Take a look at both variations below. Tap on the one you believe is the correct alignment.
+                {tx("masterclass", "Take a look at both variations below. Tap on the one you believe is the correct alignment.")}
               </p>
             </div>
 
@@ -856,12 +867,12 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="relative aspect-4/3 w-full rounded-2xl overflow-hidden mb-4 bg-white border border-[#E7E5E4]">
                   <Image
                     src="/quiz-trikonasana-a.jpg"
-                    alt="Trikonasana Alignment Option A"
+                    alt={tx("masterclass", "Trikonasana Alignment Option A")}
                     fill sizes="(max-width: 768px) 100vw, 500px" 
                     className="object-contain p-2 group-hover:scale-105 transition-transform duration-300"
                   />
                   <div className="absolute top-2.5 left-2.5 bg-[#1C1917]/80 backdrop-blur-xs text-white text-[11px] sm:text-xs font-bold px-3 py-1 rounded-full">
-                    Option A
+                    {tx("masterclass", "Option A")}
                   </div>
                   {selectedQuizOption === "A" && (
                     <div className="absolute top-2.5 right-2.5 bg-[#D97706] text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shadow-xs">
@@ -877,7 +888,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       : "bg-white text-[#44403C] group-hover:bg-[#D97706] group-hover:text-white border border-[#E7E5E4]"
                   }`}
                 >
-                  {selectedQuizOption === "A" ? "Selected: Option A ✓" : "Choose Option A"}
+                  {selectedQuizOption === "A" ? tx("masterclass", "Selected: Option A ✓") : tx("masterclass", "Choose Option A")}
                 </button>
               </div>
 
@@ -893,12 +904,12 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="relative aspect-4/3 w-full rounded-2xl overflow-hidden mb-4 bg-white border border-[#E7E5E4]">
                   <Image
                     src="/quiz-trikonasana-b.jpg"
-                    alt="Trikonasana Alignment Option B"
+                    alt={tx("masterclass", "Trikonasana Alignment Option B")}
                     fill sizes="(max-width: 768px) 100vw, 500px" 
                     className="object-contain p-2 group-hover:scale-105 transition-transform duration-300"
                   />
                   <div className="absolute top-2.5 left-2.5 bg-[#1C1917]/80 backdrop-blur-xs text-white text-[11px] sm:text-xs font-bold px-3 py-1 rounded-full">
-                    Option B
+                    {tx("masterclass", "Option B")}
                   </div>
                   {selectedQuizOption === "B" && (
                     <div className="absolute top-2.5 right-2.5 bg-[#D97706] text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shadow-xs">
@@ -914,7 +925,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       : "bg-white text-[#44403C] group-hover:bg-[#D97706] group-hover:text-white border border-[#E7E5E4]"
                   }`}
                 >
-                  {selectedQuizOption === "B" ? "Selected: Option B ✓" : "Choose Option B"}
+                  {selectedQuizOption === "B" ? tx("masterclass", "Selected: Option B ✓") : tx("masterclass", "Choose Option B")}
                 </button>
               </div>
             </div>
@@ -927,7 +938,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#1C1917] leading-tight mb-4 quiz-stagger-item"
                   style={{ animationDelay: "0s" }}
                 >
-                  Surprise: both are right.
+                  {tx("masterclass", "Surprise: both are right.")}
                 </h3>
 
                 {/* 2. Paragraph */}
@@ -935,7 +946,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="text-sm sm:text-base text-[#44403C] leading-relaxed mb-4 quiz-stagger-item"
                   style={{ animationDelay: "0.15s" }}
                 >
-                  Whichever one you picked, you picked it for a reason. Maybe that's how your teacher taught you. Maybe that's what you saw online.
+                  {tx("masterclass", "Whichever one you picked, you picked it for a reason. Maybe that's how your teacher taught you. Maybe that's what you saw online.")}
                 </p>
 
                 {/* 3. Paragraph */}
@@ -943,7 +954,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="text-sm sm:text-base text-[#44403C] leading-relaxed mb-5 quiz-stagger-item"
                   style={{ animationDelay: "0.30s" }}
                 >
-                  That's exactly what is happening all around the world. Every teacher teaches a little differently, and we believe what we were taught is 'the right way.'
+                  {tx("masterclass", "That's exactly what is happening all around the world. Every teacher teaches a little differently, and we believe what we were taught is 'the right way.'")}
                 </p>
 
                 {/* 4. Short standalone line (slightly larger, medium weight) */}
@@ -951,7 +962,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="text-base sm:text-lg font-medium text-[#1C1917] mb-5 quiz-stagger-item"
                   style={{ animationDelay: "0.45s" }}
                 >
-                  But alignment is not about chasing a shape.
+                  {tx("masterclass", "But alignment is not about chasing a shape.")}
                 </p>
 
                 {/* 5. Highlight box (pure white background, rounded corners, bold text, clean border) */}
@@ -960,7 +971,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   style={{ animationDelay: "0.60s" }}
                 >
                   <p className="text-sm sm:text-base md:text-lg font-bold text-[#1C1917] leading-snug">
-                    Every alignment comes from anatomy. More importantly, from functional anatomy.
+                    {tx("masterclass", "Every alignment comes from anatomy. More importantly, from functional anatomy.")}
                   </p>
                 </div>
 
@@ -969,7 +980,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="text-sm sm:text-base text-[#44403C] leading-relaxed mb-5 quiz-stagger-item"
                   style={{ animationDelay: "0.75s" }}
                 >
-                  When you understand why a pose works, you stop copying and start knowing.
+                  {tx("masterclass", "When you understand why a pose works, you stop copying and start knowing.")}
                 </p>
 
                 {/* 7. Emphasis line (bold, larger, the strongest text in the block) */}
@@ -977,8 +988,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="text-base sm:text-lg text-[#292524] leading-relaxed mb-5 quiz-stagger-item"
                   style={{ animationDelay: "0.90s" }}
                 >
-                  <strong className="font-extrabold text-lg sm:text-xl text-[#1C1917]">This is the code.</strong>{" "}
-                  Once you learn it, you can decode any pose, and every alignment starts to make sense.
+                  <strong className="font-extrabold text-lg sm:text-xl text-[#1C1917]">{tx("masterclass", "This is the code.")}</strong>{" "}
+                  {tx("masterclass", "Once you learn it, you can decode any pose, and every alignment starts to make sense.")}
                 </p>
 
                 {/* 8. Paragraph */}
@@ -986,7 +997,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="text-sm sm:text-base text-[#44403C] leading-relaxed mb-6 quiz-stagger-item"
                   style={{ animationDelay: "1.05s" }}
                 >
-                  In this workshop, you'll learn functional anatomy and exactly how to apply it in your own practice.
+                  {tx("masterclass", "In this workshop, you'll learn functional anatomy and exactly how to apply it in your own practice.")}
                 </p>
 
                 {/* 9. Tagline (bold, centered) */}
@@ -994,7 +1005,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   className="text-base sm:text-lg font-bold text-center text-[#B45309] mb-6 quiz-stagger-item"
                   style={{ animationDelay: "1.20s" }}
                 >
-                  Stop memorizing poses. Start decoding them.
+                  {tx("masterclass", "Stop memorizing poses. Start decoding them.")}
                 </p>
 
                 {/* 10. Button & Try again */}
@@ -1006,14 +1017,14 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     onClick={openBookingModal}
                     className="w-full sm:w-auto bg-[#D97706] hover:bg-[#B45309] active:scale-95 text-white shadow-md font-extrabold text-base py-3.5 px-8 rounded-xl shadow-lg hover:shadow-orange-500/30 transition-all flex items-center justify-center gap-2"
                   >
-                    <span>Join the workshop →</span>
+                    <span>{tx("masterclass", "Join the workshop →")}</span>
                   </button>
 
                   <button
                     onClick={() => setSelectedQuizOption(null)}
                     className="text-xs sm:text-sm text-[#78716C] hover:text-[#1C1917] font-semibold underline underline-offset-4 transition-colors py-2 px-3 cursor-pointer"
                   >
-                    Try again
+                    {tx("masterclass", "Try again")}
                   </button>
                 </div>
               </div>
@@ -1031,13 +1042,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             {/* Header */}
             <div className="text-center max-w-2xl mx-auto mb-14">
               <span className="inline-block text-[11px] sm:text-xs uppercase tracking-widest font-extrabold text-[#D97706] bg-[#FEF3C7] px-4 py-1.5 rounded-full border border-[#FDE68A] mb-3">
-                WHAT YOU'LL LEARN
+                {tx("masterclass", "WHAT YOU'LL LEARN")}
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#1C1917] leading-tight mb-3">
-                What you'll learn in 2 hours
+                {tx("masterclass", "What you'll learn in 2 hours")}
               </h2>
               <p className="text-sm sm:text-base text-[#78716C]">
-                One simple method, in three steps.
+                {tx("masterclass", "One simple method, in three steps.")}
               </p>
             </div>
 
@@ -1060,12 +1071,12 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                         01
                       </div>
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#78716C] bg-[#FAF7F2] px-2.5 py-1 rounded-full border border-[#E7E5E4]">
-                        Step 1
+                        {tx("masterclass", "Step 1")}
                       </span>
                     </div>
 
                     <h3 className="font-serif text-2xl font-bold text-[#1C1917] mb-5">
-                      Understand
+                      {tx("masterclass", "Understand")}
                     </h3>
 
                     <ul className="space-y-3.5">
@@ -1073,13 +1084,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                         <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                           ✓
                         </div>
-                        <span>What alignment really means, and why there's no single "perfect" pose</span>
+                        <span>{tx("masterclass", "What alignment really means, and why there's no single \"perfect\" pose")}</span>
                       </li>
                       <li className="flex items-start gap-3 text-xs sm:text-sm text-[#44403C] leading-relaxed">
                         <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                           ✓
                         </div>
-                        <span>Why every body is different: how your bones and joints shape your poses</span>
+                        <span>{tx("masterclass", "Why every body is different: how your bones and joints shape your poses")}</span>
                       </li>
                     </ul>
                   </div>
@@ -1101,12 +1112,12 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                         02
                       </div>
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#B45309] bg-[#FEF3C7] px-2.5 py-1 rounded-full border border-[#FDE68A]">
-                        Step 2 • Core
+                        {tx("masterclass", "Step 2 • Core")}
                       </span>
                     </div>
 
                     <h3 className="font-serif text-2xl font-bold text-[#1C1917] mb-5">
-                      Decode
+                      {tx("masterclass", "Decode")}
                     </h3>
 
                     <ul className="space-y-3.5">
@@ -1114,19 +1125,19 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                         <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                           ✓
                         </div>
-                        <span>Functional anatomy, made simple: which joints should move and which should stay stable</span>
+                        <span>{tx("masterclass", "Functional anatomy, made simple: which joints should move and which should stay stable")}</span>
                       </li>
                       <li className="flex items-start gap-3 text-xs sm:text-sm text-[#44403C] leading-relaxed">
                         <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                           ✓
                         </div>
-                        <span>Tension or compression: when to go deeper, and when your body says "this is your limit"</span>
+                        <span>{tx("masterclass", "Tension or compression: when to go deeper, and when your body says \"this is your limit\"")}</span>
                       </li>
                       <li className="flex items-start gap-3 text-xs sm:text-sm text-[#44403C] leading-relaxed">
                         <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                           ✓
                         </div>
-                        <span>Passive vs. active stretching, and why active stretching makes you stronger and safer</span>
+                        <span>{tx("masterclass", "Passive vs. active stretching, and why active stretching makes you stronger and safer")}</span>
                       </li>
                     </ul>
                   </div>
@@ -1148,12 +1159,12 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                         03
                       </div>
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#78716C] bg-[#FAF7F2] px-2.5 py-1 rounded-full border border-[#E7E5E4]">
-                        Step 3
+                        {tx("masterclass", "Step 3")}
                       </span>
                     </div>
 
                     <h3 className="font-serif text-2xl font-bold text-[#1C1917] mb-5">
-                      Apply
+                      {tx("masterclass", "Apply")}
                     </h3>
 
                     <ul className="space-y-3.5">
@@ -1161,13 +1172,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                         <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                           ✓
                         </div>
-                        <span>Break down key poses step by step, so you can decode any pose</span>
+                        <span>{tx("masterclass", "Break down key poses step by step, so you can decode any pose")}</span>
                       </li>
                       <li className="flex items-start gap-3 text-xs sm:text-sm text-[#44403C] leading-relaxed">
                         <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                           ✓
                         </div>
-                        <span>Build a smart sequence that prepares your body for a key pose</span>
+                        <span>{tx("masterclass", "Build a smart sequence that prepares your body for a key pose")}</span>
                       </li>
                     </ul>
                   </div>
@@ -1182,14 +1193,14 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               style={{ animationDelay: "0.60s" }}
             >
               <p className="font-bold text-base sm:text-lg text-[#1C1917] mb-5">
-                Two hours. One method. Every pose starts making sense.
+                {tx("masterclass", "Two hours. One method. Every pose starts making sense.")}
               </p>
               
               <button
                 onClick={openBookingModal}
                 className="w-full sm:w-auto bg-[#D97706] hover:bg-[#B45309] active:scale-95 text-white font-extrabold text-base py-3.5 px-8 rounded-xl shadow-lg hover:shadow-orange-500/30 transition-all inline-flex items-center justify-center gap-2"
               >
-                <span>Save my spot →</span>
+                <span>{tx("masterclass", "Save my spot →")}</span>
               </button>
             </div>
 
@@ -1209,13 +1220,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             {/* Header Badge & Title */}
             <div className="text-center max-w-2xl mx-auto mb-10">
               <span className="inline-block text-[11px] sm:text-xs uppercase tracking-widest font-extrabold text-[#D97706] bg-[#FEF3C7] px-4 py-1.5 rounded-full border border-[#FDE68A] mb-3">
-                MEET YOUR INSTRUCTOR
+                {tx("masterclass", "MEET YOUR INSTRUCTOR")}
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1C1917] leading-tight">
                 Acharya Sachin Kotiyal
               </h2>
               <p className="text-xs sm:text-sm font-semibold text-[#B45309] mt-1.5">
-                Founder, YogaGarhi Ashram (Bali & Rishikesh) • 10+ Years Global Teaching • Armed Forces Yoga Therapy Specialist
+                {tx("masterclass", "Founder, YogaGarhi Ashram (Bali & Rishikesh) • 10+ Years Global Teaching • Armed Forces Yoga Therapy Specialist")}
               </p>
             </div>
 
@@ -1228,26 +1239,26 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   <div className="relative aspect-3/4 rounded-2xl overflow-hidden border border-[#E7E5E4] shadow-sm bg-stone-100 group">
                     <Image
                       src="/instructor-teaching-block.webp"
-                      alt="Acharya Sachin Kotiyal teaching active biomechanics"
+                      alt={tx("masterclass", "Acharya Sachin Kotiyal teaching active biomechanics")}
                       fill sizes="(max-width: 768px) 100vw, 350px" 
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
                     <span className="absolute bottom-2.5 left-2.5 right-2.5 text-[10px] sm:text-[11px] font-bold text-white leading-tight">
-                      Active Biomechanics
+                      {tx("masterclass", "Active Biomechanics")}
                     </span>
                   </div>
 
                   <div className="relative aspect-3/4 rounded-2xl overflow-hidden border border-[#E7E5E4] shadow-sm bg-stone-100 group">
                     <Image
                       src="/instructor-hands-on.webp"
-                      alt="Hands-on alignment correction"
+                      alt={tx("masterclass", "Hands-on alignment correction")}
                       fill sizes="(max-width: 768px) 100vw, 350px" 
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
                     <span className="absolute bottom-2.5 left-2.5 right-2.5 text-[10px] sm:text-[11px] font-bold text-white leading-tight">
-                      Clinical Adjustments
+                      {tx("masterclass", "Clinical Adjustments")}
                     </span>
                   </div>
                 </div>
@@ -1255,7 +1266,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 {/* Right Side: Bio & 4 Key Highlights */}
                 <div className="lg:col-span-7 space-y-4 text-left">
                   <p className="text-sm sm:text-[15px] text-[#44403C] leading-relaxed">
-                    Having trained over <strong>5,000+ yoga teachers worldwide</strong> and rehabilitated complex spinal, hip, and shoulder injuries for elite <strong>Indian Armed Forces personnel</strong>, Acharya Sachin bridges ancient Himalayan alignment with modern orthopaedic biomechanics.
+                    {tx("masterclass", "Having trained over")}{" "}<strong>{tx("masterclass", "5,000+ yoga teachers worldwide")}</strong>{" "}{tx("masterclass", "and rehabilitated complex spinal, hip, and shoulder injuries for elite")}{" "}<strong>{tx("masterclass", "Indian Armed Forces personnel")}</strong>{tx("masterclass", ", Acharya Sachin bridges ancient Himalayan alignment with modern orthopaedic biomechanics.")}
                   </p>
 
                   {/* 4 Feature Checkboxes (Pure White Backgrounds) */}
@@ -1264,41 +1275,41 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0">
                         ✓
                       </div>
-                      <span className="text-xs text-[#1C1917] font-semibold">Armed Forces posture & injury analysis</span>
+                      <span className="text-xs text-[#1C1917] font-semibold">{tx("masterclass", "Armed Forces posture & injury analysis")}</span>
                     </div>
 
                     <div className="bg-white p-3 rounded-xl border border-[#E7E5E4] flex items-center gap-2.5 shadow-2xs">
                       <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0">
                         ✓
                       </div>
-                      <span className="text-xs text-[#1C1917] font-semibold">Hands-on alignment & adjustment cues</span>
+                      <span className="text-xs text-[#1C1917] font-semibold">{tx("masterclass", "Hands-on alignment & adjustment cues")}</span>
                     </div>
 
                     <div className="bg-white p-3 rounded-xl border border-[#E7E5E4] flex items-center gap-2.5 shadow-2xs">
                       <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0">
                         ✓
                       </div>
-                      <span className="text-xs text-[#1C1917] font-semibold">Direct live Q&A on your personal cases</span>
+                      <span className="text-xs text-[#1C1917] font-semibold">{tx("masterclass", "Direct live Q&A on your personal cases")}</span>
                     </div>
 
                     <div className="bg-white p-3 rounded-xl border border-[#E7E5E4] flex items-center gap-2.5 shadow-2xs">
                       <div className="w-5 h-5 rounded-full bg-[#dcfce7] text-[#16a34a] flex items-center justify-center font-bold text-xs shrink-0">
                         ✓
                       </div>
-                      <span className="text-xs text-[#1C1917] font-semibold">Taught 100% in English Only</span>
+                      <span className="text-xs text-[#1C1917] font-semibold">{tx("masterclass", "Taught 100% in English Only")}</span>
                     </div>
                   </div>
 
                   {/* Pricing Row CTA */}
                   <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
                     <p className="text-xs text-[#78716C]">
-                      Live 2-Hour Interactive Masterclass • <strong>{sundayInfo.ordinalDate} at 11:00 AM IST</strong>
+                      {tx("masterclass", "Live 2-Hour Interactive Masterclass •")}{" "}<strong>{tx("masterclass", "{date} at 11:00 AM IST", { date: displayDate })}</strong>
                     </p>
                     <button
                       onClick={openBookingModal}
                       className="w-full sm:w-auto bg-[#D97706] hover:bg-[#B45309] active:scale-95 text-white font-extrabold text-xs sm:text-sm py-2.5 px-6 rounded-xl shadow-md transition-all flex items-center justify-center gap-1.5"
                     >
-                      <span>Book Seat — ₹99</span>
+                      <span>{tx("masterclass", "Book Seat — ₹99")}</span>
                       <span>→</span>
                     </button>
                   </div>
@@ -1315,13 +1326,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="relative aspect-16/10 w-full rounded-xl overflow-hidden mb-2">
                   <Image
                     src="/instructor-military-training.webp"
-                    alt="Acharya Sachin Kotiyal training Indian Armed Forces"
+                    alt={tx("masterclass", "Acharya Sachin Kotiyal training Indian Armed Forces")}
                     fill sizes="(max-width: 768px) 100vw, 300px" 
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <p className="text-[11px] sm:text-xs font-bold text-[#1C1917] text-center">
-                  Specialist for Indian Armed Forces
+                  {tx("masterclass", "Specialist for Indian Armed Forces")}
                 </p>
               </div>
 
@@ -1330,13 +1341,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="relative aspect-16/10 w-full rounded-xl overflow-hidden mb-2">
                   <Image
                     src="/instructor-award.webp"
-                    alt="Acharya Sachin Kotiyal felicitation award"
+                    alt={tx("masterclass", "Acharya Sachin Kotiyal felicitation award")}
                     fill sizes="(max-width: 768px) 100vw, 300px" 
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <p className="text-[11px] sm:text-xs font-bold text-[#1C1917] text-center">
-                  Honored for Yoga Therapy Excellence
+                  {tx("masterclass", "Honored for Yoga Therapy Excellence")}
                 </p>
               </div>
 
@@ -1345,13 +1356,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <div className="relative aspect-16/10 w-full rounded-xl overflow-hidden mb-2">
                   <Image
                     src="/instructor-graduates.webp"
-                    alt="5,000+ Yoga Teachers Mentored Worldwide"
+                    alt={tx("masterclass", "5,000+ Yoga Teachers Mentored Worldwide")}
                     fill sizes="(max-width: 768px) 100vw, 300px" 
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <p className="text-[11px] sm:text-xs font-bold text-[#1C1917] text-center">
-                  5,000+ Yoga Teachers Mentored Globally
+                  {tx("masterclass", "5,000+ Yoga Teachers Mentored Globally")}
                 </p>
               </div>
 
@@ -1368,13 +1379,13 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             
             <div className="text-center max-w-3xl mx-auto mb-10">
               <span className="text-xs uppercase tracking-widest font-extrabold text-[#D97706] bg-[#FEF3C7] px-4 py-1.5 rounded-full border border-[#FDE68A] mb-3 inline-block">
-                Social Proof & Unfiltered Feedback
+                {tx("masterclass", "Social Proof & Unfiltered Feedback")}
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#1C1917] mt-2 mb-3">
-                Loved by 5,000+ Students & Practitioners Worldwide
+                {tx("masterclass", "Loved by 5,000+ Students & Practitioners Worldwide")}
               </h2>
               <p className="text-sm text-[#78716C]">
-                Explore verified video stories, WhatsApp community messages, and teacher reviews.
+                {tx("masterclass", "Explore verified video stories, WhatsApp community messages, and teacher reviews.")}
               </p>
 
               {/* 3 Review Tabs Switcher */}
@@ -1387,7 +1398,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       : "text-[#78716C] hover:text-[#1C1917]"
                   }`}
                 >
-                  🎥 Video Stories ({videoTestimonials.length})
+                  🎥 {tx("masterclass", "Video Stories ({count})", { count: videoTestimonials.length })}
                 </button>
 
                 <button
@@ -1398,7 +1409,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       : "text-[#78716C] hover:text-[#1C1917]"
                   }`}
                 >
-                  💬 WhatsApp Feedback
+                  💬 {tx("masterclass", "WhatsApp Feedback")}
                 </button>
 
                 <button
@@ -1409,7 +1420,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       : "text-[#78716C] hover:text-[#1C1917]"
                   }`}
                 >
-                  ⭐ Teacher Reviews
+                  ⭐ {tx("masterclass", "Teacher Reviews")}
                 </button>
               </div>
             </div>
@@ -1426,7 +1437,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     <div className="relative aspect-video bg-black overflow-hidden">
                       <Image
                         src={v.thumb}
-                        alt={`${v.name} YogaGarhi Review`}
+                        alt={tx("masterclass", "{name} YogaGarhi Review", { name: v.name })}
                         fill sizes="(max-width: 768px) 100vw, 384px" 
                         className="object-cover group-hover:scale-105 transition-transform duration-300 opacity-90"
                       />
@@ -1439,14 +1450,14 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
 
                     <div className="p-4 flex-1 flex flex-col justify-between bg-white">
                       <p className="text-xs text-[#44403C] italic line-clamp-3 mb-3 leading-relaxed">
-                        "{v.quote}"
+                        "{tx("masterclass", v.quote)}"
                       </p>
                       <div className="flex items-center justify-between pt-2 border-t border-[#E7E5E4]">
                         <div>
                           <h3 className="font-bold text-xs text-[#1C1917]">{v.name}</h3>
-                          <p className="text-[10px] text-[#78716C]">{v.role}, {v.country}</p>
+                          <p className="text-[10px] text-[#78716C]">{tx("masterclass", v.role)}, {tx("masterclass", v.country)}</p>
                         </div>
-                        <span className="text-[10px] text-[#B45309] font-bold">Watch ▶</span>
+                        <span className="text-[10px] text-[#B45309] font-bold">{tx("masterclass", "Watch ▶")}</span>
                       </div>
                     </div>
                   </div>
@@ -1466,15 +1477,15 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                         </div>
                         <div>
                           <p className="font-bold text-xs text-[#1C1917]">{msg.sender}</p>
-                          <p className="text-[10px] text-[#78716C]">{msg.time}</p>
+                          <p className="text-[10px] text-[#78716C]">{tx("masterclass", msg.time)}</p>
                         </div>
                       </div>
                       <span className="bg-[#25D366]/20 text-[#127a38] text-[10px] font-bold px-2 py-0.5 rounded-full">
-                        {msg.tag}
+                        {tx("masterclass", msg.tag)}
                       </span>
                     </div>
                     <p className="text-xs text-[#1C1917] font-medium leading-relaxed bg-[#FAF7F2] p-3 rounded-xl border border-[#E7E5E4]">
-                      "{msg.message}"
+                      "{tx("masterclass", msg.message)}"
                     </p>
                   </div>
                 ))}
@@ -1490,11 +1501,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
                     ))}
                   </div>
-                  <h3 className="font-bold text-sm text-[#1C1917] mb-1">"Finally understood shoulder impingement"</h3>
+                  <h3 className="font-bold text-sm text-[#1C1917] mb-1">"{tx("masterclass", "Finally understood shoulder impingement")}"</h3>
                   <p className="text-xs text-[#44403C] leading-relaxed mb-4">
-                    In my 5 years of teaching, no one broke down the scapulohumeral rhythm like Sachin Ji. My students immediately felt the difference in downward dog and plank.
+                    {tx("masterclass", "In my 5 years of teaching, no one broke down the scapulohumeral rhythm like Sachin Ji. My students immediately felt the difference in downward dog and plank.")}
                   </p>
-                  <p className="text-[11px] font-bold text-[#1C1917]">— Priya Sharma, Studio Owner (Delhi)</p>
+                  <p className="text-[11px] font-bold text-[#1C1917]">{tx("masterclass", "— Priya Sharma, Studio Owner (Delhi)")}</p>
                 </div>
 
                 <div className="bg-white p-5 rounded-2xl border border-[#E7E5E4] shadow-sm">
@@ -1503,11 +1514,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
                     ))}
                   </div>
-                  <h3 className="font-bold text-sm text-[#1C1917] mb-1">"The best ₹99 I ever invested"</h3>
+                  <h3 className="font-bold text-sm text-[#1C1917] mb-1">"{tx("masterclass", "The best ₹99 I ever invested")}"</h3>
                   <p className="text-xs text-[#44403C] leading-relaxed mb-4">
-                    The value delivered in 2 hours is greater than what most TTC schools teach across 4 weeks of anatomy modules. Clear, precise, no fluff.
+                    {tx("masterclass", "The value delivered in 2 hours is greater than what most TTC schools teach across 4 weeks of anatomy modules. Clear, precise, no fluff.")}
                   </p>
-                  <p className="text-[11px] font-bold text-[#1C1917]">— Rajesh Varma, RYT 500 (Bengaluru)</p>
+                  <p className="text-[11px] font-bold text-[#1C1917]">{tx("masterclass", "— Rajesh Varma, RYT 500 (Bengaluru)")}</p>
                 </div>
 
                 <div className="bg-white p-5 rounded-2xl border border-[#E7E5E4] shadow-sm">
@@ -1516,11 +1527,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
                     ))}
                   </div>
-                  <h3 className="font-bold text-sm text-[#1C1917] mb-1">"Essential for every serious yogi"</h3>
+                  <h3 className="font-bold text-sm text-[#1C1917] mb-1">"{tx("masterclass", "Essential for every serious yogi")}"</h3>
                   <p className="text-xs text-[#44403C] leading-relaxed mb-4">
-                    His clinical examples regarding SI joint compression and hip socket variations completely changed how I adjust students in forward folds.
+                    {tx("masterclass", "His clinical examples regarding SI joint compression and hip socket variations completely changed how I adjust students in forward folds.")}
                   </p>
-                  <p className="text-[11px] font-bold text-[#1C1917]">— Sarah M., Vinyasa Teacher (Melbourne)</p>
+                  <p className="text-[11px] font-bold text-[#1C1917]">{tx("masterclass", "— Sarah M., Vinyasa Teacher (Melbourne)")}</p>
                 </div>
               </div>
             )}
@@ -1536,10 +1547,10 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             
             <div className="text-center mb-10">
               <span className="text-xs uppercase tracking-widest font-extrabold text-[#D97706] bg-[#FEF3C7] px-3.5 py-1 rounded-full border border-[#FDE68A]">
-                Why YogaGarhi Biomechanics
+                {tx("masterclass", "Why YogaGarhi Biomechanics")}
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#1C1917] mt-3">
-                Standard Studio Anatomy vs. YogaGarhi Clinical Biomechanics
+                {tx("masterclass", "Standard Studio Anatomy vs. YogaGarhi Clinical Biomechanics")}
               </h2>
             </div>
 
@@ -1547,36 +1558,36 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               <table className="w-full text-left text-xs sm:text-sm border-collapse rounded-2xl overflow-hidden shadow-md border border-[#E7E5E4]">
                 <thead>
                   <tr className="border-b border-[#E7E5E4]">
-                    <th className="p-4 bg-[#FAF7F2] text-[#1C1917] font-bold">Feature / Topic</th>
-                    <th className="p-4 bg-stone-100 text-[#78716C] font-semibold">Standard 200-Hr TTC Anatomy</th>
-                    <th className="p-4 bg-[#FEF3C7] text-[#B45309] font-black">YogaGarhi Clinical Masterclass</th>
+                    <th className="p-4 bg-[#FAF7F2] text-[#1C1917] font-bold">{tx("masterclass", "Feature / Topic")}</th>
+                    <th className="p-4 bg-stone-100 text-[#78716C] font-semibold">{tx("masterclass", "Standard 200-Hr TTC Anatomy")}</th>
+                    <th className="p-4 bg-[#FEF3C7] text-[#B45309] font-black">{tx("masterclass", "YogaGarhi Clinical Masterclass")}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#E7E5E4] bg-white">
                   <tr>
-                    <td className="p-4 font-bold text-[#1C1917]">Teaching Focus</td>
-                    <td className="p-4 text-[#78716C]">Dry Latin bone & muscle names</td>
-                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">Live dynamic joint loading & injury prevention</td>
+                    <td className="p-4 font-bold text-[#1C1917]">{tx("masterclass", "Teaching Focus")}</td>
+                    <td className="p-4 text-[#78716C]">{tx("masterclass", "Dry Latin bone & muscle names")}</td>
+                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">{tx("masterclass", "Live dynamic joint loading & injury prevention")}</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[#1C1917]">Spine & Disc Safety</td>
-                    <td className="p-4 text-[#78716C]">"Lengthen your spine" (vague)</td>
-                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">Exact segmental mechanics for safe lumbar flexion/extension</td>
+                    <td className="p-4 font-bold text-[#1C1917]">{tx("masterclass", "Spine & Disc Safety")}</td>
+                    <td className="p-4 text-[#78716C]">"{tx("masterclass", "Lengthen your spine")}" {tx("masterclass", "(vague)")}</td>
+                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">{tx("masterclass", "Exact segmental mechanics for safe lumbar flexion/extension")}</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[#1C1917]">Pelvis & Hip Depth</td>
-                    <td className="p-4 text-[#78716C]">One-size-fits-all cueing</td>
-                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">Identifying skeletal compression vs muscular tension</td>
+                    <td className="p-4 font-bold text-[#1C1917]">{tx("masterclass", "Pelvis & Hip Depth")}</td>
+                    <td className="p-4 text-[#78716C]">{tx("masterclass", "One-size-fits-all cueing")}</td>
+                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">{tx("masterclass", "Identifying skeletal compression vs muscular tension")}</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[#1C1917]">Shoulder & Rotator Cuff</td>
-                    <td className="p-4 text-[#78716C]">"Draw shoulders away from ears"</td>
-                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">Clinical scapular rhythm to avoid rotator cuff impingement</td>
+                    <td className="p-4 font-bold text-[#1C1917]">{tx("masterclass", "Shoulder & Rotator Cuff")}</td>
+                    <td className="p-4 text-[#78716C]">"{tx("masterclass", "Draw shoulders away from ears")}"</td>
+                    <td className="p-4 text-[#1C1917] font-semibold bg-[#FFFBEB]/40">{tx("masterclass", "Clinical scapular rhythm to avoid rotator cuff impingement")}</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[#1C1917]">Instructor Pedigree</td>
-                    <td className="p-4 text-[#78716C]">General yoga instructor</td>
-                    <td className="p-4 text-[#B45309] font-black bg-[#FFFBEB]/40">Ex-Armed Forces Yoga Therapy Specialist (10+ Yrs)</td>
+                    <td className="p-4 font-bold text-[#1C1917]">{tx("masterclass", "Instructor Pedigree")}</td>
+                    <td className="p-4 text-[#78716C]">{tx("masterclass", "General yoga instructor")}</td>
+                    <td className="p-4 text-[#B45309] font-black bg-[#FFFBEB]/40">{tx("masterclass", "Ex-Armed Forces Yoga Therapy Specialist (10+ Yrs)")}</td>
                   </tr>
                 </tbody>
               </table>
@@ -1594,22 +1605,22 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             <div className="bg-white rounded-3xl border-2 border-[#D97706] p-6 sm:p-10 shadow-xl relative overflow-hidden text-left">
               
               <div className="absolute top-0 right-0 bg-[#D97706] text-white text-[10px] sm:text-xs font-black uppercase tracking-widest py-1 px-5 rounded-bl-xl shadow">
-                99% Off Limited Time
+                {tx("masterclass", "99% Off Limited Time")}
               </div>
 
               <div className="text-center pb-6 border-b border-[#E7E5E4]">
                 <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#1C1917]">
-                  Join the Live Applied Anatomy Masterclass
+                  {tx("masterclass", "Join the Live Applied Anatomy Masterclass")}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#78716C] mt-1">
-                  Strictly 2 Hours • Live Interactive Session • Direct Q&A
+                  {tx("masterclass", "Strictly 2 Hours • Live Interactive Session • Direct Q&A")}
                 </p>
 
                 <div className="flex items-center justify-center gap-3 mt-4">
                   <span className="text-sm sm:text-base text-gray-400 line-through">₹499 / ₹999</span>
                   <span className="font-serif text-4xl sm:text-5xl font-black text-[#D97706]">₹99</span>
                   <span className="text-xs bg-[#FEF3C7] border border-[#FDE68A] text-[#B45309] font-bold px-2.5 py-1 rounded-full uppercase">
-                    Only Today
+                    {tx("masterclass", "Only Today")}
                   </span>
                 </div>
               </div>
@@ -1618,23 +1629,23 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               <div className="py-6 space-y-3.5 text-xs sm:text-sm text-[#292524]">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
-                  <p><strong className="text-[#1C1917]">Live 2-Hour Interactive Masterclass</strong> with Acharya Sachin Kotiyal</p>
+                  <p><strong className="text-[#1C1917]">{tx("masterclass", "Live 2-Hour Interactive Masterclass")}</strong>{" "}{tx("masterclass", "with Acharya Sachin Kotiyal")}</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
-                  <p><strong className="text-[#1C1917]">Live Functional Joint Analysis</strong> (Spine, Hips, Shoulders & Knees)</p>
+                  <p><strong className="text-[#1C1917]">{tx("masterclass", "Live Functional Joint Analysis")}</strong>{" "}{tx("masterclass", "(Spine, Hips, Shoulders & Knees)")}</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
-                  <p><strong className="text-[#1C1917]">Interactive Q&A Session</strong> — Get your specific student injury questions answered</p>
+                  <p><strong className="text-[#1C1917]">{tx("masterclass", "Interactive Q&A Session")}</strong>{" "}{tx("masterclass", "— Get your specific student injury questions answered")}</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
-                  <p><strong className="text-[#1C1917]">Bonus #1:</strong> PDF Anatomy Cheat-Sheet & Injury Matrix (Value ₹499)</p>
+                  <p><strong className="text-[#1C1917]">{tx("masterclass", "Bonus #1:")}</strong>{" "}{tx("masterclass", "PDF Anatomy Cheat-Sheet & Injury Matrix (Value ₹499)")}</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
-                  <p><strong className="text-[#1C1917]">Bonus #2:</strong> VIP YogaGarhi Teachers WhatsApp Community Access</p>
+                  <p><strong className="text-[#1C1917]">{tx("masterclass", "Bonus #2:")}</strong>{" "}{tx("masterclass", "VIP YogaGarhi Teachers WhatsApp Community Access")}</p>
                 </div>
               </div>
 
@@ -1643,12 +1654,12 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   onClick={openBookingModal}
                   className="w-full bg-[#D97706] hover:bg-[#B45309] active:scale-98 text-white font-extrabold text-base sm:text-lg py-4 px-8 rounded-2xl shadow-xl hover:shadow-orange-500/30 transition-all flex items-center justify-center gap-2"
                 >
-                  <span>Claim Your Masterclass Spot for ₹99 Now</span>
+                  <span>{tx("masterclass", "Claim Your Masterclass Spot for ₹99 Now")}</span>
                   <ArrowRight className="w-5 h-5" />
                 </button>
                 <p className="text-[11px] text-[#78716C] mt-2 flex items-center justify-center gap-1.5">
                   <Lock className="w-3.5 h-3.5 text-[#22c55e]" />
-                  <span>Official Live Razorpay Checkout • Instant Zoom Pass Issued</span>
+                  <span>{tx("masterclass", "Official Live Razorpay Checkout • Instant Zoom Pass Issued")}</span>
                 </p>
               </div>
 
@@ -1665,30 +1676,30 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             
             <div className="text-center mb-10">
               <span className="text-xs uppercase tracking-widest font-extrabold text-[#D97706] bg-[#FEF3C7] px-3.5 py-1 rounded-full border border-[#FDE68A]">
-                FAQ
+                {tx("masterclass", "FAQ")}
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1C1917] mt-3">
-                Frequently Asked Questions
+                {tx("masterclass", "Frequently Asked Questions")}
               </h2>
             </div>
 
             <div className="space-y-3 text-left">
               {[
                 {
-                  q: "Who is this workshop for?",
-                  a: "This workshop is built specifically for Yoga Teachers (RYT 200 / 300 / 500), fitness trainers, and serious practitioners who want to understand anatomy functionally and teach without fear of injuring students."
+                  q: tx("masterclass", "Who is this workshop for?"),
+                  a: tx("masterclass", "This workshop is built specifically for Yoga Teachers (RYT 200 / 300 / 500), fitness trainers, and serious practitioners who want to understand anatomy functionally and teach without fear of injuring students.")
                 },
                 {
-                  q: "What language will the masterclass be in?",
-                  a: "The masterclass will be conducted 100% in clear, simple English without complex medical jargon, making it easy to understand for yoga teachers and practitioners globally."
+                  q: tx("masterclass", "What language will the masterclass be in?"),
+                  a: tx("masterclass", "The masterclass will be conducted 100% in clear, simple English without complex medical jargon, making it easy to understand for yoga teachers and practitioners globally.")
                 },
                 {
-                  q: "Will I get the Zoom link immediately after paying ₹99 via Razorpay?",
-                  a: "Yes! As soon as your ₹99 payment is completed via Razorpay UPI / Cards, you will instantly receive the Zoom Meeting ID & Passcode on your screen, plus an email confirmation and VIP WhatsApp community invite."
+                  q: tx("masterclass", "Will I get the Zoom link immediately after paying ₹99 via Razorpay?"),
+                  a: tx("masterclass", "Yes! As soon as your ₹99 payment is completed via Razorpay UPI / Cards, you will instantly receive the Zoom Meeting ID & Passcode on your screen, plus an email confirmation and VIP WhatsApp community invite.")
                 },
                 {
-                  q: "Why is it priced at only ₹99?",
-                  a: "YogaGarhi believes essential joint safety and injury prevention knowledge should be accessible to every yoga teacher worldwide. The ₹99 fee simply filters out casual spammers so only dedicated teachers attend."
+                  q: tx("masterclass", "Why is it priced at only ₹99?"),
+                  a: tx("masterclass", "YogaGarhi believes essential joint safety and injury prevention knowledge should be accessible to every yoga teacher worldwide. The ₹99 fee simply filters out casual spammers so only dedicated teachers attend.")
                 }
               ].map((faq, i) => (
                 <div
@@ -1717,21 +1728,21 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 <HelpCircle className="w-6 h-6 text-[#D97706]" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#1C1917] mb-1.5">
-                Still have questions? Talk to us
+                {tx("masterclass", "Still have questions? Talk to us")}
               </h3>
               <p className="text-xs sm:text-sm text-[#78716C] mb-6 max-w-md mx-auto">
-                Have a question about the curriculum, timing, or payment? Our support team is here to help you.
+                {tx("masterclass", "Have a question about the curriculum, timing, or payment? Our support team is here to help you.")}
               </p>
 
               <div className="flex items-center justify-center">
                 <a
-                  href="https://mail.google.com/mail/?view=cm&fs=1&to=yogagarhi@gmail.com&su=Query%20Regarding%20Yoga%20Anatomy%20Masterclass"
+                  href={`https://mail.google.com/mail/?view=cm&fs=1&to=yogagarhi@gmail.com&su=${encodeURIComponent(tx("masterclass", "Query Regarding Yoga Anatomy Masterclass"))}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto bg-white hover:bg-stone-50 text-[#1C1917] border border-[#E7E5E4] font-bold text-xs sm:text-sm py-3 px-8 rounded-xl shadow-2xs hover:shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Mail className="w-4 h-4 text-[#D97706]" />
-                  <span>Send an Email</span>
+                  <span>{tx("masterclass", "Send an Email")}</span>
                 </a>
               </div>
             </div>
@@ -1746,11 +1757,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
       {/* ========================================================================= */}
       <footer className="bg-white text-[#78716C] py-8 px-4 text-center text-xs border-t border-[#E7E5E4]">
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© {currentYear} YogaGarhi Ashram & Yoga School. All Rights Reserved.</p>
+          <p>© {currentYear} {tx("masterclass", "YogaGarhi Ashram & Yoga School. All Rights Reserved.")}</p>
           <div className="flex gap-4 text-[#44403C]">
-            <Link href="/privacy-policy" className="hover:underline hover:text-[#1C1917]">Privacy Policy</Link>
-            <Link href="/terms-and-conditions" className="hover:underline hover:text-[#1C1917]">Terms of Service</Link>
-            <Link href="/refund-policy" className="hover:underline hover:text-[#1C1917]">Refund Policy</Link>
+            <Link href="/privacy-policy" className="hover:underline hover:text-[#1C1917]">{tx("masterclass", "Privacy Policy")}</Link>
+            <Link href="/terms-and-conditions" className="hover:underline hover:text-[#1C1917]">{tx("masterclass", "Terms of Service")}</Link>
+            <Link href="/refund-policy" className="hover:underline hover:text-[#1C1917]">{tx("masterclass", "Refund Policy")}</Link>
           </div>
         </div>
       </footer>
@@ -1770,7 +1781,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             <div className="aspect-video w-full rounded-2xl overflow-hidden">
               <iframe
                 src={`https://www.youtube.com/embed/${activeVideoModal}?autoplay=1&rel=0`}
-                title="Student Testimonial Video"
+                title={tx("masterclass", "Student Testimonial Video")}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
                 className="w-full h-full"
@@ -1798,19 +1809,19 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
               <div>
                 <div className="text-center mb-5">
                   <div className="inline-flex items-center gap-1.5 bg-[#FEF3C7] text-[#B45309] text-[11px] font-bold px-3 py-1 rounded-full border border-[#FDE68A] mb-2">
-                    <Sparkles className="w-3.5 h-3.5" /> Official Live Razorpay ₹99 Checkout
+                    <Sparkles className="w-3.5 h-3.5" />{" "}{tx("masterclass", "Official Live Razorpay ₹99 Checkout")}
                   </div>
-                  <h3 className="font-serif text-2xl font-bold text-[#1C1917]">Claim Your Masterclass Seat</h3>
-                  <p className="text-xs text-[#78716C] mt-1">Live this {sundayInfo.ordinalDate} • 11:00 AM IST (2-Hour Live Workshop)</p>
+                  <h3 className="font-serif text-2xl font-bold text-[#1C1917]">{tx("masterclass", "Claim Your Masterclass Seat")}</h3>
+                  <p className="text-xs text-[#78716C] mt-1">{tx("masterclass", "Live this {date} • 11:00 AM IST (2-Hour Live Workshop)", { date: displayDate })}</p>
                 </div>
 
                 <form onSubmit={handleFormSubmit} className="space-y-3.5">
                   <div>
-                    <label className="block text-xs font-bold text-[#1C1917] mb-1">Full Name</label>
+                    <label className="block text-xs font-bold text-[#1C1917] mb-1">{tx("masterclass", "Full Name")}</label>
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Priya Sharma"
+                      placeholder={tx("masterclass", "e.g. Priya Sharma")}
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E7E5E4] text-[#1C1917] text-xs sm:text-sm focus:outline-none focus:border-[#D97706] focus:ring-2 focus:ring-[#D97706]/20"
@@ -1818,11 +1829,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#1C1917] mb-1">Email Address</label>
+                    <label className="block text-xs font-bold text-[#1C1917] mb-1">{tx("masterclass", "Email Address")}</label>
                     <input
                       type="email"
                       required
-                      placeholder="e.g. priya@gmail.com"
+                      placeholder={tx("masterclass", "e.g. priya@gmail.com")}
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E7E5E4] text-[#1C1917] text-xs sm:text-sm focus:outline-none focus:border-[#D97706] focus:ring-2 focus:ring-[#D97706]/20"
@@ -1830,11 +1841,11 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#1C1917] mb-1">WhatsApp Number (For Zoom Pass & Reminders)</label>
+                    <label className="block text-xs font-bold text-[#1C1917] mb-1">{tx("masterclass", "WhatsApp Number (For Zoom Pass & Reminders)")}</label>
                     <input
                       type="tel"
                       required
-                      placeholder="e.g. +91 98765 43210"
+                      placeholder={tx("masterclass", "e.g. +91 98765 43210")}
                       value={formData.whatsapp}
                       onChange={(e) => setFormData({ ...formData, whatsapp: e.target.value })}
                       className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E7E5E4] text-[#1C1917] text-xs sm:text-sm focus:outline-none focus:border-[#D97706] focus:ring-2 focus:ring-[#D97706]/20"
@@ -1842,8 +1853,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                   </div>
 
                   <div className="bg-[#FAF7F2] p-3 rounded-xl border border-[#E7E5E4] flex items-center justify-between text-xs font-bold text-[#1C1917]">
-                    <span>Total Amount Payable:</span>
-                    <span className="text-base font-black text-[#D97706]">₹99 Only <span className="text-xs line-through text-gray-400 font-normal">₹499</span></span>
+                    <span>{tx("masterclass", "Total Amount Payable:")}</span>
+                    <span className="text-base font-black text-[#D97706]">{tx("masterclass", "₹99 Only")}{" "}<span className="text-xs line-through text-gray-400 font-normal">₹499</span></span>
                   </div>
 
                   <button
@@ -1851,12 +1862,12 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     className="w-full bg-[#D97706] hover:bg-[#B45309] active:scale-98 text-white font-extrabold text-sm sm:text-base py-3.5 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <CreditCard className="w-4 h-4" />
-                    <span>Pay ₹99 via Razorpay (UPI / Cards / GPay)</span>
+                    <span>{tx("masterclass", "Pay ₹99 via Razorpay (UPI / Cards / GPay)")}</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
 
                   <p className="text-[10px] text-center text-[#78716C] pt-1">
-                    🔒 Secured by 256-bit encryption • Supports UPI, Google Pay, PhonePe, Cards & NetBanking
+                    🔒 {tx("masterclass", "Secured by 256-bit encryption • Supports UPI, Google Pay, PhonePe, Cards & NetBanking")}
                   </p>
                 </form>
               </div>
@@ -1865,8 +1876,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
             {bookingStep === "processing" && (
               <div className="py-12 text-center space-y-4">
                 <div className="w-12 h-12 rounded-full border-4 border-[#D97706] border-t-transparent animate-spin mx-auto" />
-                <h4 className="font-serif text-xl font-bold text-[#1C1917]">Opening Razorpay Checkout...</h4>
-                <p className="text-xs text-[#78716C]">Please complete your ₹99 payment in the popup window.</p>
+                <h4 className="font-serif text-xl font-bold text-[#1C1917]">{tx("masterclass", "Opening Razorpay Checkout...")}</h4>
+                <p className="text-xs text-[#78716C]">{tx("masterclass", "Please complete your ₹99 payment in the popup window.")}</p>
               </div>
             )}
 
@@ -1877,21 +1888,21 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 </div>
                 
                 <div>
-                  <h3 className="font-serif text-2xl font-bold text-[#1C1917]">Payment Received! Seat Confirmed 🎉</h3>
+                  <h3 className="font-serif text-2xl font-bold text-[#1C1917]">{tx("masterclass", "Payment Received! Seat Confirmed 🎉")}</h3>
                   <p className="text-xs text-[#78716C] mt-1">
-                    Receipt ID: <strong className="text-[#1C1917] font-mono">{paymentId}</strong> for <strong>{formData.name}</strong>
+                    {tx("masterclass", "Receipt ID:")}{" "}<strong className="text-[#1C1917] font-mono">{paymentId}</strong>{" "}{tx("masterclass", "for")}{" "}<strong>{formData.name}</strong>
                   </p>
                 </div>
 
                 <div className="bg-[#FAF7F2] p-4 rounded-2xl border border-[#E7E5E4] text-left space-y-2 text-xs text-[#1C1917]">
                   <p className="font-bold text-sm text-[#D97706] flex items-center gap-1.5">
                     <Video className="w-4 h-4 text-[#D97706]" />
-                    Live Zoom Meeting Pass:
+                    {tx("masterclass", "Live Zoom Meeting Pass:")}
                   </p>
-                  <p><strong>Meeting ID:</strong> 890 4962 6217</p>
-                  <p><strong>Passcode:</strong> 260670</p>
-                  <p><strong>Date & Time:</strong> {sundayInfo.ordinalDate} at 11:00 AM IST</p>
-                  <p><strong>Duration:</strong> Strictly 2 Hours Live (11:00 AM – 1:00 PM IST)</p>
+                  <p><strong>{tx("masterclass", "Meeting ID:")}</strong> 890 4962 6217</p>
+                  <p><strong>{tx("masterclass", "Passcode:")}</strong> 260670</p>
+                  <p><strong>{tx("masterclass", "Date & Time:")}</strong> {tx("masterclass", "{date} at 11:00 AM IST", { date: displayDate })}</p>
+                  <p><strong>{tx("masterclass", "Duration:")}</strong> {tx("masterclass", "Strictly 2 Hours Live (11:00 AM – 1:00 PM IST)")}</p>
                   <div className="pt-1">
                     <a
                       href="https://us06web.zoom.us/j/89049626217?pwd=582v4nKvrQ54BOTHleb1H1c7f0sX35.1"
@@ -1899,7 +1910,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                       rel="noopener noreferrer"
                       className="text-xs text-[#B45309] hover:underline font-bold flex items-center gap-1"
                     >
-                      Join Live Masterclass on Zoom
+                      {tx("masterclass", "Join Live Masterclass on Zoom")}
                     </a>
                   </div>
                 </div>
@@ -1912,24 +1923,24 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                     className="w-full bg-[#2563eb] hover:bg-[#1d4ed8] text-white font-bold text-xs sm:text-sm py-3 px-4 rounded-xl shadow flex items-center justify-center gap-2 transition-all block"
                   >
                     <Video className="w-4 h-4" />
-                    Join Live Zoom Class
+                    {tx("masterclass", "Join Live Zoom Class")}
                   </a>
 
                   <a
-                    href="https://api.whatsapp.com/send?phone=917895350563&text=Hi+YogaGarhi,+I+have+paid+Rs.99+for+the+Applied+Anatomy+Masterclass!"
+                    href={`https://api.whatsapp.com/send?phone=917895350563&text=${encodeURIComponent(tx("masterclass", "Hi YogaGarhi, I have paid Rs.99 for the Applied Anatomy Masterclass!")).replace(/%20/g, "+").replace(/%2C/g, ",")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs sm:text-sm py-3 px-4 rounded-xl shadow flex items-center justify-center gap-2 transition-all block"
                   >
                     <Smartphone className="w-4 h-4" />
-                    Join VIP WhatsApp Masterclass Group
+                    {tx("masterclass", "Join VIP WhatsApp Masterclass Group")}
                   </a>
 
                   <button
                     onClick={() => setIsModalOpen(false)}
                     className="w-full bg-stone-100 hover:bg-stone-200 text-[#1C1917] font-bold text-xs py-2.5 rounded-xl transition-all cursor-pointer"
                   >
-                    Done / Close Window
+                    {tx("masterclass", "Done / Close Window")}
                   </button>
                 </div>
               </div>
@@ -1946,8 +1957,8 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
         <div className="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#E7E5E4] py-3 px-4 shadow-2xl animate-fadeIn">
           <div className="max-w-4xl mx-auto flex items-center justify-between gap-3">
             <div className="hidden sm:block text-left">
-              <p className="text-xs font-bold text-[#1C1917]">Applied Yoga Anatomy Masterclass</p>
-              <p className="text-[11px] text-[#B45309] font-semibold">{sundayInfo.ordinalDate} • 11:00 AM IST (2-Hr Live) • Only ₹99</p>
+              <p className="text-xs font-bold text-[#1C1917]">{tx("masterclass", "Applied Yoga Anatomy Masterclass")}</p>
+              <p className="text-[11px] text-[#B45309] font-semibold">{tx("masterclass", "{date} • 11:00 AM IST (2-Hr Live) • Only ₹99", { date: displayDate })}</p>
             </div>
 
             <div className="flex items-center justify-between sm:justify-end w-full sm:w-auto gap-3">
@@ -1959,7 +1970,7 @@ export default function YogaAnatomyMasterclass({ initialSunday, initialYear }: Y
                 onClick={openBookingModal}
                 className="bg-[#D97706] hover:bg-[#B45309] active:scale-95 text-white font-extrabold text-xs sm:text-sm py-2.5 px-5 sm:px-7 rounded-xl shadow-md transition-all cursor-pointer"
               >
-                Book My Seat — ₹99 →
+                {tx("masterclass", "Book My Seat — ₹99 →")}
               </button>
             </div>
           </div>

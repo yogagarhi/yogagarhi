@@ -11,6 +11,7 @@ import {
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 import { useCurrentYear } from "@/hooks/useCurrentYear";
+import { useIdText } from "#id-text";
 
 const logoSrc = getCloudinaryImage("yogagarhi-logo-hd-preview.png");
 
@@ -149,6 +150,7 @@ export default function YogicEnergyLanding({ locale: propLocale, initialYear }: 
     const locale = propLocale || hookLocale || "en";
     const isEn = locale === "en";
     const t = useTranslations("yogicEnergy");
+    const tx = useIdText();
 
     const router = useRouter();
     const [step, setStep] = useState<number>(0);
@@ -513,7 +515,7 @@ export default function YogicEnergyLanding({ locale: propLocale, initialYear }: 
                                             <Star key={j} className="w-4 h-4 fill-amber-400 text-amber-400" />
                                         ))}
                                     </div>
-                                    <p className="text-[#1A4D45]/80 text-sm leading-relaxed mb-4 italic">"{tItem.text}"</p>
+                                    <p className="text-[#1A4D45]/80 text-sm leading-relaxed mb-4 italic">"{tx("pages", tItem.text)}"</p>
                                     <div className="flex items-center gap-3">
                                         <div className="w-9 h-9 rounded-full bg-[#2D7A70]/10 flex items-center justify-center font-bold text-[#2D7A70] text-sm">
                                             {tItem.avatar}

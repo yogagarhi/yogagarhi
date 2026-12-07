@@ -2479,7 +2479,7 @@ export const HOW_TO_REACH_UI: Record<string, HowToReachUIData> = {
     "roadItemsVarkala": [{"title": "Trivandrum naar Varkala Cliff", "distance": "45 km (~1 uur via NH 66)", "description": "Comfortabele snelwegrit langs de kust. Regelmatige KSRTC-bussen en privétaxi's rijden de hele dag door."}, {"title": "Kochi naar Varkala", "distance": "165 km (~4 uur via NH 66)", "description": "Schilderachtige rit langs de kustlijn van Kerala met comfortabele tussenstops langs de snelweg."}],
     "taxiFaresRishikesh": [{"route": "Luchthaven Dehradun (DED) → YogaGarhi Ashram", "costUsd": "$15–$20", "costInr": "₹1.200"}, {"route": "Luchthaven Delhi (DEL) → YogaGarhi Ashram", "costUsd": "$60–$70", "costInr": "₹5.000"}, {"route": "Treinstation Haridwar → YogaGarhi Ashram", "costUsd": "$12–$15", "costInr": "₹1.000"}, {"route": "Treinstation Rishikesh (YNRK) → Ashram", "costUsd": "$5", "costInr": "₹300"}],
     "taxiFaresVarkala": [{"route": "Luchthaven Trivandrum (TRV) → YogaGarhi Varkala", "costUsd": "$25", "costInr": "₹2.000"}, {"route": "Luchthaven Cochin (COK) → YogaGarhi Varkala", "costUsd": "$65", "costInr": "₹5.500"}, {"route": "Treinstation Varkala Sivagiri (VAK) → Ashram", "costUsd": "$3", "costInr": "₹250"}, {"route": "Kollam Junction (QLN) → YogaGarhi Varkala", "costUsd": "$15", "costInr": "₹1.200"}],
-    "openInMaps": "Open in Google Maps",
+    "openInMaps": "Openen in Google Maps",
     "syllabusBtn": "Download Gedetailleerd Lesprogramma",
     "syllabusTitle": "Download Lesprogramma",
     "syllabusDesc": "Selecteer je opleiding en vul je e-mailadres in om het gedetailleerde lesprogramma te ontvangen.",

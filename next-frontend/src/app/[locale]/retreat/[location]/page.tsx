@@ -144,7 +144,7 @@ export default async function RetreatLocationPage({ params }: Props) {
 
   const heroSubtitleText = (!isEn && locHeroSubtitles[locale]?.[loc.key])
     ? locHeroSubtitles[locale][loc.key]
-    : loc.heroSubtitle;
+    : idText(locale)("retreat", loc.heroSubtitle);
 
   const descriptionText = (!isEn && locDescriptions[locale]?.[loc.key])
     ? idText(locale)("retreat", locDescriptions[locale][loc.key])
