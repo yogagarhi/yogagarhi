@@ -14,7 +14,7 @@ const galleryImages = [
   getCloudinaryImage("gallery-8.png"),
 ];
 
-export default async function HomeGallerySectionServer({ locale = "en" }: { locale?: string } = {}) {
+export default async function HomeGallerySectionServer({ locale = "en", descOverride }: { locale?: string; descOverride?: string } = {}) {
   const t = await getTranslations({ locale, namespace: "home.gallery" });
 
   return (
@@ -42,7 +42,7 @@ export default async function HomeGallerySectionServer({ locale = "en" }: { loca
           badge={t("badge")}
           title={t("title")}
           practiceMeetsPurpose={t("practiceMeetsPurpose")}
-          desc={t("desc")}
+          desc={descOverride ?? t("desc")}
           exploreGallery={t("exploreGallery")}
         />
       </div>

@@ -7,7 +7,13 @@ import Course300HourRishikesh from "@/components/pages/Course300HourRishikesh";
 import CourseSyllabusDetails from "@/components/course200/CourseSyllabusDetails";
 import { courseData } from "@/constants/courses";
 import { BATCHES_300_HOUR_RISHIKESH, filterUpcomingBatches } from "@/constants/courseDates";
-import { RISHIKESH_FAQS_300_HOUR } from "@/constants/rishikeshCourseData";
+import { RISHIKESH_FAQS_300_HOUR, RISHIKESH_FAQS_300_HOUR_EN } from "@/constants/rishikeshCourseData";
+import { COURSE_300_HOUR_RISHIKESH_PRICING } from "@/constants/pricing";
+
+// English (no-prefix) page only. Facts: pricing.ts, courseDates.ts, rishikeshCourseData.ts.
+const EN_TITLE = "300 Hour Yoga Teacher Training in Rishikesh 2027 | RYT 500";
+const EN_DESCRIPTION =
+    "300 hour yoga teacher training in Rishikesh, India by a Yoga Alliance RYS 300 school, your path to RYT 500. 28 days, Mar–Dec 2027 batches, from $1,099.";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 
@@ -29,9 +35,8 @@ export async function generateMetadata({
     }
 
     if (locale === "en") {
-        const title = "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi";
-        const description =
-            "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now.";
+        const title = EN_TITLE;
+        const description = EN_DESCRIPTION;
         return {
             metadataBase: new URL("https://www.yogagarhi.com"),
             title: {
@@ -40,8 +45,9 @@ export async function generateMetadata({
             description,
             keywords: [
                 "300 hour yoga teacher training in rishikesh",
-                "advanced yoga teacher training rishikesh",
-                "300 hour yoga rishikesh"
+                "300 hour yoga ttc in rishikesh",
+                "300 hour yoga teacher training course in rishikesh",
+                "ryt 500 rishikesh"
             ],
             alternates: {
                 canonical: "https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-rishikesh",
@@ -191,11 +197,13 @@ export default async function Page({
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "duration": "P28D",
+        ...(isEn ? { "courseWorkload": "PT300H" } : {}),
         "location": {
             "@type": "Place",
             "name": "YogaGarhi Ashram",
             "address": {
                 "@type": "PostalAddress",
+                ...(isEn ? { "streetAddress": "Tapovan", "postalCode": "249192" } : {}),
                 "addressLocality": "Rishikesh",
                 "addressRegion": "Uttarakhand",
                 "addressCountry": "India"
@@ -207,10 +215,10 @@ export default async function Page({
         "@context": "https://schema.org",
         "@type": "Course",
         "name": isEn
-            ? "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi"
+            ? "300 Hour Yoga Teacher Training in Rishikesh"
             : messages.course300Rishikesh?.metaTitle || tx("jsonld", "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi"),
         "description": isEn
-            ? "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now."
+            ? EN_DESCRIPTION
             : messages.course300Rishikesh?.metaDesc || tx("jsonld", "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now."),
         "inLanguage": "en",
         "provider": {
@@ -224,14 +232,31 @@ export default async function Page({
         },
         "coursePrerequisites": tx("jsonld", "200-Hour Yoga Teacher Training (RYT 200) certification required"),
         ...(courseInstances.length > 0 ? { "hasCourseInstance": courseInstances } : {}),
-        "offers": {
-            "@type": "Offer",
-            "price": course.price.replace("$", ""),
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/PreOrder",
-            "url": pageUrl
-        },
-        "educationalCredentialAwarded": tx("jsonld", "300-Hour Certificate of Completion from YogaGarhi")
+        "offers": isEn
+            ? [
+                  { name: "Tuition only", tier: COURSE_300_HOUR_RISHIKESH_PRICING.shared },
+                  { name: "Shared room", tier: COURSE_300_HOUR_RISHIKESH_PRICING.triple },
+                  { name: "Double sharing", tier: COURSE_300_HOUR_RISHIKESH_PRICING.deluxe },
+                  { name: "Private room", tier: COURSE_300_HOUR_RISHIKESH_PRICING.vip },
+              ].map(({ name, tier }) => ({
+                  "@type": "Offer",
+                  "name": name,
+                  "category": "Paid",
+                  "price": String(tier.numericPrice),
+                  "priceCurrency": "USD",
+                  "availability": "https://schema.org/PreOrder",
+                  "url": pageUrl
+              }))
+            : {
+                  "@type": "Offer",
+                  "price": course.price.replace("$", ""),
+                  "priceCurrency": "USD",
+                  "availability": "https://schema.org/PreOrder",
+                  "url": pageUrl
+              },
+        "educationalCredentialAwarded": isEn
+            ? "300-Hour Yoga Teacher Training Certificate (Yoga Alliance RYS 300); with a 200-hour certificate, eligible for RYT 500"
+            : tx("jsonld", "300-Hour Certificate of Completion from YogaGarhi")
     };
 
     /* =========================
@@ -241,7 +266,7 @@ export default async function Page({
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": RISHIKESH_FAQS_300_HOUR.map((faq) => ({
+        "mainEntity": (isEn ? RISHIKESH_FAQS_300_HOUR_EN : RISHIKESH_FAQS_300_HOUR).map((faq) => ({
             "@type": "Question",
             "name": tx("jsonld", faq.question),
             "acceptedAnswer": {

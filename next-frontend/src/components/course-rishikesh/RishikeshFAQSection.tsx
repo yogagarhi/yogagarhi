@@ -15,9 +15,13 @@ import { getLocalizedFaqQuestion } from "@/constants/rvFaqQuestionTranslations";
 interface RishikeshFAQSectionProps {
   courseHours?: "100" | "200" | "300";
   locale?: string;
+  /** English pages only: custom FAQ list (the shared lists stay keyed for translations). */
+  faqsOverride?: FAQItem[];
+  /** Render every answer in the server HTML and collapse it with CSS (crawlable FAQ). */
+  ssrAllAnswers?: boolean;
 }
 
-export default function RishikeshFAQSection({ courseHours = "200", locale }: RishikeshFAQSectionProps) {
+export default function RishikeshFAQSection({ courseHours = "200", locale, faqsOverride, ssrAllAnswers = false }: RishikeshFAQSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const tx = useIdText();
   let activeLocale = locale;
@@ -30,12 +34,12 @@ export default function RishikeshFAQSection({ courseHours = "200", locale }: Ris
   const { FAQS_HEADER_UI } = useLocaleRecords();
   const ui = (isEn ? null : FAQS_HEADER_UI[activeLocale || "en"]) || FAQS_HEADER_UI.en;
 
-  const faqs: FAQItem[] =
-    courseHours === "100"
+  const faqs: FAQItem[] = faqsOverride ??
+    (courseHours === "100"
       ? RISHIKESH_FAQS_100_HOUR
       : courseHours === "300"
       ? RISHIKESH_FAQS_300_HOUR
-      : RISHIKESH_FAQS_200_HOUR;
+      : RISHIKESH_FAQS_200_HOUR);
 
   const toggleFAQ = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -85,7 +89,19 @@ export default function RishikeshFAQSection({ courseHours = "200", locale }: Ris
                     </div>
                   </button>
 
-                  {isOpen && (
+                  {ssrAllAnswers ? (
+                    // All answers stay in the DOM (server HTML); CSS grid-rows collapses the closed ones.
+                    <div
+                      id={`rishikesh-faq-${courseHours}-${index}`}
+                      className={`grid transition-[grid-template-rows] duration-300 ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+                    >
+                      <div className="overflow-hidden" aria-hidden={!isOpen}>
+                        <div className="px-6 pb-6 pt-1 text-sm md:text-base text-muted-foreground leading-relaxed border-t border-border/40">
+                          <p>{tx("course", faq.answer)}</p>
+                        </div>
+                      </div>
+                    </div>
+                  ) : isOpen && (
                     <div className="px-6 pb-6 pt-1 text-sm md:text-base text-muted-foreground leading-relaxed border-t border-border/40">
                       <p>{tx("course", faq.answer)}</p>
                     </div>

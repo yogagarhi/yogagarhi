@@ -1075,7 +1075,7 @@ export default function Course200HourRishikesh({
 
 
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-heading font-bold tracking-tight text-white leading-tight mb-8 text-center drop-shadow-lg">
-                200 Hour Yoga Teacher Training in Rishikesh, India
+                200 Hour Yoga Teacher Training in Rishikesh
               </h1>
 
               <p className="text-2xl md:text-3xl lg:text-4xl font-heading font-medium tracking-tight text-white/95 leading-tight mb-8 max-w-5xl mx-auto drop-shadow-[0_4px_12px_rgba(0,0,0,0.6)]">
@@ -1085,7 +1085,7 @@ export default function Course200HourRishikesh({
 
               <div className="mb-12">
                 <p className="text-lg md:text-2xl font-light max-w-4xl mx-auto leading-relaxed text-white/95">
-                  A 200-hour journey that deepens your personal practice first, so teaching becomes a natural extension of it not a separate skill you're memorizing.
+                  Our 200 hour yoga teacher training in Rishikesh is a journey that deepens your personal practice first, so teaching becomes a natural extension of it not a separate skill you're memorizing.
                 </p>
               </div>
 
@@ -2082,7 +2082,7 @@ export default function Course200HourRishikesh({
                             <div className="relative h-48 overflow-hidden">
                               <Image
                                 src={meal.image}
-                                alt={meal.meal}
+                                alt={`Sattvic ${meal.meal.toLowerCase()} served at YogaGarhi ashram`}
                                 fill sizes="(max-width: 768px) 100vw, 33vw"
                                 className="object-cover transition-transform duration-700 group-hover:scale-110"
                               />

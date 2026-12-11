@@ -15,9 +15,18 @@ const heroBali = getCloudinaryImage("hero-yoga-bali.jpg");
 interface ExploreMoreCoursesSectionProps {
   currentCourse?: "100-rishikesh" | "200-rishikesh" | "300-rishikesh";
   locale?: string;
+  /** English Rishikesh pages only: show the Rishikesh prices/durations the course pages themselves use. */
+  rishikeshEnPrices?: boolean;
 }
 
-export default function ExploreMoreCoursesSection({ currentCourse = "200-rishikesh", locale }: ExploreMoreCoursesSectionProps) {
+// Matches the course pages: 100hr €900, 200hr €1,550 / 22 days (Course200HourRishikesh), 300hr RYS 300.
+const RISHIKESH_EN_OVERRIDES: Record<string, { price?: string; duration?: string; certification?: string }> = {
+  "100-rishikesh": { price: "€900" },
+  "200-rishikesh": { price: "€1,550", duration: "22 Days (21 Nights)" },
+  "300-rishikesh": { certification: "Yoga Alliance RYS 300" },
+};
+
+export default function ExploreMoreCoursesSection({ currentCourse = "200-rishikesh", locale, rishikeshEnPrices }: ExploreMoreCoursesSectionProps) {
   const tx = useIdText();
   let activeLocale = locale;
   try {
@@ -76,7 +85,9 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
     }
   ];
 
-  const displayCourses = allCourses.filter((c) => c.id !== currentCourse);
+  const displayCourses = allCourses
+    .filter((c) => c.id !== currentCourse)
+    .map((c) => (isEn && rishikeshEnPrices ? { ...c, ...RISHIKESH_EN_OVERRIDES[c.id] } : c));
 
   const getHref = (path: string) => {
     if (isEn) return path;

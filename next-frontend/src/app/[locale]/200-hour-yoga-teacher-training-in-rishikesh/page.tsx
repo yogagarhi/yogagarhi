@@ -8,7 +8,12 @@ import Course200HourRishikesh from "@/components/pages/Course200HourRishikesh";
 import CourseSyllabusDetails from "@/components/course200/CourseSyllabusDetails";
 import { courseData } from "@/constants/courses";
 import { BATCHES_200_HOUR_RISHIKESH, filterUpcomingBatches } from "@/constants/courseDates";
-import { RISHIKESH_FAQS_200_HOUR } from "@/constants/rishikeshCourseData";
+import { RISHIKESH_FAQS_200_HOUR, RISHIKESH_FAQS_200_HOUR_EN } from "@/constants/rishikeshCourseData";
+
+// English (no-prefix) page only. Facts: Course200HourRishikesh pricing (EUR), courseDates.ts, rishikeshCourseData.ts.
+const EN_TITLE = "200 Hour Yoga Teacher Training in Rishikesh 2027 | RYT 200";
+const EN_DESCRIPTION =
+    "200 hour yoga teacher training in Rishikesh, India. Yoga Alliance RYT 200 in 22 days, Mar–Dec 2027 batches, from €1,550. Only 8–10 students.";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 
@@ -30,9 +35,8 @@ export async function generateMetadata({
     }
 
     if (locale === "en") {
-        const title = "200 Hour Yoga Teacher Training in Rishikesh | YogaGarhi";
-        const description =
-            "Yoga Alliance certified 200 hour yoga teacher training in Rishikesh, India. Small batches 8-10, E-RYT 500 teachers, Himalayan ashram. Enroll from €1550.";
+        const title = EN_TITLE;
+        const description = EN_DESCRIPTION;
         return {
             metadataBase: new URL("https://www.yogagarhi.com"),
             title: {
@@ -41,9 +45,10 @@ export async function generateMetadata({
             description,
             keywords: [
                 "200 hour yoga teacher training in rishikesh",
-                "200 hour yoga teacher training rishikesh india",
-                "yoga teacher training rishikesh",
-                "yttc rishikesh"
+                "200 hour yoga ttc in rishikesh",
+                "200 hour hatha yoga teacher training in rishikesh",
+                "yoga teacher training in rishikesh",
+                "yoga certification rishikesh"
             ],
             alternates: {
                 canonical: "https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh",
@@ -197,11 +202,13 @@ export default async function Page({
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "duration": "P22D",
+        ...(isEn ? { "courseWorkload": "PT200H" } : {}),
         "location": {
             "@type": "Place",
             "name": "YogaGarhi Ashram",
             "address": {
                 "@type": "PostalAddress",
+                ...(isEn ? { "streetAddress": "Tapovan", "postalCode": "249192" } : {}),
                 "addressLocality": "Rishikesh",
                 "addressRegion": "Uttarakhand",
                 "addressCountry": "India"
@@ -216,7 +223,7 @@ export default async function Page({
             ? "200 Hour Yoga Teacher Training in Rishikesh"
             : messages.course200Rishikesh?.metaTitle || tx("jsonld", "200 Hour Yoga Teacher Training in Rishikesh"),
         "description": isEn
-            ? course.welcomeText
+            ? EN_DESCRIPTION
             : messages.course200Rishikesh?.metaDesc || tx("jsonld", course.welcomeText),
         "inLanguage": "en",
         "educationalCredentialAwarded":
@@ -233,13 +240,26 @@ export default async function Page({
         "coursePrerequisites":
             tx("jsonld", "Basic yoga practice recommended but not mandatory"),
         ...(courseInstances.length > 0 ? { "hasCourseInstance": courseInstances } : {}),
-        "offers": {
-            "@type": "Offer",
-            "price": "1550",
-            "priceCurrency": "EUR",
-            "availability": "https://schema.org/PreOrder",
-            "url": pageUrl
-        }
+        "offers": isEn
+            ? [
+                  { name: "Double / shared room", price: "1550" },
+                  { name: "Private room", price: "2000" },
+              ].map(({ name, price }) => ({
+                  "@type": "Offer",
+                  "name": name,
+                  "category": "Paid",
+                  "price": price,
+                  "priceCurrency": "EUR",
+                  "availability": "https://schema.org/PreOrder",
+                  "url": pageUrl
+              }))
+            : {
+                  "@type": "Offer",
+                  "price": "1550",
+                  "priceCurrency": "EUR",
+                  "availability": "https://schema.org/PreOrder",
+                  "url": pageUrl
+              }
     };
 
     /* =========================
@@ -249,7 +269,7 @@ export default async function Page({
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": RISHIKESH_FAQS_200_HOUR.map((faq) => ({
+        "mainEntity": (isEn ? RISHIKESH_FAQS_200_HOUR_EN : RISHIKESH_FAQS_200_HOUR).map((faq) => ({
             "@type": "Question",
             "name": tx("jsonld", faq.question),
             "acceptedAnswer": {

@@ -28,7 +28,7 @@ const galleryImages = [
   gallery8,
 ];
 
-const HomeGallerySection = () => {
+const HomeGallerySection = ({ descOverride }: { descOverride?: string } = {}) => {
   const t = useTranslations("home.gallery");
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -135,7 +135,7 @@ const HomeGallerySection = () => {
                 {t("practiceMeetsPurpose")}
               </p>
               <p className="text-muted-foreground text-sm md:text-base leading-relaxed mb-5">
-                {t("desc")}
+                {descOverride ?? t("desc")}
               </p>
 
               <Link

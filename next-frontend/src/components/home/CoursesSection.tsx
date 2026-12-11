@@ -206,6 +206,22 @@ export default async function CoursesSection() {
               className="text-primary font-medium underline underline-offset-2 hover:text-primary/80"
             >
               300 hour yoga teacher training in Bali
+            </Link>{" "}
+            or our{" "}
+            <Link
+              href="/300-hour-yoga-teacher-training-in-rishikesh"
+              prefetch={false}
+              className="text-primary font-medium underline underline-offset-2 hover:text-primary/80"
+            >
+              300 hour course in Rishikesh, India
+            </Link>
+            . New to teaching? Start with the{" "}
+            <Link
+              href="/200-hour-yoga-teacher-training-in-rishikesh"
+              prefetch={false}
+              className="text-primary font-medium underline underline-offset-2 hover:text-primary/80"
+            >
+              200 hour yoga teacher training in Rishikesh
             </Link>
             .
           </p>

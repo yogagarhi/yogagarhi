@@ -8,9 +8,11 @@ import { useIdText } from "#id-text";
 
 interface CompareCoursesTableProps {
   locale?: string;
+  /** English Rishikesh pages only: card prices match the course pages (100hr €900, 200hr €1,550). */
+  rishikeshEnPrices?: boolean;
 }
 
-export default function CompareCoursesTable({ locale }: CompareCoursesTableProps = {}) {
+export default function CompareCoursesTable({ locale, rishikeshEnPrices }: CompareCoursesTableProps = {}) {
   const tx = useIdText();
   let activeLocale = locale;
   try {
@@ -143,7 +145,7 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
                 {ui.immersion}
               </span>
               <h3 className="font-heading text-2xl font-bold text-foreground mb-2">{tx("course", "100-Hour YTT")}</h3>
-              <p className="text-primary font-bold text-lg mb-4">{ui.from} $599</p>
+              <p className="text-primary font-bold text-lg mb-4">{ui.from} {isEn && rishikeshEnPrices ? "€900" : "$599"}</p>
               <ul className="space-y-2 text-sm text-muted-foreground mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
@@ -180,7 +182,7 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
                 {ui.mostPopular}
               </span>
               <h3 className="font-heading text-2xl font-bold text-foreground mb-2">{tx("course", "200-Hour YTT")}</h3>
-              <p className="text-primary font-bold text-lg mb-4">{ui.from} $999</p>
+              <p className="text-primary font-bold text-lg mb-4">{ui.from} {isEn && rishikeshEnPrices ? "€1,550" : "$999"}</p>
               <ul className="space-y-2 text-sm text-foreground/90 mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
@@ -218,7 +220,7 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
               <ul className="space-y-2 text-sm text-muted-foreground mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_duration}: {tx("course", rows[0]?.c200 || "28 Days (27 Nights)")}</span>
+                  <span>{ui.f_duration}: {tx("course", (isEn && rishikeshEnPrices ? rows[0]?.c300 : rows[0]?.c200) || "28 Days (27 Nights)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
@@ -226,7 +228,7 @@ export default function CompareCoursesTable({ locale }: CompareCoursesTableProps
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_cert}{tx("course", ": 300-Hour Certificate")}</span>
+                  <span>{ui.f_cert}{isEn && rishikeshEnPrices ? ": Yoga Alliance RYS 300 (RYT 500 pathway)" : tx("course", ": 300-Hour Certificate")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />

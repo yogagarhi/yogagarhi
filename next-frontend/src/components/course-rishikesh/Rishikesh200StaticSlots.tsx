@@ -24,6 +24,8 @@ import RishikeshFAQSection from "@/components/course-rishikesh/RishikeshFAQSecti
 import CompareCoursesTable from "@/components/course-rishikesh/CompareCoursesTable";
 import ExploreMoreCoursesSection from "@/components/course-rishikesh/ExploreMoreCoursesSection";
 import AlsoAvailableInVarkalaSection from "@/components/course-varkala/AlsoAvailableInVarkalaSection";
+import { RishikeshQuickFacts, RishikeshWhoFor, RishikeshRelatedGuides } from "@/components/course-rishikesh/RishikeshSeoBlocks";
+import { RISHIKESH_FAQS_200_HOUR_EN } from "@/constants/rishikeshCourseData";
 
 const apartCeremony = getCloudinaryImage("ceremony.png");
 const apartChildPose = getCloudinaryImage("child-pose.png");
@@ -79,6 +81,10 @@ const excursions = [
 export function RishikeshTopStaticSlot() {
   return (
     <>
+        {/* ===== QUICK FACTS + BEGINNERS (SEO, server-rendered text) ===== */}
+        <RishikeshQuickFacts hours="200" />
+        <RishikeshWhoFor hours="200" />
+
         {/* ===== TRUST BADGES ROW ===== */}
         <TrustBadgesRow locale="en" />
 
@@ -235,7 +241,7 @@ export function RishikeshMidWorkshopsSupportScheduleSlot() {
                   <div className="relative h-48 overflow-hidden">
                     <Image
                       src={workshop.image}
-                      alt={workshop.title}
+                      alt={`${workshop.title} workshop at YogaGarhi`}
                       fill sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />
@@ -662,7 +668,7 @@ export function RishikeshLowerStaticSlot() {
                 >
                   <Image
                     src={post.img}
-                    alt={`Instagram post ${index + 1}`}
+                    alt={`YogaGarhi student life on Instagram, photo ${index + 1}`}
                     fill sizes="(max-width: 640px) 50vw, 250px"
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
                   />
@@ -846,7 +852,7 @@ export function RishikeshLowerStaticSlot() {
 
 
 
-        <HomeGallerySection />
+        <HomeGallerySection descOverride="Moments from daily ashram life at YogaGarhi: practice, study, meals and community. Book a video call to see our Tapovan, Rishikesh campus before you join." />
 
         {/* COURSE_SYLLABUS_MOVED_UP */}
 
@@ -1006,7 +1012,7 @@ export function RishikeshLowerStaticSlot() {
                 </div>
                 <div className="flex flex-wrap gap-3">
                   {[
-                    "Deposit is non-refundable",
+                    "$250 deposit is non-refundable",
                     "Deposit transferable within 12 months (emergencies)",
                     "Balance refundable 30+ days before start",
                     "No refund after the course begins",
@@ -1039,13 +1045,16 @@ export function RishikeshBottomStaticSlot() {
         <BestTimeToVisitRishikeshSection locale="en" showBlogLink />
 
         {/* ===== FREQUENTLY ASKED QUESTIONS ===== */}
-        <RishikeshFAQSection courseHours="200" />
+        <RishikeshFAQSection courseHours="200" faqsOverride={RISHIKESH_FAQS_200_HOUR_EN} ssrAllAnswers />
+
+        {/* ===== RELATED GUIDES ===== */}
+        <RishikeshRelatedGuides />
 
         {/* ===== PROGRAM COMPARISON TABLE ===== */}
-        <CompareCoursesTable locale="en" />
+        <CompareCoursesTable locale="en" rishikeshEnPrices />
 
         {/* ===== EXPLORE MORE COURSES ===== */}
-        <ExploreMoreCoursesSection currentCourse="200-rishikesh" locale="en" />
+        <ExploreMoreCoursesSection currentCourse="200-rishikesh" locale="en" rishikeshEnPrices />
         <AlsoAvailableInVarkalaSection locale="en" />
 
 

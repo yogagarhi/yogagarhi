@@ -1248,6 +1248,13 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                     This course covers all essential aspects of yoga, including asanas, pranayama,
                     anatomy, and teaching methodology.
                   </p>
+                  <p>
+                    The 100 hours cover the first half of our 200-hour syllabus, so when you are ready you can{" "}
+                    <Link href="/200-hour-yoga-teacher-training-in-rishikesh" className="text-primary font-semibold underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                      continue to the full 200 hour certification
+                    </Link>{" "}
+                    in Rishikesh.
+                  </p>
 
                   {/* Expandable content */}
                   <div
@@ -3279,7 +3286,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
         </section>
 
         {/* ===== UPCOMING DATES ===== */}
-        <section className="py-20 bg-background" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1485px" }}>
+        <section id="book-now" className="py-20 bg-background scroll-mt-24" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1485px" }}>
           <div className="container mx-auto px-4">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-foreground mb-2">
               100 Hour Yoga Teacher Training
@@ -4049,10 +4056,10 @@ This is not a transactional relationship — it is a lifelong connection.`}
         <RishikeshFAQSection courseHours="100" />
 
         {/* ===== PROGRAM COMPARISON TABLE ===== */}
-        <CompareCoursesTable />
+        <CompareCoursesTable rishikeshEnPrices />
 
         {/* ===== EXPLORE MORE COURSES ===== */}
-        <ExploreMoreCoursesSection currentCourse="100-rishikesh" />
+        <ExploreMoreCoursesSection currentCourse="100-rishikesh" rishikeshEnPrices />
         <AlsoAvailableInVarkalaSection />
 
         {/* ===== FINAL CONVERSION HUB ===== */}

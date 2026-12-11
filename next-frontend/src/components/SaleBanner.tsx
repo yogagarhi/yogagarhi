@@ -5,6 +5,15 @@ import { Link, usePathname } from "@/i18n/routing";
 import { OFFER_LABEL, getOfferTimeRemaining } from "@/lib/offer";
 import { bali200 } from "@/config/bali200";
 import { useIdText } from "#id-text";
+import { useLocale } from "next-intl";
+
+// English Rishikesh course pages show the Rishikesh €200 offer instead of the Bali $300 sale.
+// TODO(owner): batch range / end date for the €200 offer not given yet; the shared weekly countdown is kept.
+const RISHIKESH_EN_PAGES = new Set([
+  "/100-hour-yoga-teacher-training-in-rishikesh",
+  "/200-hour-yoga-teacher-training-in-rishikesh",
+  "/300-hour-yoga-teacher-training-in-rishikesh",
+]);
 
 interface CountdownValues {
   days: number;
@@ -16,7 +25,9 @@ interface CountdownValues {
 export default function SaleBanner() {
   // The offer also applies to the 300-hour Bali course: on that page the banner
   // goes to its own dates and prices instead of leaving for the 200-hour page.
-  const on300Bali = usePathname() === "/300-hour-yoga-teacher-training-in-bali";
+  const pathname = usePathname();
+  const on300Bali = pathname === "/300-hour-yoga-teacher-training-in-bali";
+  const onRishikeshEn = useLocale() === "en" && RISHIKESH_EN_PAGES.has(pathname);
   const tx = useIdText();
   const [mounted, setMounted] = useState(false);
   const [timeLeft, setTimeLeft] = useState<CountdownValues | null>(null);
@@ -64,6 +75,21 @@ export default function SaleBanner() {
       className="bg-[#2D7A70] text-white py-1.5 sm:py-2 shadow-sm overflow-hidden w-full max-w-full"
     >
       <div className="w-full max-w-[1920px] mx-auto px-3 sm:px-4 lg:px-6 flex flex-col min-[1200px]:flex-row items-center justify-center gap-1.5 min-[1200px]:gap-5">
+        {onRishikeshEn ? (
+          <a
+            href="#book-now"
+            className="inline-flex items-center justify-center text-center min-w-0 max-w-full no-underline hover:opacity-95 transition-opacity"
+          >
+            <span className="text-sm min-[1200px]:text-[15px] font-bold tracking-wide uppercase leading-snug text-center">
+              <Sparkles
+                className="w-4 h-4 text-[#FFD43B] inline-block mr-1.5 -mt-0.5 shrink-0"
+                aria-hidden="true"
+              />
+              <span className="text-white">Rishikesh Offer 🎉</span>{" "}
+              <span className="text-[#FFD43B] font-extrabold">Flat €200 OFF on Rishikesh yoga teacher training</span>
+            </span>
+          </a>
+        ) : (
         <Link
           href={on300Bali ? "/300-hour-yoga-teacher-training-in-bali#dates-and-prices" : "/200-hour-yoga-teacher-training-in-bali"}
           // The banner is above the fold on every page; a default prefetch pulls
@@ -80,6 +106,7 @@ export default function SaleBanner() {
             <span className="text-[#FFD43B] font-extrabold">{tx("layout", bali200.sale.headline)}</span>
           </span>
         </Link>
+        )}
 
         <div
           data-testid="sale-timer-pill"

@@ -56,6 +56,8 @@ import CompareCoursesTable from "@/components/course-rishikesh/CompareCoursesTab
 import ExploreMoreCoursesSection from "@/components/course-rishikesh/ExploreMoreCoursesSection";
 import AlsoAvailableInVarkalaSection from "@/components/course-varkala/AlsoAvailableInVarkalaSection";
 import RishikeshCourseStudyGuide from "@/components/course-rishikesh/RishikeshCourseStudyGuide";
+import { RishikeshQuickFacts, RishikeshWhoFor, RishikeshRelatedGuides } from "@/components/course-rishikesh/RishikeshSeoBlocks";
+import { RISHIKESH_FAQS_300_HOUR_EN } from "@/constants/rishikeshCourseData";
 
 const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 const preYttcOnline = getCloudinaryImage("pre-yttc-online.png");
@@ -234,7 +236,7 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "Yoga Alliance Registered School (RYS 200)", subtitle: "300-Hour Certificate" },
+  { icon: Award, title: "Yoga Alliance Registered School (RYS 200 & RYS 300)", subtitle: "RYT 500 Pathway" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Authentic Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
   { icon: Users, title: "Small Batch", subtitle: "8-10 Students" },
@@ -373,8 +375,8 @@ const whatYouWillReceive = [
     image: apartGroupClass
   },
   {
-    title: "Yoga Alliance Registered School (RYS 200)",
-    description: "Receive globally recognized certification. Begin teaching yoga with confidence worldwide.",
+    title: "Yoga Alliance Registered School (RYS 200 & RYS 300)",
+    description: "Receive a Yoga Alliance recognised 300-hour certificate. Combined with your 200-hour training, register as an RYT 500.",
     icon: Award,
     image: apartYogaAllianceGraduates
   },
@@ -1073,7 +1075,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
 
 
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-heading font-bold tracking-tight text-white leading-tight mb-8 text-center drop-shadow-lg">
-                300 Hour Yoga Teacher Training in Rishikesh, India
+                300 Hour Yoga Teacher Training in Rishikesh
               </h1>
 
               <p className="text-2xl md:text-3xl lg:text-4xl font-heading font-medium tracking-tight text-white/95 leading-tight mb-8 max-w-5xl mx-auto drop-shadow-[0_4px_12px_rgba(0,0,0,0.6)]">
@@ -1083,7 +1085,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
 
               <div className="mb-12">
                 <p className="text-lg md:text-2xl font-light max-w-4xl mx-auto leading-relaxed text-white/95">
-                  An advanced 300-hour journey that elevates your personal practice first, so teaching becomes a natural extension of it not a separate skill you're memorizing.
+                  Our 300 hour yoga teacher training in Rishikesh is an advanced journey that elevates your personal practice first, so teaching becomes a natural extension of it not a separate skill you're memorizing.
                 </p>
               </div>
 
@@ -1170,7 +1172,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                   {/* Certification */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Certification</p>
-                    <p className="font-heading font-semibold text-foreground">300-Hour Certificate of Completion from YogaGarhi</p>
+                    <p className="font-heading font-semibold text-foreground">Yoga Alliance RYS 300 (RYT 500 pathway)</p>
                   </div>
 
                   {/* Price */}
@@ -1253,6 +1255,10 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
             </div>
           </div>
         </section>
+
+        {/* ===== QUICK FACTS + WHO IS IT FOR (SEO, server-rendered text) ===== */}
+        <RishikeshQuickFacts hours="300" />
+        <RishikeshWhoFor hours="300" />
 
         {/* ===== TRUST BADGES ROW ===== */}
         <TrustBadgesRow />
@@ -1390,7 +1396,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                 {/* YouTube Video - Shows here on mobile, hidden on desktop */}
                 <div className="relative w-full mb-8 lg:hidden">
                   <div className="aspect-video rounded-lg overflow-hidden shadow-card bg-muted">
-                    <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="200 Hour Yoga Teacher Training in Rishikesh" />
+                    <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="YogaGarhi yoga teacher training video" />
                   </div>
                 </div>
 
@@ -1414,15 +1420,14 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                 <div className="space-y-6 text-muted-foreground leading-relaxed mb-8 text-left">
                   {/* First 2 paragraphs - always visible */}
                   <p className="text-base sm:text-lg text-foreground/80 font-medium">
-                    Become a Yoga Alliance 300-Hour Certificate of Completion from YogaGarhi through Yogagarhi's
-                    200-Hour Yoga Teacher Training in Rishikesh and join a life-changing journey
-                    of yoga and self-realization.
+                    Advance your teaching with our Yoga Alliance registered 300-Hour Yoga Teacher Training in
+                    Rishikesh, India, and join a life-changing journey of yoga and self-realization.
                   </p>
 
                   <p>
-                    Our professional course is made for both beginners and intermediate practitioners.
-                    This course covers all essential aspects of yoga, including asanas, pranayama,
-                    anatomy, and teaching methodology.
+                    Designed for certified 200-Hour graduates, this 28-day residential immersion deepens
+                    your mastery of multi-style asana, sequencing, therapeutic alignment, pranayama, and
+                    Himalayan philosophy, in intimate batches of 8–10 students.
                   </p>
 
                   {/* Expandable content */}
@@ -1512,7 +1517,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
               {/* Right Column - YouTube Video & Pre-YTTC Support (desktop only) */}
               <div className="relative w-full order-2 lg:order-1 hidden lg:block sticky top-24 self-start space-y-8">
                 <div className="aspect-video rounded-lg overflow-hidden shadow-card bg-muted">
-                  <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="200 Hour Yoga Teacher Training in Rishikesh" />
+                  <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="YogaGarhi yoga teacher training video" />
                 </div>
 
                 {/* Desktop-only Pre-YTTC Section */}
@@ -1836,7 +1841,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                   <div className="relative h-48 overflow-hidden">
                     <Image
                       src={workshop.image}
-                      alt={workshop.title}
+                      alt={`${workshop.title} workshop at YogaGarhi`}
                       fill sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />
@@ -2604,7 +2609,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                             <div className="relative h-48 overflow-hidden">
                               <Image
                                 src={meal.image}
-                                alt={meal.meal}
+                                alt={`Sattvic ${meal.meal.toLowerCase()} served at YogaGarhi ashram`}
                                 fill sizes="(max-width: 768px) 100vw, 33vw"
                                 className="object-cover transition-transform duration-700 group-hover:scale-110"
                               />
@@ -2727,7 +2732,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                 >
                   <Image
                     src={post.img}
-                    alt={`Instagram post ${index + 1}`}
+                    alt={`YogaGarhi student life on Instagram, photo ${index + 1}`}
                     fill sizes="(max-width: 640px) 50vw, 250px"
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
                   />
@@ -2856,19 +2861,20 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
             <div className="max-w-4xl mx-auto text-center">
               {/* Subtitle */}
               <p className="text-white/90 text-lg mb-2 font-medium">
-                "YOGAGARHI – 200 Hour YTTC"
+                "YOGAGARHI – 300 Hour YTTC"
               </p>
 
               {/* Main Title */}
               <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-amber-500 mb-6">
-                Yoga Alliance USA Registered School (RYS 200)
+                Yoga Alliance USA Registered School (RYS 200 &amp; RYS 300)
               </h2>
 
               {/* Description */}
               <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
                 Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course,
-                you will receive an internationally recognized certification, allowing you to become a
-                <span className="text-white font-medium"> Registered Yoga Teacher (RYT)</span>.
+                you will receive an internationally recognized 300-hour certificate. Together with your 200-hour
+                certificate, it allows you to register as a
+                <span className="text-white font-medium"> Registered Yoga Teacher (RYT 500)</span>.
                 This certification opens doors for you to teach yoga anywhere in the world.
               </p>
 
@@ -2891,7 +2897,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
 
 
 
-        <HomeGallerySection />
+        <HomeGallerySection descOverride="Moments from daily ashram life at YogaGarhi: practice, study, meals and community. Book a video call to see our Tapovan, Rishikesh campus before you join." />
 
         {/* COURSE_SYLLABUS_MOVED_UP */}
 
@@ -3051,7 +3057,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                 </div>
                 <div className="flex flex-wrap gap-3">
                   {[
-                    "Deposit is non-refundable",
+                    "$250 deposit is non-refundable",
                     "Deposit transferable within 12 months (emergencies)",
                     "Balance refundable 30+ days before start",
                     "No refund after the course begins",
@@ -4060,13 +4066,16 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
         <BestTimeToVisitRishikeshSection />
 
         {/* ===== FREQUENTLY ASKED QUESTIONS ===== */}
-        <RishikeshFAQSection courseHours="300" />
+        <RishikeshFAQSection courseHours="300" faqsOverride={RISHIKESH_FAQS_300_HOUR_EN} ssrAllAnswers />
+
+        {/* ===== RELATED GUIDES ===== */}
+        <RishikeshRelatedGuides />
 
         {/* ===== PROGRAM COMPARISON TABLE ===== */}
-        <CompareCoursesTable />
+        <CompareCoursesTable rishikeshEnPrices />
 
         {/* ===== EXPLORE MORE COURSES ===== */}
-        <ExploreMoreCoursesSection currentCourse="300-rishikesh" />
+        <ExploreMoreCoursesSection currentCourse="300-rishikesh" rishikeshEnPrices />
         <AlsoAvailableInVarkalaSection />
 
         {/* ===== FINAL CONVERSION HUB ===== */}
