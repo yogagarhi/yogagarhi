@@ -2,7 +2,7 @@
 import MapFacade from "@/components/common/MapFacade";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { cosDeg, sinDeg } from "@/utils/ornament";
-import { getPreferredStartMonths } from "@/utils/monthHelper";
+import { useCourseDateOptions, FLEXIBLE_DATES_VALUE } from "@/utils/courseDateOptions";
 import { useLocaleRecords } from "#locale-records";
 import { useIdText } from "#id-text";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
@@ -827,7 +827,16 @@ export default function CoursePageTemplate({
     enrollForm.gender && enrollForm.country && enrollForm.source;
 
   const courseLocation = namespace.includes("Rishikesh") ? "rishikesh" : namespace.includes("Varkala") ? "varkala" : "bali";
-  const courseDates = getPreferredStartMonths(courseLocation);
+  const courseDates = useCourseDateOptions({
+    locale: locale,
+    location: enrollForm.location,
+    course: enrollForm.courseName,
+    pageLocation: courseLocation,
+    pageBatches: upcomingDates,
+    flexibleLabel: tx("forms", FLEXIBLE_DATES_VALUE),
+    selected: enrollForm.courseDate,
+    onInvalid: () => setEnrollForm((prev) => ({ ...prev, courseDate: "" })),
+  });
   const [selectedTimezone, setSelectedTimezone] = useState('UTC +05:30 New Delhi, Mumbai');
   const [showTimezoneDropdown, setShowTimezoneDropdown] = useState(false);
   const [isFoodSectionOpen, setIsFoodSectionOpen] = useState(true);
@@ -4754,9 +4763,7 @@ export default function CoursePageTemplate({
                     className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                   >
                     <option value="">{tDialog("choose")}</option>
-                    {courseDates.map((date) => (
-                      <option key={date} value={date}>{tx("forms", date)}</option>
-                    ))}
+                    {courseDates.map((o, i) => (<option key={`${o.value}-${i}`} value={o.value}>{o.label}</option>))}
                   </select>
                 </div>
               </div>

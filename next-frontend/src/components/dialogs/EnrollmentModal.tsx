@@ -18,6 +18,8 @@ import { countryCodes } from "@/constants/formOptions";
 import { useEnrollment } from "../EnrollmentDialog";
 import { useIdText } from "#id-text";
 
+import { useCourseDateOptions, FLEXIBLE_DATES_VALUE } from "@/utils/courseDateOptions";
+
 const locations = ["Rishikesh", "Bali", "Varkala"];
 
 // Pre-select the location when the form is opened from a Rishikesh, Bali or Varkala page.
@@ -63,6 +65,16 @@ export default function EnrollmentModal() {
     gender: "",
     referralSource: "",
     message: "",
+  });
+
+  // Batch dates for the chosen course + location, else the next 18 months (never past months).
+  const dateOptions = useCourseDateOptions({
+    locale,
+    location: formData.location,
+    course: formData.course,
+    flexibleLabel: tx("forms", FLEXIBLE_DATES_VALUE),
+    selected: formData.courseDate,
+    onInvalid: () => setFormData((prev) => ({ ...prev, courseDate: "" })),
   });
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -321,17 +333,9 @@ export default function EnrollmentModal() {
                       required
                     >
                       <option value="">{t("choose")}</option>
-                      <option value="February 2026">{tx("forms", "Feb 2026")}</option>
-                      <option value="March 2026">{tx("forms", "Mar 2026")}</option>
-                      <option value="April 2026">{tx("forms", "Apr 2026")}</option>
-                      <option value="May 2026">{tx("forms", "May 2026")}</option>
-                      <option value="June 2026">{tx("forms", "June 2026")}</option>
-                      <option value="July 2026">{tx("forms", "July 2026")}</option>
-                      <option value="August 2026">{tx("forms", "Aug 2026")}</option>
-                      <option value="September 2026">{tx("forms", "Sep 2026")}</option>
-                      <option value="October 2026">{tx("forms", "Oct 2026")}</option>
-                      <option value="November 2026">{tx("forms", "Nov 2026")}</option>
-                      <option value="December 2026">{tx("forms", "Dec 2026")}</option>
+                      {dateOptions.map((o, i) => (
+                        <option key={`${o.value}-${i}`} value={o.value}>{o.label}</option>
+                      ))}
                     </select>
                     <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                   </div>

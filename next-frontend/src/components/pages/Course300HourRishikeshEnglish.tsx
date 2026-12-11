@@ -2,7 +2,7 @@
 import LazyBackgroundSection from "@/components/LazyBackgroundSection";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { cosDeg, sinDeg } from "@/utils/ornament";
-import { getPreferredStartMonths } from "@/utils/monthHelper";
+import { useCourseDateOptions } from "@/utils/courseDateOptions";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import { useState, useEffect, useRef } from "react";
@@ -686,7 +686,16 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
     enrollForm.location && enrollForm.courseName && enrollForm.courseDate && enrollForm.accommodation &&
     enrollForm.gender && enrollForm.country && enrollForm.source;
 
-  const courseDates = getPreferredStartMonths("rishikesh");
+  const courseDates = useCourseDateOptions({
+    locale: "en",
+    location: enrollForm.location,
+    course: enrollForm.courseName,
+    pageLocation: "Rishikesh",
+    pageBatches: clientBatches,
+    flexibleLabel: "Other / flexible dates",
+    selected: enrollForm.courseDate,
+    onInvalid: () => setEnrollForm((prev) => ({ ...prev, courseDate: "" })),
+  });
   const [selectedTimezone, setSelectedTimezone] = useState('UTC +05:30 New Delhi, Mumbai');
   const [showTimezoneDropdown, setShowTimezoneDropdown] = useState(false);
   const [isFoodSectionOpen, setIsFoodSectionOpen] = useState(true);
@@ -4223,7 +4232,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                   <label className="block text-sm font-semibold text-foreground">Date <span className="text-destructive">*</span></label>
                   <select aria-label="Select Date" value={enrollForm.courseDate} onChange={(e) => setEnrollForm(prev => ({ ...prev, courseDate: e.target.value }))} className="w-full px-3 py-3 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors text-sm">
                     <option value="">Choose</option>
-                    {courseDates.map((date) => (<option key={date} value={date}>{date}</option>))}
+                    {courseDates.map((o, i) => (<option key={`${o.value}-${i}`} value={o.value}>{o.label}</option>))}
                   </select>
                 </div>
               </div>
