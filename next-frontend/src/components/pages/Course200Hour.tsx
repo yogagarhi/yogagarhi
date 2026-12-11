@@ -272,7 +272,7 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "Yoga Alliance Certified", subtitle: "RYS 200" },
+  { icon: Award, title: "Yoga Alliance Registered", subtitle: "RYS 200" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Authentic Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
   { icon: Users, title: "Small Batch", subtitle: "8-10 Students" },
@@ -411,7 +411,7 @@ const whatYouWillReceive = [
     image: apartGroupClass
   },
   {
-    title: "Yoga Alliance Certified",
+    title: "Yoga Alliance Registered",
     description: "Receive globally recognized certification. Begin teaching yoga with confidence worldwide.",
     icon: Award,
     image: apartYogaAllianceGraduates

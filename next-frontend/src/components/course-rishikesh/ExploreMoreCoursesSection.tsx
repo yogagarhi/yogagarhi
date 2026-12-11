@@ -59,7 +59,7 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
       certification: "Yoga Alliance RYT 200",
       image: groupPose,
       href: "/200-hour-yoga-teacher-training-in-rishikesh",
-      description: "Internationally accredited flagship teacher training. Master multi-style asana, anatomy, philosophy, and alignment in an 8-10 student batch."
+      description: "Yoga Alliance registered flagship teacher training. Master multi-style asana, anatomy, philosophy, and alignment in an 8-10 student batch."
     },
     {
       id: "300-rishikesh",

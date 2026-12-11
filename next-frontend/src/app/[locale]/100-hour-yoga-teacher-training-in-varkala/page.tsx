@@ -31,7 +31,7 @@ export async function generateMetadata({
 
     if (locale === "en") {
         const title = "100 Hour Yoga Teacher Training in Varkala | YogaGarhi";
-        const description = "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance certified, small group. Apply today.";
+        const description = "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance registered, small group. Apply today.";
         return {
             metadataBase: new URL("https://www.yogagarhi.com"),
             title: {
@@ -70,7 +70,7 @@ export async function generateMetadata({
     }
 
     const title = messages.course100Varkala?.metaTitle || tx("meta", "100 Hour Yoga Teacher Training in Varkala | YogaGarhi");
-    const description = messages.course100Varkala?.metaDesc || tx("meta", "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance certified, small group. Apply today.");
+    const description = messages.course100Varkala?.metaDesc || tx("meta", "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance registered, small group. Apply today.");
     const url = `https://www.yogagarhi.com/${locale}/100-hour-yoga-teacher-training-in-varkala`;
 
     return applyQualityGate({
@@ -207,7 +207,7 @@ export default async function Page({
             ? course.welcomeText
             : messages.course100Varkala?.metaDesc || tx("jsonld", course.welcomeText),
         "inLanguage": "en",
-        "educationalCredentialAwarded": tx("jsonld", "YogaGarhi 100-Hour Foundation Yoga Immersion Certificate"),
+        "educationalCredentialAwarded": tx("jsonld", "YogaGarhi Foundation Certificate"),
         "provider": {
             "@id": "https://www.yogagarhi.com/#organization"
         },
@@ -278,7 +278,7 @@ export default async function Page({
         },
         "url": pageUrl,
         "image": "https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/beach-yoga.jpg",
-        "description": tx("jsonld", "Yoga Alliance certified yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India."),
+        "description": tx("jsonld", "Yoga Alliance registered yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India."),
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Varkala Cliff, Papanasam Beach",

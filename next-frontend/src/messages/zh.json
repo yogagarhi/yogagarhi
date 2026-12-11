@@ -155,7 +155,7 @@
   },
   "footer": {
     "tagline": "由内而外的蜕变",
-    "description": "位于印度尼西亚巴厘岛乌布与印度瑞诗凯诗的美国瑜伽联盟认证（100小时、200小时、300小时）瑜伽教师培训学院及灵性静修院。",
+    "description": "位于印度尼西亚巴厘岛乌布与印度瑞诗凯诗的美国瑜伽联盟注册（100小时、200小时、300小时）瑜伽教师培训学院及灵性静修院。",
     "coursesHeading": "培训课程",
     "retreatsHeading": "静修营",
     "quickLinksHeading": "快捷链接",
@@ -178,7 +178,7 @@
     "message": "您的问题或备注（选填）",
     "confirmBooking": "确认预约咨询",
     "enrollTitle": "申请瑜伽教师培训课程",
-    "enrollDesc": "开启获取 Yoga Alliance 国际认证的第一步。",
+    "enrollDesc": "开启 Yoga Alliance 注册课程学习的第一步。",
     "course": "选择课程",
     "date": "选择意向班期",
     "room": "房型选择",
@@ -228,7 +228,7 @@
   "home": {
     "hero": {
       "welcome": "欢迎来到",
-      "h1": "巴厘岛与瑞诗凯诗 Yoga Alliance 认证瑜伽导师培训",
+      "h1": "巴厘岛与瑞诗凯诗 Yoga Alliance 注册瑜伽导师培训",
       "tagline": "喜马拉雅正统传承。将瑜伽作为一种生命方式去修习与传授。",
       "statStudents": "毕业生",
       "statStyle": "多流派",
@@ -236,12 +236,12 @@
       "statBatch": "8-10人",
       "statBatchSub": "精品小班教学",
       "statCert": "100%",
-      "statCertSub": "官方认证",
+      "statCertSub": "官方注册",
       "explore200": "了解 200小时 YTTC",
       "bookCall": "预约免费咨询",
       "quickEnquiry": "快速咨询",
       "chatWhatsApp": "WhatsApp 咨询",
-      "statStudentsCount": "500+",
+      "statStudentsCount": "600+",
       "statAlliance": "Yoga Alliance"
     },
     "welcome": {
@@ -261,7 +261,7 @@
         "holisticGrowth": "身心整体提升",
         "sacredSpace": "神圣场域",
         "innerPeace": "内在宁静",
-        "yaCertified": "Yoga Alliance 认证"
+        "yaCertified": "Yoga Alliance 注册"
       },
       "inTrainingTitle": "在这项培训中您将收获：",
       "inTraining1": "以精准安全的身体正位精通 Hatha、Ashtanga 与 Vinyasa",
@@ -273,7 +273,7 @@
     },
     "courses": {
       "tag": "专业认证项目",
-      "title": "Yoga Alliance 认证瑜伽导师培训课程",
+      "title": "Yoga Alliance 注册瑜伽导师培训课程",
       "subtitle": "巴厘岛乌布全住宿集训课程",
       "desc": "全面系统的全寄宿式培训课程，旨在深化您的个人修习，并培养您在世界各地自信执教的能力。",
       "c100Title": "100小时瑜伽导师培训",
@@ -418,7 +418,7 @@
       "sub": "倾听来自世界各地毕业学员的真诚心声与蜕变历程。",
       "chatWhatsApp": "通过 WhatsApp 咨询",
       "emailUs": "发送电子邮件咨询",
-      "certifiedBadge": "Yoga Alliance 认证",
+      "certifiedBadge": "Yoga Alliance 注册",
       "graduates": "全校毕业学员",
       "countries": "全校学员生源国",
       "rating": "全校综合评分",
@@ -578,7 +578,7 @@
       "happyStudents": "+600 位毕业生"
     },
     "metaTitle": "巴厘岛、瑞诗凯诗与瓦尔卡拉瑜伽教师培训 | YogaGarhi",
-    "metaDesc": "在巴厘岛、瑞诗凯诗和瓦尔卡拉举办的全美瑜伽联盟认证100、200及300小时瑜伽教师培训。传承正统喜马拉雅瑜伽精髓，8–10人小班制，1年导师指导。"
+    "metaDesc": "在巴厘岛、瑞诗凯诗和瓦尔卡拉举办的全美瑜伽联盟注册100、200及300小时瑜伽教师培训。传承正统喜马拉雅瑜伽精髓，8–10人小班制，1年导师指导。"
   },
   "course200": {
     "balineseDanceImageAlt": "YogaGarhi yoga teacher training students celebrating with Balinese dancers at the ashram in Bali",
@@ -967,10 +967,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -1006,7 +1006,7 @@
       },
       {
         "question": "退款和取消政策是什么？",
-        "answer": "您的20%（$220–$400）的定金不予退还。如因紧急情况必须取消，可在12个月内转至将来的期次。剩余学费须在开课前30天付清。若在开课前30天或更早取消，我们将退还您所付的全部尾款；银行手续费将予以扣除。若在此之后取消，尾款将转为12个月内适用于任何课程的抵用金。课程开课后概不退款。若 YogaGarhi 取消期次，您可以选择全额退还全部已付费用，或免费顺延至其他期次。"
+        "answer": "您的20%（$200–$500）的定金不予退还。如因紧急情况必须取消，可在12个月内转至将来的期次。剩余学费须在开课前30天付清。若在开课前30天或更早取消，我们将退还您所付的全部尾款；银行手续费将予以扣除。若在此之后取消，尾款将转为12个月内适用于任何课程的抵用金。课程开课后概不退款。若 YogaGarhi 取消期次，您可以选择全额退还全部已付费用，或免费顺延至其他期次。"
       },
       {
         "question": "培训期间为学员提供什么样的日常饮食？",
@@ -1259,7 +1259,7 @@
     "foodMenuList": [
       {
         "meal": "早餐",
-        "time": "07:00",
+        "time": "09:00",
         "items": [
           "新鲜时令热带水果拼盘",
           "手工自制坚果燕麦搭椰子酸奶",
@@ -1269,7 +1269,7 @@
       },
       {
         "meal": "午餐",
-        "time": "12:30",
+        "time": "12:00",
         "items": [
           "高营养全素能量碗（Buddha Bowl）",
           "香煎印尼天贝与新鲜豆腐料理",
@@ -1279,7 +1279,7 @@
       },
       {
         "meal": "晚餐",
-        "time": "18:30",
+        "time": "19:30",
         "items": [
           "温润养胃的药膳浓汤",
           "精选蒸杂粮谷物配扁豆糊（Dahl）",
@@ -1601,7 +1601,7 @@
       "sub": "所有细节均已妥善安排，让您在整个培训期间心无旁骛、专心精进。",
       "incAccom": "静修院舒适客房住宿（11晚）",
       "incMeals": "每日3餐阿育吠陀纯素/素食营养膳食",
-      "incCert": "YogaGarhi（瑜伽联盟 RYS 200）颁发的100小时结业证书。学时可计入YogaGarhi的200小时培训。",
+      "incCert": "YogaGarhi（瑜伽联盟 RYS 200）颁发的 YogaGarhi Foundation Certificate。学时可计入YogaGarhi的200小时培训。",
       "incManuals": "全套官方培训教材、随堂讲义与研习笔记",
       "incKit": "高品质专业瑜伽垫及全套辅具免费使用",
       "incExcursions": "圣迹文化采风（圣泉寺参访、梯田游览及传统巴厘舞蹈）",
@@ -1640,13 +1640,13 @@
     "ethics": {
       "codeOfConduct": "学员行为规范守则",
       "refundCancellation": "退款与改期政策",
-      "ryt200Title": "100小时结业证书",
+      "ryt200Title": "YogaGarhi Foundation Certificate",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "meetsStandards": "由瑜伽联盟认证瑜伽学校（RYS 200）YogaGarhi颁发",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "meetsStandards": "由瑜伽联盟注册瑜伽学校（RYS 200）YogaGarhi颁发",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -1686,7 +1686,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 200",
       "h1": "巴厘岛100小时瑜伽教师培训",
       "sub": "在巴厘岛吉安雅开启12天全心沉浸之旅。喜马拉雅正统传承、专属体式正位指导与正念瑜伽生活方式（仅 $1,149 USD 起）。",
       "quickDuration": "12天",
@@ -1990,7 +1990,7 @@
         "description": "沿袭纯正传统的传承之法研习瑜伽，导师忠实守护着千百年来的古印度身心智慧。"
       },
       {
-        "title": "全美瑜伽联盟权威认证",
+        "title": "全美瑜伽联盟注册",
         "description": "斩获全球通用的专业教师认证，满怀信心开启属于您的专业教学之路。"
       },
       {
@@ -2336,10 +2336,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -2371,7 +2371,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 200",
       "h1": "巴厘岛300小时进阶瑜伽导师培训",
       "sub": "巴厘岛吉安雅28天全封闭式高级研修。深研高阶体式、手法正位与古老瑜伽智慧，成就 RYT 500 国际认证资质。",
       "quickDuration": "28天",
@@ -2686,7 +2686,7 @@
         "description": "沿袭纯正传统的传承之法研习瑜伽，导师忠实守护着千百年来的古印度身心智慧。"
       },
       {
-        "title": "全美瑜伽联盟权威认证",
+        "title": "全美瑜伽联盟注册",
         "description": "斩获全球通用的专业教师认证，满怀信心开启属于您的专业教学之路。"
       },
       {
@@ -3032,10 +3032,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -3055,7 +3055,7 @@
       },
       {
         "question": "结束100小时课程后我会获得什么证书？",
-        "answer": "成功完成12天课程后，您将获得 YogaGarhi 100小时基础瑜伽沉浸证书。虽然100小时证书本身不授予完整的 RYT 200 资格，但它提供经认证的继续教育及可计入完整200小时资质的正式学分。"
+        "answer": "成功完成12天课程后，您将获得 YogaGarhi Foundation Certificate。虽然100小时证书本身不授予完整的 RYT 200 资格，但它提供经认证的继续教育及可计入完整200小时资质的正式学分。"
       },
       {
         "question": "100小时培训为期多久？",
@@ -3095,12 +3095,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 200",
       "h1": "瑞诗凯诗100小时瑜伽教师培训",
       "sub": "在世界瑜伽之都瑞诗凯诗开启12天朝圣之旅。在神圣恒河边的静修院，直接跟随喜马拉雅传统大师研习正统瑜伽。",
       "quickDuration": "12天",
       "quickLevel": "初级至中级",
-      "quickCert": "Yoga Alliance 结业证书",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "英语（清晰易懂，语速友好）",
       "quickBatch": "8-10人",
       "quickLocation": "瑞诗凯诗塔波万",
@@ -3376,7 +3376,7 @@
       "神圣恒河夜祭仪式（Ganga Aarti）与喜马拉雅深度探访",
       "德拉敦机场（DED）专属接机咨询协助",
       "静修院24小时全天候贴心服务支持团队",
-      "全美瑜伽联盟（Yoga Alliance）官方认证RYT证书",
+      "全美瑜伽联盟（Yoga Alliance）注册瑜伽学校颁发的证书",
       "焕活身心能量的传统阿育吠陀草本精油按摩（Abhyanga）",
       "Parmarth Niketan静修院传统恒河晚祷盛典",
       "Kunjapuri喜马拉雅日出静心登山冥想",
@@ -3585,7 +3585,7 @@
     "metaTitle": "瑞诗凯诗200小时瑜伽教师培训 | 印度 RYT 200 课程",
     "metaDesc": "在瑞诗凯诗参加200小时瑜伽培训，掌握正统瑜伽精髓。恒河畔 Yoga Alliance RYT 200 全封闭住宿班。立即报名！",
     "heroTitle": "瑞诗凯诗200小时瑜伽教师培训",
-    "heroSub": "世界瑜伽之都22天 Yoga Alliance RYT 200 国际认证班。喜马拉雅师承，恒河静修院仅 €1550 起。",
+    "heroSub": "世界瑜伽之都22天 Yoga Alliance 注册 RYT 200 班。喜马拉雅师承，恒河静修院仅 €1550 起。",
     "quickInfo": {
       "course": "培训课程",
       "courseVal": "瑞诗凯诗200小时全科班",
@@ -3797,10 +3797,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -3808,7 +3808,7 @@
     "faqs": [
       {
         "question": "瑞诗凯诗200小时瑜伽教师培训费用是多少？",
-        "answer": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、Yoga Alliance 认证、神圣恒河之旅及免费机场接机协助。"
+        "answer": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、您的 YogaGarhi 证书、神圣恒河之旅及免费机场接机协助。"
       },
       {
         "question": "瑞诗凯诗适合参加瑜伽教师培训吗？",
@@ -3820,7 +3820,7 @@
       },
       {
         "question": "200小时认证是否获得 Yoga Alliance 国际认可？",
-        "answer": "是的，YogaGarhi 是 Yoga Alliance 注册学校（RYS 200、RYS 300、RYS 500）。成功完成瑞诗凯诗200小时培训后，您将获得国际认证证书，可注册成为注册瑜伽教师（RYT 200），并在全球任何国家合法执教。"
+        "answer": "是的，YogaGarhi 是 Yoga Alliance 注册学校（RYS 200、RYS 300、RYS 500）。成功完成瑞诗凯诗200小时培训后，您将获得国际认可证书，可注册成为注册瑜伽教师（RYT 200），并在全球任何国家合法执教。"
       },
       {
         "question": "如何从德里前往 YogaGarhi 静修院？",
@@ -3872,7 +3872,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 200",
       "h1": "瑞诗凯诗200小时瑜伽教师培训",
       "sub": "在印度瑞诗凯诗经历24天身心质变。正统喜马拉雅名师授课、每日恒河祈福夜祭，通往国际认可的 RYT 200 证书。",
       "quickDuration": "24天",
@@ -4158,7 +4158,7 @@
       "神圣恒河夜祭仪式（Ganga Aarti）与喜马拉雅深度探访",
       "德拉敦机场（DED）专属接机咨询协助",
       "静修院24小时全天候贴心服务支持团队",
-      "全美瑜伽联盟（Yoga Alliance）官方认证RYT证书",
+      "全美瑜伽联盟（Yoga Alliance）注册瑜伽学校颁发的证书",
       "焕活身心能量的传统阿育吠陀草本精油按摩（Abhyanga）",
       "Parmarth Niketan静修院传统恒河晚祷盛典",
       "Kunjapuri喜马拉雅日出静心登山冥想",
@@ -4614,7 +4614,7 @@
     "travelRishikeshText": "可飞抵德拉敦乔利格兰特机场（DED，距校区约35分钟车程），或从新德里（DEL）乘直达列车前往哈里德瓦尔/瑞诗凯诗。抵达时校方将妥善安排专属接站车辆接送入校。",
     "offerBadge": "当季限时特惠 🎉 立减 $300 美金",
     "formHeading": "给我们留言，开启属于您的蜕变之旅",
-    "formSub": "无论您对课程模块、全美瑜伽联盟认证资质、房型选择或近期开课名额有任何疑问，我们的专业招生顾问都会全心为您解答。",
+    "formSub": "无论您对课程模块、全美瑜伽联盟注册、房型选择或近期开课名额有任何疑问，我们的专业招生顾问都会全心为您解答。",
     "responseTime": "平均回复时间：2小时内",
     "syllabusNote": "所有留言咨询者均可通过邮件免费获取《2026年度瑜伽导师培训招生简章与完整大纲》。",
     "nameLabel": "全名（英文或中文拼音）",
@@ -4630,8 +4630,8 @@
   },
   "applyNow": {
     "metaTitle": "申请瑜伽导师培训课程 | YogaGarhi",
-    "metaDesc": "申请巴厘岛和瑞诗凯诗的瑜伽联盟认证100、200及300小时瑜伽导师培训课程。入学指南、先决条件及开课日期。",
-    "badge": "Yoga Alliance RYS 认证学校 • 2026–2027年度招生中",
+    "metaDesc": "申请巴厘岛和瑞诗凯诗的瑜伽联盟注册100、200及300小时瑜伽导师培训课程。入学指南、先决条件及开课日期。",
+    "badge": "Yoga Alliance RYS 注册学校 • 2026–2027年度招生中",
     "heroHeading": "申请瑜伽导师培训课程",
     "heroSub": "开启成为正统、国际认证瑜伽导师的旅程。选择您的课程，查看入学要求，并锁定精品小班名额。",
     "smallCohorts": "8–10人精品小班",
@@ -4686,7 +4686,7 @@
     "q3": "如果我的旅行日期或行程有变怎么办？",
     "a3": "如果因紧急情况必须取消，您可在12个月内将总费用20%的定金顺延至将来的期次。请尽快联系我们的招生团队安排新日期。",
     "q4": "学费包含哪些内容？",
-    "a4": "住宿制套餐包含全额学费、全美瑜伽联盟认证证书、纸质教材、全程住宿、每日3餐 Sattvic 纯净素食、周末文化游览以及 Pre-YTTC 在线学习平台权限。",
+    "a4": "住宿制套餐包含全额学费、全美瑜伽联盟注册瑜伽学校颁发的证书、纸质教材、全程住宿、每日3餐 Sattvic 纯净素食、周末文化游览以及 Pre-YTTC 在线学习平台权限。",
     "q5": "每期班级有多少名学员？",
     "a5": "为了保证每位学员都能获得详尽的正位指导与深度的知识吸收，我们严格将每班控制在8–10人以内。",
     "ctaHeading": "需要招生老师协助选择课程？",
@@ -6432,7 +6432,7 @@
     "campusTwoLabel": "二号校区",
     "teachersEyebrow": "真诚导师指导",
     "faqEyebrow": "有疑问？",
-    "yogaAlliancePrograms": "Yoga Alliance 认证课程",
+    "yogaAlliancePrograms": "Yoga Alliance 注册课程",
     "crossLinkTitles": {
       "varkala100": "瓦尔卡拉100小时 YTT",
       "varkala200": "瓦尔卡拉200小时 YTT",
@@ -6537,10 +6537,10 @@
       "kapha": "Kapha（水型）"
     },
     "ctaReveal": "测测我的瑜伽能量类型",
-    "ctaSub": "完全免费 · 无需信用卡 · 获得全球500+位瑜伽学员的信赖",
+    "ctaSub": "完全免费 · 无需信用卡 · 获得全球600+位瑜伽学员的信赖",
     "trust": {
       "accreditation": "Yoga Alliance",
-      "accreditationSub": "认证学校",
+      "accreditationSub": "注册学校",
       "graduates": "600+ 毕业学员",
       "graduatesSub": "遍布全球",
       "rating": "5★ 好评",
@@ -6792,7 +6792,7 @@
         },
         {
           "title": "直通TTC国际认证",
-          "desc": "迈向全球广泛认可的Yoga Alliance认证课程的理想阶梯。"
+          "desc": "迈向我们Yoga Alliance注册教师培训课程的理想阶梯。"
         }
       ]
     },
@@ -7083,9 +7083,9 @@
   },
   "course300Rishikesh": {
     "metaTitle": "瑞诗凯诗300小时瑜伽导师培训 | RYT 500 印度",
-    "metaDesc": "在瑞诗凯诗塔波万参加全美瑜伽联盟认证的300小时瑜伽导师进阶培训，迈向RYT 500高阶资质。在神圣恒河之畔提升教学境界。",
+    "metaDesc": "在瑞诗凯诗塔波万参加全美瑜伽联盟注册的300小时瑜伽导师进阶培训，迈向RYT 500高阶资质。在神圣恒河之畔提升教学境界。",
     "heroTitle": "印度瑞诗凯诗 300小时高阶瑜伽导师培训",
-    "heroSub": "在瑞诗凯诗塔波万参加为期28天的全美瑜伽联盟认证300小时全日制进阶培训。师从E-RYT 500大师迈向RYT 500，起价$1,099 USD。",
+    "heroSub": "在瑞诗凯诗塔波万参加为期28天的全美瑜伽联盟注册300小时全日制进阶培训。师从E-RYT 500大师迈向RYT 500，起价$1,099 USD。",
     "quickInfo": {
       "course": "培训课程",
       "courseVal": "瑞诗凯诗300小时高阶YTTC",
@@ -7297,10 +7297,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -7308,7 +7308,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Rishikesh?",
-        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Ganga excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Ganga excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Rishikesh good for yoga teacher training?",
@@ -7320,7 +7320,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Delhi?",
@@ -7372,7 +7372,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 500 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 500",
       "h1": "瑞诗凯诗 300小时瑜伽导师培训",
       "sub": "在瑞诗凯诗塔波万参加为期28天的300小时全日制导师进阶集训。在神圣恒河之滨师承传统瑜伽大师。",
       "quickDuration": "28天",
@@ -7667,7 +7667,7 @@
       "神圣恒河夜祭仪式（Ganga Aarti）与喜马拉雅深度探访",
       "德拉敦机场（DED）专属接机咨询协助",
       "静修院24小时全天候贴心服务支持团队",
-      "全美瑜伽联盟（Yoga Alliance）官方认证RYT证书",
+      "全美瑜伽联盟（Yoga Alliance）注册瑜伽学校颁发的证书",
       "焕活身心能量的传统阿育吠陀草本精油按摩（Abhyanga）",
       "Parmarth Niketan静修院传统恒河晚祷盛典",
       "Kunjapuri喜马拉雅日出静心登山冥想",
@@ -8042,10 +8042,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -8065,7 +8065,7 @@
       },
       {
         "question": "结束100小时课程后我会获得什么证书？",
-        "answer": "成功完成12天课程后，您将获得 YogaGarhi 100小时基础瑜伽沉浸证书。虽然100小时证书本身不授予完整的 RYT 200 资格，但它提供经认证的继续教育及可计入完整200小时资质的正式学分。"
+        "answer": "成功完成12天课程后，您将获得 YogaGarhi Foundation Certificate。虽然100小时证书本身不授予完整的 RYT 200 资格，但它提供经认证的继续教育及可计入完整200小时资质的正式学分。"
       },
       {
         "question": "100小时培训为期多久？",
@@ -8105,12 +8105,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 200",
       "h1": "瓦尔卡拉 100小时瑜伽导师培训",
       "sub": "在喀拉拉邦瓦尔卡拉悬崖开启为期12天的正统瑜伽之旅。在阿拉伯海畔研习传统瑜伽、调息法与阿育吠陀。",
       "quickDuration": "12天",
       "quickLevel": "初级至中级",
-      "quickCert": "Yoga Alliance 结业证书",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "英语（清晰易懂，语速友好）",
       "quickBatch": "8-10人",
       "quickLocation": "瓦尔卡拉悬崖，瓦尔卡拉",
@@ -8386,7 +8386,7 @@
       "Papanasam海滩壮丽落日冥想与喀拉拉特色文化探寻",
       "特里凡得琅机场（TRV）专属接机咨询协助",
       "静修院24小时全天候贴心服务支持团队",
-      "全美瑜伽联盟（Yoga Alliance）官方认证RYT证书",
+      "全美瑜伽联盟（Yoga Alliance）注册瑜伽学校颁发的证书",
       "焕活身心能量的传统阿育吠陀草本精油按摩（Abhyanga）",
       "探访具有两千年历史的Janardhana Swamy古寺与悬崖海岸漫步",
       "喀拉拉回水秘境（Backwaters）一日游与独木舟静水冥想",
@@ -8593,7 +8593,7 @@
   },
   "course200Varkala": {
     "metaTitle": "瓦尔卡拉200小时瑜伽导师培训 | RYT 200 印度",
-    "metaDesc": "在喀拉拉邦瓦尔卡拉悬崖掌握正统瑜伽。全美瑜伽联盟RYT 200认证200小时全日制导师课程，阿拉伯海畔融合阿育吠陀。",
+    "metaDesc": "在喀拉拉邦瓦尔卡拉悬崖掌握正统瑜伽。全美瑜伽联盟RYT 200注册200小时全日制导师课程，阿拉伯海畔融合阿育吠陀。",
     "heroTitle": "瓦尔卡拉200小时瑜伽教师培训",
     "heroSub": "在喀拉拉邦瓦尔卡拉悬崖开启为期24天的蜕变式深造。正统传承导师亲授，融合阿育吠陀、阿拉伯海日落冥想与全美瑜伽联盟RYT 200认证。",
     "quickInfo": {
@@ -8807,10 +8807,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -8818,7 +8818,7 @@
     "faqs": [
       {
         "question": "瓦尔卡拉200小时瑜伽教师培训费用是多少？",
-        "answer": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含瓦尔卡拉悬崖客房、每日三餐悦性阿育吠陀膳食、学习手册、Yoga Alliance 认证、神圣阿拉伯海之旅及免费机场接机协助。"
+        "answer": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含瓦尔卡拉悬崖客房、每日三餐悦性阿育吠陀膳食、学习手册、您的 YogaGarhi 证书、神圣阿拉伯海之旅及免费机场接机协助。"
       },
       {
         "question": "瓦尔卡拉适合参加瑜伽导师培训吗？",
@@ -8830,7 +8830,7 @@
       },
       {
         "question": "200小时认证是否获得 Yoga Alliance 国际认可？",
-        "answer": "是的，YogaGarhi 是 Yoga Alliance 注册学校（RYS 200、RYS 300、RYS 500）。成功完成瓦尔卡拉200小时培训后，您将获得国际认证证书，可注册成为注册瑜伽教师（RYT 200），并在全球任何国家合法执教。"
+        "answer": "是的，YogaGarhi 是 Yoga Alliance 注册学校（RYS 200、RYS 300、RYS 500）。成功完成瓦尔卡拉200小时培训后，您将获得国际认可证书，可注册成为注册瑜伽教师（RYT 200），并在全球任何国家合法执教。"
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Varkala?",
@@ -8882,7 +8882,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 200",
       "h1": "瓦尔卡拉 200小时瑜伽导师培训",
       "sub": "在喀拉拉邦瓦尔卡拉悬崖开启为期24天的蜕变式深造。正统传承导师亲授，融合阿育吠陀、阿拉伯海日落冥想与全美瑜伽联盟RYT 200认证。",
       "quickDuration": "24天",
@@ -9168,7 +9168,7 @@
       "Papanasam海滩壮丽落日冥想与喀拉拉特色文化探寻",
       "特里凡得琅机场（TRV）专属接机咨询协助",
       "静修院24小时全天候贴心服务支持团队",
-      "全美瑜伽联盟（Yoga Alliance）官方认证RYT证书",
+      "全美瑜伽联盟（Yoga Alliance）注册瑜伽学校颁发的证书",
       "焕活身心能量的传统阿育吠陀草本精油按摩（Abhyanga）",
       "探访具有两千年历史的Janardhana Swamy古寺与悬崖海岸漫步",
       "喀拉拉回水秘境（Backwaters）一日游与独木舟静水冥想",
@@ -9375,9 +9375,9 @@
   },
   "course300Varkala": {
     "metaTitle": "瓦尔卡拉300小时瑜伽导师培训 | RYT 500 印度",
-    "metaDesc": "在喀拉拉邦瓦尔卡拉悬崖参加全美瑜伽联盟认证的300小时高阶瑜伽导师培训。阿拉伯海畔28天全日制深造，融合阿育吠陀智慧。",
+    "metaDesc": "在喀拉拉邦瓦尔卡拉悬崖参加全美瑜伽联盟注册的300小时高阶瑜伽导师培训。阿拉伯海畔28天全日制深造，融合阿育吠陀智慧。",
     "heroTitle": "印度瓦尔卡拉 300小时高阶瑜伽导师培训",
-    "heroSub": "在喀拉拉邦瓦尔卡拉悬崖参加为期28天的全美瑜伽联盟认证300小时全日制培训。迈向RYT 500，起价$1,499 USD。",
+    "heroSub": "在喀拉拉邦瓦尔卡拉悬崖参加为期28天的全美瑜伽联盟注册300小时全日制培训。迈向RYT 500，起价$1,499 USD。",
     "quickInfo": {
       "course": "培训课程",
       "courseVal": "瓦尔卡拉300小时高阶YTTC",
@@ -9589,10 +9589,10 @@
       "refundCancellation": "退款与改期政策",
       "ryt200Title": "Yoga Alliance 认证教师（RYT 200）",
       "viewRegistry": "查看美国瑜伽联盟官方学校登记页面",
-      "yaRegisteredSchoolTitle": "美国瑜伽联盟认证学校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）认证学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
+      "yaRegisteredSchoolTitle": "美国瑜伽联盟注册学校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "YogaGarhi 是美国瑜伽联盟（Yoga Alliance USA）注册学校。完成本课程后，您将获得国际认可的结业证书，有资格注册为认证瑜伽导师（RYT），为您在世界各地教授瑜伽开启广阔天地。",
       "rysLabel": "RYS (注册瑜伽学校)",
-      "rysDesc": "YogaGarhi 是一所经过认证的学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
+      "rysDesc": "YogaGarhi 是一所瑜伽联盟注册学校，完全具备按照严格的国际瑜伽联盟课程标准培训并认证瑜伽导师的资质。",
       "rytLabel": "RYT (注册瑜伽导师)",
       "rytDesc": "毕业时获得的国际资质认证，让您有权在瑜伽联盟注册并在全球范围内开展教学。"
     },
@@ -9600,7 +9600,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Varkala good for yoga teacher training?",
@@ -9612,7 +9612,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Varkala?",
@@ -9664,7 +9664,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 500 国际认证",
+      "badge": "Yoga Alliance 注册学校 · RYT 500",
       "h1": "瓦尔卡拉 300小时瑜伽导师培训",
       "sub": "在喀拉拉邦瓦尔卡拉悬崖参加为期28天的300小时全日制导师进阶集训。在阿拉伯海畔师从资深大师，融汇阿育吠陀深入精进。",
       "quickDuration": "28天",
@@ -9959,7 +9959,7 @@
       "Papanasam海滩壮丽落日冥想与喀拉拉特色文化探寻",
       "特里凡得琅机场（TRV）专属接机咨询协助",
       "静修院24小时全天候贴心服务支持团队",
-      "全美瑜伽联盟（Yoga Alliance）官方认证RYT证书",
+      "全美瑜伽联盟（Yoga Alliance）注册瑜伽学校颁发的证书",
       "焕活身心能量的传统阿育吠陀草本精油按摩（Abhyanga）",
       "探访具有两千年历史的Janardhana Swamy古寺与悬崖海岸漫步",
       "喀拉拉回水秘境（Backwaters）一日游与独木舟静水冥想",
@@ -10264,7 +10264,7 @@
       },
       {
         "tag": "100%结业率",
-        "title": "国际认证专业通道"
+        "title": "注册学校"
       }
     ]
   },
@@ -10296,7 +10296,7 @@
   "exploreMoreCourses": {
     "badge": "持续深造进阶",
     "title": "探索更多瑜伽教师培训课程",
-    "subtitle": "探索我们在瑞诗凯诗与巴厘岛开设的全方位瑜伽联盟认证教师培训课程。",
+    "subtitle": "探索我们在瑞诗凯诗与巴厘岛开设的全方位瑜伽联盟注册教师培训课程。",
     "exploreCourse": "了解课程"
   },
   "bestTimeToVisit": {
@@ -10338,7 +10338,7 @@
     "galleryTitle": "YogaGarhi {loc} 实景相册",
     "galleryDesc": "领略我们在{loc}静谧修道院的日常修习、热带泳池庭院与灵性工作坊的温馨点滴。",
     "teacherTrainingTitle": "渴望在{loc}成为国际认证的专业瑜伽导师吗？",
-    "teacherTrainingDesc": "探索我们在{loc}开设的经由全美瑜伽联盟权威认证的专业教师培训项目。"
+    "teacherTrainingDesc": "探索我们在{loc}开设的在全美瑜伽联盟注册的专业教师培训项目。"
   },
   "sachinjiResearch": "Yogacharya Sachin 关于个性化瑜伽与体质（Prakriti）的研究",
   "idAudit": {
@@ -10455,7 +10455,7 @@
       "eveningGangaAartiFireCeremony_1wnbt": "瑞诗凯诗帕玛斯尼克坦（Parmarth Niketan）恒河夜祭火供仪式",
       "fernandaYogagarhi200HourGraduate_xdoci": "Fernanda - YogaGarhi 200小时毕业生评价",
       "foodThatPromotesClarityPeace_3clho": "带来清明与平静的食物",
-      "foundationCertificate_8mykm": "基础证书",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "foundationImmersion_1c53v": "基础沉浸课程",
       "foundationalSeasideTrainingCombiningClassical_1ohvp": "在阿拉伯海悬崖上进行的海滨基础培训，结合古典哈他正位与喀拉拉阿育吠陀入门。",
       "foundationsSelfPractice_n7slr": "基础与自我练习",
@@ -10484,7 +10484,7 @@
       "immerseInTropicalJungleSerenity_mtnxw": "在巴厘岛沉浸于热带丛林的宁静、圣水净化、颂钵疗愈与全方位瑜伽教师培训。",
       "includedInDailyAshramSchedule_kxf5j": "已包含在静修院每日日程中",
       "intermediateToAdvanced_1rbjc": "中级至高级",
-      "internationallyAccreditedFlagshipTeacherTraining_hsitr": "国际认证的旗舰教师培训。在8-10人的小班中精通多流派体式、解剖学、哲学与正位。",
+      "yogaAllianceRegisteredFlagshipTeacher_exufr": "Yoga Alliance 注册的旗舰教师培训。在8-10人的小班中精通多流派体式、解剖学、哲学与正位。",
       "isRishikeshGoodForYoga_wck5g": "瑞诗凯诗适合参加瑜伽教师培训吗？",
       "isRishikeshSafeForInternational_1ianz": "瑞诗凯诗对国际独行旅客安全吗？",
       "isRishikeshSafeForSolo_1qks5": "瑞诗凯诗对独行旅客安全吗？",
@@ -10513,7 +10513,7 @@
       "nutritionHealthyFood_1g4q3": "营养与健康饮食",
       "octoberMarch_vqjad": "10月 – 3月",
       "otherDietsOnRequest_1mbvf": "其他饮食需求可按需提供",
-      "ourFlagshipAccreditedTeacherTraining_18qcl": "我们的旗舰认证教师培训。精通多流派体式、喀拉拉阿育吠陀、解剖学与海滨教学实践。",
+      "ourFlagshipYogaAllianceRegistered_1ymck": "我们的旗舰 Yoga Alliance 注册教师培训。精通多流派体式、喀拉拉阿育吠陀、解剖学与海滨教学实践。",
       "ourRishikeshCampusOpensIn_yqu84": "我们的瑞诗凯诗校区将于2027年3月开放。以下评价来自在我们巴厘岛学校跟随同一位创始人 Yogacharya Sachin、采用同一教学方法学习的学员。",
       "ourVarkalaCampusOpensIn_xkzxq": "我们的瓦尔卡拉校区将于2027年7月开放。以下评价来自在我们巴厘岛学校跟随同一位创始人 Yogacharya Sachin、采用同一教学方法学习的学员。",
       "ourYogaAllianceRegisteredCurriculum_1xu18": "我们在 Yoga Alliance 注册的课程体系，系统地将传统瑜伽修行与喀拉拉阿育吠陀、生物力学、海滩练习及专业教学方法融为一体。",
@@ -10553,8 +10553,8 @@
       "teachingSkillsAnatomy_njeby": "教学技能与解剖学",
       "the100HourYogaTeacher_1cxr6": "瓦尔卡拉100小时瑜伽教师培训起价：仅学费 $599，四人合住 $799，双人间 $999，带独立浴室的单人间 $1,199。所有住宿套餐均包含11晚住宿、每日三餐喀拉拉悦性膳食、课程学习资料、一次传统阿育吠陀 Abhyanga 按摩、神圣寺庙参访，以及特里凡得琅（TRV）机场接送协助。",
       "the100HourYogaTeacher_1ssxm": "瑞诗凯诗100小时瑜伽教师培训费用为 €900。所有住宿套餐均包含塔波万静修院客房、每日三餐悦性膳食、学习资料、神圣恒河夜祭之旅及机场接送协助。",
-      "the200HourYogaTeacher_1ouwc": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含27晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、Yoga Alliance 认证、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
-      "the200HourYogaTeacher_3is2r": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、Yoga Alliance 认证、神圣恒河之旅及免费机场接机协助。",
+      "the200HourYogaTeacher_1ju2x": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含27晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、您的 YogaGarhi 证书、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
+      "the200HourYogaTeacher_139q4": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、您的 YogaGarhi 证书、神圣恒河之旅及免费机场接机协助。",
       "the300HourAdvancedYoga_1wjbr": "瑞诗凯诗300小时高阶瑜伽教师培训价格：合住房 €1,800，带独立私人浴室的单人间 €2,800。所有套餐均包含塔波万静修院28天住宿、每日三餐有机悦性膳食、高阶手册、Yoga Alliance RYT 500 进阶认证及游览活动。",
       "the300HourYogaTeacher_1jpd0": "瓦尔卡拉300小时瑜伽教师培训起价：仅学费 $1,099，四人合住 $1,399，双人合住 $1,699，带独立私人浴室的单人间 $1,999。所有住宿套餐均包含27晚住宿、每日三餐有机喀拉拉悦性膳食、大师培训手册、两次专项阿育吠陀理疗、回水区游船之旅，以及特里凡得琅（TRV）免费机场接机。",
       "thisBatchIsFullyBooked_1p2op": "本期班期已订满。",
@@ -10621,7 +10621,7 @@
       "wiFiCepatGratis_fg76o": "免费高速 Wi-Fi",
       "willILearnAboutAyurvedic_18pa0": "课程中会学习阿育吠陀饮食吗？",
       "willILearnHowTo_1kqi8": "我会学习如何组织国际静修和工作坊吗？",
-      "yogaAllianceUsaCertifiedSchool_37zp9": "巴厘岛美国 Yoga Alliance 认证学校",
+      "yogaAllianceRegisteredSchoolIn_k6k45": "巴厘岛 Yoga Alliance 注册学校",
       "yogaShala_1azms": "瑜伽馆",
       "yogagarhi200HourYttc_1rd6k": "\"YOGAGARHI – 200小时 YTTC\"",
       "yogagarhiAshramTapovanRishikesh249192_1hj7v": "YogaGarhi 静修院，印度北阿坎德邦瑞诗凯诗塔波万 249192（30.1312, 78.3245）",
@@ -11020,7 +11020,7 @@
       "aNormalDayUsuallyIncludes_b4pd3": "典型的一天通常包括晨间调息法、冥想与体式练习，随后是哲学或解剖学等理论课，下午则安排教学方法、辅助调整或舒缓练习工作坊。晚间可能有放松练习、曼陀罗唱诵或分享圈。",
       "aTypicalTrainingDayBegins_1dk3k": "典型的培训日于早上6:00开始，先享用草本茶并进行晨间净化功法，6:30 AM 进行调息法与冥想。7:30 至 9:00 AM 为晨间体式练习，随后享用健康的阿育吠陀早餐。中午时段安排瑜伽哲学、解剖学与正位工作坊，随后午餐与休息。下午继续教学方法课与傍晚阿斯汤加练习，7:30 PM 晚餐后进入安静的自省时光。",
       "aTypicalTrainingDayBegins_rcsmm": "典型的培训日于早上6:00开始，先在海景前享用草本茶并进行晨间呼吸练习，7:00 AM 开始活力体式练习。9:00 AM 享用滋养的喀拉拉悦性早餐。中午时段安排瑜伽哲学、功能解剖学与阿育吠陀工作坊，随后午餐与休息。下午进行教学方法实践课与日落海滩瑜伽，7:30 PM 以晚餐结束一天。",
-      "advanceYourTeachingWithYoga_d48w8": "参加 Yoga Alliance 认证的瑞诗凯诗300小时瑜伽教师培训，进阶您的教学。高阶沉浸课程、E-RYT 500 师资。立即报名。",
+      "advanceYourTeachingWithYoga_8lftd": "参加 Yoga Alliance 注册的瑞诗凯诗300小时瑜伽教师培训，进阶您的教学。高阶沉浸课程、E-RYT 500 师资。立即报名。",
       "advancedPranayama_13a79": "高阶调息法",
       "afterCompletingAllRequirementsYou_1tm9i": "完成全部要求后，您将获得 Yoga Garhi 颁发的300小时瑜伽教师培训证书。加上您的200小时，您将累计完成500小时培训，彰显更高水平的学识与经验。",
       "alignmentAdjustment_192zf": "正位与辅助调整",
@@ -11042,8 +11042,8 @@
       "beginnerToAdvancedYogaPractitioners_39t62": "初级至高级瑜伽练习者",
       "beginnerToIntermediateYogaPractitioners_ojh7u": "初级至中级瑜伽练习者",
       "beginnerYogaPractitioners_1u8wf": "初级瑜伽练习者",
-      "bornInDevprayagAndRaised_ivuf0": "生于德夫普拉亚格（Devprayag），长于瑞诗凯诗，拥有瑜伽科学硕士学位及500小时 Yoga Alliance 认证。",
-      "bornInTheFoothillsOf_2ko7y": "Yogacharya Sachin 生于喜马拉雅山麓，15年来潜心修习纯正哈他、阿斯汤加、调息法与瑜伽哲学。E-RYT 500 认证。",
+      "bornInDevprayagAndRaised_qhmid": "生于德夫普拉亚格（Devprayag），长于瑞诗凯诗，拥有瑜伽科学硕士学位及500小时 Yoga Alliance 注册。",
+      "bornInTheFoothillsOf_1hsa6": "Yogacharya Sachin 生于喜马拉雅山麓，15年来潜心修习纯正哈他、阿斯汤加、调息法与瑜伽哲学。E-RYT 500 注册。",
       "canBeginnersJoinThe200_yrq6k": "零基础可以参加200小时瑜伽教师培训吗？",
       "canIAttendFutureCourses_mplns": "我可以根据终身重修政策参加未来的课程吗？",
       "canIAttendIfI_1ajtn": "如果我对瑜伽哲学还很陌生，可以参加吗？",
@@ -11056,7 +11056,7 @@
       "canITeachYogaAfter_vyshx": "完成100小时 YTTC 后我可以教瑜伽吗？",
       "canSpecialDietaryNeedsBe_1ru07": "可以满足特殊饮食需求吗？",
       "centeringBreathworkAndMorningSilence_8xalm": "定心呼吸练习与晨间静默。",
-      "certificateOfCompletion100Hour_b9mjv": "结业证书 – 100小时瑜伽教师培训",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "certified200HourYogaTeachers_1f61r": "200小时认证瑜伽教师",
       "chantingOfGayatriMantraAnd_1gpp0": "在群峰之上的日出中唱诵加亚特里曼陀罗（Gayatri Mantra）并练习调息法。",
       "checkInIsAt12_1kj43": "第1天 12:00 PM 入住，第3天 12:00 PM 退房。",
@@ -11147,9 +11147,9 @@
       "isVarkalaKeralaGoodFor_1tqzp": "喀拉拉邦瓦尔卡拉适合参加瑜伽教师培训吗？",
       "isVarkalaKeralaSafeFor_1idqk": "喀拉拉邦瓦尔卡拉对独行女性旅客安全吗？",
       "isVarkalaSafeForSolo_hmihz": "瓦尔卡拉对独行旅客安全吗？",
-      "isYogagarhiAccreditedWithYoga_1lgqd": "YogaGarhi 是否获得 Yoga Alliance 认证？",
+      "isYogagarhiRegisteredWithYoga_14sqt": "YogaGarhi 是否在 Yoga Alliance 注册？",
       "jalNetiKapalabhatiAndEye_1nkls": "洗鼻（Jal Neti）、圣光调息（Kapalabhati）与眼部净化。",
-      "join300HourYogaTeacher_1xp5p": "参加巴厘岛300小时瑜伽教师培训——专为已完成200小时 YTT 的资深修习者打造的 Yoga Alliance 认证高阶课程。",
+      "join300HourYogaTeacher_14ssp": "参加巴厘岛300小时瑜伽教师培训——专为已完成200小时 YTT 的资深修习者打造的 Yoga Alliance 注册高阶课程。",
       "joinOurResidential200Hour_ydwuu": "参加我们在巴厘岛的全住宿200小时瑜伽教师培训——Yoga Alliance RYT 200 课程，提供纯正瑜伽、体式、调息法与冥想教学。",
       "jointStrengtheningAndEnergizingSequence_bnavr": "强健关节、激发活力的序列。",
       "kizhiHerbalPouchTherapyOr_1dker": "草药包热敷疗法（Kizhi）或温油滴额疗法（Shirodhara）。",
@@ -11211,7 +11211,7 @@
       "specialistInVinyasaFlowIntelligent_1hqni": "专精流瑜伽、智能序列编排与教学实践，在迈索尔和瑞诗凯诗拥有7年以上教学经验。",
       "strengtheningFlowWithPostureAlignment_kzgvj": "结合体式正位与生命能量专注的力量型流动练习。",
       "studentsLeadProgressivePeerTeaching_197l8": "学员将循序渐进地带领同伴教学课程，包括完整的90分钟高阶哈他、Vinyasa 与理疗课程。E-RYT 500 导师将就生物力学安全、手法辅助、声音调控与课堂能量管理给予详细的分析点评。",
-      "studentsMustHaveSuccessfullyCompleted_1o7k2": "学员须已成功完成 Yoga Alliance 认证学校（RYS 200）的200小时瑜伽教师培训认证。报名时需提供200小时证书，以确保您具备大师级学习所需的解剖学、正位与哲学基础。",
+      "studentsMustHaveSuccessfullyCompleted_1alfd": "学员须已成功完成 Yoga Alliance 注册瑜伽学校（RYS 200）的200小时瑜伽教师培训认证。报名时需提供200小时证书，以确保您具备大师级学习所需的解剖学、正位与哲学基础。",
       "studentsStayInCleanAiry_1a1k0": "学员入住距悬崖仅几步之遥的干净通透客房，配备带热水的独立私人浴室、高速 Wi-Fi 以及空调或吊扇。我们每日提供三餐健康有机的喀拉拉悦性素食与纯素餐，选用新鲜椰子、姜黄、红米、热带水果等时令海滨食材，以及具有修复作用的阿育吠陀助消化香料。",
       "studentsStayInCleanComfortable_5m6f0": "学员入住塔波万静修院内干净舒适的客房，配备24小时热水的独立私人浴室、高速 Wi-Fi 以及空调/暖气。我们每日提供三餐新鲜有机的悦性素食与纯素餐，依照阿育吠陀原则，选用健康时令食材、助消化草本与草本茶烹制。",
       "studentsStayInComfortableCoastal_anvok": "学员入住距瓦尔卡拉悬崖仅几步之遥的舒适海滨度假村客房，配备独立浴室、24小时热水淋浴、稳定高速 Wi-Fi，以及可俯瞰椰林或阿拉伯海的私人阳台。",
@@ -11228,8 +11228,8 @@
       "the100HourYogaTeacher_1cxr6": "瓦尔卡拉100小时瑜伽教师培训起价：仅学费 $599，四人合住 $799，双人间 $999，带独立浴室的单人间 $1,199。所有住宿套餐均包含11晚住宿、每日三餐喀拉拉悦性膳食、课程学习资料、一次传统阿育吠陀 Abhyanga 按摩、神圣寺庙参访，以及特里凡得琅（TRV）机场接送协助。",
       "the100HourYogaTeacher_1ssxm": "瑞诗凯诗100小时瑜伽教师培训费用为 €900。所有住宿套餐均包含塔波万静修院客房、每日三餐悦性膳食、学习资料、神圣恒河夜祭之旅及机场接送协助。",
       "the200HourCourseGives_efp7g": "200小时课程为您打下扎实的基础并提供基本教学技能。300小时课程则深入高阶体式、调息法、冥想、哲学、序列编排、辅助调整及专项主题，更加注重教学经验、精进提升与个人蜕变。",
-      "the200HourYogaTeacher_1ouwc": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含27晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、Yoga Alliance 认证、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
-      "the200HourYogaTeacher_3is2r": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、Yoga Alliance 认证、神圣恒河之旅及免费机场接机协助。",
+      "the200HourYogaTeacher_1ju2x": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含27晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、您的 YogaGarhi 证书、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
+      "the200HourYogaTeacher_139q4": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、您的 YogaGarhi 证书、神圣恒河之旅及免费机场接机协助。",
       "the300HourAdvancedYoga_1wjbr": "瑞诗凯诗300小时高阶瑜伽教师培训价格：合住房 €1,800，带独立私人浴室的单人间 €2,800。所有套餐均包含塔波万静修院28天住宿、每日三餐有机悦性膳食、高阶手册、Yoga Alliance RYT 500 进阶认证及游览活动。",
       "the300HourCurriculumDelves_1fy0p": "300小时课程深入讲授阿斯汤加中级序列、复杂的手臂平衡与倒立、生物力学筋膜链、针对慢性肌肉骨骼疾病的理疗瑜伽、高阶屏息（Kumbhaka）调息法、昆达里尼净化功法、奥义书与不二吠檀多哲学、大师级序列编排以及临床喀拉拉阿育吠陀。",
       "the300HourCurriculumGoes_1v1eg": "300小时课程远超基础内容，深入阿斯汤加 Vinyasa 第二序列（Nadi Shodhana）、多流派创意序列编排、实操理疗辅助调整、功能性筋膜解剖、阿育吠陀先天体质（Prakriti）评估、传统瑜伽理疗应用、精微身体能量学（脉轮、经络、昆达里尼），以及帕坦伽利瑜伽经与《薄伽梵歌》的深奥哲学。",
@@ -11254,8 +11254,8 @@
       "tulsiGingerTeaToAwaken_1sljf": "圣罗勒姜茶，唤醒消化之火。",
       "understandingHerbsNutritionAndDaily_jwn1m": "了解草本、营养与日常作息（Dinacharya）。",
       "undoubtedlyAnAdvanced300Hour_u59qj": "毫无疑问。高阶300小时修行需要深层的生命能量纯净与不间断的灵性传承。在瑞诗凯诗塔波万神圣的恒河母亲之畔进行培训，让您沉浸于喜马拉雅圣贤、古老神庙与真正吠陀学问的神圣能量之中，将您的教学提升至大师水平。",
-      "uponSuccessfulCompletionOfThe_142vt": "成功完成12天课程后，您将获得 YogaGarhi 100小时基础瑜伽沉浸证书。虽然100小时证书本身不授予完整的 RYT 200 资格，但它提供经认证的继续教育及可计入完整200小时资质的正式学分。",
-      "uponSuccessfulCompletionOfThe_1ngbv": "成功完成12天课程后，您将获得 YogaGarhi 100小时基础瑜伽沉浸证书。虽然100小时证书本身不授予完整的 RYT 200 资格，但它被正式认可为 Yoga Alliance 继续教育（YACEP）学分，并可计入200小时资质的学业进度。",
+      "uponSuccessfulCompletionOfThe_dy5rd": "成功完成12天课程后，您将获得 YogaGarhi Foundation Certificate。虽然100小时证书本身不授予完整的 RYT 200 资格，但它提供经认证的继续教育及可计入完整200小时资质的正式学分。",
+      "uponSuccessfulCompletionOfThe_rci42": "成功完成12天课程后，您将获得 YogaGarhi Foundation Certificate。虽然100小时证书本身不授予完整的 RYT 200 资格，但它被正式认可为 Yoga Alliance 继续教育（YACEP）学分，并可计入200小时资质的学业进度。",
       "varkalaIsExceptionallySafeAnd_9c8gq": "瓦尔卡拉对来自世界各地的独行旅客而言格外安全友好。我们的海滨静修院配备全天候安保、贴心的接待人员以及志同道合的小型修习社群，确保您在整个停留期间都感到舒适、安全并获得充分支持。",
       "varkalaIsOneOfThe_6j7sz": "瓦尔卡拉是印度最田园诗意、灵性能量最强的海滨瑜伽圣地之一。这里以神圣的帕帕纳萨姆海滩（天然矿泉在此汇入大海）和壮观的红土悬崖闻名，氛围宁静悠闲，远离商业旅游中心的拥挤人潮。再加上喀拉拉邦作为阿育吠陀发源地长达五千年的传承，在这里学习能让您无与伦比地沉浸于瑜伽修习与全方位焕活之中。",
       "varkalaIsRenownedAcrossIndia_593mq": "瓦尔卡拉在全印度享有盛誉，是对独行女性旅客最安全、最友好的海滨圣地之一。喀拉拉邦拥有印度最高的识字率与社会发展指数，瓦尔卡拉的波西米亚悬崖文化平和而尊重他人。我们的静修院提供全天候安保、专职女性学员协调员以及有人陪同的团体游览，让您倍感支持、宾至如归。",
@@ -11347,7 +11347,7 @@
       "whatWillILearnDuring_1h0w5": "在巴厘岛100小时瑜伽教师培训课程中我会学到什么？",
       "whatWillILearnIn_9wyp6": "在巴厘岛300小时 YTTC 中我会学到什么？",
       "whatYogaStylesAreTaught_1fvn8": "教师培训期间教授哪些瑜伽流派？",
-      "whenYouCombineYourExisting_1n17w": "将您现有的200小时认证与我们 Yoga Alliance 认证的300小时培训相结合（200 + 300 = 500小时），您即可在美国 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）——这是专业瑜伽教学资质的最高国际标准。",
+      "whenYouCombineYourExisting_1n114": "将您现有的200小时认证与我们 Yoga Alliance 注册的300小时培训相结合（200 + 300 = 500小时），您即可在美国 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）——这是专业瑜伽教学资质的最高国际标准。",
       "whereAreYogagarhiAshramsLocated_rynax": "YogaGarhi 静修院位于哪里？",
       "whereIsYogaGarhiLocated_gtfb9": "Yoga Garhi 在巴厘岛的什么位置？",
       "whoCanJoinThe300_1mlg8": "谁可以参加300小时 YTTC？",
@@ -11376,14 +11376,14 @@
       "yesResidential300HourStudents_eode7": "是的，300小时住宿学员可获得两次专项传统喀拉拉阿育吠陀理疗——包括一次全身 Abhyanga 油压按摩和一次正宗温油 Shirodhara 疗程，带来深层心智清明与神经系统焕活。",
       "yesRishikeshIsRecognizedAs_1bt38": "是的，瑞诗凯诗被公认为印度最安全的朝圣城市之一。我们的静修院配备全天候校内安保和互助的社群，确保每一位国际修习者都感到完全安全、受尊重、宾至如归。",
       "yesThe100HourCourse_16zpl": "是的，100小时课程专为初学者、忙碌的职场人士以及希望体验纯正静修院生活、深化个人练习却无法投入完整28天日程的专注修习者设计。无需任何先前认证或高度柔韧性。",
-      "yesThe100HourCourse_1ub4s": "是的！100小时课程涵盖我们认证200小时课程大纲的完整前半部分。您可在24个月内回到瓦尔卡拉、瑞诗凯诗或巴厘岛任一校区完成后续100小时，无需重修基础模块即可获得完整的 Yoga Alliance RYT 200 证书。",
+      "yesThe100HourCourse_wkl6m": "是的！100小时课程涵盖我们 Yoga Alliance 注册的200小时课程大纲的完整前半部分。您可在24个月内回到瓦尔卡拉、瑞诗凯诗或巴厘岛任一校区完成后续100小时，无需重修基础模块即可获得完整的 Yoga Alliance RYT 200 证书。",
       "yesThe100HourCurriculum_3daht": "是的！100小时课程涵盖我们完整200小时课程大纲的前半部分（第一部分）。您可在12至24个月内于瑞诗凯诗或巴厘岛静修院完成后续100小时，无需重修任何模块即可获得完整的 Yoga Alliance RYT 200 认证。",
       "yesThe100HourYttc_1soj3": "是的，100小时 YTTC 适合有一定规律练习的初学者及中级学员。您不需要非常柔软或达到高阶水平，只需保持开放的心态、愿意投入的身体以及学习的准备。",
       "yesThereWillBePractical_1o5uw": "会有。课程设有实践教学考核以及简单的笔试或口试，用于检验您的理解与技能，并帮助您成长。老师们会全程支持您，并给予建设性反馈。",
-      "yesWhenYouCombineYour_19087": "是的。将您现有的200小时证书与我们认证的300小时认证相结合，您即满足在 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）的全部学术要求，这是专业瑜伽教育中公认的最高标准。",
+      "yesWhenYouCombineYour_5sn9u": "是的。将您现有的200小时证书与我们 Yoga Alliance 注册的300小时培训相结合，您即满足在 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）的全部学术要求，这是专业瑜伽教育中公认的最高标准。",
       "yesYogagarhiIsARegistered_4mlf2": "是的，YogaGarhi 是 Yoga Alliance 注册瑜伽学校（RYS 200）。成功完成课程后，您将获得国际认可的证书，可注册成为 RYT。",
-      "yesYogagarhiIsARegistered_md9tl": "是的，YogaGarhi 是 Yoga Alliance 注册学校（RYS 200、RYS 300、RYS 500）。成功完成瑞诗凯诗200小时培训后，您将获得国际认证证书，可注册成为注册瑜伽教师（RYT 200），并在全球任何国家合法执教。",
-      "yesYogagarhiIsAnAccredited_l35cl": "是的，YogaGarhi 是经 Yoga Alliance 认证的注册瑜伽学校（RYS 200、RYS 300、RYS 500）。成功完成瓦尔卡拉200小时课程后，您将获得国际认证证书，可注册成为注册瑜伽教师（RYT 200），并在全球各地合法执教。",
+      "yesYogagarhiIsARegistered_1uozy": "是的，YogaGarhi 是 Yoga Alliance 注册学校（RYS 200、RYS 300、RYS 500）。成功完成瑞诗凯诗200小时培训后，您将获得国际认可证书，可注册成为注册瑜伽教师（RYT 200），并在全球任何国家合法执教。",
+      "yesYogagarhiIsAYoga_1a57v": "是的，YogaGarhi 是 Yoga Alliance 注册瑜伽学校（RYS 200、RYS 300、RYS 500）。成功完成瓦尔卡拉200小时课程后，您将获得国际认可证书，可注册成为注册瑜伽教师（RYT 200），并在全球各地合法执教。",
       "yesYouCanReserveYour_t5vy2": "是的，您可支付 20%（$200–$360）的定金预留席位。余款需在课程开始前至少30天付清。",
       "yesYouCanReserveYour_ki4w6": "是的，您可支付 $250 定金预留席位。余款需在课程开始前至少30天付清。",
       "yesYouCanReserveYour_1ffjd": "是的，您可支付 20%（€310 / €400）的定金预留席位。余款需在课程开始前至少30天付清。",
@@ -11391,14 +11391,13 @@
       "yesYouCanReserveYour_qs5dy": "是的，您可支付 20%（$220–$400）的定金预留席位。余款需在课程开始前至少30天付清。",
       "yesYouCanReserveYour_1lt6k": "是的，您可支付 20%（€360 / €560）的定金预留席位。余款需在课程开始前至少30天付清。",
       "yesYouReceive6Full_1pudu": "是的！您将获得6次免费巴厘岛全身传统按摩（静修期间每个完整日1次）。",
-      "yogaAllianceCertified100200_drrwq": "位于巴厘岛吉安雅、印度瑞诗凯诗与喀拉拉邦瓦尔卡拉的 Yoga Alliance 认证100、200及300小时瑜伽教师培训学校与灵性静修院。",
-      "yogaAllianceCertifiedResidentialYoga_zgiz4": "巴厘岛吉安雅 Yoga Alliance 认证全住宿瑜伽教师培训学校。",
-      "yogaAllianceCertifiedYogaTeacher_miwkg": "印度喀拉拉邦瓦尔卡拉 Yoga Alliance 认证瑜伽教师培训与正宗阿育吠陀沉浸学校。",
+      "yogaAllianceRegistered100200_psbp9": "位于巴厘岛吉安雅、印度瑞诗凯诗与喀拉拉邦瓦尔卡拉的 Yoga Alliance 注册100、200及300小时瑜伽教师培训学校与灵性静修院。",
+      "yogaAllianceRegisteredResidentialYoga_1orjv": "巴厘岛吉安雅 Yoga Alliance 注册全住宿瑜伽教师培训学校。",
+      "yogaAllianceRegisteredYogaTeacher_1giz4": "印度喀拉拉邦瓦尔卡拉 Yoga Alliance 注册瑜伽教师培训与正宗阿育吠陀沉浸学校。",
       "yogaEnthusiast_1ixaj": "瑜伽爱好者",
       "yogaGarhiIsInGianyar_ly97v": "Yoga Garhi 位于巴厘岛吉安雅，被大自然与当地村落生活环绕。我们距离乌布仅约15公里，让您既能享受宁静环境，又能便捷前往巴厘岛主要的瑜伽、文化与咖啡馆圈。",
       "yogaPhilosophy_f59x2": "瑜伽哲学",
       "yogaTeacherTrainingStudentExperience_1tmx9": "YogaGarhi 巴厘岛瑜伽教师培训学员体验与评价",
-      "yogagarhi100HourFoundationYoga_1czcb": "YogaGarhi 100小时基础瑜伽沉浸证书",
       "yogagarhiAshramYogaSchoolBali_cl34o": "YogaGarhi 静修院与瑜伽学校 - 巴厘岛",
       "yogagarhiBaliCampus_x2hc0": "YogaGarhi 巴厘岛校区",
       "yogagarhiTeachingFacultyYogaMasters_n1sbb": "YogaGarhi 师资团队与瑜伽大师",
@@ -11490,7 +11489,7 @@
       "7Days6NightsYoga_109by": "乌布7天6晚瑜伽静修",
       "aboutYogagarhiYogaSchoolBali_10o7k": "关于 YogaGarhi, 巴厘岛瑜伽学校, 瑜伽静修院故事, 瑜伽教师培训使命, 乌布瑜伽中心",
       "advanceYourTeachingWith300_19bpa": "参加喀拉拉邦瓦尔卡拉300小时瑜伽教师培训，进阶您的教学。高阶沉浸课程、阿育吠陀与海滩瑜伽、E-RYT 500 师资。立即报名。",
-      "advanceYourTeachingWithYoga_d48w8": "参加 Yoga Alliance 认证的瑞诗凯诗300小时瑜伽教师培训，进阶您的教学。高阶沉浸课程、E-RYT 500 师资。立即报名。",
+      "advanceYourTeachingWithYoga_8lftd": "参加 Yoga Alliance 注册的瑞诗凯诗300小时瑜伽教师培训，进阶您的教学。高阶沉浸课程、E-RYT 500 师资。立即报名。",
       "advancedYogaTeacherTrainingKerala_fx5fi": "喀拉拉邦高阶瑜伽教师培训",
       "ashramRetreatRishikesh_zlfea": "瑞诗凯诗静修院静修",
       "ayurvedaRetreatRishikesh_lchmy": "瑞诗凯诗阿育吠陀静修",
@@ -11513,7 +11512,7 @@
       "keralaWellnessHoliday_1vvjm": "喀拉拉邦养生度假",
       "longTermYogaRetreatBali_x6n3q": "巴厘岛长期瑜伽静修",
       "longTermYogaRetreatVarkala_ed5s6": "瓦尔卡拉长期瑜伽静修",
-      "masterAuthenticYogaWith200_1kgwq": "参加瑞诗凯诗200小时瑜伽 TTC，精通纯正瑜伽。恒河畔 Yoga Alliance 认证 RYT 200 全住宿课程。立即报名！",
+      "masterAuthenticYogaWith200_7mqw6": "参加瑞诗凯诗200小时瑜伽 TTC，精通纯正瑜伽。恒河畔 Yoga Alliance 注册 RYT 200 全住宿课程。立即报名！",
       "meditatingOnTheRocksBeside_972qc": "在瑞诗凯诗圣河恒河畔的岩石上冥想",
       "meditationTraining_1aeuj": "冥想培训",
       "panchakarmaRetreatVarkala_1epjf": "瓦尔卡拉潘查卡玛静修",
@@ -11531,11 +11530,11 @@
       "shortYogaCourseVarkalaKerala_dmaiq": "喀拉拉邦瓦尔卡拉短期瑜伽课程",
       "shortYogaTeacherTrainingBali_tmps3": "巴厘岛短期瑜伽教师培训",
       "shortYogaTeacherTrainingRishikesh_1j8fs": "瑞诗凯诗短期瑜伽教师培训",
-      "startYourYogaJourneyWith_1nnw9": "参加喀拉拉邦瓦尔卡拉100小时瑜伽教师培训，开启您的瑜伽之旅。12天海滨集训，Yoga Alliance 认证，精品小班。立即申请。",
+      "startYourYogaJourneyWith_14oay": "参加喀拉拉邦瓦尔卡拉100小时瑜伽教师培训，开启您的瑜伽之旅。12天海滨集训，Yoga Alliance 注册，精品小班。立即申请。",
       "stunningRedCliffsAndOcean_nuddq": "喀拉拉邦瓦尔卡拉壮丽的红色悬崖与海上日落",
       "sundayYogaScheduleBaliExcursions_1qezg": "周日瑜伽日程、巴厘岛游览、猴林、巴厘岛海滩瑜伽、Yogagarhi 活动",
-      "transformYourLifeWithAuthentic_1nleo": "参加巴厘岛纯正瑜伽教师培训，改变您的人生。100、200及300小时 Yoga Alliance 认证课程。",
-      "transformYourLifeWithAuthentic_zdzk9": "参加巴厘岛纯正瑜伽教师培训，改变您的人生。YogaGarhi 提供100、200及300小时 Yoga Alliance 认证课程。",
+      "transformYourLifeWithAuthentic_9zyz6": "参加巴厘岛纯正瑜伽教师培训，改变您的人生。100、200及300小时 Yoga Alliance 注册课程。",
+      "transformYourLifeWithAuthentic_1wqoz": "参加巴厘岛纯正瑜伽教师培训，改变您的人生。YogaGarhi 提供100、200及300小时 Yoga Alliance 注册课程。",
       "twoWeekYogaRetreatUbud_hr3ya": "乌布两周瑜伽静修",
       "ubudYogaEscape_1j7ec": "乌布瑜伽度假",
       "ubudYogaRetreat7Days_k5kix": "乌布7天瑜伽静修",
@@ -11547,8 +11546,8 @@
       "womanMeditatingAtSunriseIn_t50p2": "在巴厘岛静修中心迎着日出冥想的女士",
       "womanPracticingYogaAtSunset_19e8z": "在喀拉拉邦瓦尔卡拉海滩上迎着日落练习瑜伽的女士",
       "yogaAlliance200HourRishikesh_12kqa": "瑞诗凯诗 Yoga Alliance 200小时",
-      "yogaAllianceCertified200Hour_k8prz": "喀拉拉邦瓦尔卡拉 Yoga Alliance 认证200小时瑜伽教师培训。海滨静修院，8-10人精品小班，融合阿育吠陀，E-RYT 500 导师。$999起报名。",
-      "yogaAllianceCertified_9cmbo": "Yoga Alliance 认证",
+      "yogaAllianceRegistered200Hour_tqtkz": "喀拉拉邦瓦尔卡拉 Yoga Alliance 注册200小时瑜伽教师培训。海滨静修院，8-10人精品小班，融合阿育吠陀，E-RYT 500 导师。$999起报名。",
+      "yogaAllianceRegistered_fduh2": "Yoga Alliance 注册",
       "yogaAshramBali_rkr8o": "巴厘岛瑜伽静修院",
       "yogaCareerPath_1vauo": "瑜伽职业发展路径",
       "yogaCertificationBali_gektk": "巴厘岛瑜伽认证",
@@ -11560,7 +11559,7 @@
       "yogaRetreatBali_1kn8e": "巴厘岛瑜伽静修",
       "yogaSchoolIndonesia_1q8gi": "印度尼西亚瑜伽学校",
       "yogaTeacherFoundation_1q9eg": "瑜伽教师基础",
-      "yogaTeacherTrainingBaliYttc_1l67r": "巴厘岛瑜伽教师培训, 乌布 YTTC, 200小时瑜伽认证, Yoga Alliance 认证, 巴厘岛瑜伽静修, 印度尼西亚瑜伽学校, RYT 200, 巴厘岛瑜伽静修院, 冥想培训, 调息法课程, YogaGarhi",
+      "yogaTeacherTrainingBaliYttc_ve4kp": "巴厘岛瑜伽教师培训, 乌布 YTTC, 200小时瑜伽认证, Yoga Alliance 注册, 巴厘岛瑜伽静修, 印度尼西亚瑜伽学校, RYT 200, 巴厘岛瑜伽静修院, 冥想培训, 调息法课程, YogaGarhi",
       "yogaTeacherTrainingBali_11vwz": "巴厘岛瑜伽教师培训",
       "yogaTeacherTrainingFoundation_12x9p": "瑜伽教师培训基础",
       "yogaTeacherTrainingGianyar_1dlfp": "吉安雅瑜伽教师培训",

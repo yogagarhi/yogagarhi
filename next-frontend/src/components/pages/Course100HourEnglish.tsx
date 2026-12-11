@@ -215,7 +215,7 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "Foundation Certificate", subtitle: "100 Hours" },
+  { icon: Award, title: "YogaGarhi Foundation Certificate", subtitle: "100 Hours" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Authentic Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
   { icon: Users, title: "Small Batch", subtitle: "8-10 Students" },
@@ -353,8 +353,8 @@ const whatYouWillReceive = [
     image: apartSeatedTalk
   },
   {
-    title: "Yoga Alliance Certified",
-    description: "100-Hour Certificate of Completion from YogaGarhi. Build a solid personal foundation, with hours eligible to count toward future 200-Hour training at YogaGarhi.",
+    title: "Yoga Alliance Registered",
+    description: "YogaGarhi Foundation Certificate. Build a solid personal foundation, with hours eligible to count toward future 200-Hour training at YogaGarhi.",
     icon: Award,
     image: apartYogaAllianceGraduates
   },
@@ -994,7 +994,7 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
               {/* Stats */}
               <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 pt-4">
                 <div className="text-center">
-                  <p className="font-heading text-3xl md:text-4xl font-bold">500+</p>
+                  <p className="font-heading text-3xl md:text-4xl font-bold">600+</p>
                   <p className="text-xs md:text-sm opacity-80">Graduated Students</p>
                 </div>
                 <div className="w-px h-10 bg-primary-foreground/30 hidden sm:block" />
@@ -1013,7 +1013,7 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
               <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10">
                 <div className="text-center">
                   <p className="font-heading text-3xl md:text-4xl font-bold">Yoga Alliance</p>
-                  <p className="text-xs md:text-sm opacity-80">Certified School</p>
+                  <p className="text-xs md:text-sm opacity-80">Registered School</p>
                 </div>
                 <div className="w-px h-10 bg-primary-foreground/30 hidden sm:block" />
                 <div className="text-center">
@@ -1110,7 +1110,7 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
                   {/* Certification */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Certification</p>
-                    <p className="font-heading font-semibold text-foreground">YogaGarhi 100-Hour Yoga Foundation Certificate</p>
+                    <p className="font-heading font-semibold text-foreground">YogaGarhi Foundation Certificate</p>
                   </div>
 
                   {/* Price */}
@@ -1269,7 +1269,7 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
                 <div className="space-y-6 text-muted-foreground leading-relaxed">
                   {/* First 2 paragraphs - always visible */}
                   <p>
-                    Earn your YogaGarhi 100-Hour Yoga Foundation Certificate through Yogagarhi's
+                    Earn your YogaGarhi Foundation Certificate through Yogagarhi's
                     100-Hour Yoga Teacher Training in Bali Ubud and join a life-changing journey
                     of yoga and self-realization.
                   </p>
@@ -1286,7 +1286,7 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
                   >
                     <p className="pt-6">
                       Become a part of this transformative once in a lifetime experience in the
-                      mesmerizing beauty of Bali. Students receive a foundational 100-Hour Certificate of Completion, and many later return to complete their full <Link href="/200-hour-yoga-teacher-training-in-bali" className="text-primary font-semibold underline hover:text-primary/80">200 hour yoga teacher training in Bali</Link>.
+                      mesmerizing beauty of Bali. Students receive the YogaGarhi Foundation Certificate, and many later return to complete their full <Link href="/200-hour-yoga-teacher-training-in-bali" className="text-primary font-semibold underline hover:text-primary/80">200 hour yoga teacher training in Bali</Link>.
                     </p>
                   </div>
 
@@ -1444,7 +1444,7 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
                 {[
                   {
                     title: "Global Certification",
-                    desc: "100-Hour Certificate of Completion from YogaGarhi (Yoga Alliance RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.",
+                    desc: "YogaGarhi Foundation Certificate (Yoga Alliance RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.",
                     icon: Award
                   },
                   {
@@ -1589,12 +1589,12 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
 
               {/* Main Title */}
               <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-amber-500 mb-6">
-                Yoga Alliance USA CERTIFIED
+                Yoga Alliance USA REGISTERED
               </h2>
 
               {/* Description */}
               <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
-                Upon completing this course, you will receive a <span className="text-white font-medium">100-Hour Certificate of Completion</span> issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.
+                Upon completing this course, you will receive a <span className="text-white font-medium">YogaGarhi Foundation Certificate</span>, issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.
               </p>
 
               {/* Certification Badges - Real Images */}

@@ -230,7 +230,7 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "100-Hour Certificate", subtitle: "Certificate of Completion" },
+  { icon: Award, title: "YogaGarhi Foundation Certificate", subtitle: "100 Hours" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Authentic Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
   { icon: Users, title: "Small Batch", subtitle: "8-10 Students" },
@@ -340,7 +340,7 @@ const inclusions = [
   "Sacred Ganga Aarti & Himalayan excursions",
   "Airport pickup assistance (Dehradun DED airport)",
   "24/7 on-campus ashram support team",
-  "YogaGarhi 100-Hour Certificate of Completion (Yoga Alliance registered school)",
+  "YogaGarhi Foundation Certificate (Yoga Alliance registered school)",
   "Rejuvenating Ayurvedic Abhyanga massage",
   "Ganga Aarti ceremony at Parmarth Niketan",
   "Kunjapuri Himalayan sunrise meditation trek",
@@ -370,7 +370,7 @@ const whatYouWillReceive = [
   },
   {
     title: "Yoga Alliance Registered School (RYS 200)",
-    description: "100-Hour Certificate of Completion from YogaGarhi. Build a solid personal foundation, with hours eligible to count toward future 200-Hour training at YogaGarhi.",
+    description: "YogaGarhi Foundation Certificate. Build a solid personal foundation, with hours eligible to count toward future 200-Hour training at YogaGarhi.",
     icon: Award,
     image: apartYogaAllianceGraduates
   },
@@ -1025,7 +1025,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
               {/* Stats */}
               <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 pt-4">
                 <div className="text-center">
-                  <p className="font-heading text-3xl md:text-4xl font-bold">500+</p>
+                  <p className="font-heading text-3xl md:text-4xl font-bold">600+</p>
                   <p className="text-xs md:text-sm opacity-80">Graduated Students</p>
                 </div>
                 <div className="w-px h-10 bg-primary-foreground/30 hidden sm:block" />
@@ -1592,7 +1592,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                 {[
                   {
                     title: "Global Certification",
-                    desc: "Yoga Alliance Certification to start your career anywhere.",
+                    desc: "Earn the YogaGarhi Foundation Certificate; your hours count toward our 200-hour course.",
                     icon: Award
                   },
                   {
@@ -1742,7 +1742,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
 
               {/* Description */}
               <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
-                Upon completing this course, you will receive a <span className="text-white font-medium">100-Hour Certificate of Completion</span> issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.
+                Upon completing this course, you will receive a <span className="text-white font-medium">YogaGarhi Foundation Certificate</span>, issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.
               </p>
 
               {/* Certification Badges - Real Images */}

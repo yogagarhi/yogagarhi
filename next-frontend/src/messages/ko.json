@@ -155,7 +155,7 @@
   },
   "footer": {
     "tagline": "내면의 변화",
-    "description": "인도네시아 발리 우붓과 인도 리시케시에 위치한 Yoga Alliance 공인(100시간, 200시간, 300시간) 요가 지도자 양성 학교 및 영적 아쉬람입니다.",
+    "description": "인도네시아 발리 우붓과 인도 리시케시에 위치한 Yoga Alliance 등록(100시간, 200시간, 300시간) 요가 지도자 양성 학교 및 영적 아쉬람입니다.",
     "coursesHeading": "교육 과정",
     "retreatsHeading": "리트릿",
     "quickLinksHeading": "빠른 링크",
@@ -178,7 +178,7 @@
     "message": "궁금한 점이나 메시지 (선택)",
     "confirmBooking": "상담 예약 확정",
     "enrollTitle": "요가 지도자 과정 신청하기",
-    "enrollDesc": "Yoga Alliance 공인 자격증을 향한 첫걸음을 시작하십시오.",
+    "enrollDesc": "Yoga Alliance 등록 과정을 향한 첫걸음을 시작하십시오.",
     "course": "과정 선택",
     "date": "희망 기수 일정",
     "room": "객실 유형",
@@ -228,7 +228,7 @@
   "home": {
     "hero": {
       "welcome": "환영합니다",
-      "h1": "발리 & 리시케시 Yoga Alliance 공인 요가 지도자 과정",
+      "h1": "발리 & 리시케시 Yoga Alliance 등록 요가 지도자 과정",
       "tagline": "히말라야의 지혜. 온전한 삶의 방식으로 수련하고 전하는 정통 요가.",
       "statStudents": "수료생",
       "statStyle": "멀티스타일",
@@ -236,12 +236,12 @@
       "statBatch": "8~10명",
       "statBatchSub": "소수 정예 수업",
       "statCert": "100%",
-      "statCertSub": "공식 인증",
+      "statCertSub": "공식 등록",
       "explore200": "200시간 YTTC 보기",
       "bookCall": "무료 상담 예약",
       "quickEnquiry": "빠른 문의",
       "chatWhatsApp": "WhatsApp 상담",
-      "statStudentsCount": "500+",
+      "statStudentsCount": "600+",
       "statAlliance": "Yoga Alliance"
     },
     "welcome": {
@@ -261,7 +261,7 @@
         "holisticGrowth": "전인적 성장",
         "sacredSpace": "성스러운 공간",
         "innerPeace": "내면의 평화",
-        "yaCertified": "Yoga Alliance 공인"
+        "yaCertified": "Yoga Alliance 등록"
       },
       "inTrainingTitle": "이 과정을 통해 배우게 되는 것:",
       "inTraining1": "정확하고 안전한 정렬에 기반한 Hatha, Ashtanga, Vinyasa 마스터",
@@ -273,7 +273,7 @@
     },
     "courses": {
       "tag": "공인 자격 과정",
-      "title": "Yoga Alliance 공인 요가 지도자 과정",
+      "title": "Yoga Alliance 등록 요가 지도자 과정",
       "subtitle": "발리 우붓 현지 숙박형 코스",
       "desc": "개인 수련을 심화하고 전 세계에서 당당하게 지도할 수 있는 역량을 키우는 체계적인 교육 과정입니다.",
       "c100Title": "100시간 요가 지도자 과정",
@@ -418,7 +418,7 @@
       "sub": "전 세계에서 참여한 졸업생들의 솔직하고 따뜻한 후기를 들어보십시오.",
       "chatWhatsApp": "WhatsApp으로 문의하기",
       "emailUs": "이메일로 문의하기",
-      "certifiedBadge": "Yoga Alliance 공인",
+      "certifiedBadge": "Yoga Alliance 등록",
       "graduates": "전교 졸업생",
       "countries": "전교 출신 국가",
       "rating": "전교 평점",
@@ -578,16 +578,16 @@
       "happyStudents": "+600명의 졸업생"
     },
     "metaTitle": "발리, 리시케시 및 바르칼라 요가 강사 과정 | YogaGarhi",
-    "metaDesc": "발리, 리시케시 및 바르칼라에서 열리는 요가 얼라이언스 인증 100, 200, 300시간 요가 강사 과정. 정통 히말라야 전통, 8~10명 소수 정예, 1년 멘토링."
+    "metaDesc": "발리, 리시케시 및 바르칼라에서 열리는 요가 얼라이언스 등록 100, 200, 300시간 요가 강사 과정. 정통 히말라야 전통, 8~10명 소수 정예, 1년 멘토링."
   },
   "course200": {
     "balineseDanceImageAlt": "YogaGarhi yoga teacher training students celebrating with Balinese dancers at the ashram in Bali",
     "metaTitle": "발리 200시간 요가 지도자 과정 – 24일, $999부터 | YogaGarhi",
     "metaDesc": "발리 우붓 근처 24일 요가 얼라이언스 RYT 200 과정. 8~10명 소수 정예, 하타, 빈야사, 아쉬탕가, 1년 멘토링. 구글 평점 5★. $999부터.",
     "heroTitle": "발리 200시간 요가 지도자 과정",
-    "heroSub": "발리 우붓에서 열리는 24일간의 정통 숙박형 멀티스타일 지도자 과정. Yoga Alliance RYT 200 공인, 최대 8~10명 소수 정예 수업.",
+    "heroSub": "발리 우붓에서 열리는 24일간의 정통 숙박형 멀티스타일 지도자 과정. Yoga Alliance RYT 200 등록, 최대 8~10명 소수 정예 수업.",
     "hero": {
-      "badge": "Yoga Alliance RYT 200 공인",
+      "badge": "Yoga Alliance RYT 200 등록",
       "h1": "발리 200시간 요가 지도자 과정",
       "sub": "히말라야 직계의 살아있는 요가, 8~10명 소수 정예 맞춤 지도, 우붓 인근 기안야르의 고요한 아쉬람.",
       "quickDuration": "24일",
@@ -1006,7 +1006,7 @@
       },
       {
         "question": "환불 및 취소 정책은 어떻게 되나요?",
-        "answer": "20%($220–$400)의 예약금은 환불되지 않습니다. 응급 상황으로 취소하셔야 하는 경우 12개월 이내의 다음 기수로 이월 가능합니다. 잔금은 코스 시작 30일 전까지 납부하셔야 합니다. 시작 30일 이전에 취소하시면 납부하신 잔금 전액을 환불해 드립니다(은행 수수료 제외). 그 이후에 취소하시면 잔금은 12개월간 사용 가능한 수강 크레딧으로 전환됩니다. 코스 시작 후에는 환불되지 않습니다. 만약 YogaGarhi 사정으로 기수가 취소될 경우 전액 환불받으시거나 추가 비용 없이 다른 기수로 변경하실 수 있습니다."
+        "answer": "20%($200–$500)의 예약금은 환불되지 않습니다. 응급 상황으로 취소하셔야 하는 경우 12개월 이내의 다음 기수로 이월 가능합니다. 잔금은 코스 시작 30일 전까지 납부하셔야 합니다. 시작 30일 이전에 취소하시면 납부하신 잔금 전액을 환불해 드립니다(은행 수수료 제외). 그 이후에 취소하시면 잔금은 12개월간 사용 가능한 수강 크레딧으로 전환됩니다. 코스 시작 후에는 환불되지 않습니다. 만약 YogaGarhi 사정으로 기수가 취소될 경우 전액 환불받으시거나 추가 비용 없이 다른 기수로 변경하실 수 있습니다."
       },
       {
         "question": "코스 기간 동안 어떤 식사가 제공되나요?",
@@ -1259,7 +1259,7 @@
     "foodMenuList": [
       {
         "meal": "아침 식사",
-        "time": "오전 07:00",
+        "time": "오전 09:00",
         "items": [
           "신선한 열대 과일 플래터",
           "코코넛 요거트를 곁들인 수제 그래놀라",
@@ -1269,7 +1269,7 @@
       },
       {
         "meal": "점심 식사",
-        "time": "오후 12:30",
+        "time": "오후 12:00",
         "items": [
           "영양 가득한 붓다 볼",
           "신선한 템페와 두부 요리",
@@ -1279,7 +1279,7 @@
       },
       {
         "meal": "저녁 식사",
-        "time": "오후 18:30",
+        "time": "오후 19:30",
         "items": [
           "속을 편안하게 해주는 따뜻한 수프",
           "찐 곡물 밥과 달(Dahl)",
@@ -1601,7 +1601,7 @@
       "sub": "수련 기간 동안 온전히 배움에만 전념하실 수 있도록 모든 것을 세심하게 준비했습니다.",
       "incAccom": "아쉬람 숙박 (11박)",
       "incMeals": "매일 정갈한 사트빅 식단 3식 (채식/비건)",
-      "incCert": "YogaGarhi(Yoga Alliance RYS 200)의 100시간 수료증. 이 이수 시간은 YogaGarhi 200시간 교육 과정에 반영될 수 있습니다.",
+      "incCert": "YogaGarhi Foundation Certificate(Yoga Alliance RYS 200). 이 이수 시간은 YogaGarhi 200시간 교육 과정에 반영될 수 있습니다.",
       "incManuals": "공식 트레이닝 교재, 노트 및 학습 자료 전권",
       "incKit": "요가 매트 및 소도구 일체 무료 대여",
       "incExcursions": "성스러운 문화 체험 (티르타 엠풀 사원, 라이스 테라스, 전통 무용)",
@@ -1640,13 +1640,13 @@
     "ethics": {
       "codeOfConduct": "수강생 행동 규범",
       "refundCancellation": "환불 및 취소 규정",
-      "ryt200Title": "100시간 수료증",
+      "ryt200Title": "YogaGarhi Foundation Certificate",
       "viewRegistry": "Yoga Alliance 공식 학교 등록 페이지 보기",
       "meetsStandards": "요가 얼라이언스 등록 요가 학교(RYS 200) YogaGarhi 발행",
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -1686,7 +1686,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 200",
       "h1": "발리 100시간 요가 지도자 과정",
       "sub": "발리 기아냐르에서 펼쳐지는 12일간의 진정성 있는 수련. 히말라야 전통 가르침, 세심한 1:1 정렬 지도와 함께하는 요가 라이프스타일 ($1,149 USD부터).",
       "quickDuration": "12일",
@@ -1990,7 +1990,7 @@
         "description": "전통적이고 검증된 정통 요가를 배웁니다. 스승들은 요가 전승의 오랜 지혜를 고스란히 전합니다."
       },
       {
-        "title": "Yoga Alliance 국제 공인 인증",
+        "title": "Yoga Alliance 등록",
         "description": "전 세계적으로 인정받는 수료증을 취득하고 자신감 있게 수업을 지도해 보십시오."
       },
       {
@@ -2339,7 +2339,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -2371,7 +2371,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 200",
       "h1": "발리 300시간 요가 지도자 과정",
       "sub": "발리 기아냐르에서 진행되는 28일간의 심화 합숙 과정. 고급 아사나, 핸즈온 어시스트, 심도 있는 요가 철학을 통해 RYT 500으로 도약하세요.",
       "quickDuration": "28일",
@@ -2686,7 +2686,7 @@
         "description": "전통적이고 검증된 정통 요가를 배웁니다. 스승들은 요가 전승의 오랜 지혜를 고스란히 전합니다."
       },
       {
-        "title": "Yoga Alliance 국제 공인 인증",
+        "title": "Yoga Alliance 등록",
         "description": "전 세계적으로 인정받는 수료증을 취득하고 자신감 있게 수업을 지도해 보십시오."
       },
       {
@@ -2864,7 +2864,7 @@
   },
   "course100Rishikesh": {
     "metaTitle": "리시케시 100시간 요가 지도자 과정 | 인도 단기 요가 TTC",
-    "metaDesc": "인도 리시케시 100시간 레지덴셜 요가 지도자 과정. 히말라야 정통 마스터, 신성한 갠지스강 아쉬람 및 Yoga Alliance 수료증.",
+    "metaDesc": "인도 리시케시 100시간 레지덴셜 요가 지도자 과정. 히말라야 정통 마스터, 신성한 갠지스강 아쉬람 및 Yoga Alliance 등록 과정.",
     "heroTitle": "리시케시 100시간 요가 지도자 과정",
     "heroSub": "신성한 갠지스강변에서 경험하는 정통 히말라야 요가. 인도 리시케시 12일간의 합숙 기초 과정.",
     "quickInfo": {
@@ -3035,7 +3035,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -3055,7 +3055,7 @@
       },
       {
         "question": "100시간 과정을 마치면 어떤 자격증을 받나요?",
-        "answer": "12일 프로그램을 성공적으로 마치면 YogaGarhi 100시간 기초 요가 몰입 수료증을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, 공인 보수 교육으로 인정되며 200시간 자격 취득을 위한 공식 학점이 됩니다."
+        "answer": "12일 프로그램을 성공적으로 마치면 YogaGarhi Foundation Certificate을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, 공인 보수 교육으로 인정되며 200시간 자격 취득을 위한 공식 학점이 됩니다."
       },
       {
         "question": "100시간 과정은 기간이 얼마나 되나요?",
@@ -3095,12 +3095,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 200",
       "h1": "리시케시 100시간 요가 지도자 과정",
       "sub": "세계 요가의 수도 리시케시에서 펼쳐지는 12일간의 요가 여정. 갠지스강변 아쉬람에서 히말라야 정통 스승님들의 가르침을 직접 전수받으세요.",
       "quickDuration": "12일",
       "quickLevel": "초급 ~ 중급",
-      "quickCert": "Yoga Alliance 수료증",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "영어 (친절하고 명확한 진행)",
       "quickBatch": "8~10명",
       "quickLocation": "타포반, 리시케시",
@@ -3376,7 +3376,7 @@
       "신성한 갠지스 강 아르티 의식 및 히말라야 성지 투어",
       "공항 픽업 안내 지원 (데라둔 DED 공항)",
       "아쉬람 내 24시간 상주 학생 지원팀",
-      "요가 얼라이언스 공인 RYT 자격증 발급",
+      "요가 얼라이언스 등록 학교 수료증 발급",
       "원기 회복을 돕는 정통 아유르베다 아비양가 마사지",
       "파르마르트 니케탄에서의 갠지스 아르티 의식 참여",
       "쿤자푸리 히말라야 일출 명상 트레킹",
@@ -3583,7 +3583,7 @@
   },
   "course200Rishikesh": {
     "metaTitle": "리시케시 200시간 요가 지도자 과정 | RYT 200 인도",
-    "metaDesc": "리시케시 200시간 요가 TTC로 정통 요가를 마스터하세요. 갠지스강변 레지덴셜 Yoga Alliance RYT 200 인증 과정. 지금 등록하세요!",
+    "metaDesc": "리시케시 200시간 요가 TTC로 정통 요가를 마스터하세요. 갠지스강변 레지덴셜 Yoga Alliance 등록 RYT 200 과정. 지금 등록하세요!",
     "heroTitle": "리시케시 200시간 요가 지도자 과정",
     "heroSub": "세계 요가의 수도 리시케시에서 열리는 22일간의 Yoga Alliance RYT 200 합숙 코스. 히말라야 정통 계보 아쉬람 (€1550부터).",
     "quickInfo": {
@@ -3800,7 +3800,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -3808,7 +3808,7 @@
     "faqs": [
       {
         "question": "리시케시 200시간 요가 지도자 과정의 비용은 얼마인가요?",
-        "answer": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, Yoga Alliance 자격증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다."
+        "answer": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다."
       },
       {
         "question": "리시케시는 요가 지도자 과정에 적합한 곳인가요?",
@@ -3820,7 +3820,7 @@
       },
       {
         "question": "200시간 자격증은 Yoga Alliance를 통해 국제적으로 인정되나요?",
-        "answer": "네, YogaGarhi는 Yoga Alliance 등록 학교(RYS 200, RYS 300, RYS 500)입니다. 리시케시 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어느 나라에서든 합법적으로 가르칠 수 있는 국제 공인 수료증을 받게 됩니다."
+        "answer": "네, YogaGarhi는 Yoga Alliance 등록 학교(RYS 200, RYS 300, RYS 500)입니다. 리시케시 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어느 나라에서든 합법적으로 가르칠 수 있는 국제적으로 인정받는 수료증을 받게 됩니다."
       },
       {
         "question": "델리에서 YogaGarhi 아쉬람까지 어떻게 가나요?",
@@ -3872,7 +3872,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 200",
       "h1": "리시케시 200시간 요가 지도자 과정",
       "sub": "인도 리시케시에서 경험하는 24일간의 진정한 변화. 히말라야 정통 스승, 매일의 강가 아르티와 함께 국제 공인 RYT 200 자격을 취득하세요.",
       "quickDuration": "24일",
@@ -4158,7 +4158,7 @@
       "신성한 갠지스 강 아르티 의식 및 히말라야 성지 투어",
       "공항 픽업 안내 지원 (데라둔 DED 공항)",
       "아쉬람 내 24시간 상주 학생 지원팀",
-      "요가 얼라이언스 공인 RYT 자격증 발급",
+      "요가 얼라이언스 등록 학교 수료증 발급",
       "원기 회복을 돕는 정통 아유르베다 아비양가 마사지",
       "파르마르트 니케탄에서의 갠지스 아르티 의식 참여",
       "쿤자푸리 히말라야 일출 명상 트레킹",
@@ -4614,7 +4614,7 @@
     "travelRishikeshText": "데라둔 졸리 그랜트 공항(DED, 약 35분 소요)으로 오시거나 뉴델리(DEL)에서 하리드와르/리시케시행 직통 열차를 이용하세요. 도착 시 전용 이동 차량을 지원해 드립니다.",
     "offerBadge": "시즌 특별 프로모션 🎉 즉시 $300 할인 혜택",
     "formHeading": "문의를 남겨주시고 새로운 변화를 시작해보세요",
-    "formSub": "커리큘럼 세부 내용, Yoga Alliance 국제 인증, 숙소 옵션, 모집 일정 등에 관해 전문 상담팀이 성심껏 안내해 드립니다.",
+    "formSub": "커리큘럼 세부 내용, Yoga Alliance 등록, 숙소 옵션, 모집 일정 등에 관해 전문 상담팀이 성심껏 안내해 드립니다.",
     "responseTime": "평균 답변 소요 시간: 2시간 이내",
     "syllabusNote": "문의를 남겨주시는 모든 분께 2026년도 요가 지도자 과정 안내서 및 커리큘럼 가이드를 무료로 발송해 드립니다.",
     "nameLabel": "성함 (영문 또는 한글)",
@@ -4630,7 +4630,7 @@
   },
   "applyNow": {
     "metaTitle": "요가 지도자 과정 신청하기 | YogaGarhi",
-    "metaDesc": "발리 및 리시케시에서 열리는 Yoga Alliance 공인 100, 200, 300시간 요가 지도자 과정을 신청하세요. 입학 안내, 자격 조건 및 일정.",
+    "metaDesc": "발리 및 리시케시에서 열리는 Yoga Alliance 등록 100, 200, 300시간 요가 지도자 과정을 신청하세요. 입학 안내, 자격 조건 및 일정.",
     "badge": "Yoga Alliance RYS 공식 등록 학교 • 2026–2027 정규 과정 모집",
     "heroHeading": "요가 지도자 과정 신청하기",
     "heroSub": "진정한 공인 요가 지도자로 거듭나는 여정을 시작하세요. 과정을 선택하고 자격 조건을 확인한 후, 소수 정예 클래스 자리를 확보하세요.",
@@ -4686,7 +4686,7 @@
     "q3": "여행 일정이나 개인 계획이 변경되면 어떻게 하나요?",
     "a3": "응급 상황으로 취소해야 하는 경우, 총 금액의 20% 예약금을 12개월 이내의 다음 기수로 이월할 수 있습니다. 새로운 일정을 조율하시려면 입학 상담팀에 가능한 한 빨리 문의해 주시기 바랍니다.",
     "q4": "수강료에는 어떤 항목들이 포함되어 있나요?",
-    "a4": "기숙형 패키지에는 전 과정 수업료, Yoga Alliance 공인 수료증, 정규 교재, 전체 기간 숙박, 일 3식 영양 만점 Sattvic 채식 식단, 주말 필드 트립 및 Pre-YTTC 온라인 사전 학습 포털 이용권이 모두 포함됩니다. 숙박 제외 패키지도 선택 가능합니다.",
+    "a4": "기숙형 패키지에는 전 과정 수업료, Yoga Alliance 등록 학교 수료증, 정규 교재, 전체 기간 숙박, 일 3식 영양 만점 Sattvic 채식 식단, 주말 필드 트립 및 Pre-YTTC 온라인 사전 학습 포털 이용권이 모두 포함됩니다. 숙박 제외 패키지도 선택 가능합니다.",
     "q5": "한 클래스당 정원은 몇 명인가요?",
     "a5": "개별 정렬 교정과 깊이 있는 학습을 보장하기 위해 한 기수당 인원을 8–10명 소수 정예로 엄격히 제한합니다.",
     "ctaHeading": "나에게 꼭 맞는 과정을 선택하고 싶으신가요?",
@@ -6432,7 +6432,7 @@
     "campusTwoLabel": "캠퍼스 II",
     "teachersEyebrow": "진정성 있는 멘토링",
     "faqEyebrow": "궁금한 점이 있으신가요?",
-    "yogaAlliancePrograms": "Yoga Alliance 공인 프로그램",
+    "yogaAlliancePrograms": "Yoga Alliance 등록 프로그램",
     "crossLinkTitles": {
       "varkala100": "바르칼라 100시간 YTT",
       "varkala200": "바르칼라 200시간 YTT",
@@ -6540,7 +6540,7 @@
     "ctaSub": "무료 진행 · 신용카드 불필요 · 전 세계 500명 이상의 요가 수련생이 신뢰합니다",
     "trust": {
       "accreditation": "Yoga Alliance",
-      "accreditationSub": "공식 인증 학교",
+      "accreditationSub": "등록 학교",
       "graduates": "600+ 졸업생",
       "graduatesSub": "전 세계 배출",
       "rating": "5★ 평점",
@@ -6792,7 +6792,7 @@
         },
         {
           "title": "TTC 자격증으로의 연결",
-          "desc": "세계적으로 공인받는 Yoga Alliance 공식 자격증 코스로 이어지는 완벽한 징검다리입니다."
+          "desc": "Yoga Alliance 등록 지도자 과정로 이어지는 완벽한 징검다리입니다."
         }
       ]
     },
@@ -7083,9 +7083,9 @@
   },
   "course300Rishikesh": {
     "metaTitle": "리시케시 300시간 요가 지도자 과정 | RYT 500 인도",
-    "metaDesc": "리시케시 타포반에서 요가 얼라이언스 공인 300시간 요가 지도자 과정으로 지도의 깊이를 더하세요. 신성한 갠지스 강변에서 RYT 500으로 나아가는 여정.",
+    "metaDesc": "리시케시 타포반에서 요가 얼라이언스 등록 300시간 요가 지도자 과정으로 지도의 깊이를 더하세요. 신성한 갠지스 강변에서 RYT 500으로 나아가는 여정.",
     "heroTitle": "인도 리시케시 300시간 요가 지도자 과정",
-    "heroSub": "리시케시 타포반에서 열리는 요가 얼라이언스 공인 28일 주거형 300시간 과정. E-RYT 500 마스터 강사진과 함께 RYT 500 달성. $1,099 USD부터.",
+    "heroSub": "리시케시 타포반에서 열리는 요가 얼라이언스 등록 28일 주거형 300시간 과정. E-RYT 500 마스터 강사진과 함께 RYT 500 달성. $1,099 USD부터.",
     "quickInfo": {
       "course": "과정명",
       "courseVal": "리시케시 300시간 심화 YTTC",
@@ -7300,7 +7300,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -7308,7 +7308,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Rishikesh?",
-        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Ganga excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Ganga excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Rishikesh good for yoga teacher training?",
@@ -7320,7 +7320,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Delhi?",
@@ -7372,7 +7372,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 500 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 500",
       "h1": "리시케시 300시간 요가 지도자 과정",
       "sub": "리시케시 타포반에서 진행되는 28일간의 300시간 주거형 고급 지도자 과정. 신성한 갠지스 강변에서 마스터 스승들과 함께 지도의 경지를 넓히세요.",
       "quickDuration": "28일",
@@ -7667,7 +7667,7 @@
       "신성한 갠지스 강 아르티 의식 및 히말라야 성지 투어",
       "공항 픽업 안내 지원 (데라둔 DED 공항)",
       "아쉬람 내 24시간 상주 학생 지원팀",
-      "요가 얼라이언스 공인 RYT 자격증 발급",
+      "요가 얼라이언스 등록 학교 수료증 발급",
       "원기 회복을 돕는 정통 아유르베다 아비양가 마사지",
       "파르마르트 니케탄에서의 갠지스 아르티 의식 참여",
       "쿤자푸리 히말라야 일출 명상 트레킹",
@@ -8045,7 +8045,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -8065,7 +8065,7 @@
       },
       {
         "question": "100시간 과정을 마치면 어떤 자격증을 받나요?",
-        "answer": "12일 프로그램을 성공적으로 마치면 YogaGarhi 100시간 기초 요가 몰입 수료증을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, 공인 보수 교육으로 인정되며 200시간 자격 취득을 위한 공식 학점이 됩니다."
+        "answer": "12일 프로그램을 성공적으로 마치면 YogaGarhi Foundation Certificate을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, 공인 보수 교육으로 인정되며 200시간 자격 취득을 위한 공식 학점이 됩니다."
       },
       {
         "question": "100시간 과정은 기간이 얼마나 되나요?",
@@ -8105,12 +8105,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 200",
       "h1": "바르칼라 100시간 요가 지도자 과정",
       "sub": "케랄라 바르칼라 클리프에서 펼쳐지는 12일간의 진정한 요가 여정. 아라비아 해변에서 전통 요가, 프라나야마, 아유르베다를 깊이 배웁니다.",
       "quickDuration": "12일",
       "quickLevel": "초급 ~ 중급",
-      "quickCert": "Yoga Alliance 수료증",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "영어 (친절하고 명확한 진행)",
       "quickBatch": "8~10명",
       "quickLocation": "바르칼라 클리프, 바르칼라",
@@ -8386,7 +8386,7 @@
       "파파나삼 해변 일몰 명상 및 케랄라 문화 투어",
       "공항 픽업 안내 지원 (트리반드룸 TRV 공항)",
       "아쉬람 내 24시간 상주 학생 지원팀",
-      "요가 얼라이언스 공인 RYT 자격증 발급",
+      "요가 얼라이언스 등록 학교 수료증 발급",
       "원기 회복을 돕는 정통 아유르베다 아비양가 마사지",
       "유서 깊은 자나르다나 스와미 사원 방문 및 해안 절벽 산책",
       "케랄라 수로(백워터) 당일 투어 및 카누 명상",
@@ -8810,7 +8810,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -8818,7 +8818,7 @@
     "faqs": [
       {
         "question": "바르칼라 200시간 요가 지도자 과정의 비용은 얼마인가요?",
-        "answer": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 바르칼라 클리프 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, Yoga Alliance 자격증, 신성한 아라비아해 나들이, 무료 공항 픽업 지원이 포함됩니다."
+        "answer": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 바르칼라 클리프 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 신성한 아라비아해 나들이, 무료 공항 픽업 지원이 포함됩니다."
       },
       {
         "question": "바르칼라는 요가 지도자 과정을 이수하기에 좋은 곳인가요?",
@@ -8830,7 +8830,7 @@
       },
       {
         "question": "200시간 자격증은 Yoga Alliance를 통해 국제적으로 인정되나요?",
-        "answer": "네, YogaGarhi는 Yoga Alliance 등록 학교(RYS 200, RYS 300, RYS 500)입니다. 바르칼라 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어느 나라에서든 합법적으로 가르칠 수 있는 국제 공인 수료증을 받게 됩니다."
+        "answer": "네, YogaGarhi는 Yoga Alliance 등록 학교(RYS 200, RYS 300, RYS 500)입니다. 바르칼라 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어느 나라에서든 합법적으로 가르칠 수 있는 국제적으로 인정받는 수료증을 받게 됩니다."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Varkala?",
@@ -8882,7 +8882,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 200 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 200",
       "h1": "바르칼라 200시간 요가 지도자 과정",
       "sub": "케랄라 바르칼라 클리프에서의 혁신적인 24일 몰입 과정. 정통 스승들의 지도, 아유르베다 통합, 아라비아 해 일몰 명상 및 RYT 200 공식 인증.",
       "quickDuration": "24일",
@@ -9168,7 +9168,7 @@
       "파파나삼 해변 일몰 명상 및 케랄라 문화 투어",
       "공항 픽업 안내 지원 (트리반드룸 TRV 공항)",
       "아쉬람 내 24시간 상주 학생 지원팀",
-      "요가 얼라이언스 공인 RYT 자격증 발급",
+      "요가 얼라이언스 등록 학교 수료증 발급",
       "원기 회복을 돕는 정통 아유르베다 아비양가 마사지",
       "유서 깊은 자나르다나 스와미 사원 방문 및 해안 절벽 산책",
       "케랄라 수로(백워터) 당일 투어 및 카누 명상",
@@ -9375,9 +9375,9 @@
   },
   "course300Varkala": {
     "metaTitle": "바르칼라 300시간 요가 지도자 과정 | RYT 500 인도",
-    "metaDesc": "케랄라 바르칼라 클리프에서 요가 얼라이언스 공인 300시간 요가 지도자 과정으로 한 차원 높은 지도를 배우세요. 아라비아 해변에서 아유르베다와 함께하는 28일 집중 과정.",
+    "metaDesc": "케랄라 바르칼라 클리프에서 요가 얼라이언스 등록 300시간 요가 지도자 과정으로 한 차원 높은 지도를 배우세요. 아라비아 해변에서 아유르베다와 함께하는 28일 집중 과정.",
     "heroTitle": "인도 바르칼라 300시간 요가 지도자 과정",
-    "heroSub": "케랄라 바르칼라 클리프에서 펼쳐지는 요가 얼라이언스 공인 28일 주거형 300시간 과정. RYT 500을 향한 여정. $1,499 USD부터.",
+    "heroSub": "케랄라 바르칼라 클리프에서 펼쳐지는 요가 얼라이언스 등록 28일 주거형 300시간 과정. RYT 500을 향한 여정. $1,499 USD부터.",
     "quickInfo": {
       "course": "과정명",
       "courseVal": "바르칼라 300시간 심화 YTTC",
@@ -9592,7 +9592,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA 등록 스쿨 (RYS 200)",
       "yaRegisteredSchoolDesc": "요가가르히는 Yoga Alliance USA 등록 스쿨입니다. 본 과정을 수료하면 국제적으로 공인된 수료증을 취득하여 Registered Yoga Teacher (RYT)로 등록할 수 있으며, 전 세계 어디서든 요가를 지도할 수 있는 자격을 갖추게 됩니다.",
       "rysLabel": "RYS (등록 요가 스쿨)",
-      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 공인 스쿨입니다.",
+      "rysDesc": "요가가르히는 Yoga Alliance의 엄격한 글로벌 커리큘럼 기준에 따라 요가 교사를 양성하고 인증할 수 있는 Yoga Alliance 등록 스쿨입니다.",
       "rytLabel": "RYT (등록 요가 교사)",
       "rytDesc": "졸업 시 취득하는 국제 공인 자격으로, Yoga Alliance에 등록하여 전 세계 어디서나 수업을 진행할 수 있습니다."
     },
@@ -9600,7 +9600,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Varkala good for yoga teacher training?",
@@ -9612,7 +9612,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Varkala?",
@@ -9664,7 +9664,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance RYT 500 공인",
+      "badge": "Yoga Alliance 등록 학교 · RYT 500",
       "h1": "바르칼라 300시간 요가 지도자 과정",
       "sub": "케랄라 바르칼라 클리프에서 열리는 28일간의 300시간 주거형 고급 지도자 과정. 아라비아 해변에서 마스터 강사진과 함께 아유르베다를 접목하여 지도의 깊이를 더합니다.",
       "quickDuration": "28일",
@@ -9959,7 +9959,7 @@
       "파파나삼 해변 일몰 명상 및 케랄라 문화 투어",
       "공항 픽업 안내 지원 (트리반드룸 TRV 공항)",
       "아쉬람 내 24시간 상주 학생 지원팀",
-      "요가 얼라이언스 공인 RYT 자격증 발급",
+      "요가 얼라이언스 등록 학교 수료증 발급",
       "원기 회복을 돕는 정통 아유르베다 아비양가 마사지",
       "유서 깊은 자나르다나 스와미 사원 방문 및 해안 절벽 산책",
       "케랄라 수로(백워터) 당일 투어 및 카누 명상",
@@ -10264,7 +10264,7 @@
       },
       {
         "tag": "100% 이수율",
-        "title": "국제 공인 자격 과정"
+        "title": "등록 학교"
       }
     ]
   },
@@ -10296,7 +10296,7 @@
   "exploreMoreCourses": {
     "badge": "배움을 이어가세요",
     "title": "더 많은 요가 지도자 과정 둘러보기",
-    "subtitle": "리시케시와 발리에서 열리는 전미 요가 얼라이언스 공인 과정들을 만나보세요.",
+    "subtitle": "리시케시와 발리에서 열리는 전미 요가 얼라이언스 등록 과정들을 만나보세요.",
     "exploreCourse": "과정 살펴보기"
   },
   "bestTimeToVisit": {
@@ -10338,7 +10338,7 @@
     "galleryTitle": "YogaGarhi {loc} 갤러리",
     "galleryDesc": "{loc}의 평화로운 아슈람 힐링 공간, 열대 수영장, 깊이 있는 영적 워크숍 풍경을 미리 만나보세요.",
     "teacherTrainingTitle": "{loc}에서 국제 공인 요가 지도자가 되고 싶으신가요?",
-    "teacherTrainingDesc": "{loc}에서 열리는 전미 요가 얼라이언스 공인 교사 양성 과정으로 배움을 확장하세요."
+    "teacherTrainingDesc": "{loc}에서 열리는 전미 요가 얼라이언스 등록 교사 양성 과정으로 배움을 확장하세요."
   },
   "sachinjiResearch": "개인 맞춤형 요가와 프라크리티에 관한 요가차리야 사친의 연구",
   "idAudit": {
@@ -10455,7 +10455,7 @@
       "eveningGangaAartiFireCeremony_1wnbt": "리시케시 파르마르트 니케탄의 저녁 강가 아르띠 불의 의식",
       "fernandaYogagarhi200HourGraduate_xdoci": "Fernanda - YogaGarhi 200시간 과정 수료생 후기",
       "foodThatPromotesClarityPeace_3clho": "명료함과 평온을 돕는 음식",
-      "foundationCertificate_8mykm": "기초 수료증",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "foundationImmersion_1c53v": "기초 몰입 과정",
       "foundationalSeasideTrainingCombiningClassical_1ohvp": "아라비아해 절벽 위에서 클래식 하타 얼라인먼트와 케랄라 아유르베다 입문을 결합한 해변 기초 과정.",
       "foundationsSelfPractice_n7slr": "기초 & 자기 수련",
@@ -10484,7 +10484,7 @@
       "immerseInTropicalJungleSerenity_mtnxw": "발리에서 열대 정글의 평온함, 성스러운 물 정화 의식, 사운드 힐링, 전인적 요가 지도자 과정에 몰입하세요.",
       "includedInDailyAshramSchedule_kxf5j": "아쉬람 일일 일정에 포함",
       "intermediateToAdvanced_1rbjc": "중급~고급",
-      "internationallyAccreditedFlagshipTeacherTraining_hsitr": "국제 공인 대표 지도자 과정. 8~10명 소수 정예 기수에서 멀티스타일 아사나, 해부학, 철학, 얼라인먼트를 마스터하세요.",
+      "yogaAllianceRegisteredFlagshipTeacher_exufr": "Yoga Alliance 등록 대표 지도자 과정. 8~10명 소수 정예 기수에서 멀티스타일 아사나, 해부학, 철학, 얼라인먼트를 마스터하세요.",
       "isRishikeshGoodForYoga_wck5g": "리시케시는 요가 지도자 과정에 적합한 곳인가요?",
       "isRishikeshSafeForInternational_1ianz": "리시케시는 혼자 여행하는 외국인에게 안전한가요?",
       "isRishikeshSafeForSolo_1qks5": "리시케시는 혼자 여행하기에 안전한가요?",
@@ -10513,7 +10513,7 @@
       "nutritionHealthyFood_1g4q3": "영양 & 건강식",
       "octoberMarch_vqjad": "10월 – 3월",
       "otherDietsOnRequest_1mbvf": "요청 시 기타 식단 가능",
-      "ourFlagshipAccreditedTeacherTraining_18qcl": "대표 공인 지도자 과정. 멀티스타일 아사나, 케랄라 아유르베다, 해부학, 바닷가 티칭 실습을 마스터하세요.",
+      "ourFlagshipYogaAllianceRegistered_1ymck": "대표 Yoga Alliance 등록 지도자 과정. 멀티스타일 아사나, 케랄라 아유르베다, 해부학, 바닷가 티칭 실습을 마스터하세요.",
       "ourRishikeshCampusOpensIn_yqu84": "리시케시 캠퍼스는 2027년 3월에 문을 엽니다. 이 후기는 발리 학교에서 같은 설립자 Yogacharya Sachin과 같은 교수법으로 수련한 수강생들의 후기입니다.",
       "ourVarkalaCampusOpensIn_xkzxq": "바르칼라 캠퍼스는 2027년 7월에 문을 엽니다. 이 후기는 발리 학교에서 같은 설립자 Yogacharya Sachin과 같은 교수법으로 수련한 수강생들의 후기입니다.",
       "ourYogaAllianceRegisteredCurriculum_1xu18": "Yoga Alliance에 등록된 커리큘럼은 전통 요가 사다나를 케랄라 아유르베다, 생체역학, 비치 수련, 전문 티칭 방법론과 체계적으로 통합합니다.",
@@ -10553,8 +10553,8 @@
       "teachingSkillsAnatomy_njeby": "티칭 스킬 & 해부학",
       "the100HourYogaTeacher_1cxr6": "바르칼라 100시간 요가 지도자 과정은 수업료 전용 $599, 4인 1실 $799, 2인 1실 $999, 전용 욕실이 딸린 1인실 $1,199부터 시작합니다. 모든 숙박 패키지에는 11박 숙박, 매일 케랄라 사트빅 식사 3식, 과정 학습 자료, 전통 아유르베다 아비양가 마사지, 신성한 사원 방문, 트리반드룸(TRV) 공항 이동 지원이 포함됩니다.",
       "the100HourYogaTeacher_1ssxm": "리시케시 100시간 요가 지도자 과정은 €900입니다. 모든 숙박 패키지에는 타포반 아쉬람 객실, 매일 사트빅 식사 3식, 학습 자료, 신성한 강가 아르띠 나들이, 공항 이동 지원이 포함됩니다.",
-      "the200HourYogaTeacher_1ouwc": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, Yoga Alliance 자격증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
-      "the200HourYogaTeacher_3is2r": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, Yoga Alliance 자격증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다.",
+      "the200HourYogaTeacher_1ju2x": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
+      "the200HourYogaTeacher_139q4": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다.",
       "the300HourAdvancedYoga_1wjbr": "리시케시 300시간 심화 요가 지도자 과정은 다인실 €1,800, 전용 욕실이 딸린 1인실 €2,800입니다. 모든 패키지에는 타포반 아쉬람 28일 숙박, 매일 유기농 사트빅 식사 3식, 심화 매뉴얼, Yoga Alliance RYT 500 과정 연계 수료증, 나들이가 포함됩니다.",
       "the300HourYogaTeacher_1jpd0": "바르칼라 300시간 요가 지도자 과정은 수업료 전용 $1,099, 4인 1실 $1,399, 2인 1실(트윈) $1,699, 전용 욕실이 딸린 1인실 $1,999부터 시작합니다. 모든 숙박 패키지에는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 마스터 트레이닝 매뉴얼, 전문 아유르베다 테라피 2회, 백워터 보트 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
       "thisBatchIsFullyBooked_1p2op": "이 기수는 예약이 마감되었습니다.",
@@ -10621,7 +10621,7 @@
       "wiFiCepatGratis_fg76o": "무료 고속 Wi-Fi",
       "willILearnAboutAyurvedic_18pa0": "과정 중 아유르베다 식단에 대해 배우나요?",
       "willILearnHowTo_1kqi8": "해외 리트릿과 워크숍을 기획하는 방법도 배우나요?",
-      "yogaAllianceUsaCertifiedSchool_37zp9": "발리의 미국 Yoga Alliance 공인 학교",
+      "yogaAllianceRegisteredSchoolIn_k6k45": "발리의 Yoga Alliance 등록 학교",
       "yogaShala_1azms": "요가 샬라",
       "yogagarhi200HourYttc_1rd6k": "\"YOGAGARHI – 200시간 YTTC\"",
       "yogagarhiAshramTapovanRishikeshGoogle_syvox": "YogaGarhi 아쉬람 타포반 리시케시 구글 지도",
@@ -11018,7 +11018,7 @@
       "aNormalDayUsuallyIncludes_b4pd3": "일반적인 하루는 아침 프라나야마, 명상, 아사나 수련으로 시작하여 철학이나 해부학 같은 이론 수업이 이어지고, 오후에는 티칭 방법론, 핸즈온 교정 또는 부드러운 수련 워크숍이 진행됩니다. 저녁에는 이완, 만트라 챈팅 또는 나눔 서클이 있을 수 있습니다.",
       "aTypicalTrainingDayBegins_1dk3k": "훈련일은 오전 6시 허브차와 아침 정화 크리야로 시작하고, 오전 6시 30분에 프라나야마와 명상이 이어집니다. 아침 아사나 수련은 오전 7시 30분부터 9시까지 진행되며, 이후 건강한 아유르베다 아침 식사가 제공됩니다. 낮 시간에는 요가 철학, 해부학, 얼라인먼트 워크숍이 진행되며 점심과 휴식이 이어집니다. 오후에는 티칭 방법론과 저녁 아쉬탕가 수련이 계속되며, 오후 7시 30분 저녁 식사와 고요한 성찰로 하루를 마무리합니다.",
       "aTypicalTrainingDayBegins_rcsmm": "훈련일은 오전 6시 바다를 바라보며 허브차와 아침 호흡 수련으로 시작하고, 오전 7시에 활력을 주는 아사나 수련이 이어집니다. 오전 9시에는 영양 가득한 케랄라 사트빅 아침 식사가 제공됩니다. 낮 시간에는 요가 철학, 기능 해부학, 아유르베다 워크숍이 진행되며 점심과 휴식이 이어집니다. 오후에는 티칭 방법론 실습과 저녁 선셋 비치 요가가 있으며, 오후 7시 30분 저녁 식사로 하루를 마무리합니다.",
-      "advanceYourTeachingWithYoga_d48w8": "리시케시 Yoga Alliance 공인 300시간 요가 지도자 과정으로 티칭 실력을 한 단계 높이세요. 심화 몰입, E-RYT 500 강사진. 지금 신청하세요.",
+      "advanceYourTeachingWithYoga_8lftd": "리시케시 Yoga Alliance 등록 300시간 요가 지도자 과정으로 티칭 실력을 한 단계 높이세요. 심화 몰입, E-RYT 500 강사진. 지금 신청하세요.",
       "advancedPranayama_13a79": "심화 프라나야마",
       "afterCompletingAllRequirementsYou_1tm9i": "모든 요건을 충족하면 YogaGarhi의 300시간 요가 지도자 과정 수료증을 받게 됩니다. 200시간과 합산하면 총 500시간의 교육을 이수하게 되어, 더 높은 수준의 교육과 경험을 증명할 수 있습니다.",
       "alignmentAdjustment_192zf": "얼라인먼트 & 핸즈온 교정",
@@ -11040,8 +11040,8 @@
       "beginnerToAdvancedYogaPractitioners_39t62": "초급부터 고급 요가 수련자까지",
       "beginnerToIntermediateYogaPractitioners_ojh7u": "초급~중급 요가 수련자",
       "beginnerYogaPractitioners_1u8wf": "초급 요가 수련자",
-      "bornInDevprayagAndRaised_ivuf0": "데브프라야그에서 태어나 리시케시에서 자랐으며, 요가 과학 석사 학위와 Yoga Alliance 500시간 자격을 보유하고 있습니다.",
-      "bornInTheFoothillsOf_2ko7y": "히말라야 산자락에서 태어난 Yogacharya Sachin은 15년 이상 정통 하타, 아쉬탕가, 프라나야마, 요가 철학 사다나에 헌신해 왔습니다. E-RYT 500 공인.",
+      "bornInDevprayagAndRaised_qhmid": "데브프라야그에서 태어나 리시케시에서 자랐으며, 요가 과학 석사 학위와 Yoga Alliance 500시간 등록을 보유하고 있습니다.",
+      "bornInTheFoothillsOf_1hsa6": "히말라야 산자락에서 태어난 Yogacharya Sachin은 15년 이상 정통 하타, 아쉬탕가, 프라나야마, 요가 철학 사다나에 헌신해 왔습니다. E-RYT 500 등록.",
       "canBeginnersJoinThe200_yrq6k": "초보자도 200시간 요가 지도자 과정에 참여할 수 있나요?",
       "canIAttendFutureCourses_mplns": "평생 재수강 정책으로 향후 과정에 참여할 수 있나요?",
       "canIAttendIfI_1ajtn": "요가 철학이 처음이어도 참여할 수 있나요?",
@@ -11054,7 +11054,7 @@
       "canITeachYogaAfter_vyshx": "100시간 YTTC 수료 후 요가를 가르칠 수 있나요?",
       "canSpecialDietaryNeedsBe_1ru07": "특별한 식이 요구 사항도 반영되나요?",
       "centeringBreathworkAndMorningSilence_8xalm": "중심을 잡는 호흡 수련과 아침의 고요함.",
-      "certificateOfCompletion100Hour_b9mjv": "수료증 – 100시간 요가 지도자 과정",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "certified200HourYogaTeachers_1f61r": "200시간 자격을 갖춘 요가 지도자",
       "chantingOfGayatriMantraAnd_1gpp0": "봉우리 위로 해가 떠오를 때 함께하는 가야트리 만트라 챈팅과 프라나야마.",
       "checkInIsAt12_1kj43": "체크인은 1일 차 낮 12시, 체크아웃은 3일 차 낮 12시입니다.",
@@ -11145,9 +11145,9 @@
       "isVarkalaKeralaGoodFor_1tqzp": "케랄라 바르칼라는 요가 지도자 과정에 적합한 곳인가요?",
       "isVarkalaKeralaSafeFor_1idqk": "케랄라 바르칼라는 혼자 여행하는 여성에게 안전한가요?",
       "isVarkalaSafeForSolo_hmihz": "바르칼라는 혼자 여행하기에 안전한가요?",
-      "isYogagarhiAccreditedWithYoga_1lgqd": "YogaGarhi는 Yoga Alliance 공인 학교인가요?",
+      "isYogagarhiRegisteredWithYoga_14sqt": "YogaGarhi는 Yoga Alliance 등록 학교인가요?",
       "jalNetiKapalabhatiAndEye_1nkls": "잘 네티, 카팔라바티, 눈 정화.",
-      "join300HourYogaTeacher_1xp5p": "200시간 YTT를 이미 수료한 열정적인 수련자를 위한 Yoga Alliance 공인 심화 과정, 발리 300시간 요가 지도자 과정에 참여하세요.",
+      "join300HourYogaTeacher_14ssp": "200시간 YTT를 이미 수료한 열정적인 수련자를 위한 Yoga Alliance 등록 심화 과정, 발리 300시간 요가 지도자 과정에 참여하세요.",
       "joinOurResidential200Hour_ydwuu": "정통 요가, 아사나, 프라나야마, 명상을 배우는 Yoga Alliance RYT 200 과정, 발리 숙박형 200시간 요가 지도자 과정에 참여하세요.",
       "jointStrengtheningAndEnergizingSequence_bnavr": "관절을 강화하고 활력을 주는 시퀀스.",
       "kizhiHerbalPouchTherapyOr_1dker": "키지 허브 파우치 테라피 또는 따뜻한 오일 시로다라.",
@@ -11209,7 +11209,7 @@
       "specialistInVinyasaFlowIntelligent_1hqni": "빈야사 플로우, 지능적인 시퀀싱, 티칭 실습 전문가로 마이소르와 리시케시에서 7년 이상 지도해 왔습니다.",
       "strengtheningFlowWithPostureAlignment_kzgvj": "자세 얼라인먼트와 프라나 집중으로 힘을 기르는 플로우.",
       "studentsLeadProgressivePeerTeaching_197l8": "수강생은 90분 분량의 심화 하타, 빈야사, 치유 수업을 포함한 단계별 동료 티칭 세션을 직접 이끕니다. E-RYT 500 강사진으로부터 생체역학적 안전, 핸즈온 터치, 목소리 조절, 공간 에너지 관리에 대한 상세하고 분석적인 피드백을 받게 됩니다.",
-      "studentsMustHaveSuccessfullyCompleted_1o7k2": "수강생은 Yoga Alliance 공인 학교(RYS 200)에서 200시간 요가 지도자 과정을 성공적으로 수료해야 합니다. 마스터 레벨 학습에 필요한 해부학, 얼라인먼트, 철학의 기초를 갖추었는지 확인하기 위해 등록 시 200시간 수료증 제출을 요청드립니다.",
+      "studentsMustHaveSuccessfullyCompleted_1alfd": "수강생은 Yoga Alliance 등록 요가 학교(RYS 200)에서 200시간 요가 지도자 과정을 성공적으로 수료해야 합니다. 마스터 레벨 학습에 필요한 해부학, 얼라인먼트, 철학의 기초를 갖추었는지 확인하기 위해 등록 시 200시간 수료증 제출을 요청드립니다.",
       "studentsStayInCleanAiry_1a1k0": "수강생은 절벽에서 몇 걸음 거리에 있는 깨끗하고 쾌적한 객실에 머물며, 온수가 나오는 전용 욕실, 초고속 Wi-Fi, 에어컨 또는 천장 선풍기를 이용할 수 있습니다. 매일 신선한 코코넛, 강황, 붉은 쌀, 열대 과일, 회복을 돕는 아유르베다 소화 향신료 등 해안의 제철 식재료로 준비한 건강한 유기농 채식 및 비건 케랄라 사트빅 식사 3식을 제공합니다.",
       "studentsStayInCleanComfortable_5m6f0": "수강생은 타포반 아쉬람 내의 깨끗하고 편안한 객실에 머물며, 24시간 온수가 나오는 전용 욕실, 초고속 Wi-Fi, 냉난방 시설을 이용할 수 있습니다. 매일 건강한 제철 식재료, 소화를 돕는 허브, 허브차로 아유르베다 원리에 따라 준비한 신선한 유기농 채식 및 비건 사트빅 식사 3식을 제공합니다.",
       "studentsStayInComfortableCoastal_anvok": "수강생은 바르칼라 절벽에서 몇 걸음 거리에 있는 편안한 해안 리조트 객실에 머물며, 전용 욕실, 24시간 온수 샤워, 안정적인 초고속 Wi-Fi, 야자수 숲이나 아라비아해가 내려다보이는 개별 발코니를 이용할 수 있습니다.",
@@ -11226,8 +11226,8 @@
       "the100HourYogaTeacher_1cxr6": "바르칼라 100시간 요가 지도자 과정은 수업료 전용 $599, 4인 1실 $799, 2인 1실 $999, 전용 욕실이 딸린 1인실 $1,199부터 시작합니다. 모든 숙박 패키지에는 11박 숙박, 매일 케랄라 사트빅 식사 3식, 과정 학습 자료, 전통 아유르베다 아비양가 마사지, 신성한 사원 방문, 트리반드룸(TRV) 공항 이동 지원이 포함됩니다.",
       "the100HourYogaTeacher_1ssxm": "리시케시 100시간 요가 지도자 과정은 €900입니다. 모든 숙박 패키지에는 타포반 아쉬람 객실, 매일 사트빅 식사 3식, 학습 자료, 신성한 강가 아르띠 나들이, 공항 이동 지원이 포함됩니다.",
       "the200HourCourseGives_efp7g": "200시간 과정은 탄탄한 기초와 기본 티칭 스킬을 제공합니다. 300시간 과정은 심화 아사나, 프라나야마, 명상, 철학, 시퀀싱, 핸즈온 교정, 전문 주제를 더 깊이 다루며, 티칭 경험, 정교함, 개인적 변화에 더 중점을 둡니다.",
-      "the200HourYogaTeacher_1ouwc": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, Yoga Alliance 자격증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
-      "the200HourYogaTeacher_3is2r": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, Yoga Alliance 자격증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다.",
+      "the200HourYogaTeacher_1ju2x": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
+      "the200HourYogaTeacher_139q4": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다.",
       "the300HourAdvancedYoga_1wjbr": "리시케시 300시간 심화 요가 지도자 과정은 다인실 €1,800, 전용 욕실이 딸린 1인실 €2,800입니다. 모든 패키지에는 타포반 아쉬람 28일 숙박, 매일 유기농 사트빅 식사 3식, 심화 매뉴얼, Yoga Alliance RYT 500 과정 연계 수료증, 나들이가 포함됩니다.",
       "the300HourCurriculumDelves_1fy0p": "300시간 커리큘럼은 아쉬탕가 인터미디엇 시리즈 심화, 정교한 암 밸런스와 인버전, 생체역학적 근막 경선, 만성 근골격계 질환을 위한 치유 요가, 심화 쿰바카 프라나야마, 쿤달리니 크리야, 우파니샤드와 불이일원론 베단타 철학, 마스터 시퀀싱, 임상 케랄라 아유르베다를 깊이 있게 다룹니다.",
       "the300HourCurriculumGoes_1v1eg": "300시간 커리큘럼은 기초를 훨씬 넘어, 아쉬탕가 빈야사 세컨드 시리즈(나디 쇼다나) 심화, 멀티스타일 창의적 시퀀싱, 핸즈온 치유 교정, 기능적 근막 해부학, 아유르베다 프라크리티 평가, 전통 요가 테라피 응용, 미세 신체 에너지학(차크라, 나디, 쿤달리니), 그리고 파탄잘리 요가 수트라와 바가바드 기타의 깊은 철학을 탐구합니다.",
@@ -11252,8 +11252,8 @@
       "tulsiGingerTeaToAwaken_1sljf": "소화의 불을 깨우는 툴시-생강차.",
       "understandingHerbsNutritionAndDaily_jwn1m": "허브, 영양, 하루 리듬(디나차리야)에 대한 이해.",
       "undoubtedlyAnAdvanced300Hour_u59qj": "물론입니다. 300시간 심화 사다나에는 깊은 프라나의 순수함과 끊김 없는 영적 계보가 필요합니다. 리시케시 타포반의 성스러운 어머니 강가 강변에서 수련하면 히말라야 현자들, 고대 사원, 진정한 베다 학문의 신성한 에너지에 몰입하게 되어 티칭을 마스터 수준으로 끌어올릴 수 있습니다.",
-      "uponSuccessfulCompletionOfThe_142vt": "12일 프로그램을 성공적으로 마치면 YogaGarhi 100시간 기초 요가 몰입 수료증을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, 공인 보수 교육으로 인정되며 200시간 자격 취득을 위한 공식 학점이 됩니다.",
-      "uponSuccessfulCompletionOfThe_1ngbv": "12일 프로그램을 성공적으로 마치면 YogaGarhi 100시간 기초 요가 몰입 수료증을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, Yoga Alliance 보수 교육(YACEP) 학점과 200시간 자격을 향한 학업 진도로 공식 인정됩니다.",
+      "uponSuccessfulCompletionOfThe_dy5rd": "12일 프로그램을 성공적으로 마치면 YogaGarhi Foundation Certificate을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, 공인 보수 교육으로 인정되며 200시간 자격 취득을 위한 공식 학점이 됩니다.",
+      "uponSuccessfulCompletionOfThe_rci42": "12일 프로그램을 성공적으로 마치면 YogaGarhi Foundation Certificate을 받게 됩니다. 100시간 수료증만으로는 정식 RYT 200 자격이 부여되지 않지만, Yoga Alliance 보수 교육(YACEP) 학점과 200시간 자격을 향한 학업 진도로 공식 인정됩니다.",
       "varkalaIsExceptionallySafeAnd_9c8gq": "바르칼라는 전 세계에서 온 혼자 여행하는 분들에게 매우 안전하고 따뜻한 곳입니다. 저희 해안 아쉬람은 24시간 보안, 세심한 호스피탈리티 스태프, 뜻이 맞는 수련자들의 친밀한 공동체를 갖추고 있어 머무는 내내 편안하고 안전하게 지원받으실 수 있습니다.",
       "varkalaIsOneOfThe_6j7sz": "바르칼라는 인도에서 가장 목가적이고 영적인 힘이 강한 해안 요가 안식처 중 하나입니다. 천연 광천수가 바다와 만나는 신성한 파파나삼 해변과 장엄한 붉은 라테라이트 절벽으로 유명한 바르칼라는 상업적인 관광지의 북적임을 피한 고요하고 여유로운 분위기를 선사합니다. 아유르베다의 정통 발상지로서 5,000년 역사를 지닌 케랄라의 유산과 더불어, 이곳에서의 공부는 요가 수행과 전인적 회복에 비할 데 없는 몰입을 선사합니다.",
       "varkalaIsRenownedAcrossIndia_593mq": "바르칼라는 혼자 여행하는 여성에게 가장 안전하고 따뜻한 해안 안식처 중 하나로 인도 전역에 잘 알려져 있습니다. 케랄라는 인도에서 문해율과 사회 발전 지수가 가장 높은 주이며, 바르칼라의 보헤미안 절벽 문화는 평화롭고 서로를 존중합니다. 저희 아쉬람은 24시간 보안, 전담 여성 수강생 코디네이터, 동행 그룹 나들이를 제공하여 충분한 지원 속에서 내 집처럼 편안하게 지내실 수 있습니다.",
@@ -11345,7 +11345,7 @@
       "whatWillILearnDuring_1h0w5": "발리 100시간 요가 지도자 과정에서는 무엇을 배우나요?",
       "whatWillILearnIn_9wyp6": "발리 300시간 YTTC에서는 무엇을 배우나요?",
       "whatYogaStylesAreTaught_1fvn8": "지도자 과정에서는 어떤 요가 스타일을 가르치나요?",
-      "whenYouCombineYourExisting_1n17w": "기존 200시간 자격증과 Yoga Alliance 공인 300시간 과정을 합산하면(200 + 300 = 500시간), 미국 Yoga Alliance에 전문 요가 지도자 자격 중 국제 최고 기준인 RYT 500(Registered Yoga Teacher 500)으로 등록할 수 있습니다.",
+      "whenYouCombineYourExisting_1n114": "기존 200시간 자격증과 Yoga Alliance 등록 300시간 과정을 합산하면(200 + 300 = 500시간), 미국 Yoga Alliance에 전문 요가 지도자 자격 중 국제 최고 기준인 RYT 500(Registered Yoga Teacher 500)으로 등록할 수 있습니다.",
       "whereAreYogagarhiAshramsLocated_rynax": "YogaGarhi 아쉬람은 어디에 있나요?",
       "whereIsYogaGarhiLocated_gtfb9": "발리의 YogaGarhi는 어디에 있나요?",
       "whoCanJoinThe300_1mlg8": "300시간 YTTC에는 누가 참여할 수 있나요?",
@@ -11374,14 +11374,14 @@
       "yesResidential300HourStudents_eode7": "네, 300시간 숙박형 수강생은 전신 아비양가 오일 마사지와 깊은 정신적 명료함과 신경계 회복을 위한 정통 따뜻한 오일 시로다라 세션을 포함한 전문 전통 케랄라 아유르베다 테라피 2회를 받습니다.",
       "yesRishikeshIsRecognizedAs_1bt38": "네, 리시케시는 인도에서 가장 안전한 순례 도시 중 하나로 알려져 있습니다. 저희 아쉬람은 24시간 캠퍼스 보안과 든든한 공동체를 유지하여 모든 해외 수련자가 완전히 안전하고 존중받으며 내 집처럼 편안하게 지낼 수 있도록 합니다.",
       "yesThe100HourCourse_16zpl": "네, 100시간 과정은 28일 전체 일정에 참여하지 않고도 정통 아쉬람 생활을 경험하고 개인 수련을 깊게 하고 싶은 초보 요기, 바쁜 직장인, 열정적인 수련자를 위해 특별히 설계되었습니다. 기존 자격증이나 뛰어난 유연성은 필요하지 않습니다.",
-      "yesThe100HourCourse_1ub4s": "네! 100시간 과정은 공인 200시간 커리큘럼의 전반부 전체를 다룹니다. 24개월 이내에 바르칼라, 리시케시 또는 발리 캠퍼스에서 나머지 100시간을 이수하시면 기초 모듈을 반복하지 않고 정식 Yoga Alliance RYT 200 자격증을 받을 수 있습니다.",
+      "yesThe100HourCourse_wkl6m": "네! 100시간 과정은 Yoga Alliance 등록 200시간 커리큘럼의 전반부 전체를 다룹니다. 24개월 이내에 바르칼라, 리시케시 또는 발리 캠퍼스에서 나머지 100시간을 이수하시면 기초 모듈을 반복하지 않고 정식 Yoga Alliance RYT 200 자격증을 받을 수 있습니다.",
       "yesThe100HourCurriculum_3daht": "네! 100시간 커리큘럼은 200시간 전체 커리큘럼의 전반부(파트 1) 전체를 다룹니다. 12~24개월 이내에 리시케시 또는 발리 아쉬람에서 나머지 100시간을 이수하시면 어떤 모듈도 반복하지 않고 정식 Yoga Alliance RYT 200 자격증을 받을 수 있습니다.",
       "yesThe100HourYttc_1soj3": "네, 100시간 YTTC는 어느 정도 꾸준히 수련해 온 초보자와 중급 수강생에게 적합합니다. 아주 유연하거나 수준이 높을 필요는 없으며, 열린 마음, 기꺼이 움직이려는 몸, 배울 준비만 있으면 됩니다.",
       "yesThereWillBePractical_1o5uw": "네. 실전 티칭 평가와 간단한 필기 또는 구술 평가가 있습니다. 이는 이해도와 실력을 확인하고 성장을 돕기 위한 것입니다. 지도자들이 과정 내내 지원하며 건설적인 피드백을 드립니다.",
-      "yesWhenYouCombineYour_19087": "네. 기존 200시간 수료증과 공인 300시간 자격을 합산하면, 전문 요가 교육에서 가장 높이 인정받는 기준인 Yoga Alliance 500시간 등록 요가 지도자(RYT 500)로 등록하기 위한 모든 학업 요건을 충족하게 됩니다.",
+      "yesWhenYouCombineYour_5sn9u": "네. 기존 200시간 수료증과 Yoga Alliance 등록 300시간 과정을 합산하면, 전문 요가 교육에서 가장 높이 인정받는 기준인 Yoga Alliance 500시간 등록 요가 지도자(RYT 500)로 등록하기 위한 모든 학업 요건을 충족하게 됩니다.",
       "yesYogagarhiIsARegistered_4mlf2": "네, YogaGarhi는 Yoga Alliance에 등록된 요가 학교(RYS 200)입니다. 과정을 성공적으로 수료하면 RYT로 등록할 수 있는 국제적으로 인정되는 수료증을 받게 됩니다.",
-      "yesYogagarhiIsARegistered_md9tl": "네, YogaGarhi는 Yoga Alliance 등록 학교(RYS 200, RYS 300, RYS 500)입니다. 리시케시 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어느 나라에서든 합법적으로 가르칠 수 있는 국제 공인 수료증을 받게 됩니다.",
-      "yesYogagarhiIsAnAccredited_l35cl": "네, YogaGarhi는 Yoga Alliance 공인 등록 요가 학교(RYS 200, RYS 300, RYS 500)입니다. 바르칼라 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어디서든 합법적으로 가르칠 수 있는 국제 공인 수료증을 받게 됩니다.",
+      "yesYogagarhiIsARegistered_1uozy": "네, YogaGarhi는 Yoga Alliance 등록 학교(RYS 200, RYS 300, RYS 500)입니다. 리시케시 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어느 나라에서든 합법적으로 가르칠 수 있는 국제적으로 인정받는 수료증을 받게 됩니다.",
+      "yesYogagarhiIsAYoga_1a57v": "네, YogaGarhi는 Yoga Alliance 등록 요가 학교(RYS 200, RYS 300, RYS 500)입니다. 바르칼라 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어디서든 합법적으로 가르칠 수 있는 국제적으로 인정받는 수료증을 받게 됩니다.",
       "yesYouCanReserveYour_t5vy2": "네, 20%($200–$360) 예약금으로 자리를 예약하실 수 있습니다. 잔금은 과정 시작 최소 30일 전까지 납부하시면 됩니다.",
       "yesYouCanReserveYour_ki4w6": "네, $250 예약금으로 자리를 예약하실 수 있습니다. 잔금은 과정 시작 최소 30일 전까지 납부하시면 됩니다.",
       "yesYouCanReserveYour_1ffjd": "네, 20%(€310 / €400) 예약금으로 자리를 예약하실 수 있습니다. 잔금은 과정 시작 최소 30일 전까지 납부하시면 됩니다.",
@@ -11389,14 +11389,13 @@
       "yesYouCanReserveYour_qs5dy": "네, 20%($220–$400) 예약금으로 자리를 예약하실 수 있습니다. 잔금은 과정 시작 최소 30일 전까지 납부하시면 됩니다.",
       "yesYouCanReserveYour_1lt6k": "네, 20%(€360 / €560) 예약금으로 자리를 예약하실 수 있습니다. 잔금은 과정 시작 최소 30일 전까지 납부하시면 됩니다.",
       "yesYouReceive6Full_1pudu": "네! 리트릿 기간 중 하루 종일 일정이 있는 날마다 1회씩, 총 6회의 무료 전신 발리니스 마사지를 받으실 수 있습니다.",
-      "yogaAllianceCertified100200_drrwq": "인도네시아 발리 기안야르, 인도 리시케시 & 케랄라 바르칼라에 위치한 Yoga Alliance 공인 100, 200 & 300시간 요가 지도자 양성 학교 및 영적 아쉬람.",
-      "yogaAllianceCertifiedResidentialYoga_zgiz4": "발리 기안야르의 Yoga Alliance 공인 숙박형 요가 지도자 양성 학교.",
-      "yogaAllianceCertifiedYogaTeacher_miwkg": "인도 케랄라 바르칼라의 Yoga Alliance 공인 요가 지도자 과정 및 정통 아유르베다 몰입 학교.",
+      "yogaAllianceRegistered100200_psbp9": "인도네시아 발리 기안야르, 인도 리시케시 & 케랄라 바르칼라에 위치한 Yoga Alliance 등록 100, 200 & 300시간 요가 지도자 양성 학교 및 영적 아쉬람.",
+      "yogaAllianceRegisteredResidentialYoga_1orjv": "발리 기안야르의 Yoga Alliance 등록 숙박형 요가 지도자 양성 학교.",
+      "yogaAllianceRegisteredYogaTeacher_1giz4": "인도 케랄라 바르칼라의 Yoga Alliance 등록 요가 지도자 과정 및 정통 아유르베다 몰입 학교.",
       "yogaEnthusiast_1ixaj": "요가 애호가",
       "yogaGarhiIsInGianyar_ly97v": "YogaGarhi는 자연과 현지 마을 생활에 둘러싸인 발리 기안야르에 있습니다. 우붓에서 약 15km 거리로, 평화로운 환경을 누리면서도 발리의 주요 요가, 문화, 카페 명소에 쉽게 갈 수 있습니다.",
       "yogaPhilosophy_f59x2": "요가 철학",
       "yogaTeacherTrainingStudentExperience_1tmx9": "YogaGarhi 발리 요가 지도자 과정 수강생 경험 & 후기",
-      "yogagarhi100HourFoundationYoga_1czcb": "YogaGarhi 100시간 기초 요가 몰입 수료증",
       "yogagarhiAshramYogaSchoolBali_cl34o": "YogaGarhi 아쉬람 & 요가 학교 - 발리",
       "yogagarhiBaliCampus_x2hc0": "YogaGarhi 발리 캠퍼스",
       "yogagarhiTeachingFacultyYogaMasters_n1sbb": "YogaGarhi 강사진 & 요가 마스터",
@@ -11488,7 +11487,7 @@
       "7Days6NightsYoga_109by": "우붓 7일 6박 요가 리트릿",
       "aboutYogagarhiYogaSchoolBali_10o7k": "YogaGarhi 소개, 발리 요가 학교, 요가 아쉬람 이야기, 요가 지도자 과정 미션, 우붓 요가 센터",
       "advanceYourTeachingWith300_19bpa": "케랄라 바르칼라 300시간 요가 지도자 과정으로 티칭 실력을 한 단계 높이세요. 심화 몰입, 아유르베다 & 비치 요가, E-RYT 500 강사진. 지금 신청하세요.",
-      "advanceYourTeachingWithYoga_d48w8": "리시케시 Yoga Alliance 공인 300시간 요가 지도자 과정으로 티칭 실력을 한 단계 높이세요. 심화 몰입, E-RYT 500 강사진. 지금 신청하세요.",
+      "advanceYourTeachingWithYoga_8lftd": "리시케시 Yoga Alliance 등록 300시간 요가 지도자 과정으로 티칭 실력을 한 단계 높이세요. 심화 몰입, E-RYT 500 강사진. 지금 신청하세요.",
       "advancedYogaTeacherTrainingKerala_fx5fi": "케랄라 요가 지도자 심화 과정",
       "ashramRetreatRishikesh_zlfea": "리시케시 아쉬람 리트릿",
       "ayurvedaRetreatRishikesh_lchmy": "리시케시 아유르베다 리트릿",
@@ -11511,7 +11510,7 @@
       "keralaWellnessHoliday_1vvjm": "케랄라 웰니스 휴가",
       "longTermYogaRetreatBali_x6n3q": "발리 장기 요가 리트릿",
       "longTermYogaRetreatVarkala_ed5s6": "바르칼라 장기 요가 리트릿",
-      "masterAuthenticYogaWith200_1kgwq": "리시케시 200시간 요가 TTC로 정통 요가를 마스터하세요. 갠지스 강변의 Yoga Alliance 공인 RYT 200 숙박형 과정. 지금 등록하세요!",
+      "masterAuthenticYogaWith200_7mqw6": "리시케시 200시간 요가 TTC로 정통 요가를 마스터하세요. 갠지스 강변의 Yoga Alliance 등록 RYT 200 숙박형 과정. 지금 등록하세요!",
       "meditatingOnTheRocksBeside_972qc": "리시케시의 성스러운 강가 강변 바위 위에서의 명상",
       "meditationTraining_1aeuj": "명상 트레이닝",
       "panchakarmaRetreatVarkala_1epjf": "바르칼라 판차카르마 리트릿",
@@ -11529,11 +11528,11 @@
       "shortYogaCourseVarkalaKerala_dmaiq": "케랄라 바르칼라 단기 요가 과정",
       "shortYogaTeacherTrainingBali_tmps3": "발리 단기 요가 지도자 과정",
       "shortYogaTeacherTrainingRishikesh_1j8fs": "리시케시 단기 요가 지도자 과정",
-      "startYourYogaJourneyWith_1nnw9": "케랄라 바르칼라 100시간 요가 지도자 과정으로 요가 여정을 시작하세요. 12일 해변 집중 과정, Yoga Alliance 공인, 소수 정예. 지금 신청하세요.",
+      "startYourYogaJourneyWith_14oay": "케랄라 바르칼라 100시간 요가 지도자 과정으로 요가 여정을 시작하세요. 12일 해변 집중 과정, Yoga Alliance 등록, 소수 정예. 지금 신청하세요.",
       "stunningRedCliffsAndOcean_nuddq": "케랄라 바르칼라의 장엄한 붉은 절벽과 바다 위 석양",
       "sundayYogaScheduleBaliExcursions_1qezg": "일요일 요가 일정, 발리 나들이, 몽키 포레스트, 발리 비치 요가, YogaGarhi 활동",
-      "transformYourLifeWithAuthentic_1nleo": "발리 정통 요가 지도자 과정으로 삶을 바꾸세요. Yoga Alliance 공인 100, 200 & 300시간 프로그램.",
-      "transformYourLifeWithAuthentic_zdzk9": "발리 정통 요가 지도자 과정으로 삶을 바꾸세요. YogaGarhi의 Yoga Alliance 공인 100, 200 & 300시간 프로그램.",
+      "transformYourLifeWithAuthentic_9zyz6": "발리 정통 요가 지도자 과정으로 삶을 바꾸세요. Yoga Alliance 등록 100, 200 & 300시간 프로그램.",
+      "transformYourLifeWithAuthentic_1wqoz": "발리 정통 요가 지도자 과정으로 삶을 바꾸세요. YogaGarhi의 Yoga Alliance 등록 100, 200 & 300시간 프로그램.",
       "twoWeekYogaRetreatUbud_hr3ya": "우붓 2주 요가 리트릿",
       "ubudYogaEscape_1j7ec": "우붓 요가 휴식 여행",
       "ubudYogaRetreat7Days_k5kix": "우붓 7일 요가 리트릿",
@@ -11545,8 +11544,8 @@
       "womanMeditatingAtSunriseIn_t50p2": "발리 리트릿 센터에서 일출 명상을 하는 여성",
       "womanPracticingYogaAtSunset_19e8z": "케랄라 바르칼라 해변에서 석양 속 요가를 수련하는 여성",
       "yogaAlliance200HourRishikesh_12kqa": "리시케시 Yoga Alliance 200시간",
-      "yogaAllianceCertified200Hour_k8prz": "케랄라 바르칼라의 Yoga Alliance 공인 200시간 요가 지도자 과정. 해변 아쉬람, 8~10명 소수 정예, 아유르베다 통합, E-RYT 500 지도자. $999부터 등록 가능.",
-      "yogaAllianceCertified_9cmbo": "Yoga Alliance 공인",
+      "yogaAllianceRegistered200Hour_tqtkz": "케랄라 바르칼라의 Yoga Alliance 등록 200시간 요가 지도자 과정. 해변 아쉬람, 8~10명 소수 정예, 아유르베다 통합, E-RYT 500 지도자. $999부터 등록 가능.",
+      "yogaAllianceRegistered_fduh2": "Yoga Alliance 등록",
       "yogaAshramBali_rkr8o": "발리 요가 아쉬람",
       "yogaCareerPath_1vauo": "요가 커리어 패스",
       "yogaCertificationBali_gektk": "발리 요가 자격증",
@@ -11558,7 +11557,7 @@
       "yogaRetreatBali_1kn8e": "발리 요가 리트릿",
       "yogaSchoolIndonesia_1q8gi": "인도네시아 요가 학교",
       "yogaTeacherFoundation_1q9eg": "요가 지도자 기초",
-      "yogaTeacherTrainingBaliYttc_1l67r": "발리 요가 지도자 과정, 우붓 YTTC, 200시간 요가 자격증, Yoga Alliance 공인, 발리 요가 리트릿, 인도네시아 요가 학교, RYT 200, 발리 요가 아쉬람, 명상 트레이닝, 프라나야마 과정, YogaGarhi",
+      "yogaTeacherTrainingBaliYttc_ve4kp": "발리 요가 지도자 과정, 우붓 YTTC, 200시간 요가 자격증, Yoga Alliance 등록, 발리 요가 리트릿, 인도네시아 요가 학교, RYT 200, 발리 요가 아쉬람, 명상 트레이닝, 프라나야마 과정, YogaGarhi",
       "yogaTeacherTrainingBali_11vwz": "발리 요가 지도자 과정",
       "yogaTeacherTrainingFoundation_12x9p": "요가 지도자 과정 기초",
       "yogaTeacherTrainingGianyar_1dlfp": "기안야르 요가 지도자 과정",

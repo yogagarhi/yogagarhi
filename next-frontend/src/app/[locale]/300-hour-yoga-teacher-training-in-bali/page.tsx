@@ -191,8 +191,8 @@ export default async function Page({
             ? "300 Hour Yoga Teacher Training in Bali | Yogagarhi"
             : messages.course300?.metaTitle || tx("jsonld", "300 Hour Yoga Teacher Training in Bali | Yogagarhi"),
         "description": isEn
-            ? "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."
-            : messages.course300?.metaDesc || tx("jsonld", "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."),
+            ? "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance registered course for dedicated practitioners who have already completed a 200 Hour YTT."
+            : messages.course300?.metaDesc || tx("jsonld", "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance registered course for dedicated practitioners who have already completed a 200 Hour YTT."),
         "image": "https://www.yogagarhi.com/og-image.jpg",
         "author": {
             "@type": "Organization",
@@ -217,8 +217,8 @@ export default async function Page({
             ? "300 Hour Yoga Teacher Training in Bali"
             : messages.course300?.metaTitle || tx("jsonld", "300 Hour Yoga Teacher Training in Bali | Yogagarhi"),
         "description": isEn
-            ? "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."
-            : messages.course300?.metaDesc || tx("jsonld", "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance certified course for dedicated practitioners who have already completed a 200 Hour YTT."),
+            ? "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance registered course for dedicated practitioners who have already completed a 200 Hour YTT."
+            : messages.course300?.metaDesc || tx("jsonld", "Join 300 Hour Yoga Teacher Training in Bali, an advanced Yoga Alliance registered course for dedicated practitioners who have already completed a 200 Hour YTT."),
         "inLanguage": "en",
         "provider": {
             "@type": "Organization",

@@ -251,7 +251,7 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "Yoga Alliance Certified", subtitle: "RYS 200" },
+  { icon: Award, title: "Yoga Alliance Registered", subtitle: "RYS 200" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Authentic Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
   { icon: Users, title: "Small Batch", subtitle: "8-10 Students" },
@@ -389,7 +389,7 @@ const whatYouWillReceive = [
     image: apartGroupClass
   },
   {
-    title: "Yoga Alliance Certified",
+    title: "Yoga Alliance Registered",
     description: "Receive globally recognized certification. Begin teaching yoga with confidence worldwide.",
     icon: Award,
     image: apartYogaAllianceGraduates
@@ -3131,7 +3131,7 @@ export default function CoursePageTemplate({
         >
           <Image
             src={apartYogaAllianceGraduates}
-            alt={tx("course", "Yoga Alliance USA Certified School in Bali")}
+            alt={tx("course", "Yoga Alliance Registered School in Bali")}
             fill
             sizes="100vw"
             loading="lazy"
@@ -3149,7 +3149,7 @@ export default function CoursePageTemplate({
 
               {/* Main Title */}
               <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-amber-500 mb-6">
-                {isEn ? "Yoga Alliance USA CERTIFIED" : yaUI.title}
+                {isEn ? "Yoga Alliance USA REGISTERED" : yaUI.title}
               </h2>
 
               {/* Description */}
@@ -3177,7 +3177,7 @@ export default function CoursePageTemplate({
                     {isEn ? "RYS (Registered Yoga School)" : tx("course", yaUI.rysTitle)}
                   </span>
                   <p className="text-xs text-white/80 leading-relaxed">
-                    {isEn ? "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards." : yaUI.rysDesc}
+                    {isEn ? "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards." : yaUI.rysDesc}
                   </p>
                 </div>
                 <div className="bg-black/40 backdrop-blur-md rounded-xl p-4 border border-white/10">

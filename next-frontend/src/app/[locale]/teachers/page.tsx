@@ -86,7 +86,7 @@ export default async function AboutTeachersPage({
                     "url": "https://www.yogagarhi.com"
                 },
                 "image": "https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/founder-image.png",
-                "description": tx("jsonld", "Born in the foothills of the Himalayas, Yogacharya Sachin has dedicated over 15 years to authentic Hatha, Ashtanga, Pranayama, and Yogic Philosophy sadhana. E-RYT 500 accredited."),
+                "description": tx("jsonld", "Born in the foothills of the Himalayas, Yogacharya Sachin has dedicated over 15 years to authentic Hatha, Ashtanga, Pranayama, and Yogic Philosophy sadhana. E-RYT 500 registered."),
                 "knowsAbout": [
                     tx("jsonld", "Traditional Hatha Yoga"),
                     "Ashtanga Vinyasa",
@@ -189,7 +189,7 @@ export default async function AboutTeachersPage({
                     "url": "https://www.yogagarhi.com"
                 },
                 "image": "https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/ankit-ji-hd.png",
-                "description": tx("jsonld", "Born in Devprayag and raised in Rishikesh, holding a Master's degree in Yogic Science and 500-Hour Yoga Alliance certification."),
+                "description": tx("jsonld", "Born in Devprayag and raised in Rishikesh, holding a Master's degree in Yogic Science and 500-Hour Yoga Alliance registration."),
                 "knowsAbout": [
                     tx("jsonld", "Ashtanga Primary Series"),
                     tx("jsonld", "Yogic Science"),

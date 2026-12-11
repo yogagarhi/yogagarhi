@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter, usePathname } from "next/navigation";
 import {
@@ -34,6 +34,16 @@ const courses = [
   { value: "7 Days Yoga Retreat", label: "7 Days Retreat", group: "retreat" },
   { value: "14 Days Yoga Retreat", label: "14 Days Retreat", group: "retreat" },
 ];
+// Retreat pages (/retreat/<location>[/<n>-days]) preselect the matching retreat, or nothing
+// on a location hub page; every other page keeps the 200-hour default.
+const courseFromPath = (path: string | null) => {
+  const p = (path || "").toLowerCase();
+  if (!/\/retreat(\/|$)/.test(p)) return "200hr";
+  const days = /\/(\d+)-days(?:\/|$)/.exec(p)?.[1];
+  const match = days ? courses.find((c) => c.value === `${days} Days Yoga Retreat`) : undefined;
+  return match ? match.value : "";
+};
+
 const courseGroups = [
   { id: "yttc", label: "Yoga Teacher Training" },
   { id: "retreat", label: "Retreat" },
@@ -59,13 +69,24 @@ export default function EnrollmentModal() {
     phone: "",
     country: "",
     location: locationFromPath(pathname),
-    course: "200hr",
+    course: courseFromPath(pathname),
     courseDate: "",
     accommodation: "",
     gender: "",
     referralSource: "",
     message: "",
   });
+
+  // The modal lives in the layout, so re-read the page each time it opens.
+  useEffect(() => {
+    if (!showEnrollDialog) return;
+    setFormData((prev) => ({
+      ...prev,
+      location: locationFromPath(pathname) || prev.location,
+      course: courseFromPath(pathname),
+      courseDate: "",
+    }));
+  }, [showEnrollDialog, pathname]);
 
   // Batch dates for the chosen course + location, else the next 18 months (never past months).
   const dateOptions = useCourseDateOptions({
@@ -135,7 +156,7 @@ export default function EnrollmentModal() {
         phone: "",
         country: "",
         location: locationFromPath(pathname),
-        course: "200hr",
+        course: courseFromPath(pathname),
         courseDate: "",
         accommodation: "",
         gender: "",

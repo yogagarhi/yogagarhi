@@ -47,7 +47,7 @@ export const FAQ_300_BALI: CourseFaq[] = [
       "You receive a 300-hour certificate from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 300). If you already hold a 200-hour certificate from a registered school, you can then apply to Yoga Alliance to register as an RYT 500. Registration is a separate step with Yoga Alliance's own fee.",
   },
   {
-    question: "Is the 300 hour yoga teacher training in Bali Yoga Alliance certified?",
+    question: "Is the 300 hour yoga teacher training in Bali Yoga Alliance registered?",
     answer:
       "Yes. YogaGarhi is registered with Yoga Alliance USA at both the 200-hour and 300-hour levels (RYS 200 and RYS 300).",
   },

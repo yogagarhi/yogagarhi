@@ -31,7 +31,7 @@ export async function generateMetadata({
 
     if (locale === "en") {
         const title = "200 Hour Yoga Teacher Training in Varkala | YogaGarhi";
-        const description = "Yoga Alliance certified 200 hour yoga teacher training in Varkala, Kerala. Beachside ashram, small batches 8-10, Ayurveda integration, E-RYT 500 teachers. Enroll from $999.";
+        const description = "Yoga Alliance registered 200 hour yoga teacher training in Varkala, Kerala. Beachside ashram, small batches 8-10, Ayurveda integration, E-RYT 500 teachers. Enroll from $999.";
         return {
             metadataBase: new URL("https://www.yogagarhi.com"),
             title: {
@@ -70,7 +70,7 @@ export async function generateMetadata({
     }
 
     const title = messages.course200Varkala?.metaTitle || tx("meta", "200 Hour Yoga Teacher Training in Varkala | YogaGarhi");
-    const description = messages.course200Varkala?.metaDesc || tx("meta", "Yoga Alliance certified 200 hour yoga teacher training in Varkala, Kerala. Beachside ashram, small batches 8-10, Ayurveda integration, E-RYT 500 teachers. Enroll from $999.");
+    const description = messages.course200Varkala?.metaDesc || tx("meta", "Yoga Alliance registered 200 hour yoga teacher training in Varkala, Kerala. Beachside ashram, small batches 8-10, Ayurveda integration, E-RYT 500 teachers. Enroll from $999.");
     const url = `https://www.yogagarhi.com/${locale}/200-hour-yoga-teacher-training-in-varkala`;
 
     return applyQualityGate({
@@ -278,7 +278,7 @@ export default async function Page({
         },
         "url": pageUrl,
         "image": "https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/beach-yoga.jpg",
-        "description": tx("jsonld", "Yoga Alliance certified yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India."),
+        "description": tx("jsonld", "Yoga Alliance registered yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India."),
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Varkala Cliff, Papanasam Beach",

@@ -1031,7 +1031,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
               <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10">
                 <div className="text-center">
                   <p className="font-heading text-3xl md:text-4xl font-bold">Yoga Alliance</p>
-                  <p className="text-xs md:text-sm opacity-80">Certified School</p>
+                  <p className="text-xs md:text-sm opacity-80">Registered School</p>
                 </div>
                 <div className="w-px h-10 bg-primary-foreground/30 hidden sm:block" />
                 <div className="text-center">

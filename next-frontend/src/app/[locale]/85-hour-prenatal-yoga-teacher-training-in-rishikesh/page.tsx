@@ -143,7 +143,7 @@ export default async function PrenatalYogaCoursePage({
         name: "Will I be able to register as an RPYT (Registered Prenatal Yoga Teacher)?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "If you currently hold an accredited 200-hour Yoga Teacher Training certificate, completing this 85-hour comprehensive curriculum fulfills the continuing education criteria to apply for the [[CONFIRM_YA_STATUS]] RPYT designation upon fulfilling teaching practicum requirements.",
+          text: "If you currently hold a 200-hour Yoga Teacher Training certificate from a Yoga Alliance registered school, completing this 85-hour comprehensive curriculum fulfills the continuing education criteria to apply for the [[CONFIRM_YA_STATUS]] RPYT designation upon fulfilling teaching practicum requirements.",
         },
       },
       {

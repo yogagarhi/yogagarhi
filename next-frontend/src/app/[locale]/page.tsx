@@ -24,7 +24,7 @@ export async function generateMetadata({
   if (locale === "en") {
     const title = "Yoga Teacher Training in Bali, Rishikesh & Varkala | YogaGarhi";
     const description =
-      "Yoga Alliance certified 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship.";
+      "Yoga Alliance registered 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship.";
     return {
       metadataBase: new URL("https://www.yogagarhi.com"),
       title: {
@@ -32,7 +32,7 @@ export async function generateMetadata({
       },
       description,
       keywords:
-        "yoga teacher training Bali, YTTC Ubud, 200 hour yoga certification, yoga alliance certified, yoga retreat Bali, yoga school Indonesia, RYT 200, yoga ashram Bali, meditation training, pranayama course, YogaGarhi",
+        "yoga teacher training Bali, YTTC Ubud, 200 hour yoga certification, yoga alliance registered, yoga retreat Bali, yoga school Indonesia, RYT 200, yoga ashram Bali, meditation training, pranayama course, YogaGarhi",
       alternates: {
         canonical: "https://www.yogagarhi.com",
         languages: getReviewedHreflang(""),
@@ -63,7 +63,7 @@ export async function generateMetadata({
   const title = messages.home?.metaTitle || "Yoga Teacher Training in Bali, Rishikesh & Varkala | YogaGarhi";
   const description =
     messages.home?.metaDesc ||
-    "Yoga Alliance certified 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship.";
+    "Yoga Alliance registered 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship.";
 
   return applyQualityGate({
     metadataBase: new URL("https://www.yogagarhi.com"),
@@ -71,7 +71,7 @@ export async function generateMetadata({
       absolute: title,
     },
     description,
-    keywords: idText(locale)("meta", "yoga teacher training Bali, YTTC Ubud, 200 hour yoga certification, yoga alliance certified, yoga retreat Bali, yoga school Indonesia, RYT 200, yoga ashram Bali, meditation training, pranayama course, YogaGarhi"),
+    keywords: idText(locale)("meta", "yoga teacher training Bali, YTTC Ubud, 200 hour yoga certification, yoga alliance registered, yoga retreat Bali, yoga school Indonesia, RYT 200, yoga ashram Bali, meditation training, pranayama course, YogaGarhi"),
     alternates: {
       canonical: `https://www.yogagarhi.com/${locale}`,
       languages: getReviewedHreflang(""),
@@ -136,7 +136,7 @@ export default async function Page({
     "mainEntity": [
       {
         "@type": "Question",
-        "name": tx("jsonld", "Is YogaGarhi accredited with Yoga Alliance?"),
+        "name": tx("jsonld", "Is YogaGarhi registered with Yoga Alliance?"),
         "acceptedAnswer": {
           "@type": "Answer",
           "text": tx("jsonld", "Yes, YogaGarhi is a Registered Yoga School (RYS 200) with Yoga Alliance. Upon successful completion of our courses, you receive an internationally recognized certificate to register as an RYT.")

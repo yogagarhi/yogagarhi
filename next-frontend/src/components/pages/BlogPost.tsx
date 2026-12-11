@@ -2246,7 +2246,7 @@ This structure is intensive, but deeply rewarding. Repeating practice, study, di
 ## What Is Included in a Residential YTTC?
 Every school packages its course differently, so it is vital to read the inclusion list carefully.
 
-YogaGarhi offers both tuition‑only and residential packages. Residential packages include accommodation, three vegetarian/vegan meals daily, herbal tea and drinking water, study manuals, yoga mats and props, airport pickup, selected cultural excursions, and Yoga Alliance certification upon completion. Room options range from private villas to shared rooms. [View full package details](/200-hour-yoga-teacher-training-in-bali)
+YogaGarhi offers both tuition‑only and residential packages. Residential packages include accommodation, three vegetarian/vegan meals daily, herbal tea and drinking water, study manuals, yoga mats and props, airport pickup, selected cultural excursions, and a certificate from a Yoga Alliance Registered Yoga School upon completion. Room options range from private villas to shared rooms. [View full package details](/200-hour-yoga-teacher-training-in-bali)
 
 Before booking any yoga teacher training in Bali, confirm:
 - Whether your selected package includes accommodation and daily meals
@@ -2274,7 +2274,7 @@ Preparation is not about mastering advanced poses; it is about cultivating suppo
 
 ## How to Choose the Right Yoga School in Bali
 With many yoga schools in Bali, choosing the right environment is key:
-- Look for a comprehensive, Yoga Alliance accredited curriculum.
+- Look for a comprehensive, Yoga Alliance registered curriculum.
 - Ensure small class sizes (8–12 students) for dedicated teacher attention.
 - Check that experienced, lineage-grounded teachers lead the training.
 - Look for authentic teaching methodology and hands-on teaching practice.
@@ -2380,7 +2380,7 @@ Check for:
 - A transparent breakdown of hours, syllabus, and inclusions.
 - Realistic claims (no "become an enlightened master in 2 weeks" promises).
 
-YogaGarhi clearly displays its Yoga Alliance accredited 200-Hour and 300-Hour syllabi, upcoming dates, and straightforward fee structures.
+YogaGarhi clearly displays its Yoga Alliance registered 200-Hour and 300-Hour syllabi, upcoming dates, and straightforward fee structures.
 
 ## What a Typical Day Looks Like in a Himalayan-Inspired Training
 While every school differs, a Himalayan-inspired daily schedule in Bali follows a disciplined yet supportive ashram rhythm:
@@ -2443,7 +2443,7 @@ Modern fitness yoga often treats postures purely as physical exercise. Himalayan
 In a genuine Himalayan-influenced course, you will study breath science, bandhas, mudras, and guided meditation techniques alongside asana, giving you the tools to teach all aspects of yoga confidently.
 
 ### 5. How can I verify a school's claim of "authentic" or "Himalayan" teaching?
-Check the teachers' backgrounds and where they studied. Review the detailed syllabus to ensure philosophy, meditation, and anatomy are taught thoroughly, and look for transparent Yoga Alliance accreditation.
+Check the teachers' backgrounds and where they studied. Review the detailed syllabus to ensure philosophy, meditation, and anatomy are taught thoroughly, and look for transparent Yoga Alliance registration.
 
 ### 6. Is a 200-hour yoga teacher training in Bali enough to start teaching?
 Yes. A 200-hour Yoga Alliance certification (RYT 200) is the internationally accepted standard to begin teaching yoga at studios, retreats, or private sessions worldwide.
@@ -2591,7 +2591,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   };
 
   const keyTakeaways = keyTakeawaysMap[post?.slug] || [
-    "Comprehensive Yoga Alliance certified training rooted in authentic Himalayan traditions.",
+    "Comprehensive Yoga Alliance registered training rooted in authentic Himalayan traditions.",
     "Small cohort sizes (8–10 students) with dedicated 1-on-1 guidance from master yogis.",
     "Integrated study of asana, functional anatomy, pranayama, and classical philosophy.",
     "All-inclusive residential stay with organic Sattvic nutrition and cultural excursions."

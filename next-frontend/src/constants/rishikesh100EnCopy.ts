@@ -10,7 +10,7 @@ import { WHY_RISHIKESH_TRANSLATIONS, type WhyLocationData } from "@/constants/wh
 import { YOGAGARHI_DIFFERENCE_RISHIKESH, type DifferenceSectionData } from "@/constants/courseSectionsTranslations";
 import { STUDY_GUIDE_RISHIKESH, type StudyGuideData } from "@/constants/courseStudyGuidesTranslations";
 
-export const RISHIKESH_100_CERTIFICATE = "YogaGarhi 100-Hour Certificate of Completion";
+export const RISHIKESH_100_CERTIFICATE = "YogaGarhi Foundation Certificate";
 
 export const WHY_RISHIKESH_100_EN: WhyLocationData = {
   ...WHY_RISHIKESH_TRANSLATIONS.en,

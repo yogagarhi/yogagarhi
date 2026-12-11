@@ -1108,11 +1108,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "5.0★ Rated",
-      "title": "500+ Global Grads"
+      "title": "600+ Global Grads"
     },
     {
       "tag": "100% Completion",
-      "title": "Accredited Pathway"
+      "title": "Registered School"
     }
   ],
   "nl": [
@@ -1126,11 +1126,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "5.0★ Beoordeling",
-      "title": "500+ Wereldwijde Alumni"
+      "title": "600+ Wereldwijde Alumni"
     },
     {
       "tag": "100% Voltooiing",
-      "title": "Geaccrediteerd Traject"
+      "title": "Geregistreerde School"
     }
   ],
   "de": [
@@ -1144,11 +1144,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "5.0★ Bewertung",
-      "title": "500+ Absolventen weltweit"
+      "title": "600+ Absolventen weltweit"
     },
     {
       "tag": "100% Abschlussquote",
-      "title": "Akkreditierter Ausbildungsweg"
+      "title": "Registrierte Schule"
     }
   ],
   "fr": [
@@ -1162,11 +1162,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "Noté 5.0★",
-      "title": "500+ Diplômés Internationaux"
+      "title": "600+ Diplômés Internationaux"
     },
     {
       "tag": "100% Réussite",
-      "title": "Parcours Accrédité"
+      "title": "École Enregistrée"
     }
   ],
   "es": [
@@ -1180,11 +1180,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "Calificación 5.0★",
-      "title": "500+ Graduados Globales"
+      "title": "600+ Graduados Globales"
     },
     {
       "tag": "100% Finalización",
-      "title": "Trayectoria Acreditada"
+      "title": "Escuela Registrada"
     }
   ],
   "it": [
@@ -1198,11 +1198,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "Valutato 5.0★",
-      "title": "500+ Diplomati nel Mondo"
+      "title": "600+ Diplomati nel Mondo"
     },
     {
       "tag": "100% Completamento",
-      "title": "Percorso Accreditato"
+      "title": "Scuola Registrata"
     }
   ],
   "ru": [
@@ -1216,11 +1216,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "Оценка 5.0★",
-      "title": "500+ Выпускников по всему миру"
+      "title": "600+ Выпускников по всему миру"
     },
     {
       "tag": "100% Успешное завершение",
-      "title": "Аккредитованный курс"
+      "title": "Зарегистрированная школа"
     }
   ],
   "id": [
@@ -1234,11 +1234,11 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "Rating 5.0★",
-      "title": "500+ Lulusan Global"
+      "title": "600+ Lulusan Global"
     },
     {
       "tag": "100% Kelulusan",
-      "title": "Jalur Terakreditasi"
+      "title": "Sekolah Terdaftar"
     }
   ],
   "ja": [
@@ -1256,7 +1256,7 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "修了率100%",
-      "title": "認定資格取得コース"
+      "title": "登録校"
     }
   ],
   "ko": [
@@ -1274,7 +1274,7 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "100% 이수율",
-      "title": "국제 공인 자격 과정"
+      "title": "등록 학교"
     }
   ],
   "zh": [
@@ -1292,7 +1292,7 @@ export const TRUST_BADGES_VARKALA: Record<string, TrustBadge[]> = {
     },
     {
       "tag": "100%结业率",
-      "title": "国际认证专业通道"
+      "title": "注册学校"
     }
   ]
 };
@@ -1322,8 +1322,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Core Focus",
     "f_batch": "Batch Size",
     "f_price": "Starting Price",
-    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
+    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
   },
   "nl": {
     "badge": "Programma Vergelijking",
@@ -1349,8 +1349,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Kernfocus",
     "f_batch": "Groepsgrootte",
     "f_price": "Vanaf-prijs",
-    "rowsRishikesh": [{"c100": "12 Dagen (11 Nachten)", "c200": "22 Dagen (21 Nachten)", "c300": "28 Dagen (27 Nachten)"}, {"c100": "Beginners & Zoekers", "c200": "Beginner tot Halfgevorderd", "c300": "Halfgevorderd tot Gevorderd"}, {"c100": "Geen (Open Geest)", "c200": "Regelmatige eigen beoefening", "c300": "200-Uurs Certificaat"}, {"c100": "Basis Certificaat", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Basis & Eigen Beoefening", "c200": "Lesvaardigheden & Anatomie", "c300": "Gevorderde Sequenties & Verdieping"}, {"c100": "Max. 8–10 Studenten", "c200": "Max. 8–10 Studenten", "c300": "Max. 8–10 Studenten"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Dagen (11 Nachten)", "c200": "28 Dagen (27 Nachten)", "c300": "28 Dagen (27 Nachten)"}, {"c100": "Beginners & Zoekers", "c200": "Beginner tot Halfgevorderd", "c300": "Halfgevorderd tot Gevorderd"}, {"c100": "Geen (Open Geest)", "c200": "Regelmatige eigen beoefening", "c300": "200-Uurs Certificaat"}, {"c100": "Basis Certificaat", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Basis & Eigen Beoefening", "c200": "Lesvaardigheden & Anatomie", "c300": "Gevorderde Sequenties & Verdieping"}, {"c100": "Max. 8–10 Studenten", "c200": "Max. 8–10 Studenten", "c300": "Max. 8–10 Studenten"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1.099 USD"}]
+    "rowsRishikesh": [{"c100": "12 Dagen (11 Nachten)", "c200": "22 Dagen (21 Nachten)", "c300": "28 Dagen (27 Nachten)"}, {"c100": "Beginners & Zoekers", "c200": "Beginner tot Halfgevorderd", "c300": "Halfgevorderd tot Gevorderd"}, {"c100": "Geen (Open Geest)", "c200": "Regelmatige eigen beoefening", "c300": "200-Uurs Certificaat"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Basis & Eigen Beoefening", "c200": "Lesvaardigheden & Anatomie", "c300": "Gevorderde Sequenties & Verdieping"}, {"c100": "Max. 8–10 Studenten", "c200": "Max. 8–10 Studenten", "c300": "Max. 8–10 Studenten"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Dagen (11 Nachten)", "c200": "28 Dagen (27 Nachten)", "c300": "28 Dagen (27 Nachten)"}, {"c100": "Beginners & Zoekers", "c200": "Beginner tot Halfgevorderd", "c300": "Halfgevorderd tot Gevorderd"}, {"c100": "Geen (Open Geest)", "c200": "Regelmatige eigen beoefening", "c300": "200-Uurs Certificaat"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Basis & Eigen Beoefening", "c200": "Lesvaardigheden & Anatomie", "c300": "Gevorderde Sequenties & Verdieping"}, {"c100": "Max. 8–10 Studenten", "c200": "Max. 8–10 Studenten", "c300": "Max. 8–10 Studenten"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1.099 USD"}]
   },
   "de": {
     "badge": "Programmvergleich",
@@ -1376,8 +1376,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Hauptfokus",
     "f_batch": "Gruppengröße",
     "f_price": "Startpreis",
-    "rowsRishikesh": [{"c100": "12 Tage (11 Nächte)", "c200": "22 Tage (21 Nächte)", "c300": "28 Tage (27 Nächte)"}, {"c100": "Anfänger & Suchende", "c200": "Anfänger bis Mittelstufe", "c300": "Mittelstufe bis Fortgeschritten"}, {"c100": "Keine (Offener Geist)", "c200": "Regelmäßige eigene Praxis", "c300": "200-Std. Zertifikat"}, {"c100": "Grundlagenzertifikat", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Grundlagen & Eigenpraxis", "c200": "Didaktik, Anatomie & Praxis", "c300": "Meisterkurs & Vertiefung"}, {"c100": "Max. 8–10 Schüler", "c200": "Max. 8–10 Schüler", "c300": "Max. 8–10 Schüler"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Tage (11 Nächte)", "c200": "28 Tage (27 Nächte)", "c300": "28 Tage (27 Nächte)"}, {"c100": "Anfänger & Suchende", "c200": "Anfänger bis Mittelstufe", "c300": "Mittelstufe bis Fortgeschritten"}, {"c100": "Keine (Offener Geist)", "c200": "Regelmäßige eigene Praxis", "c300": "200-Std. Zertifikat"}, {"c100": "Grundlagenzertifikat", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Grundlagen & Eigenpraxis", "c200": "Didaktik, Anatomie & Praxis", "c300": "Meisterkurs & Vertiefung"}, {"c100": "Max. 8–10 Schüler", "c200": "Max. 8–10 Schüler", "c300": "Max. 8–10 Schüler"}, {"c100": "599 $ USD", "c200": "999 $ USD", "c300": "1.099 $ USD"}]
+    "rowsRishikesh": [{"c100": "12 Tage (11 Nächte)", "c200": "22 Tage (21 Nächte)", "c300": "28 Tage (27 Nächte)"}, {"c100": "Anfänger & Suchende", "c200": "Anfänger bis Mittelstufe", "c300": "Mittelstufe bis Fortgeschritten"}, {"c100": "Keine (Offener Geist)", "c200": "Regelmäßige eigene Praxis", "c300": "200-Std. Zertifikat"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Grundlagen & Eigenpraxis", "c200": "Didaktik, Anatomie & Praxis", "c300": "Meisterkurs & Vertiefung"}, {"c100": "Max. 8–10 Schüler", "c200": "Max. 8–10 Schüler", "c300": "Max. 8–10 Schüler"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Tage (11 Nächte)", "c200": "28 Tage (27 Nächte)", "c300": "28 Tage (27 Nächte)"}, {"c100": "Anfänger & Suchende", "c200": "Anfänger bis Mittelstufe", "c300": "Mittelstufe bis Fortgeschritten"}, {"c100": "Keine (Offener Geist)", "c200": "Regelmäßige eigene Praxis", "c300": "200-Std. Zertifikat"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Grundlagen & Eigenpraxis", "c200": "Didaktik, Anatomie & Praxis", "c300": "Meisterkurs & Vertiefung"}, {"c100": "Max. 8–10 Schüler", "c200": "Max. 8–10 Schüler", "c300": "Max. 8–10 Schüler"}, {"c100": "599 $ USD", "c200": "999 $ USD", "c300": "1.099 $ USD"}]
   },
   "fr": {
     "badge": "Comparatif des Programmes",
@@ -1403,8 +1403,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Objectif Principal",
     "f_batch": "Taille du Groupe",
     "f_price": "Tarif à partir de",
-    "rowsRishikesh": [{"c100": "12 Jours (11 Nuits)", "c200": "22 Jours (21 Nuits)", "c300": "28 Jours (27 Nuits)"}, {"c100": "Débutants & Passionnés", "c200": "Débutant à Intermédiaire", "c300": "Intermédiaire à Avancé"}, {"c100": "Aucun (Esprit Ouvert)", "c200": "Pratique personnelle régulière", "c300": "Certification 200 Heures"}, {"c100": "Certificat d'Immersion", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Bases & Pratique Personnelle", "c200": "Pédagogie & Anatomie", "c300": "Séquençage Avancé & Maîtrise"}, {"c100": "8–10 Élèves Max", "c200": "8–10 Élèves Max", "c300": "8–10 Élèves Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Jours (11 Nuits)", "c200": "28 Jours (27 Nuits)", "c300": "28 Jours (27 Nuits)"}, {"c100": "Débutants & Passionnés", "c200": "Débutant à Intermédiaire", "c300": "Intermédiaire à Avancé"}, {"c100": "Aucun (Esprit Ouvert)", "c200": "Pratique personnelle régulière", "c300": "Certification 200 Heures"}, {"c100": "Certificat d'Immersion", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Bases & Pratique Personnelle", "c200": "Pédagogie & Anatomie", "c300": "Séquençage Avancé & Maîtrise"}, {"c100": "8–10 Élèves Max", "c200": "8–10 Élèves Max", "c300": "8–10 Élèves Max"}, {"c100": "599 $ USD", "c200": "999 $ USD", "c300": "1 099 $ USD"}]
+    "rowsRishikesh": [{"c100": "12 Jours (11 Nuits)", "c200": "22 Jours (21 Nuits)", "c300": "28 Jours (27 Nuits)"}, {"c100": "Débutants & Passionnés", "c200": "Débutant à Intermédiaire", "c300": "Intermédiaire à Avancé"}, {"c100": "Aucun (Esprit Ouvert)", "c200": "Pratique personnelle régulière", "c300": "Certification 200 Heures"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Bases & Pratique Personnelle", "c200": "Pédagogie & Anatomie", "c300": "Séquençage Avancé & Maîtrise"}, {"c100": "8–10 Élèves Max", "c200": "8–10 Élèves Max", "c300": "8–10 Élèves Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Jours (11 Nuits)", "c200": "28 Jours (27 Nuits)", "c300": "28 Jours (27 Nuits)"}, {"c100": "Débutants & Passionnés", "c200": "Débutant à Intermédiaire", "c300": "Intermédiaire à Avancé"}, {"c100": "Aucun (Esprit Ouvert)", "c200": "Pratique personnelle régulière", "c300": "Certification 200 Heures"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Bases & Pratique Personnelle", "c200": "Pédagogie & Anatomie", "c300": "Séquençage Avancé & Maîtrise"}, {"c100": "8–10 Élèves Max", "c200": "8–10 Élèves Max", "c300": "8–10 Élèves Max"}, {"c100": "599 $ USD", "c200": "999 $ USD", "c300": "1 099 $ USD"}]
   },
   "es": {
     "badge": "Comparación de Programas",
@@ -1430,8 +1430,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Enfoque Principal",
     "f_batch": "Tamaño del Grupo",
     "f_price": "Precio desde",
-    "rowsRishikesh": [{"c100": "12 Días (11 Noches)", "c200": "22 Días (21 Noches)", "c300": "28 Días (27 Noches)"}, {"c100": "Principiantes y Buscadores", "c200": "Principiante a Intermedio", "c300": "Intermedio a Avanzado"}, {"c100": "Ninguno (Mente Abierta)", "c200": "Práctica personal regular", "c300": "Certificación de 200 Horas"}, {"c100": "Certificado de Inmersión", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Fundamentos y Autopráctica", "c200": "Habilidades Pedagógicas y Anatomía", "c300": "Secuenciación Avanzada y Maestría"}, {"c100": "Máx. 8–10 Alumnos", "c200": "Máx. 8–10 Alumnos", "c300": "Máx. 8–10 Alumnos"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Días (11 Noches)", "c200": "28 Días (27 Noches)", "c300": "28 Días (27 Noches)"}, {"c100": "Principiantes y Buscadores", "c200": "Principiante a Intermedio", "c300": "Intermedio a Avanzado"}, {"c100": "Ninguno (Mente Abierta)", "c200": "Práctica personal regular", "c300": "Certificación de 200 Horas"}, {"c100": "Certificado de Inmersión", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Fundamentos y Autopráctica", "c200": "Habilidades Pedagógicas y Anatomía", "c300": "Secuenciación Avanzada y Maestría"}, {"c100": "Máx. 8–10 Alumnos", "c200": "Máx. 8–10 Alumnos", "c300": "Máx. 8–10 Alumnos"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1.099 USD"}]
+    "rowsRishikesh": [{"c100": "12 Días (11 Noches)", "c200": "22 Días (21 Noches)", "c300": "28 Días (27 Noches)"}, {"c100": "Principiantes y Buscadores", "c200": "Principiante a Intermedio", "c300": "Intermedio a Avanzado"}, {"c100": "Ninguno (Mente Abierta)", "c200": "Práctica personal regular", "c300": "Certificación de 200 Horas"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Fundamentos y Autopráctica", "c200": "Habilidades Pedagógicas y Anatomía", "c300": "Secuenciación Avanzada y Maestría"}, {"c100": "Máx. 8–10 Alumnos", "c200": "Máx. 8–10 Alumnos", "c300": "Máx. 8–10 Alumnos"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Días (11 Noches)", "c200": "28 Días (27 Noches)", "c300": "28 Días (27 Noches)"}, {"c100": "Principiantes y Buscadores", "c200": "Principiante a Intermedio", "c300": "Intermedio a Avanzado"}, {"c100": "Ninguno (Mente Abierta)", "c200": "Práctica personal regular", "c300": "Certificación de 200 Horas"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Fundamentos y Autopráctica", "c200": "Habilidades Pedagógicas y Anatomía", "c300": "Secuenciación Avanzada y Maestría"}, {"c100": "Máx. 8–10 Alumnos", "c200": "Máx. 8–10 Alumnos", "c300": "Máx. 8–10 Alumnos"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1.099 USD"}]
   },
   "it": {
     "badge": "Confronto dei Programmi",
@@ -1457,8 +1457,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Focus Principale",
     "f_batch": "Dimensione del Gruppo",
     "f_price": "Prezzo a partire da",
-    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
+    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
   },
   "ru": {
     "badge": "Сравнение программ",
@@ -1484,8 +1484,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Ключевой фокус",
     "f_batch": "Размер группы",
     "f_price": "Стоимость от",
-    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
+    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
   },
   "id": {
     "badge": "Perbandingan Program",
@@ -1511,8 +1511,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "Fokus Utama",
     "f_batch": "Ukuran Grup",
     "f_price": "Mulai dari",
-    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
+    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
   },
   "ja": {
     "badge": "プログラム比較",
@@ -1538,8 +1538,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "学習の重点",
     "f_batch": "定員",
     "f_price": "最低受講料",
-    "rowsRishikesh": [{"c100": "12日間（11泊）", "c200": "22日間（21泊）", "c300": "28日間（27泊）"}, {"c100": "初級者・ヨガ探求者", "c200": "初級〜中級者", "c300": "中級〜上級者"}, {"c100": "不問（素直な探求心）", "c200": "定期的な自主練習", "c300": "200時間修了資格"}, {"c100": "基礎修了証", "c200": "全米ヨガアライアンス RYT 200", "c300": "全米ヨガアライアンス RYT 500"}, {"c100": "基礎知識と自己鍛錬", "c200": "指導法・解剖学・アライメント", "c300": "高度なシークエンスと指導の極意"}, {"c100": "8〜10名の少人数制", "c200": "8〜10名の少人数制", "c300": "8〜10名の少人数制"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12日間（11泊）", "c200": "28日間（27泊）", "c300": "28日間（27泊）"}, {"c100": "初級者・ヨガ探求者", "c200": "初級〜中級者", "c300": "中級〜上級者"}, {"c100": "不問（素直な探求心）", "c200": "定期的な自主練習", "c300": "200時間修了資格"}, {"c100": "基礎修了証", "c200": "全米ヨガアライアンス RYT 200", "c300": "全米ヨガアライアンス RYT 500"}, {"c100": "基礎知識と自己鍛錬", "c200": "指導法・解剖学・アライメント", "c300": "高度なシークエンスと指導の極意"}, {"c100": "8〜10名の少人数制", "c200": "8〜10名の少人数制", "c300": "8〜10名の少人数制"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
+    "rowsRishikesh": [{"c100": "12日間（11泊）", "c200": "22日間（21泊）", "c300": "28日間（27泊）"}, {"c100": "初級者・ヨガ探求者", "c200": "初級〜中級者", "c300": "中級〜上級者"}, {"c100": "不問（素直な探求心）", "c200": "定期的な自主練習", "c300": "200時間修了資格"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "全米ヨガアライアンス RYT 200", "c300": "全米ヨガアライアンス RYT 500"}, {"c100": "基礎知識と自己鍛錬", "c200": "指導法・解剖学・アライメント", "c300": "高度なシークエンスと指導の極意"}, {"c100": "8〜10名の少人数制", "c200": "8〜10名の少人数制", "c300": "8〜10名の少人数制"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12日間（11泊）", "c200": "28日間（27泊）", "c300": "28日間（27泊）"}, {"c100": "初級者・ヨガ探求者", "c200": "初級〜中級者", "c300": "中級〜上級者"}, {"c100": "不問（素直な探求心）", "c200": "定期的な自主練習", "c300": "200時間修了資格"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "全米ヨガアライアンス RYT 200", "c300": "全米ヨガアライアンス RYT 500"}, {"c100": "基礎知識と自己鍛錬", "c200": "指導法・解剖学・アライメント", "c300": "高度なシークエンスと指導の極意"}, {"c100": "8〜10名の少人数制", "c200": "8〜10名の少人数制", "c300": "8〜10名の少人数制"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
   },
   "ko": {
     "badge": "프로그램 비교",
@@ -1565,8 +1565,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "핵심 커리큘럼",
     "f_batch": "정원",
     "f_price": "시작 가격",
-    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
+    "rowsRishikesh": [{"c100": "12 Days (11 Nights)", "c200": "22 Days (21 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12 Days (11 Nights)", "c200": "28 Days (27 Nights)", "c300": "28 Days (27 Nights)"}, {"c100": "Beginners & Seekers", "c200": "Beginner to Intermediate", "c300": "Intermediate to Advanced"}, {"c100": "None (Open Mind)", "c200": "Consistent Self-Practice", "c300": "200-Hour Certification"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "Yoga Alliance RYT 200", "c300": "Yoga Alliance RYT 500"}, {"c100": "Foundations & Self-Practice", "c200": "Teaching Skills & Anatomy", "c300": "Advanced Sequencing & Mastery"}, {"c100": "8–10 Students Max", "c200": "8–10 Students Max", "c300": "8–10 Students Max"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
   },
   "zh": {
     "badge": "课程对比",
@@ -1592,8 +1592,8 @@ export const COMPARE_COURSES_UI: Record<string, CompareCoursesUIData> = {
     "f_focus": "核心重点",
     "f_batch": "班级规模",
     "f_price": "起步学费",
-    "rowsRishikesh": [{"c100": "12天（11晚）", "c200": "22天（21晚）", "c300": "28天（27晚）"}, {"c100": "初学者与灵性探索者", "c200": "初级至中级修习者", "c300": "中级至资深导师"}, {"c100": "无需先修（持开放心态）", "c200": "规律的自我修习习惯", "c300": "具备200小时认证资质"}, {"c100": "基础沉浸修学证书", "c200": "全美瑜伽联盟 RYT 200", "c300": "全美瑜伽联盟 RYT 500"}, {"c100": "基础体式与自我修行", "c200": "教学技能与应用解剖学", "c300": "高阶体式编排与大师之道"}, {"c100": "8–10人小班授课", "c200": "8–10人小班授课", "c300": "8–10人小班授课"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
-    "rowsVarkala": [{"c100": "12天（11晚）", "c200": "28天（27晚）", "c300": "28天（27晚）"}, {"c100": "初学者与灵性探索者", "c200": "初级至中级修习者", "c300": "中级至资深导师"}, {"c100": "无需先修（持开放心态）", "c200": "规律的自我修习习惯", "c300": "具备200小时认证资质"}, {"c100": "基础沉浸修学证书", "c200": "全美瑜伽联盟 RYT 200", "c300": "全美瑜伽联盟 RYT 500"}, {"c100": "基础体式与自我修行", "c200": "教学技能与应用解剖学", "c300": "高阶体式编排与大师之道"}, {"c100": "8–10人小班授课", "c200": "8–10人小班授课", "c300": "8–10人小班授课"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
+    "rowsRishikesh": [{"c100": "12天（11晚）", "c200": "22天（21晚）", "c300": "28天（27晚）"}, {"c100": "初学者与灵性探索者", "c200": "初级至中级修习者", "c300": "中级至资深导师"}, {"c100": "无需先修（持开放心态）", "c200": "规律的自我修习习惯", "c300": "具备200小时认证资质"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "全美瑜伽联盟 RYT 200", "c300": "全美瑜伽联盟 RYT 500"}, {"c100": "基础体式与自我修行", "c200": "教学技能与应用解剖学", "c300": "高阶体式编排与大师之道"}, {"c100": "8–10人小班授课", "c200": "8–10人小班授课", "c300": "8–10人小班授课"}, {"c100": "€900", "c200": "€1,550 (Shared) / €2,000 (Private)", "c300": "€1,800 (Shared) / €2,800 (Private)"}],
+    "rowsVarkala": [{"c100": "12天（11晚）", "c200": "28天（27晚）", "c300": "28天（27晚）"}, {"c100": "初学者与灵性探索者", "c200": "初级至中级修习者", "c300": "中级至资深导师"}, {"c100": "无需先修（持开放心态）", "c200": "规律的自我修习习惯", "c300": "具备200小时认证资质"}, {"c100": "YogaGarhi Foundation Certificate", "c200": "全美瑜伽联盟 RYT 200", "c300": "全美瑜伽联盟 RYT 500"}, {"c100": "基础体式与自我修行", "c200": "教学技能与应用解剖学", "c300": "高阶体式编排与大师之道"}, {"c100": "8–10人小班授课", "c200": "8–10人小班授课", "c300": "8–10人小班授课"}, {"c100": "$599 USD", "c200": "$999 USD", "c300": "$1,099 USD"}]
   }
 };
 
@@ -1601,7 +1601,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "en": {
     "badge": "Continue Your Growth",
     "title": "Explore More Yoga Teacher Training Courses",
-    "subtitle": "Discover our full spectrum of Yoga Alliance accredited trainings across Rishikesh and Bali.",
+    "subtitle": "Discover our full spectrum of Yoga Alliance registered trainings across Rishikesh and Bali.",
     "exploreCourse": "Explore Course",
     "courses": {
       "100-rishikesh": {
@@ -1614,7 +1614,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "200 Hour Yoga Teacher Training in Rishikesh",
             "duration": "22 Days (21 Nights)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "Internationally accredited flagship teacher training. Master multi-style asana, anatomy, philosophy, and alignment in an 8–10 student batch."
+            "description": "Yoga Alliance registered flagship teacher training. Master multi-style asana, anatomy, philosophy, and alignment in an 8–10 student batch."
       },
       "300-rishikesh": {
             "title": "300 Hour Yoga Teacher Training in Rishikesh",
@@ -1651,7 +1651,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "nl": {
     "badge": "Blijf Jezelf Ontwikkelen",
     "title": "Ontdek Meer Yogadocentenopleidingen",
-    "subtitle": "Ontdek ons volledige aanbod van Yoga Alliance geaccrediteerde opleidingen in Rishikesh en Bali.",
+    "subtitle": "Ontdek ons volledige aanbod van Yoga Alliance geregistreerde opleidingen in Rishikesh en Bali.",
     "exploreCourse": "Bekijk Opleiding",
     "courses": {
       "100-rishikesh": {
@@ -1701,7 +1701,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "de": {
     "badge": "Wachsen Sie Weiter",
     "title": "Entdecken Sie Weitere Yogalehrer-Ausbildungen",
-    "subtitle": "Entdecken Sie unser gesamtes Angebot an Yoga Alliance akkreditierten Ausbildungen in Rishikesh und auf Bali.",
+    "subtitle": "Entdecken Sie unser gesamtes Angebot an Yoga Alliance registrierten Ausbildungen in Rishikesh und auf Bali.",
     "exploreCourse": "Kurs Entdecken",
     "courses": {
       "100-rishikesh": {
@@ -1714,7 +1714,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "200-Stunden Yogalehrer-Ausbildung in Rishikesh",
             "duration": "22 Tage (21 Nächte)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "International akkreditierte Flaggschiff-Ausbildung. Meistern Sie Multi-Style Asana, Anatomie, Philosophie und Alignment in Gruppen von 8–10 Schülern."
+            "description": "Bei der Yoga Alliance registrierte Flaggschiff-Ausbildung. Meistern Sie Multi-Style Asana, Anatomie, Philosophie und Alignment in Gruppen von 8–10 Schülern."
       },
       "300-rishikesh": {
             "title": "300-Stunden Yogalehrer-Ausbildung in Rishikesh",
@@ -1751,7 +1751,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "fr": {
     "badge": "Poursuivez Votre Évolution",
     "title": "Découvrez Nos Autres Formations de Professeur de Yoga",
-    "subtitle": "Découvrez notre éventail complet de formations certifiées Yoga Alliance à Rishikesh et Bali.",
+    "subtitle": "Découvrez notre éventail complet de formations enregistrées auprès de Yoga Alliance à Rishikesh et Bali.",
     "exploreCourse": "Explorer la Formation",
     "courses": {
       "100-rishikesh": {
@@ -1764,7 +1764,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "Formation de Professeur de Yoga 200 Heures à Rishikesh",
             "duration": "22 Jours (21 Nuits)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "Formation phare accréditée internationalement. Maîtrisez les asanas multi-styles, l'anatomie, la philosophie et l'alignement en groupe de 8 à 10 élèves."
+            "description": "Formation phare enregistrée auprès de Yoga Alliance. Maîtrisez les asanas multi-styles, l'anatomie, la philosophie et l'alignement en groupe de 8 à 10 élèves."
       },
       "300-rishikesh": {
             "title": "Formation de Professeur de Yoga 300 Heures à Rishikesh",
@@ -1801,7 +1801,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "es": {
     "badge": "Continúa Tu Crecimiento",
     "title": "Descubre Más Formaciones de Profesores de Yoga",
-    "subtitle": "Descubre nuestra oferta completa de cursos acreditados por Yoga Alliance en Rishikesh y Bali.",
+    "subtitle": "Descubre nuestra oferta completa de cursos registrados en Yoga Alliance en Rishikesh y Bali.",
     "exploreCourse": "Explorar Formación",
     "courses": {
       "100-rishikesh": {
@@ -1838,7 +1838,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "Formación de Profesores de Yoga 200 Horas en Varkala",
             "duration": "28 Días (27 Noches)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "Completa formación certificada por Yoga Alliance sobre los tranquilos acantilados rojos de Varkala frente al mar Arábigo."
+            "description": "Completa formación registrada en Yoga Alliance sobre los tranquilos acantilados rojos de Varkala frente al mar Arábigo."
       },
       "300-varkala": {
             "title": "Formación de Profesores de Yoga 300 Horas en Varkala",
@@ -1851,7 +1851,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "it": {
     "badge": "Continua a Crescere",
     "title": "Esplora Altri Corsi per Insegnanti di Yoga",
-    "subtitle": "Scopri la nostra gamma completa di corsi accreditati Yoga Alliance a Rishikesh e Bali.",
+    "subtitle": "Scopri la nostra gamma completa di corsi registrati presso Yoga Alliance a Rishikesh e Bali.",
     "exploreCourse": "Scopri il Corso",
     "courses": {
       "100-rishikesh": {
@@ -1864,7 +1864,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "Corso Formazione Insegnanti Yoga 200 Ore a Rishikesh",
             "duration": "22 Giorni (21 Notti)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "Formazione di riferimento accreditata a livello globale. Apprendi asana multi-stile, anatomia, filosofia e allineamento in classi di 8–10 allievi."
+            "description": "Formazione di riferimento registrata presso Yoga Alliance. Apprendi asana multi-stile, anatomia, filosofia e allineamento in classi di 8–10 allievi."
       },
       "300-rishikesh": {
             "title": "Corso Formazione Insegnanti Yoga 300 Ore a Rishikesh",
@@ -1901,7 +1901,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "ru": {
     "badge": "Продолжайте развиваться",
     "title": "Другие курсы подготовки преподавателей йоги",
-    "subtitle": "Ознакомьтесь со всеми сертифицированными курсами Yoga Alliance в Ришикеше и на Бали.",
+    "subtitle": "Ознакомьтесь со всеми зарегистрированными в Yoga Alliance курсами в Ришикеше и на Бали.",
     "exploreCourse": "Узнать подробнее",
     "courses": {
       "100-rishikesh": {
@@ -1938,7 +1938,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "Курс Подготовки Преподавателей Йоги 200 Часов в Варкале",
             "duration": "28 Дней (27 Ночей)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "Полный сертифицированный курс Yoga Alliance на живописных красных утесах Варкалы с видом на Аравийское море."
+            "description": "Полный зарегистрированный в Yoga Alliance курс на живописных красных утесах Варкалы с видом на Аравийское море."
       },
       "300-varkala": {
             "title": "Курс Подготовки Преподавателей Йоги 300 Часов в Варкале",
@@ -1951,7 +1951,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "id": {
     "badge": "Lanjutkan Pertumbuhan Anda",
     "title": "Jelajahi Lebih Banyak Kursus Guru Yoga",
-    "subtitle": "Temukan seluruh spektrum pelatihan terakreditasi Yoga Alliance kami di Rishikesh dan Bali.",
+    "subtitle": "Temukan seluruh spektrum pelatihan terdaftar Yoga Alliance kami di Rishikesh dan Bali.",
     "exploreCourse": "Jelajahi Kursus",
     "courses": {
       "100-rishikesh": {
@@ -1964,7 +1964,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "Pelatihan Guru Yoga 200 Jam di Rishikesh",
             "duration": "22 Hari (21 Malam)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "Pelatihan guru unggulan terakreditasi internasional. Kuasai asana multi-gaya, anatomi, filosofi, dan penyelarasan dalam kelompok 8–10 siswa."
+            "description": "Pelatihan guru unggulan terdaftar Yoga Alliance. Kuasai asana multi-gaya, anatomi, filosofi, dan penyelarasan dalam kelompok 8–10 siswa."
       },
       "300-rishikesh": {
             "title": "Pelatihan Guru Yoga 300 Jam di Rishikesh",
@@ -2001,7 +2001,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "ja": {
     "badge": "さらなる成長へ",
     "title": "その他のヨガ指導者養成コースを探す",
-    "subtitle": "リシケシとバリ島で開催される全米ヨガアライアンス認定コースの全ラインナップをご覧ください。",
+    "subtitle": "リシケシとバリ島で開催される全米ヨガアライアンス登録コースの全ラインナップをご覧ください。",
     "exploreCourse": "コースを見る",
     "courses": {
       "100-rishikesh": {
@@ -2051,7 +2051,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "ko": {
     "badge": "배움을 이어가세요",
     "title": "더 많은 요가 지도자 과정 둘러보기",
-    "subtitle": "리시케시와 발리에서 열리는 전미 요가 얼라이언스 공인 과정들을 만나보세요.",
+    "subtitle": "리시케시와 발리에서 열리는 전미 요가 얼라이언스 등록 과정들을 만나보세요.",
     "exploreCourse": "과정 살펴보기",
     "courses": {
       "100-rishikesh": {
@@ -2064,7 +2064,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "리시케시 200시간 요가 지도자 과정",
             "duration": "22일 (21박)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "국제 공인 플래그십 코스. 8~10명 소수정예로 멀티 스타일 아사나, 해부학, 요가 철학, 정렬법을 완벽히 마스터합니다."
+            "description": "요가 얼라이언스 등록 플래그십 코스. 8~10명 소수정예로 멀티 스타일 아사나, 해부학, 요가 철학, 정렬법을 완벽히 마스터합니다."
       },
       "300-rishikesh": {
             "title": "리시케시 300시간 요가 지도자 과정",
@@ -2088,7 +2088,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "바르칼라 200시간 요가 지도자 과정",
             "duration": "28일 (27박)",
             "certification": "Yoga Alliance RYT 200",
-            "description": "아라비아해를 굽어보는 바르칼라의 붉은 절벽 위에서 펼쳐지는 종합 요가 얼라이언스 공인 강사 코스."
+            "description": "아라비아해를 굽어보는 바르칼라의 붉은 절벽 위에서 펼쳐지는 종합 요가 얼라이언스 등록 강사 코스."
       },
       "300-varkala": {
             "title": "바르칼라 300시간 요가 지도자 과정",
@@ -2101,7 +2101,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
   "zh": {
     "badge": "持续深造进阶",
     "title": "探索更多瑜伽教师培训课程",
-    "subtitle": "探索我们在瑞诗凯诗与巴厘岛开设的全方位瑜伽联盟认证教师培训课程。",
+    "subtitle": "探索我们在瑞诗凯诗与巴厘岛开设的全方位瑜伽联盟注册教师培训课程。",
     "exploreCourse": "了解课程",
     "courses": {
       "100-rishikesh": {
@@ -2114,7 +2114,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "瑞诗凯诗 200小时 瑜伽导师培训班",
             "duration": "22天 (21晚)",
             "certification": "全美瑜伽联盟 RYT 200",
-            "description": "国际权威旗舰师资认证。在8–10人小班教学中全面掌握多流派体式、运动解剖、哲学与精准正位。"
+            "description": "Yoga Alliance 注册的旗舰师资培训。在8–10人小班教学中全面掌握多流派体式、运动解剖、哲学与精准正位。"
       },
       "300-rishikesh": {
             "title": "瑞诗凯诗 300小时 瑜伽导师培训班",
@@ -2138,7 +2138,7 @@ export const EXPLORE_MORE_COURSES_UI: Record<string, ExploreMoreCoursesUIData> =
             "title": "瓦卡拉 200小时 瑜伽导师培训班",
             "duration": "28天 (27晚)",
             "certification": "全美瑜伽联盟 RYT 200",
-            "description": "在俯瞰阿拉伯海的瓦卡拉宁静红砂岩悬崖之上，研习全美瑜伽联盟官方认证全科师资班。"
+            "description": "在俯瞰阿拉伯海的瓦卡拉宁静红砂岩悬崖之上，研习全美瑜伽联盟官方注册全科师资班。"
       },
       "300-varkala": {
             "title": "瓦卡拉 300小时 瑜伽导师培训班",
@@ -3084,7 +3084,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "YogaGarhi {loc} Gallery",
     "galleryDesc": "Glimpses of life inside our peaceful {loc} sanctuary, lush tropical pools, and spiritual workshops.",
     "teacherTrainingTitle": "Looking to Become a Certified Yoga Teacher in {loc}?",
-    "teacherTrainingDesc": "Explore our internationally accredited Yoga Alliance teacher training immersions in {loc}."
+    "teacherTrainingDesc": "Explore our Yoga Alliance registered teacher training immersions in {loc}."
   },
   "nl": {
     "howToArriveTitle": "Routebeschrijving naar YogaGarhi {loc}",
@@ -3093,7 +3093,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "Foto-impressie YogaGarhi {loc}",
     "galleryDesc": "Een impressie van onze vredige ashram in {loc}, weelderige zwembaden en spirituele workshops.",
     "teacherTrainingTitle": "Wil je een gecertificeerd yogadocent worden in {loc}?",
-    "teacherTrainingDesc": "Verdiep je beoefening met onze Yoga Alliance gecertificeerde opleidingen (100, 200 en 300 uur) in {loc}."
+    "teacherTrainingDesc": "Verdiep je beoefening met onze Yoga Alliance geregistreerde opleidingen (100, 200 en 300 uur) in {loc}."
   },
   "de": {
     "howToArriveTitle": "Anreise zu YogaGarhi {loc}",
@@ -3102,7 +3102,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "Bildergalerie YogaGarhi {loc}",
     "galleryDesc": "Einblicke in das Leben in unserem friedvollen Ashram in {loc}, die tropischen Pools und spirituellen Workshops.",
     "teacherTrainingTitle": "Möchten Sie zertifizierter Yogalehrer in {loc} werden?",
-    "teacherTrainingDesc": "Vertiefen Sie Ihre Praxis mit unseren Yoga Alliance zertifizierten Ausbildungen (100, 200 und 300 Stunden) in {loc}."
+    "teacherTrainingDesc": "Vertiefen Sie Ihre Praxis mit unseren Yoga Alliance registrierten Ausbildungen (100, 200 und 300 Stunden) in {loc}."
   },
   "fr": {
     "howToArriveTitle": "Comment Arriver à YogaGarhi {loc}",
@@ -3120,7 +3120,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "Galería YogaGarhi {loc}",
     "galleryDesc": "Imágenes de la vida en nuestro sereno santuario en {loc}, piscinas tropicales y talleres espirituales.",
     "teacherTrainingTitle": "¿Deseas Convertirte en Profesor de Yoga Certificado en {loc}?",
-    "teacherTrainingDesc": "Profundiza en tu práctica con nuestras formaciones acreditadas por Yoga Alliance en {loc}."
+    "teacherTrainingDesc": "Profundiza en tu práctica con nuestras formaciones registradas en Yoga Alliance en {loc}."
   },
   "it": {
     "howToArriveTitle": "Come Arrivare a YogaGarhi {loc}",
@@ -3129,7 +3129,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "Galleria YogaGarhi {loc}",
     "galleryDesc": "Uno sguardo alla vita nel nostro rifugio di pace a {loc}, tra piscine immerse nel verde e workshop spirituali.",
     "teacherTrainingTitle": "Vuoi Diventare un Insegnante di Yoga Certificato a {loc}?",
-    "teacherTrainingDesc": "Approfondisci la tua pratica con i nostri percorsi per insegnanti accreditati Yoga Alliance a {loc}."
+    "teacherTrainingDesc": "Approfondisci la tua pratica con i nostri percorsi per insegnanti registrati presso Yoga Alliance a {loc}."
   },
   "ru": {
     "howToArriveTitle": "Как добраться до YogaGarhi в {loc}",
@@ -3138,7 +3138,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "Фотогалерея YogaGarhi в {loc}",
     "galleryDesc": "Взгляните на жизнь в нашем умиротворенном ашраме в {loc}, тропические бассейны и духовные практики.",
     "teacherTrainingTitle": "Хотите стать сертифицированным преподавателем йоги в {loc}?",
-    "teacherTrainingDesc": "Углубите свою практику на наших курсах подготовки учителей, аккредитованных Yoga Alliance, в {loc}."
+    "teacherTrainingDesc": "Углубите свою практику на наших курсах подготовки учителей, зарегистрированных в Yoga Alliance, в {loc}."
   },
   "id": {
     "howToArriveTitle": "Cara Menuju YogaGarhi {loc}",
@@ -3147,7 +3147,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "Galeri Foto YogaGarhi {loc}",
     "galleryDesc": "Sekilas kehidupan di dalam sanctuary damai kami di {loc}, kolam tropis yang asri, dan lokakarya spiritual.",
     "teacherTrainingTitle": "Ingin Menjadi Guru Yoga Bersertifikat di {loc}?",
-    "teacherTrainingDesc": "Tingkatkan latihan Anda dengan pelatihan guru bersertifikat Yoga Alliance kami di {loc}."
+    "teacherTrainingDesc": "Tingkatkan latihan Anda dengan pelatihan guru terdaftar Yoga Alliance kami di {loc}."
   },
   "ja": {
     "howToArriveTitle": "YogaGarhi {loc}校へのアクセス",
@@ -3156,7 +3156,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "YogaGarhi {loc}校 フォトギャラリー",
     "galleryDesc": "{loc}の静寂なアシュラムでの生活、緑豊かなプール、スピリチュアルなワークショップの様子をご覧ください。",
     "teacherTrainingTitle": "{loc}で全米ヨガアライアンス認定指導者を目指しませんか？",
-    "teacherTrainingDesc": "{loc}で開催される国際公認の全米ヨガアライアンス認定コースで学びを深めましょう。"
+    "teacherTrainingDesc": "{loc}で開催される全米ヨガアライアンス登録コースで学びを深めましょう。"
   },
   "ko": {
     "howToArriveTitle": "YogaGarhi {loc} 오시는 길",
@@ -3165,7 +3165,7 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "YogaGarhi {loc} 갤러리",
     "galleryDesc": "{loc}의 평화로운 아슈람 힐링 공간, 열대 수영장, 깊이 있는 영적 워크숍 풍경을 미리 만나보세요.",
     "teacherTrainingTitle": "{loc}에서 국제 공인 요가 지도자가 되고 싶으신가요?",
-    "teacherTrainingDesc": "{loc}에서 열리는 전미 요가 얼라이언스 공인 교사 양성 과정으로 배움을 확장하세요."
+    "teacherTrainingDesc": "{loc}에서 열리는 전미 요가 얼라이언스 등록 교사 양성 과정으로 배움을 확장하세요."
   },
   "zh": {
     "howToArriveTitle": "如何抵达YogaGarhi {loc}修道院",
@@ -3174,6 +3174,6 @@ export const RETREAT_EXTRA_UI: Record<string, RetreatExtraUIData> = {
     "galleryTitle": "YogaGarhi {loc} 实景相册",
     "galleryDesc": "领略我们在{loc}静谧修道院的日常修习、热带泳池庭院与灵性工作坊的温馨点滴。",
     "teacherTrainingTitle": "渴望在{loc}成为国际认证的专业瑜伽导师吗？",
-    "teacherTrainingDesc": "探索我们在{loc}开设的经由全美瑜伽联盟权威认证的专业教师培训项目。"
+    "teacherTrainingDesc": "探索我们在{loc}开设的在全美瑜伽联盟注册的专业教师培训项目。"
   }
 };

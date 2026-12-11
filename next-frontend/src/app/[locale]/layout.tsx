@@ -58,12 +58,12 @@ export async function generateMetadata({
       languages: isReviewed ? getReviewedHreflang("") : undefined,
     },
     description:
-      tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs at YogaGarhi."),
+      tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance registered programs at YogaGarhi."),
     keywords: [
       tx("meta", "yoga teacher training Bali"),
       tx("meta", "YTTC Ubud"),
       tx("meta", "200 hour yoga certification"),
-      tx("meta", "yoga alliance certified"),
+      tx("meta", "yoga alliance registered"),
       tx("meta", "yoga retreat Bali"),
       tx("meta", "yoga school Indonesia"),
       "RYT 200",
@@ -98,7 +98,7 @@ export async function generateMetadata({
       siteName: "YogaGarhi",
       title: tx("meta", "YogaGarhi - Yoga Teacher Training in Bali, Ubud"),
       description:
-        tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs at YogaGarhi."),
+        tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance registered programs at YogaGarhi."),
       images: [
         {
           url: "https://www.yogagarhi.com/og-image.jpg",
@@ -112,7 +112,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: tx("meta", "YogaGarhi - Yoga Teacher Training in Bali, Ubud"),
       description:
-        tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs."),
+        tx("meta", "Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance registered programs."),
       images: ["https://www.yogagarhi.com/og-image.jpg"],
       creator: "@YogaGarhi",
       site: "@YogaGarhi",
@@ -217,7 +217,7 @@ export default async function LocaleLayout({
                   "url": "https://www.yogagarhi.com",
                   "logo": "https://www.yogagarhi.com/yogagarhi-logo-hd-preview.png",
                   "image": "https://www.yogagarhi.com/og-image.jpg",
-                  "description": tx("jsonld", "Yoga Alliance certified 100, 200 & 300 Hour Yoga Teacher Training school and spiritual ashram in Gianyar Bali, Rishikesh & Varkala Kerala India."),
+                  "description": tx("jsonld", "Yoga Alliance registered 100, 200 & 300 Hour Yoga Teacher Training school and spiritual ashram in Gianyar Bali, Rishikesh & Varkala Kerala India."),
                   "telephone": "+91-7895350563",
                   "email": "yogagarhi@gmail.com",
                   "address": {

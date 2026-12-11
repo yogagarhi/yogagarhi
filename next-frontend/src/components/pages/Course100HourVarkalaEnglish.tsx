@@ -344,7 +344,7 @@ const inclusions = [
   "Papanasam Beach sunset yoga & meditation sessions",
   "Airport pickup assistance (Trivandrum TRV airport)",
   "24/7 on-campus ashram support team & female coordinator",
-  "Yoga Alliance accredited certification upon graduation",
+  "Graduation certificate from a Yoga Alliance Registered Yoga School",
   "Rejuvenating traditional Kerala Ayurvedic Abhyanga massage",
   "Golden Island (Ponnumthuruthu) backwater boat cruise",
   "Varkala red cliff walking meditation & lighthouse sunset",
@@ -374,7 +374,7 @@ const whatYouWillReceive = [
   },
   {
     title: "Yoga Alliance Registered School (RYS 200)",
-    description: "100-Hour Certificate of Completion from YogaGarhi. Build a solid personal foundation, with hours eligible to count toward future 200-Hour training at YogaGarhi.",
+    description: "YogaGarhi Foundation Certificate. Build a solid personal foundation, with hours eligible to count toward future 200-Hour training at YogaGarhi.",
     icon: Award,
     image: apartYogaAllianceGraduates
   },
@@ -1179,7 +1179,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                   {/* Certification */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Certification</p>
-                    <p className="font-heading font-semibold text-foreground">100-Hour Certificate of Completion</p>
+                    <p className="font-heading font-semibold text-foreground">YogaGarhi Foundation Certificate</p>
                   </div>
 
                   {/* Price */}
@@ -2433,7 +2433,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                 {[
                   {
                     title: "Global Certification",
-                    desc: "100-Hour Certificate of Completion from YogaGarhi (Yoga Alliance RYS 200).",
+                    desc: "YogaGarhi Foundation Certificate (Yoga Alliance RYS 200).",
                     icon: Award
                   },
                   {
@@ -2888,7 +2888,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
 
               {/* Description */}
               <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
-                Upon completing this course, you will receive a <span className="text-white font-medium">100-Hour Certificate of Completion</span> issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.
+                Upon completing this course, you will receive a <span className="text-white font-medium">YogaGarhi Foundation Certificate</span>, issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.
               </p>
 
               {/* Certification Badges - Real Images */}

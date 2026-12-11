@@ -91,7 +91,7 @@ export async function generateMetadata({
     // English page metadata
     const title = "200 Hour Yoga Teacher Training in Bali | Yoga Alliance RYT 200";
     const description =
-        "Join our Yoga Alliance certified 200 hour yoga teacher training in Bali. Daily practice, expert instructors, lifetime support. Enroll now.";
+        "Join our Yoga Alliance registered 200 hour yoga teacher training in Bali. Daily practice, expert instructors, lifetime support. Enroll now.";
 
     return {
         metadataBase: new URL("https://www.yogagarhi.com"),
@@ -223,7 +223,7 @@ export default async function Page({
         "@type": "Course",
         "name": locale === "it" ? "Corso di Formazione Insegnanti Yoga 200 Ore a Bali" : tx("jsonld", "200 Hour Yoga Teacher Training in Bali"),
         "description": locale === "it"
-            ? "Corso residenziale intensivo di 24 giorni certificato Yoga Alliance RYT 200 a Gianyar, Bali, che comprende Hatha autentico, Vinyasa, Ashtanga, pranayama, meditazione, filosofia, anatomia e metodologia didattica."
+            ? "Corso residenziale intensivo di 24 giorni RYT 200 registrato presso Yoga Alliance a Gianyar, Bali, che comprende Hatha autentico, Vinyasa, Ashtanga, pranayama, meditazione, filosofia, anatomia e metodologia didattica."
             : tx("jsonld", "Comprehensive 24-day Yoga Alliance RYT 200 residential course in Gianyar, Bali covering authentic Hatha, Vinyasa, Ashtanga, pranayama, meditation, philosophy, anatomy, and teaching methodology."),
         "inLanguage": locale === "it" ? "it" : "en",
         "educationalCredentialAwarded": locale === "it"
@@ -362,8 +362,8 @@ export default async function Page({
         "@id": "https://www.yogagarhi.com/#school-bali",
         "name": "YogaGarhi Bali",
         "description": locale === "it"
-            ? "Scuola residenziale per insegnanti di yoga certificata Yoga Alliance a Gianyar, Bali."
-            : tx("jsonld", "Yoga Alliance certified residential Yoga Teacher Training School in Gianyar, Bali."),
+            ? "Scuola residenziale per insegnanti di yoga registrata presso Yoga Alliance a Gianyar, Bali."
+            : tx("jsonld", "Yoga Alliance registered residential Yoga Teacher Training School in Gianyar, Bali."),
         "image": "https://www.yogagarhi.com/logo.png",
         "url": pageUrl,
         "telephone": "+917895350563",

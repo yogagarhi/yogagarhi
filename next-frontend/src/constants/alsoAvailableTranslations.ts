@@ -23,7 +23,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "en": {
     "badge": "Himalayan Sister Campus",
     "title": "Also Available in Rishikesh, India",
-    "subtitle": "Prefer to study in the Birthplace of Yoga? Explore our Yoga Alliance certified programs at our peaceful Tapovan ashram overlooking the holy Ganges.",
+    "subtitle": "Prefer to study in the Birthplace of Yoga? Explore our Yoga Alliance registered programs at our peaceful Tapovan ashram overlooking the holy Ganges.",
     "exploreBtn": "Explore Course Details",
     "fromText": "From",
     "location": "Tapovan, Rishikesh",
@@ -57,7 +57,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "de": {
     "badge": "Himalaya Partner-Campus",
     "title": "Auch in Rishikesh, Indien verfügbar",
-    "subtitle": "Möchten Sie im Geburtsort des Yoga lernen? Entdecken Sie unsere zertifizierten Yoga Alliance Ausbildungen in unserem friedvollen Tapovan Ashram an der heiligen Ganga.",
+    "subtitle": "Möchten Sie im Geburtsort des Yoga lernen? Entdecken Sie unsere bei der Yoga Alliance registrierten Ausbildungen in unserem friedvollen Tapovan Ashram an der heiligen Ganga.",
     "exploreBtn": "Kursdetails ansehen",
     "fromText": "Ab",
     "location": "Tapovan, Rishikesh",
@@ -91,7 +91,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "fr": {
     "badge": "Campus Sœur de l'Himalaya",
     "title": "Également Disponible à Rishikesh, Inde",
-    "subtitle": "Vous préférez étudier au berceau du yoga ? Découvrez nos formations certifiées Yoga Alliance dans notre ashram paisible de Tapovan face au Gange sacré.",
+    "subtitle": "Vous préférez étudier au berceau du yoga ? Découvrez nos formations enregistrées auprès de Yoga Alliance dans notre ashram paisible de Tapovan face au Gange sacré.",
     "exploreBtn": "Découvrir la Formation",
     "fromText": "Dès",
     "location": "Tapovan, Rishikesh",
@@ -125,7 +125,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "es": {
     "badge": "Sede Hermana del Himalaya",
     "title": "También Disponible en Rishikesh, India",
-    "subtitle": "¿Prefieres estudiar en la cuna del yoga? Explora nuestros programas certificados por Yoga Alliance en nuestro tranquilo ashram de Tapovan junto al sagrado río Ganges.",
+    "subtitle": "¿Prefieres estudiar en la cuna del yoga? Explora nuestros programas registrados en Yoga Alliance en nuestro tranquilo ashram de Tapovan junto al sagrado río Ganges.",
     "exploreBtn": "Ver Detalles del Curso",
     "fromText": "Desde",
     "location": "Tapovan, Rishikesh",
@@ -159,7 +159,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "ja": {
     "badge": "ヒマラヤ・姉妹キャンパス",
     "title": "インド・リシケシ校でも開講中",
-    "subtitle": "ヨガ発祥の聖地で学びたい方へ。聖なるガンジス川を見下ろす静寂のタポヴァン・アシュラムで、全米ヨガアライアンス認定コースを開講しています。",
+    "subtitle": "ヨガ発祥の聖地で学びたい方へ。聖なるガンジス川を見下ろす静寂のタポヴァン・アシュラムで、全米ヨガアライアンス登録コースを開講しています。",
     "exploreBtn": "コース詳細を見る",
     "fromText": "料金：",
     "location": "リシケシ・タポヴァン",
@@ -193,7 +193,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "ko": {
     "badge": "히말라야 자매 캠퍼스",
     "title": "인도 리시케시에서도 수강 가능",
-    "subtitle": "요가의 본고장에서 수련하고 싶으신가요? 성스러운 갠지스강이 내려다보이는 타포반 아쉬람에서 요가 얼라이언스 공인 프로그램을 만나보세요.",
+    "subtitle": "요가의 본고장에서 수련하고 싶으신가요? 성스러운 갠지스강이 내려다보이는 타포반 아쉬람에서 요가 얼라이언스 등록 프로그램을 만나보세요.",
     "exploreBtn": "과정 상세 보기",
     "fromText": "시작가",
     "location": "리시케시 타포반",
@@ -227,7 +227,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "zh": {
     "badge": "喜马拉雅姊妹校区",
     "title": "亦在印度瑞诗凯诗校区同步开设",
-    "subtitle": "希望在瑜伽的发源圣地深造？在俯瞰神圣恒河的塔波万静修院中，体验全美瑜伽联盟认证的权威课程。",
+    "subtitle": "希望在瑜伽的发源圣地深造？在俯瞰神圣恒河的塔波万静修院中，体验全美瑜伽联盟注册的权威课程。",
     "exploreBtn": "查看课程详情",
     "fromText": "起价",
     "location": "瑞诗凯诗塔波万",
@@ -329,7 +329,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "nl": {
     "badge": "Himalaya Zuster Campus",
     "title": "Ook Beschikbaar in Rishikesh, India",
-    "subtitle": "Wil je liever studeren in de bakermat van yoga? Ontdek onze Yoga Alliance gecertificeerde opleidingen in onze serene ashram in Tapovan met uitzicht op de heilige Ganges.",
+    "subtitle": "Wil je liever studeren in de bakermat van yoga? Ontdek onze Yoga Alliance geregistreerde opleidingen in onze serene ashram in Tapovan met uitzicht op de heilige Ganges.",
     "exploreBtn": "Bekijk Opleidingsdetails",
     "fromText": "Vanaf",
     "location": "Tapovan, Rishikesh",
@@ -363,7 +363,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
   "id": {
     "badge": "Kampus Saudara Himalaya",
     "title": "Juga Tersedia di Rishikesh, India",
-    "subtitle": "Ingin belajar langsung di tempat lahirnya yoga? Temukan program bersertifikat Yoga Alliance kami di ashram Tapovan yang damai di tepi Sungai Gangga suci.",
+    "subtitle": "Ingin belajar langsung di tempat lahirnya yoga? Temukan program terdaftar Yoga Alliance kami di ashram Tapovan yang damai di tepi Sungai Gangga suci.",
     "exploreBtn": "Lihat Detail Kursus",
     "fromText": "Mulai dari",
     "location": "Tapovan, Rishikesh",
@@ -400,7 +400,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "en": {
     "badge": "Coastal Sister Campus",
     "title": "Also Available in Varkala, Kerala",
-    "subtitle": "Prefer to study along the soothing Arabian Sea? Explore our Yoga Alliance certified programs at our peaceful cliffside ashram in God's Own Country.",
+    "subtitle": "Prefer to study along the soothing Arabian Sea? Explore our Yoga Alliance registered programs at our peaceful cliffside ashram in God's Own Country.",
     "exploreBtn": "Explore Course Details",
     "fromText": "From",
     "location": "Varkala Cliff, Kerala",
@@ -434,7 +434,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "de": {
     "badge": "Küsten Partner-Campus",
     "title": "Auch in Varkala, Kerala verfügbar",
-    "subtitle": "Möchten Sie lieber am beruhigenden Arabischen Meer lernen? Entdecken Sie unsere zertifizierten Yoga Alliance Ausbildungen in unserem friedvollen Klippen-Ashram in Gottes eigenem Land.",
+    "subtitle": "Möchten Sie lieber am beruhigenden Arabischen Meer lernen? Entdecken Sie unsere bei der Yoga Alliance registrierten Ausbildungen in unserem friedvollen Klippen-Ashram in Gottes eigenem Land.",
     "exploreBtn": "Kursdetails ansehen",
     "fromText": "Ab",
     "location": "Klippe Varkala, Kerala",
@@ -468,7 +468,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "fr": {
     "badge": "Campus Côtier Sœur",
     "title": "Également Disponible à Varkala, Kerala",
-    "subtitle": "Vous préférez étudier le long de la mer d'Oman ? Découvrez nos formations certifiées Yoga Alliance dans notre ashram sur les falaises de la terre des dieux.",
+    "subtitle": "Vous préférez étudier le long de la mer d'Oman ? Découvrez nos formations enregistrées auprès de Yoga Alliance dans notre ashram sur les falaises de la terre des dieux.",
     "exploreBtn": "Découvrir la Formation",
     "fromText": "Dès",
     "location": "Falaise de Varkala, Kerala",
@@ -536,7 +536,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "ja": {
     "badge": "沿岸部・姉妹キャンパス",
     "title": "ケーララ州ヴァルカラ校でも開講中",
-    "subtitle": "穏やかなアラビア海を望むリゾート環境で学びたい方へ。「神の国」ケーララ州の赤い断崖の上に佇む静寂のアシュラムで全米ヨガアライアンス認定コースを開講しています。",
+    "subtitle": "穏やかなアラビア海を望むリゾート環境で学びたい方へ。「神の国」ケーララ州の赤い断崖の上に佇む静寂のアシュラムで全米ヨガアライアンス登録コースを開講しています。",
     "exploreBtn": "コース詳細を見る",
     "fromText": "料金：",
     "location": "ヴァルカラ・クリフ、ケーララ",
@@ -570,7 +570,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "ko": {
     "badge": "해안 자매 캠퍼스",
     "title": "케랄라 바르칼라에서도 수강 가능",
-    "subtitle": "평화로운 아라비아해를 바라보며 수련하고 싶으신가요? '신의 나라' 케랄라 절벽 위에 위치한 아쉬람에서 요가 얼라이언스 공인 과정을 확인해보세요.",
+    "subtitle": "평화로운 아라비아해를 바라보며 수련하고 싶으신가요? '신의 나라' 케랄라 절벽 위에 위치한 아쉬람에서 요가 얼라이언스 등록 과정을 확인해보세요.",
     "exploreBtn": "과정 상세 보기",
     "fromText": "시작가",
     "location": "바르칼라 절벽, 케랄라",
@@ -604,7 +604,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "zh": {
     "badge": "海滨姊妹校区",
     "title": "亦在喀拉拉邦瓦尔卡拉校区同步开设",
-    "subtitle": "希望在宁静的阿拉伯海畔修习？在“神之故乡”悬崖之巅的静修院中，体验全美瑜伽联盟认证的权威课程。",
+    "subtitle": "希望在宁静的阿拉伯海畔修习？在“神之故乡”悬崖之巅的静修院中，体验全美瑜伽联盟注册的权威课程。",
     "exploreBtn": "查看课程详情",
     "fromText": "起价",
     "location": "瓦尔卡拉悬崖，喀拉拉",
@@ -706,7 +706,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "nl": {
     "badge": "Kust Zuster Campus",
     "title": "Ook Beschikbaar in Varkala, Kerala",
-    "subtitle": "Wil je liever studeren aan de kalmerende Arabische Zee? Ontdek onze Yoga Alliance gecertificeerde opleidingen in onze ashram op de kliffen in God's Own Country.",
+    "subtitle": "Wil je liever studeren aan de kalmerende Arabische Zee? Ontdek onze Yoga Alliance geregistreerde opleidingen in onze ashram op de kliffen in God's Own Country.",
     "exploreBtn": "Bekijk Opleidingsdetails",
     "fromText": "Vanaf",
     "location": "Varkala Kliffen, Kerala",
@@ -740,7 +740,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
   "id": {
     "badge": "Kampus Saudara Pesisir",
     "title": "Juga Tersedia di Varkala, Kerala",
-    "subtitle": "Ingin belajar di sepanjang Laut Arab yang menenangkan? Temukan program bersertifikat Yoga Alliance kami di ashram atas tebing Kerala yang indah.",
+    "subtitle": "Ingin belajar di sepanjang Laut Arab yang menenangkan? Temukan program terdaftar Yoga Alliance kami di ashram atas tebing Kerala yang indah.",
     "exploreBtn": "Lihat Detail Kursus",
     "fromText": "Mulai dari",
     "location": "Tebing Varkala, Kerala",

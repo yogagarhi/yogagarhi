@@ -83,7 +83,7 @@ export async function generateMetadata({
     const title = messages.course200Rishikesh?.metaTitle || tx("meta", "200 Hour Yoga Teacher Training Rishikesh | RYT 200 India");
     const description =
         messages.course200Rishikesh?.metaDesc ||
-        tx("meta", "Master authentic yoga with 200-Hour Yoga TTC in Rishikesh. Yoga Alliance certified RYT 200 residential course by the Ganges. Register now!");
+        tx("meta", "Master authentic yoga with 200-Hour Yoga TTC in Rishikesh. Yoga Alliance registered RYT 200 residential course by the Ganges. Register now!");
     const url = `https://www.yogagarhi.com/${locale}/200-hour-yoga-teacher-training-in-rishikesh`;
 
     return applyQualityGate({

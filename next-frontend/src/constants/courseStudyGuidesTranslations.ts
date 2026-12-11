@@ -158,7 +158,7 @@ export const STUDY_GUIDE_RISHIKESH: Record<string, StudyGuideData> = {
   "fr": {
     "badge": "Rigueur Académique & Profondeur Spirituelle",
     "title": "Programme d'Études Complet & Modules Académiques",
-    "subtitle": "Notre cursus certifié Yoga Alliance synthétise avec rigueur la sadhana traditionnelle de l'Himalaya, la biomécanique moderne, la philosophie et la pédagogie d'enseignement.",
+    "subtitle": "Notre cursus enregistré auprès de Yoga Alliance synthétise avec rigueur la sadhana traditionnelle de l'Himalaya, la biomécanique moderne, la philosophie et la pédagogie d'enseignement.",
     "coreBadge": "Module Fondamental",
     "dailyBadge": "Disciplines Immersives Quotidiennes",
     "dailyTitle": "Sadhana Quotidienne à l'Ashram & Pratiques d'Entraînement",
@@ -286,7 +286,7 @@ export const STUDY_GUIDE_RISHIKESH: Record<string, StudyGuideData> = {
   "ja": {
     "badge": "学問の厳格さと精神の深遠さ",
     "title": "網羅的なカリキュラム＆学習モジュール",
-    "subtitle": "全米ヨガアライアンス認定カリキュラムに基づき、ヒマラヤ伝統のサーダナ、現代バイオメカニクス、哲学、指導法を体系的に学びます。",
+    "subtitle": "全米ヨガアライアンス登録校のカリキュラムに基づき、ヒマラヤ伝統のサーダナ、現代バイオメカニクス、哲学、指導法を体系的に学びます。",
     "coreBadge": "主要モジュール",
     "dailyBadge": "日々の集中修練",
     "dailyTitle": "アシュラムでの日々のサーダナ＆実践カリキュラム",
@@ -350,7 +350,7 @@ export const STUDY_GUIDE_RISHIKESH: Record<string, StudyGuideData> = {
   "ko": {
     "badge": "학문적 엄격함과 영적 깊이",
     "title": "포괄적인 교육 과정 및 학술 모듈",
-    "subtitle": "요가 얼라이언스 공인 커리큘럼을 통해 히말라야 정통 사다나, 최신 생체역학, 철학 및 전문 지도법을 체계적으로 이수합니다.",
+    "subtitle": "요가 얼라이언스 등록 커리큘럼을 통해 히말라야 정통 사다나, 최신 생체역학, 철학 및 전문 지도법을 체계적으로 이수합니다.",
     "coreBadge": "핵심 모듈",
     "dailyBadge": "일일 몰입 수행 규율",
     "dailyTitle": "일일 아쉬람 사다나 및 실기 수련 구성",
@@ -414,7 +414,7 @@ export const STUDY_GUIDE_RISHIKESH: Record<string, StudyGuideData> = {
   "zh": {
     "badge": "严谨学术与深厚灵性",
     "title": "全面教学大纲与学术模块",
-    "subtitle": "全美瑜伽联盟认证体系，系统融合喜马拉雅传统修行、循证生物力学、古典哲学及专业导师教学法。",
+    "subtitle": "全美瑜伽联盟注册课程体系，系统融合喜马拉雅传统修行、循证生物力学、古典哲学及专业导师教学法。",
     "coreBadge": "核心模块",
     "dailyBadge": "每日沉浸式修习纪律",
     "dailyTitle": "阿育吠陀静修院每日修行与实操训练",
@@ -478,7 +478,7 @@ export const STUDY_GUIDE_RISHIKESH: Record<string, StudyGuideData> = {
   "ru": {
     "badge": "Академическая Глубина и Духовность",
     "title": "Полная Учебная Программа и Модули",
-    "subtitle": "Программа, сертифицированная Yoga Alliance, объединяет гималайскую садхану, биомеханику, философию и методику преподавания.",
+    "subtitle": "Программа, зарегистрированная в Yoga Alliance, объединяет гималайскую садхану, биомеханику, философию и методику преподавания.",
     "coreBadge": "Основной модуль",
     "dailyBadge": "Ежедневная Практика",
     "dailyTitle": "Распорядок Дня в Ашраме и Практические Занятия",
@@ -788,7 +788,7 @@ export const STUDY_GUIDE_VARKALA: Record<string, StudyGuideData> = {
       {
         "title": "Module 9: Yoga Business, Ethics & Digital Marketing",
         "subtitle": "Building a Sustainable Global Yoga Career",
-        "description": "Understand Yoga Alliance accreditation guidelines, insurance, studio teaching, and private client management. Learn authentic digital branding, workshop architecture, retreat organizing, and how to cultivate a dedicated student community."
+        "description": "Understand Yoga Alliance registration guidelines, insurance, studio teaching, and private client management. Learn authentic digital branding, workshop architecture, retreat organizing, and how to cultivate a dedicated student community."
       },
       {
         "title": "Module 10: Teaching Practicum & Master Mentorship",
@@ -1288,7 +1288,7 @@ export const STUDY_GUIDE_VARKALA: Record<string, StudyGuideData> = {
       {
         "title": "모듈 9: 요가 비즈니스, 윤리 및 마케팅",
         "subtitle": "지속 가능한 글로벌 요가 지도자 경력",
-        "description": "요가 얼라이언스 공인 지침, 스튜디오 운영, 워크숍 기획 및 커뮤니티 구축 노하우."
+        "description": "요가 얼라이언스 등록 지침, 스튜디오 운영, 워크숍 기획 및 커뮤니티 구축 노하우."
       },
       {
         "title": "모듈 10: 티칭 실습 및 마스터 멘토링",

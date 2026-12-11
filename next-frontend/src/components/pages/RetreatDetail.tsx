@@ -1227,7 +1227,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           <section className="py-16 bg-stone-100 dark:bg-stone-900 border-t border-border" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="container mx-auto px-4 max-w-5xl text-center">
               <span className="text-xs font-bold uppercase tracking-wider text-primary block mb-2">
-                {isEn ? "Yoga Alliance Certified Programs" : (currentLocale === 'nl' ? "Yoga Alliance Gecertificeerde Opleidingen" : (isId && messages?.yogaAlliancePrograms ? messages.yogaAlliancePrograms : "Yoga Alliance Certified Programs"))}
+                {isEn ? "Yoga Alliance Registered Programs" : (currentLocale === 'nl' ? "Yoga Alliance Geregistreerde Opleidingen" : (isId && messages?.yogaAlliancePrograms ? messages.yogaAlliancePrograms : "Yoga Alliance Registered Programs"))}
               </span>
               <h3 className="font-heading text-2xl md:text-3xl font-bold text-foreground mb-4">
                 {isEn
@@ -1239,8 +1239,8 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               <p className="text-muted-foreground text-sm max-w-2xl mx-auto mb-8">
                 {isEn
                   ? (retreat.locationKey === 'varkala'
-                      ? 'Deepen your personal practice with our 100-Hour, 200-Hour, and 300-Hour Yoga Alliance certified residential teacher training courses in Varkala, Kerala.'
-                      : `Explore our internationally accredited Yoga Alliance teacher training immersions in ${retreat.locationName}.`)
+                      ? 'Deepen your personal practice with our 100-Hour, 200-Hour, and 300-Hour Yoga Alliance registered residential teacher training courses in Varkala, Kerala.'
+                      : `Explore our Yoga Alliance registered teacher training immersions in ${retreat.locationName}.`)
                   : extraUI.teacherTrainingDesc.replace('{loc}', displayName)}
               </p>
 
@@ -1312,7 +1312,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                         <div>
                           <span className="text-xs font-bold text-primary">{isEn ? "28 Days" : cl.days28}</span>
                           <h4 className="font-heading font-bold text-base text-foreground mt-1 mb-2">{d200}</h4>
-                          <p className="text-xs text-muted-foreground mb-4">{isEn ? "Our flagship Yoga Alliance accredited teacher training." : cl.desc200}</p>
+                          <p className="text-xs text-muted-foreground mb-4">{isEn ? "Our flagship Yoga Alliance registered teacher training." : cl.desc200}</p>
                         </div>
                         <Link href={`${linkPrefix}/200-hour-yoga-teacher-training-in-${retreat.locationKey}`} className="text-xs font-bold text-primary flex items-center gap-1 hover:underline">
                           <span>{isEn ? "Learn More" : cl.learnMore}<span className="sr-only">{srTpl.replace('{course}', d200).replace('{loc}', isEn ? retreat.locationName : displayName)}</span></span>

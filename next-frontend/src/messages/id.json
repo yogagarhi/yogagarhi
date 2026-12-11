@@ -156,7 +156,7 @@
   },
   "footer": {
     "tagline": "Transformasi dari Dalam",
-    "description": "Sekolah pelatihan guru yoga bersertifikat Yoga Alliance (100, 200 & 300 Jam) dan ashram spiritual di Ubud Bali & Rishikesh India.",
+    "description": "Sekolah pelatihan guru yoga terdaftar Yoga Alliance (100, 200 & 300 Jam) dan ashram spiritual di Ubud Bali & Rishikesh India.",
     "coursesHeading": "Kursus",
     "retreatsHeading": "Retret",
     "quickLinksHeading": "Tautan Cepat",
@@ -180,7 +180,7 @@
     "message": "Pesan / Pertanyaan Anda (Opsional)",
     "confirmBooking": "Konfirmasi Jadwal Panggilan",
     "enrollTitle": "Daftar Pelatihan Guru Yoga",
-    "enrollDesc": "Ambil langkah pertama menuju perjalanan sertifikasi Yoga Alliance Anda.",
+    "enrollDesc": "Ambil langkah pertama menuju perjalanan Yoga Alliance Anda.",
     "course": "Pilih Kursus",
     "date": "Pilihan Tanggal Angkatan",
     "room": "Tipe Akomodasi",
@@ -230,7 +230,7 @@
   "home": {
     "hero": {
       "welcome": "Selamat Datang di",
-      "h1": "Pelatihan Guru Yoga Bersertifikat Yoga Alliance di Bali & Rishikesh",
+      "h1": "Pelatihan Guru Yoga Terdaftar Yoga Alliance di Bali & Rishikesh",
       "tagline": "Kebijaksanaan kuno Himalaya. Yoga autentik, dihayati & diajarkan.",
       "statStudents": "Siswa Lulusan",
       "statStyle": "Multi-Gaya",
@@ -238,12 +238,12 @@
       "statBatch": "8–10 Siswa",
       "statBatchSub": "Grup Kelas Kecil",
       "statCert": "100%",
-      "statCertSub": "Sertifikasi Resmi",
+      "statCertSub": "Terdaftar Resmi",
       "explore200": "Pelajari YTTC 200 Jam",
       "bookCall": "Jadwalkan Panggilan",
       "quickEnquiry": "Pertanyaan Cepat",
       "chatWhatsApp": "WhatsApp",
-      "statStudentsCount": "500+",
+      "statStudentsCount": "600+",
       "statAlliance": "Yoga Alliance"
     },
     "welcome": {
@@ -263,7 +263,7 @@
         "holisticGrowth": "Pertumbuhan Menyeluruh",
         "sacredSpace": "Ruang Suci",
         "innerPeace": "Kedamaian Batin",
-        "yaCertified": "Sertifikasi Yoga Alliance"
+        "yaCertified": "Terdaftar di Yoga Alliance"
       },
       "inTrainingTitle": "Dalam pelatihan ini Anda akan:",
       "inTraining1": "Menguasai Hatha, Ashtanga & Vinyasa dengan penjajaran aman dan tepat",
@@ -275,7 +275,7 @@
     },
     "courses": {
       "tag": "Program Bersertifikat",
-      "title": "Pelatihan Guru Bersertifikat Yoga Alliance",
+      "title": "Pelatihan Guru Terdaftar Yoga Alliance",
       "subtitle": "Kursus di Bali, Ubud",
       "desc": "Kursus residensial komprehensif yang dirancang untuk memperdalam latihan pribadi Anda dan memberdayakan Anda untuk mengajar secara global dengan percaya diri.",
       "c100Title": "Pelatihan Guru Yoga 100 Jam",
@@ -420,7 +420,7 @@
       "sub": "Dengarkan cerita jujur dari para lulusan kami di seluruh dunia.",
       "chatWhatsApp": "WhatsApp Kami",
       "emailUs": "Kirim Email",
-      "certifiedBadge": "Bersertifikat Yoga Alliance",
+      "certifiedBadge": "Terdaftar di Yoga Alliance",
       "graduates": "Lulusan di seluruh sekolah kami",
       "countries": "Negara di seluruh sekolah kami",
       "rating": "Penilaian di seluruh sekolah kami",
@@ -580,14 +580,14 @@
       "happyStudents": "+600 lulusan"
     },
     "metaTitle": "Pelatihan Guru Yoga di Bali, Rishikesh & Varkala | YogaGarhi",
-    "metaDesc": "Pelatihan Guru Yoga 100, 200 & 300 Jam bersertifikat Yoga Alliance di Bali, Rishikesh & Varkala. Tradisi autentik Himalaya, kelompok kecil 8–10, bimbingan 1 tahun."
+    "metaDesc": "Pelatihan Guru Yoga 100, 200 & 300 Jam terdaftar Yoga Alliance di Bali, Rishikesh & Varkala. Tradisi autentik Himalaya, kelompok kecil 8–10, bimbingan 1 tahun."
   },
   "course200": {
     "balineseDanceImageAlt": "YogaGarhi yoga teacher training students celebrating with Balinese dancers at the ashram in Bali",
     "metaTitle": "Pelatihan Instruktur Yoga 200 Jam di Bali (Bersertifikat) | YogaGarhi",
-    "metaDesc": "Ikuti pelatihan instruktur yoga 200 jam bersertifikat Yoga Alliance (RYS 200) di Bali. Program residensial 24 hari dekat Ubud, kelompok kecil 8–10 siswa, tradisi autentik Himalaya & bimbingan 1 tahun. Mulai $999.",
+    "metaDesc": "Ikuti pelatihan instruktur yoga 200 jam terdaftar Yoga Alliance (RYS 200) di Bali. Program residensial 24 hari dekat Ubud, kelompok kecil 8–10 siswa, tradisi autentik Himalaya & bimbingan 1 tahun. Mulai $999.",
     "heroTitle": "Pelatihan Instruktur Yoga 200 Jam Bersertifikat di Bali",
-    "heroSub": "Program pelatihan instruktur yoga 200 jam bersertifikat Yoga Alliance (RYS 200). Memenuhi syarat untuk pendaftaran RYT 200.",
+    "heroSub": "Program pelatihan instruktur yoga 200 jam terdaftar Yoga Alliance (RYS 200). Memenuhi syarat untuk pendaftaran RYT 200.",
     "hero": {
       "badge": "Sekolah Yoga Terdaftar Yoga Alliance (RYS 200)",
       "h1": "Pelatihan Instruktur Yoga 200 Jam Bersertifikat di Bali",
@@ -632,7 +632,7 @@
       "goodieBagSub": "Perlengkapan yoga"
     },
     "storyTitle": "Ubah Latihan Anda Menjadi Pengajar Yoga Profesional",
-    "storyP1": "Pelatihan instruktur yoga 200 jam kami di Bali adalah program imersi residensial yang lengkap dan mendalam. Sebagai pelatihan yoga bersertifikat Yoga Alliance (RYS 200), kursus ini dirancang bagi praktisi yang menginginkan kedalaman sejati dan keterampilan mengajar nyata, bukan sekadar rutinitas latihan fisik biasa. Anda akan tinggal di desa Gianyar yang damai, sekitar 15 km dari Ubud—memberikan lingkungan ashram yang hening untuk belajar dan bertransformasi.",
+    "storyP1": "Pelatihan instruktur yoga 200 jam kami di Bali adalah program imersi residensial yang lengkap dan mendalam. Sebagai pelatihan yoga terdaftar Yoga Alliance (RYS 200), kursus ini dirancang bagi praktisi yang menginginkan kedalaman sejati dan keterampilan mengajar nyata, bukan sekadar rutinitas latihan fisik biasa. Anda akan tinggal di desa Gianyar yang damai, sekitar 15 km dari Ubud—memberikan lingkungan ashram yang hening untuk belajar dan bertransformasi.",
     "storyP2": "Selama 24 hari pelatihan yoga bersertifikat ini, Anda akan mempelajari Hatha klasik, Vinyasa Flow, Ashtanga Primary Series, dan penjajaran postur Iyengar, dilengkapi anatomi terapan, filosofi, pranayama, dan meditasi harian. Kami membatasi kuota kelas hanya 8 hingga 10 peserta agar para guru master Himalaya kami dapat memberikan bimbingan personal yang intensif kepada setiap calon instruktur yoga.",
     "watchVideoStories": "Tonton video cerita dan testimoni siswa",
     "videoBannerTitle": "Jadwalkan panggilan. Lihat sekolah. Lihat kamar Anda. Lihat aula yoga.",
@@ -972,7 +972,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -1008,7 +1008,7 @@
       },
       {
         "question": "Bagaimana kebijakan pengembalian dana dan pembatalan?",
-        "answer": "Deposit 20% ($220–$400) Anda bersifat non-refundable. Jika Anda harus membatalkan karena keadaan darurat, deposit dapat dialihkan ke angkatan mendatang dalam waktu 12 bulan. Sisa biaya jatuh tempo 30 hari sebelum kursus dimulai. Jika Anda membatalkan 30 hari atau lebih sebelum tanggal mulai, kami mengembalikan seluruh sisa saldo yang telah Anda bayar; biaya perbankan dipotong. Jika membatalkan lebih lambat, saldo menjadi kredit untuk kursus apa pun dalam waktu 12 bulan. Tidak ada pengembalian dana setelah kursus dimulai. Jika YogaGarhi membatalkan angkatan, Anda dapat memilih pengembalian dana penuh atau beralih ke angkatan lain tanpa biaya tambahan."
+        "answer": "Deposit 20% ($200–$500) Anda bersifat non-refundable. Jika Anda harus membatalkan karena keadaan darurat, deposit dapat dialihkan ke angkatan mendatang dalam waktu 12 bulan. Sisa biaya jatuh tempo 30 hari sebelum kursus dimulai. Jika Anda membatalkan 30 hari atau lebih sebelum tanggal mulai, kami mengembalikan seluruh sisa saldo yang telah Anda bayar; biaya perbankan dipotong. Jika membatalkan lebih lambat, saldo menjadi kredit untuk kursus apa pun dalam waktu 12 bulan. Tidak ada pengembalian dana setelah kursus dimulai. Jika YogaGarhi membatalkan angkatan, Anda dapat memilih pengembalian dana penuh atau beralih ke angkatan lain tanpa biaya tambahan."
       },
       {
         "question": "Makanan seperti apa yang disajikan selama pelatihan?",
@@ -1261,7 +1261,7 @@
     "foodMenuList": [
       {
         "meal": "Sarapan",
-        "time": "07:00 WITA",
+        "time": "09:00 WITA",
         "items": [
           "Buah-buahan tropis segar",
           "Granola buatan sendiri dengan yogurt kelapa",
@@ -1271,7 +1271,7 @@
       },
       {
         "meal": "Makan Siang",
-        "time": "12:30 WITA",
+        "time": "12:00 WITA",
         "items": [
           "Buddha bowl kaya nutrisi",
           "Olahan tempe dan tahu segar",
@@ -1281,7 +1281,7 @@
       },
       {
         "meal": "Makan Malam",
-        "time": "18:30 WITA",
+        "time": "19:30 WITA",
         "items": [
           "Sup hangat penenang",
           "Nasi biji-bijian kukus dan dahl",
@@ -1603,7 +1603,7 @@
       "sub": "Semua fasilitas disiapkan untuk memastikan masa tinggal yang tenang dan transformatif.",
       "incAccom": "Akomodasi ashram selama 11 malam",
       "incMeals": "3 kali makan bergizi sattvik (vegetarian/vegan) segar setiap hari",
-      "incCert": "Sertifikat Kelulusan 100 Jam dari YogaGarhi (Yoga Alliance RYS 200). Jam belajar ini dapat dihitung untuk pelatihan 200 Jam Anda di YogaGarhi.",
+      "incCert": "YogaGarhi Foundation Certificate (Yoga Alliance RYS 200). Jam belajar ini dapat dihitung untuk pelatihan 200 Jam Anda di YogaGarhi.",
       "incManuals": "Buku panduan kursus resmi, buku catatan, dan bahan ajar",
       "incKit": "Matras yoga dan alat peraga latihan disediakan di ashram",
       "incExcursions": "Ekskursi budaya sakral (pura tirta empul, sawah terasering, tari Bali)",
@@ -1642,13 +1642,13 @@
     "ethics": {
       "codeOfConduct": "Kode Etik",
       "refundCancellation": "Pengembalian Dana & Pembatalan",
-      "ryt200Title": "Sertifikat Kelulusan 100 Jam",
+      "ryt200Title": "YogaGarhi Foundation Certificate",
       "viewRegistry": "Lihat Direktori Sekolah Yoga Alliance",
       "meetsStandards": "Diterbitkan oleh YogaGarhi, Sekolah Yoga Terdaftar di Yoga Alliance (RYS 200)",
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -1688,7 +1688,7 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 200",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 200",
       "h1": "Pelatihan Guru Yoga 100 Jam di Bali",
       "sub": "Pendalaman 12 hari yang penuh kehangatan di Gianyar, Bali. Ajaran autentik Himalaya, penyesuaian postur personal, dan gaya hidup yogi mulai $1.149 USD.",
       "quickDuration": "12 Hari",
@@ -1992,7 +1992,7 @@
         "description": "Pelajari yoga dengan pendekatan murni dan teruji. Guru kami menjaga kemurnian tradisi leluhur yoga."
       },
       {
-        "title": "Bersertifikasi Yoga Alliance",
+        "title": "Terdaftar di Yoga Alliance",
         "description": "Raih sertifikat yang diakui secara global untuk mulai mengajar yoga dengan penuh percaya diri."
       },
       {
@@ -2341,7 +2341,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -2373,7 +2373,7 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 200",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 200",
       "h1": "300 Hr YTT Bali – Pelatihan Guru Yoga 300 Jam Lanjutan",
       "sub": "Pelatihan residensial 300 Hr YTT intensif 28 hari di Gianyar, Bali untuk lulusan RYT 200 dalam perjalanan menuju RYT 500.",
       "quickDuration": "28 Hari",
@@ -2688,7 +2688,7 @@
         "description": "Pelajari yoga dengan pendekatan murni dan teruji. Guru kami menjaga kemurnian tradisi leluhur yoga."
       },
       {
-        "title": "Bersertifikasi Yoga Alliance",
+        "title": "Terdaftar di Yoga Alliance",
         "description": "Raih sertifikat yang diakui secara global untuk mulai mengajar yoga dengan penuh percaya diri."
       },
       {
@@ -3038,7 +3038,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -3058,7 +3058,7 @@
       },
       {
         "question": "Sertifikasi apa yang saya terima setelah menuntaskan kursus 100 Jam?",
-        "answer": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima Sertifikat Imersi Yoga Dasar 100 Jam dari YogaGarhi. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini memberikan pendidikan berkelanjutan bersertifikat dan kredit akademik resmi menuju kredensial 200 Jam Anda yang lengkap."
+        "answer": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima YogaGarhi Foundation Certificate. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini memberikan pendidikan berkelanjutan bersertifikat dan kredit akademik resmi menuju kredensial 200 Jam Anda yang lengkap."
       },
       {
         "question": "Berapa lama pelatihan 100 Jam?",
@@ -3098,12 +3098,12 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 200",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 200",
       "h1": "Pelatihan Guru Yoga 100 Jam di Rishikesh",
       "sub": "Perjalanan yoga autentik 12 hari di Rishikesh, Ibu Kota Yoga Dunia. Belajar dari guru-guru master tradisional di tepi Sungai Gangga.",
       "quickDuration": "12 Hari",
       "quickLevel": "Pemula hingga Menengah",
-      "quickCert": "Sertifikat Yoga Alliance",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "Bahasa Inggris",
       "quickBatch": "8–10 Siswa",
       "quickLocation": "Tapovan, Rishikesh",
@@ -3379,7 +3379,7 @@
       "Upacara Ganga Aarti suci & ekskursi Himalaya",
       "Bantuan penjemputan bandara (Bandara Dehradun DED)",
       "Staf pendampingan ashram kampus siaga 24/7",
-      "Sertifikasi RYT terakreditasi Yoga Alliance",
+      "Sertifikat dari Sekolah Yoga Terdaftar Yoga Alliance",
       "Pijat Abhyanga Ayurveda yang meremajakan",
       "Upacara Ganga Aarti di Parmarth Niketan",
       "Trek meditasi matahari terbit Himalaya Kunjapuri",
@@ -3586,9 +3586,9 @@
   },
   "course200Rishikesh": {
     "metaTitle": "Pelatihan Guru Yoga 200 Jam di Rishikesh | RYT 200 India",
-    "metaDesc": "Kuasai yoga autentik dengan pelatihan 200 jam di Rishikesh. Kursus residensial bersertifikat Yoga Alliance RYT 200 di tepi Sungai Gangga.",
+    "metaDesc": "Kuasai yoga autentik dengan pelatihan 200 jam di Rishikesh. Kursus residensial terdaftar Yoga Alliance RYT 200 di tepi Sungai Gangga.",
     "heroTitle": "Pelatihan Guru Yoga 200 Jam di Rishikesh",
-    "heroSub": "Pelatihan residensial 22 hari bersertifikasi Yoga Alliance RYT 200 di Ibu Kota Yoga Dunia. Ashram Sungai Gangga mulai €1550.",
+    "heroSub": "Pelatihan residensial 22 hari terdaftar Yoga Alliance RYT 200 di Ibu Kota Yoga Dunia. Ashram Sungai Gangga mulai €1550.",
     "quickInfo": {
       "course": "Kursus",
       "courseVal": "YTTC 200 Jam Rishikesh",
@@ -3804,7 +3804,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -3812,7 +3812,7 @@
     "faqs": [
       {
         "question": "Berapa biaya Pelatihan Guru Yoga 200 Jam di Rishikesh?",
-        "answer": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikasi Yoga Alliance, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis."
+        "answer": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis."
       },
       {
         "question": "Apakah Rishikesh tempat yang baik untuk pelatihan guru yoga?",
@@ -3824,7 +3824,7 @@
       },
       {
         "question": "Apakah sertifikasi 200 Jam diakui secara internasional oleh Yoga Alliance?",
-        "answer": "Ya, YogaGarhi adalah sekolah terdaftar Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan pelatihan 200 Jam kami di Rishikesh, Anda akan menerima sertifikat terakreditasi internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di negara mana pun di dunia."
+        "answer": "Ya, YogaGarhi adalah sekolah terdaftar Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan pelatihan 200 Jam kami di Rishikesh, Anda akan menerima sertifikat yang diakui secara internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di negara mana pun di dunia."
       },
       {
         "question": "Bagaimana cara menuju ashram YogaGarhi dari Delhi?",
@@ -3876,7 +3876,7 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 200",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 200",
       "h1": "Pelatihan Guru Yoga 200 Jam di Rishikesh",
       "sub": "Pendalaman transformatif 24 hari di Rishikesh, India. Guru-guru tradisi Himalaya, ritual Ganga Aarti harian, dan sertifikasi RYT 200.",
       "quickDuration": "24 Hari",
@@ -4162,7 +4162,7 @@
       "Upacara Ganga Aarti suci & ekskursi Himalaya",
       "Bantuan penjemputan bandara (Bandara Dehradun DED)",
       "Staf pendampingan ashram kampus siaga 24/7",
-      "Sertifikasi RYT terakreditasi Yoga Alliance",
+      "Sertifikat dari Sekolah Yoga Terdaftar Yoga Alliance",
       "Pijat Abhyanga Ayurveda yang meremajakan",
       "Upacara Ganga Aarti di Parmarth Niketan",
       "Trek meditasi matahari terbit Himalaya Kunjapuri",
@@ -4618,7 +4618,7 @@
     "travelRishikeshText": "Terbanglah ke Bandara Dehradun Jolly Grant (DED) (35 menit perjalanan) atau naik kereta langsung dari New Delhi (DEL) ke Haridwar/Rishikesh. Antar-jemput kampus akan diatur setibanya Anda.",
     "offerBadge": "Penawaran Khusus Musim Ini 🎉 Potongan $300 Langsung",
     "formHeading": "Kirimkan Pesan & Mulai Transformasi Anda",
-    "formSub": "Apakah Anda memiliki pertanyaan tentang modul silabus, akreditasi Yoga Alliance, pilihan kamar, atau ketersediaan tanggal kursus mendatang, penasihat pendaftaran kami siap membantu.",
+    "formSub": "Apakah Anda memiliki pertanyaan tentang modul silabus, registrasi Yoga Alliance, pilihan kamar, atau ketersediaan tanggal kursus mendatang, penasihat pendaftaran kami siap membantu.",
     "responseTime": "Waktu respons rata-rata: di bawah 2 jam",
     "syllabusNote": "Semua pengirim pesan menerima Prospektus & Panduan Silabus Pelatihan Guru Yoga 2026 gratis via email.",
     "nameLabel": "Nama Lengkap",
@@ -4634,7 +4634,7 @@
   },
   "applyNow": {
     "metaTitle": "Daftar Pelatihan Guru Yoga | YogaGarhi",
-    "metaDesc": "Daftar kursus pelatihan guru yoga bersertifikat Yoga Alliance 100, 200 & 300 jam di Bali dan Rishikesh. Penerimaan, prasyarat & tanggal.",
+    "metaDesc": "Daftar kursus pelatihan guru yoga terdaftar Yoga Alliance 100, 200 & 300 jam di Bali dan Rishikesh. Penerimaan, prasyarat & tanggal.",
     "badge": "Sekolah Terdaftar Yoga Alliance RYS • Pendaftaran Dibuka 2026–2027",
     "heroHeading": "Daftar Pelatihan Guru Yoga",
     "heroSub": "Mulailah perjalanan Anda untuk menjadi guru yoga bersertifikat dan autentik. Pilih program Anda, pelajari persyaratannya, dan amankan tempat Anda di kelas kecil kami.",
@@ -4690,7 +4690,7 @@
     "q3": "Bagaimana jika tanggal perjalanan atau jadwal saya berubah?",
     "a3": "Jika Anda harus membatalkan karena keadaan darurat, Anda dapat mengalihkan deposit 20% dari total biaya ke angkatan mendatang dalam waktu 12 bulan. Silakan hubungi tim admisi kami sesegera mungkin untuk mengatur tanggal baru Anda.",
     "q4": "Apa saja yang termasuk dalam pendaftaran saya?",
-    "a4": "Paket residensial mencakup biaya kuliah penuh, sertifikat terakreditasi Yoga Alliance, manual pelatihan cetak, akomodasi selama kursus, 3 makanan Sattvic/vegetarian harian yang bergizi, tamasya akhir pekan, dan akses langsung ke portal online Pre-YTTC. Opsi hanya kuliah juga tersedia.",
+    "a4": "Paket residensial mencakup biaya kuliah penuh, sertifikat dari Sekolah Yoga Terdaftar Yoga Alliance, manual pelatihan cetak, akomodasi selama kursus, 3 makanan Sattvic/vegetarian harian yang bergizi, tamasya akhir pekan, dan akses langsung ke portal online Pre-YTTC. Opsi hanya kuliah juga tersedia.",
     "q5": "Berapa banyak siswa di setiap angkatan?",
     "a5": "Untuk memastikan perhatian pribadi, umpan balik keselarasan individu, dan pembelajaran mendalam, angkatan kami mempertahankan ukuran kelas kecil dengan bimbingan guru yang berdedikasi.",
     "ctaHeading": "Butuh Panduan Memilih Pelatihan yang Tepat?",
@@ -6417,7 +6417,7 @@
     "campusTwoLabel": "Kampus-II",
     "teachersEyebrow": "Bimbingan Autentik",
     "faqEyebrow": "Ada Pertanyaan?",
-    "yogaAlliancePrograms": "Program Bersertifikat Yoga Alliance",
+    "yogaAlliancePrograms": "Program Terdaftar Yoga Alliance",
     "crossLinkTitles": {
       "varkala100": "YTT 100 Jam Varkala",
       "varkala200": "YTT 200 Jam Varkala",
@@ -6537,10 +6537,10 @@
       "kapha": "Kapha"
     },
     "ctaReveal": "Ungkap Tipe Energi Yogik Saya",
-    "ctaSub": "Gratis · Tanpa kartu kredit · Dipercaya oleh 500+ siswa yoga di seluruh dunia",
+    "ctaSub": "Gratis · Tanpa kartu kredit · Dipercaya oleh 600+ siswa yoga di seluruh dunia",
     "trust": {
       "accreditation": "Yoga Alliance",
-      "accreditationSub": "Sekolah Bersertifikat",
+      "accreditationSub": "Sekolah Terdaftar",
       "graduates": "600+ Lulusan",
       "graduatesSub": "Di Seluruh Dunia",
       "rating": "Rating 5★",
@@ -6792,7 +6792,7 @@
         },
         {
           "title": "Jalur TTC",
-          "desc": "Jembatan sempurna menuju sertifikasi Yoga Alliance kami yang diakui secara global."
+          "desc": "Jembatan sempurna menuju pelatihan guru kami yang terdaftar di Yoga Alliance."
         }
       ]
     },
@@ -7083,9 +7083,9 @@
   },
   "course300Rishikesh": {
     "metaTitle": "Pelatihan Guru Yoga 300 Jam di Rishikesh | Jalur Lanjutan RYT 500 India",
-    "metaDesc": "Tingkatkan pengajaran Anda dengan pelatihan guru yoga 300 jam bersertifikat Yoga Alliance di Tapovan, Rishikesh. Jalur menuju RYT 500 di tepi Sungai Gangga suci.",
+    "metaDesc": "Tingkatkan pengajaran Anda dengan pelatihan guru yoga 300 jam terdaftar Yoga Alliance di Tapovan, Rishikesh. Jalur menuju RYT 500 di tepi Sungai Gangga suci.",
     "heroTitle": "Pelatihan Guru Yoga 300 Jam di Rishikesh, India",
-    "heroSub": "Pelatihan residensial 28 hari bersertifikat Yoga Alliance 300 jam di Tapovan, Rishikesh. Jalur menuju RYT 500 bersama guru-guru master E-RYT 500 mulai $1.099 USD.",
+    "heroSub": "Pelatihan residensial 28 hari terdaftar Yoga Alliance 300 jam di Tapovan, Rishikesh. Jalur menuju RYT 500 bersama guru-guru master E-RYT 500 mulai $1.099 USD.",
     "quickInfo": {
       "course": "Kursus",
       "courseVal": "YTTC 300 Jam Lanjutan Rishikesh",
@@ -7301,7 +7301,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -7309,7 +7309,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Rishikesh?",
-        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Ganga excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Ganga excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Rishikesh good for yoga teacher training?",
@@ -7321,7 +7321,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Delhi?",
@@ -7373,7 +7373,7 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 500",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 500",
       "h1": "Pelatihan Guru Yoga 300 Jam di Rishikesh",
       "sub": "Tingkatkan pengajaran Anda dengan pelatihan intensif 28 hari residensial 300 jam di Tapovan, Rishikesh. Belajar bersama guru master di tepi Sungai Gangga yang suci.",
       "quickDuration": "28 Hari",
@@ -7668,7 +7668,7 @@
       "Upacara Ganga Aarti suci & ekskursi Himalaya",
       "Bantuan penjemputan bandara (Bandara Dehradun DED)",
       "Staf pendampingan ashram kampus siaga 24/7",
-      "Sertifikasi RYT terakreditasi Yoga Alliance",
+      "Sertifikat dari Sekolah Yoga Terdaftar Yoga Alliance",
       "Pijat Abhyanga Ayurveda yang meremajakan",
       "Upacara Ganga Aarti di Parmarth Niketan",
       "Trek meditasi matahari terbit Himalaya Kunjapuri",
@@ -8046,7 +8046,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -8066,7 +8066,7 @@
       },
       {
         "question": "Sertifikasi apa yang saya terima setelah menuntaskan kursus 100 Jam?",
-        "answer": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima Sertifikat Imersi Yoga Dasar 100 Jam dari YogaGarhi. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini memberikan pendidikan berkelanjutan bersertifikat dan kredit akademik resmi menuju kredensial 200 Jam Anda yang lengkap."
+        "answer": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima YogaGarhi Foundation Certificate. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini memberikan pendidikan berkelanjutan bersertifikat dan kredit akademik resmi menuju kredensial 200 Jam Anda yang lengkap."
       },
       {
         "question": "Berapa lama pelatihan 100 Jam?",
@@ -8106,12 +8106,12 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 200",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 200",
       "h1": "Pelatihan Guru Yoga 100 Jam di Varkala",
       "sub": "Perjalanan yoga autentik 12 hari di Varkala Cliff, Kerala. Belajar yoga tradisional, pranayama, dan Ayurveda di tepi Laut Arab.",
       "quickDuration": "12 Hari",
       "quickLevel": "Pemula hingga Menengah",
-      "quickCert": "Sertifikat Yoga Alliance",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "Bahasa Inggris",
       "quickBatch": "8–10 Siswa",
       "quickLocation": "Varkala Cliff, Varkala",
@@ -8387,7 +8387,7 @@
       "Meditasi matahari terbenam Pantai Papanasam & ekskursi budaya Kerala",
       "Bantuan penjemputan bandara (Bandara Trivandrum TRV)",
       "Staf pendampingan ashram kampus siaga 24/7",
-      "Sertifikasi RYT terakreditasi Yoga Alliance",
+      "Sertifikat dari Sekolah Yoga Terdaftar Yoga Alliance",
       "Pijat Abhyanga Ayurveda yang meremajakan",
       "Kunjungan candi kuno Janardhana Swamy & jalan santai matahari terbenam di tebing",
       "Wisata alam backwaters Kerala & meditasi kano",
@@ -8594,7 +8594,7 @@
   },
   "course200Varkala": {
     "metaTitle": "Pelatihan Guru Yoga 200 Jam di Varkala | RYT 200 India",
-    "metaDesc": "Kuasai yoga autentik dengan pelatihan 200 jam di Varkala Cliff, Kerala. Kursus residensial bersertifikat Yoga Alliance RYT 200 di tepi Laut Arab dengan integrasi Ayurveda.",
+    "metaDesc": "Kuasai yoga autentik dengan pelatihan 200 jam di Varkala Cliff, Kerala. Kursus residensial terdaftar Yoga Alliance RYT 200 di tepi Laut Arab dengan integrasi Ayurveda.",
     "heroTitle": "Pelatihan Guru Yoga 200 Jam di Varkala",
     "heroSub": "Pendalaman transformatif 24 hari di Varkala Cliff, Kerala. Guru-guru tradisi autentik, integrasi Ayurveda, meditasi matahari terbenam di Laut Arab, dan sertifikasi RYT 200.",
     "quickInfo": {
@@ -8811,7 +8811,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -8819,7 +8819,7 @@
     "faqs": [
       {
         "question": "Berapa biaya Pelatihan Guru Yoga 200 Jam di Varkala?",
-        "answer": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Varkala Cliff, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikasi Yoga Alliance, ekskursi suci di Laut Arab, dan bantuan penjemputan bandara gratis."
+        "answer": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Varkala Cliff, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, ekskursi suci di Laut Arab, dan bantuan penjemputan bandara gratis."
       },
       {
         "question": "Apakah Varkala tempat yang bagus untuk pelatihan guru yoga?",
@@ -8831,7 +8831,7 @@
       },
       {
         "question": "Apakah sertifikasi 200 Jam diakui secara internasional oleh Yoga Alliance?",
-        "answer": "Ya, YogaGarhi adalah sekolah terdaftar Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan pelatihan 200 Jam kami di Varkala, Anda akan menerima sertifikat terakreditasi internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di negara mana pun di dunia."
+        "answer": "Ya, YogaGarhi adalah sekolah terdaftar Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan pelatihan 200 Jam kami di Varkala, Anda akan menerima sertifikat yang diakui secara internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di negara mana pun di dunia."
       },
       {
         "question": "Bagaimana cara menuju ashram di Varkala?",
@@ -8883,7 +8883,7 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 200",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 200",
       "h1": "Pelatihan Guru Yoga 200 Jam di Varkala",
       "sub": "Pendalaman transformatif 24 hari di Varkala Cliff, Kerala. Guru-guru tradisi autentik, integrasi Ayurveda, meditasi matahari terbenam di Laut Arab, dan sertifikasi RYT 200.",
       "quickDuration": "24 Hari",
@@ -9169,7 +9169,7 @@
       "Meditasi matahari terbenam Pantai Papanasam & ekskursi budaya Kerala",
       "Bantuan penjemputan bandara (Bandara Trivandrum TRV)",
       "Staf pendampingan ashram kampus siaga 24/7",
-      "Sertifikasi RYT terakreditasi Yoga Alliance",
+      "Sertifikat dari Sekolah Yoga Terdaftar Yoga Alliance",
       "Pijat Abhyanga Ayurveda yang meremajakan",
       "Kunjungan candi kuno Janardhana Swamy & jalan santai matahari terbenam di tebing",
       "Wisata alam backwaters Kerala & meditasi kano",
@@ -9376,9 +9376,9 @@
   },
   "course300Varkala": {
     "metaTitle": "Pelatihan Guru Yoga 300 Jam di Varkala | Jalur Lanjutan RYT 500 India",
-    "metaDesc": "Tingkatkan pengajaran Anda dengan pelatihan guru yoga 300 jam bersertifikat Yoga Alliance di Varkala Cliff, Kerala. Intensif 28 hari di tepi Laut Arab dengan integrasi Ayurveda.",
+    "metaDesc": "Tingkatkan pengajaran Anda dengan pelatihan guru yoga 300 jam terdaftar Yoga Alliance di Varkala Cliff, Kerala. Intensif 28 hari di tepi Laut Arab dengan integrasi Ayurveda.",
     "heroTitle": "Pelatihan Guru Yoga 300 Jam di Varkala, India",
-    "heroSub": "Pelatihan residensial 28 hari bersertifikat Yoga Alliance 300 jam di Varkala Cliff, Kerala. Jalur menuju RYT 500 bersama guru-guru master mulai $1.499 USD.",
+    "heroSub": "Pelatihan residensial 28 hari terdaftar Yoga Alliance 300 jam di Varkala Cliff, Kerala. Jalur menuju RYT 500 bersama guru-guru master mulai $1.499 USD.",
     "quickInfo": {
       "course": "Kursus",
       "courseVal": "YTTC 300 Jam Lanjutan Varkala",
@@ -9593,7 +9593,7 @@
       "yaRegisteredSchoolTitle": "Sekolah Yoga Terdaftar Yoga Alliance USA (RYS 200)",
       "yaRegisteredSchoolDesc": "Sekolah kami, YogaGarhi, terdaftar di Yoga Alliance USA. Setelah menyelesaikan kursus ini, Anda akan menerima sertifikasi yang diakui secara internasional, memungkinkan Anda untuk menjadi Guru Yoga Terdaftar (RYT). Sertifikasi ini membuka jalan bagi Anda untuk mengajar yoga di mana saja di seluruh dunia.",
       "rysLabel": "RYS (Sekolah Yoga Terdaftar)",
-      "rysDesc": "YogaGarhi adalah sekolah terakreditasi yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
+      "rysDesc": "YogaGarhi adalah sekolah terdaftar Yoga Alliance yang memenuhi kualifikasi untuk melatih dan mensertifikasi guru yoga sesuai standar kurikulum global Yoga Alliance yang ketat.",
       "rytLabel": "RYT (Guru Yoga Terdaftar)",
       "rytDesc": "Kredensial internasional yang Anda raih setelah kelulusan, memberi Anda hak untuk mendaftar di Yoga Alliance dan memimpin kelas di seluruh dunia."
     },
@@ -9601,7 +9601,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Apakah Varkala tempat yang bagus untuk pelatihan guru yoga?",
@@ -9613,7 +9613,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "Bagaimana cara menuju ashram di Varkala?",
@@ -9665,7 +9665,7 @@
       }
     ],
     "hero": {
-      "badge": "Sertifikasi Yoga Alliance RYT 500",
+      "badge": "Sekolah Terdaftar Yoga Alliance · RYT 500",
       "h1": "Pelatihan Guru Yoga 300 Jam di Varkala",
       "sub": "Tingkatkan pengajaran Anda dengan pelatihan intensif 28 hari residensial 300 jam di Varkala Cliff, Kerala. Belajar bersama guru master di tepi Laut Arab dengan integrasi Ayurveda.",
       "quickDuration": "28 Hari",
@@ -9960,7 +9960,7 @@
       "Meditasi matahari terbenam Pantai Papanasam & ekskursi budaya Kerala",
       "Bantuan penjemputan bandara (Bandara Trivandrum TRV)",
       "Staf pendampingan ashram kampus siaga 24/7",
-      "Sertifikasi RYT terakreditasi Yoga Alliance",
+      "Sertifikat dari Sekolah Yoga Terdaftar Yoga Alliance",
       "Pijat Abhyanga Ayurveda yang meremajakan",
       "Kunjungan candi kuno Janardhana Swamy & jalan santai matahari terbenam di tebing",
       "Wisata alam backwaters Kerala & meditasi kano",
@@ -10261,11 +10261,11 @@
       },
       {
         "tag": "Rating 5.0★",
-        "title": "500+ Lulusan Global"
+        "title": "600+ Lulusan Global"
       },
       {
         "tag": "100% Kelulusan",
-        "title": "Jalur Terakreditasi"
+        "title": "Sekolah Terdaftar"
       }
     ]
   },
@@ -10297,7 +10297,7 @@
   "exploreMoreCourses": {
     "badge": "Lanjutkan Pertumbuhan Anda",
     "title": "Jelajahi Lebih Banyak Kursus Guru Yoga",
-    "subtitle": "Temukan seluruh spektrum pelatihan terakreditasi Yoga Alliance kami di Rishikesh dan Bali.",
+    "subtitle": "Temukan seluruh spektrum pelatihan terdaftar Yoga Alliance kami di Rishikesh dan Bali.",
     "exploreCourse": "Jelajahi Kursus"
   },
   "bestTimeToVisit": {
@@ -10339,7 +10339,7 @@
     "galleryTitle": "Galeri Foto YogaGarhi {loc}",
     "galleryDesc": "Sekilas kehidupan di dalam sanctuary damai kami di {loc}, kolam tropis yang asri, dan lokakarya spiritual.",
     "teacherTrainingTitle": "Ingin Menjadi Guru Yoga Bersertifikat di {loc}?",
-    "teacherTrainingDesc": "Tingkatkan latihan Anda dengan pelatihan guru bersertifikat Yoga Alliance kami di {loc}."
+    "teacherTrainingDesc": "Tingkatkan latihan Anda dengan pelatihan guru terdaftar Yoga Alliance kami di {loc}."
   },
   "sachinjiResearch": "Riset Yogacharya Sachin tentang Yoga Personal dan Prakriti",
   "idAudit": {
@@ -10472,7 +10472,7 @@
       "eveningGangaAartiFireCeremony_1wnbt": "Upacara api Ganga Aarti malam di Parmarth Niketan Rishikesh",
       "fernandaYogagarhi200HourGraduate_xdoci": "Fernanda - Ulasan Lulusan 200 Jam YogaGarhi",
       "foodThatPromotesClarityPeace_3clho": "Makanan yang menumbuhkan kejernihan & kedamaian",
-      "foundationCertificate_8mykm": "Sertifikat Dasar",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "foundationImmersion_1c53v": "Imersi Dasar",
       "foundationalSeasideTrainingCombiningClassical_1ohvp": "Pelatihan dasar di tepi laut yang memadukan penjajaran Hatha klasik dengan pengenalan Ayurveda Kerala di tebing-tebing Laut Arab.",
       "foundationsSelfPractice_n7slr": "Dasar-Dasar & Latihan Mandiri",
@@ -10502,7 +10502,7 @@
       "immerseInTropicalJungleSerenity_mtnxw": "Benamkan diri dalam ketenangan hutan tropis, penyucian air suci, sound healing, dan pelatihan guru yoga holistik di Bali.",
       "includedInDailyAshramSchedule_kxf5j": "Termasuk dalam Jadwal Harian Ashram",
       "intermediateToAdvanced_1rbjc": "Menengah hingga Mahir",
-      "internationallyAccreditedFlagshipTeacherTraining_hsitr": "Pelatihan guru unggulan yang terakreditasi internasional. Kuasai asana multigaya, anatomi, filosofi, dan penjajaran dalam angkatan berisi 8-10 siswa.",
+      "yogaAllianceRegisteredFlagshipTeacher_exufr": "Pelatihan guru unggulan yang terdaftar di Yoga Alliance. Kuasai asana multigaya, anatomi, filosofi, dan penjajaran dalam angkatan berisi 8-10 siswa.",
       "isRishikeshGoodForYoga_wck5g": "Apakah Rishikesh tempat yang baik untuk pelatihan guru yoga?",
       "isRishikeshSafeForInternational_1ianz": "Apakah Rishikesh aman bagi pelancong solo internasional?",
       "isRishikeshSafeForSolo_1qks5": "Apakah Rishikesh aman bagi pelancong solo?",
@@ -10553,7 +10553,7 @@
       "nutritionHealthyFood_1g4q3": "Nutrisi & Makanan Sehat",
       "octoberMarch_vqjad": "Oktober – Maret",
       "otherDietsOnRequest_1mbvf": "Diet lain atas permintaan",
-      "ourFlagshipAccreditedTeacherTraining_18qcl": "Pelatihan guru unggulan kami yang terakreditasi. Kuasai asana multigaya, Ayurveda Kerala, anatomi, dan praktik mengajar di tepi laut.",
+      "ourFlagshipYogaAllianceRegistered_1ymck": "Pelatihan guru unggulan kami yang terdaftar di Yoga Alliance. Kuasai asana multigaya, Ayurveda Kerala, anatomi, dan praktik mengajar di tepi laut.",
       "ourRishikeshCampusOpensIn_yqu84": "Kampus Rishikesh kami dibuka pada Maret 2027. Ulasan ini berasal dari siswa yang berlatih bersama pendiri yang sama, Yogacharya Sachin, dengan metode pengajaran yang sama di sekolah kami di Bali.",
       "ourVarkalaCampusOpensIn_xkzxq": "Kampus Varkala kami dibuka pada Juli 2027. Ulasan ini berasal dari siswa yang berlatih bersama pendiri yang sama, Yogacharya Sachin, dengan metode pengajaran yang sama di sekolah kami di Bali.",
       "ourYogaAllianceRegisteredCurriculum_1xu18": "Kurikulum kami yang terdaftar di Yoga Alliance secara sistematis memadukan sadhana yoga tradisional dengan Ayurveda Kerala, biomekanika, latihan di pantai, dan metodologi mengajar profesional.",
@@ -10609,8 +10609,8 @@
       "teachingSkillsAnatomy_njeby": "Keterampilan Mengajar & Anatomi",
       "the100HourYogaTeacher_1cxr6": "Pelatihan Guru Yoga 100 Jam di Varkala mulai dari $599 untuk kursus saja, $799 untuk kamar berbagi berempat, $999 untuk kamar berdua, dan $1,199 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 11 malam, tiga kali makan Sattvic khas Kerala setiap hari, materi belajar kursus, pijat Abhyanga Ayurveda tradisional, kunjungan ke kuil suci, dan bantuan transfer bandara dari Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Pelatihan Guru Yoga 100 Jam di Rishikesh seharga €900. Semua paket residensial sudah termasuk kamar ashram Anda di Tapovan, tiga kali makan Sattvic setiap hari, materi belajar, ekskursi suci Ganga Aarti, dan bantuan transfer bandara.",
-      "the200HourYogaTeacher_1ouwc": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikasi Yoga Alliance, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
-      "the200HourYogaTeacher_3is2r": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikasi Yoga Alliance, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis.",
+      "the200HourYogaTeacher_1ju2x": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
+      "the200HourYogaTeacher_139q4": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis.",
       "the300HourAdvancedYoga_1wjbr": "Pelatihan Guru Yoga Lanjutan 300 Jam di Rishikesh seharga €1,800 untuk kamar berbagi dan €2,800 untuk kamar pribadi dengan kamar mandi dalam. Semua paket sudah termasuk menginap 28 hari di ashram Tapovan, 3 kali makan Sattvic organik setiap hari, buku panduan lanjutan, sertifikasi jalur Yoga Alliance RYT 500, dan ekskursi.",
       "the300HourYogaTeacher_1jpd0": "Pelatihan Guru Yoga 300 Jam di Varkala mulai dari $1,099 untuk kursus saja, $1,399 untuk kamar berbagi berempat, $1,699 untuk kamar berdua (twin sharing), dan $1,999 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan pelatihan master, dua terapi Ayurveda khusus, ekskursi perahu di backwater, dan penjemputan bandara gratis dari Trivandrum (TRV).",
       "thisBatchIsFullyBooked_1p2op": "Angkatan ini sudah penuh.",
@@ -10680,7 +10680,7 @@
       "willILearnHowTo_1kqi8": "Apakah saya akan belajar cara menyelenggarakan retret dan lokakarya internasional?",
       "yogaAllianceRyt200_1fg1o": "Yoga Alliance RYT 200",
       "yogaAllianceRyt500_1fg1q": "Yoga Alliance RYT 500",
-      "yogaAllianceUsaCertifiedSchool_37zp9": "Sekolah Bersertifikat Yoga Alliance USA di Bali",
+      "yogaAllianceRegisteredSchoolIn_k6k45": "Sekolah Terdaftar Yoga Alliance di Bali",
       "yogaShala_1azms": "Yoga Shala",
       "yogagarhi200HourYttc_1rd6k": "\"YOGAGARHI – YTTC 200 Jam\"",
       "yogagarhiAshramTapovanRishikesh249192_1hj7v": "Ashram YogaGarhi, Tapovan, Rishikesh 249192, Uttarakhand, India (30.1312, 78.3245)",
@@ -11076,7 +11076,7 @@
       "aNormalDayUsuallyIncludes_b4pd3": "Hari biasa umumnya dimulai dengan pranayama, meditasi, dan latihan asana di pagi hari, dilanjutkan kelas teori seperti filosofi atau anatomi, lalu lokakarya sore tentang metode mengajar, penyesuaian (adjustment), atau latihan ringan. Malam hari dapat diisi relaksasi, chanting mantra, atau lingkaran berbagi.",
       "aTypicalTrainingDayBegins_1dk3k": "Hari pelatihan biasanya dimulai pukul 6:00 pagi dengan teh herbal dan kriya pembersihan, dilanjutkan pranayama dan meditasi pukul 6:30. Latihan asana pagi berlangsung pukul 7:30 hingga 9:00, diikuti sarapan Ayurveda yang bergizi. Sesi siang meliputi Filosofi Yoga, Anatomi, dan lokakarya Penjajaran, dilanjutkan makan siang dan istirahat. Sore hari berlanjut dengan metodologi mengajar dan Ashtanga sore, ditutup makan malam pukul 7:30 malam dan refleksi dalam keheningan.",
       "aTypicalTrainingDayBegins_rcsmm": "Hari pelatihan biasanya dimulai pukul 6:00 pagi dengan teh herbal dan latihan napas pagi menghadap laut, dilanjutkan latihan asana yang menyegarkan pukul 7:00. Sarapan Sattvic khas Kerala yang bergizi disajikan pukul 9:00. Sesi siang meliputi Filosofi Yoga, Anatomi Fungsional, dan lokakarya Ayurveda, dilanjutkan makan siang dan istirahat. Sore hari diisi praktikum metodologi mengajar dan yoga pantai saat matahari terbenam, ditutup dengan makan malam pukul 7:30 malam.",
-      "advanceYourTeachingWithYoga_d48w8": "Tingkatkan kemampuan mengajar Anda dengan pelatihan guru yoga 300 jam bersertifikat Yoga Alliance di Rishikesh. Imersi Lanjutan, pengajar E-RYT 500. Daftar sekarang.",
+      "advanceYourTeachingWithYoga_8lftd": "Tingkatkan kemampuan mengajar Anda dengan pelatihan guru yoga 300 jam terdaftar Yoga Alliance di Rishikesh. Imersi Lanjutan, pengajar E-RYT 500. Daftar sekarang.",
       "advancedPranayama_13a79": "Pranayama Lanjutan",
       "afterCompletingAllRequirementsYou_1tm9i": "Setelah menyelesaikan semua persyaratan, Anda akan menerima sertifikat Pelatihan Guru Yoga 300 Jam dari Yoga Garhi. Digabungkan dengan 200 jam Anda, total pelatihan Anda menjadi 500 jam, yang menunjukkan tingkat pendidikan dan pengalaman yang lebih tinggi.",
       "alignmentAdjustment_192zf": "Penjajaran & Penyesuaian",
@@ -11098,8 +11098,8 @@
       "beginnerToAdvancedYogaPractitioners_39t62": "Praktisi yoga pemula hingga mahir",
       "beginnerToIntermediateYogaPractitioners_ojh7u": "Praktisi yoga pemula hingga menengah",
       "beginnerYogaPractitioners_1u8wf": "Praktisi yoga pemula",
-      "bornInDevprayagAndRaised_ivuf0": "Lahir di Devprayag dan dibesarkan di Rishikesh, memiliki gelar Magister Ilmu Yoga dan sertifikasi Yoga Alliance 500 Jam.",
-      "bornInTheFoothillsOf_2ko7y": "Lahir di kaki pegunungan Himalaya, Yogacharya Sachin telah mendedikasikan lebih dari 15 tahun untuk sadhana Hatha, Ashtanga, Pranayama, dan Filosofi Yoga yang autentik. Terakreditasi E-RYT 500.",
+      "bornInDevprayagAndRaised_qhmid": "Lahir di Devprayag dan dibesarkan di Rishikesh, memiliki gelar Magister Ilmu Yoga dan registrasi Yoga Alliance 500 Jam.",
+      "bornInTheFoothillsOf_1hsa6": "Lahir di kaki pegunungan Himalaya, Yogacharya Sachin telah mendedikasikan lebih dari 15 tahun untuk sadhana Hatha, Ashtanga, Pranayama, dan Filosofi Yoga yang autentik. Terdaftar E-RYT 500.",
       "canBeginnersJoinThe200_yrq6k": "Bisakah pemula mengikuti Pelatihan Guru Yoga 200 Jam?",
       "canIAttendFutureCourses_mplns": "Bisakah saya mengikuti kursus berikutnya melalui kebijakan Pengulangan Seumur Hidup?",
       "canIAttendIfI_1ajtn": "Bisakah saya ikut jika saya baru mengenal filosofi yoga?",
@@ -11112,7 +11112,7 @@
       "canITeachYogaAfter_vyshx": "Bisakah saya mengajar yoga setelah menyelesaikan YTTC 100 jam?",
       "canSpecialDietaryNeedsBe_1ru07": "Apakah kebutuhan diet khusus dapat diakomodasi?",
       "centeringBreathworkAndMorningSilence_8xalm": "Latihan napas pemusatan dan keheningan pagi.",
-      "certificateOfCompletion100Hour_b9mjv": "Sertifikat Kelulusan – Pelatihan Guru Yoga 100 Jam",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "certified200HourYogaTeachers_1f61r": "Guru Yoga Bersertifikat 200 Jam",
       "chantingOfGayatriMantraAnd_1gpp0": "Melantunkan Gayatri Mantra dan pranayama saat matahari terbit di atas puncak gunung.",
       "checkInIsAt12_1kj43": "Check-in pukul 12:00 siang pada Hari ke-1, dan check-out pukul 12:00 siang pada Hari ke-3.",
@@ -11203,9 +11203,9 @@
       "isVarkalaKeralaGoodFor_1tqzp": "Apakah Varkala, Kerala tempat yang baik untuk pelatihan guru yoga?",
       "isVarkalaKeralaSafeFor_1idqk": "Apakah Varkala, Kerala aman bagi pelancong solo wanita?",
       "isVarkalaSafeForSolo_hmihz": "Apakah Varkala aman bagi pelancong solo?",
-      "isYogagarhiAccreditedWithYoga_1lgqd": "Apakah YogaGarhi terakreditasi Yoga Alliance?",
+      "isYogagarhiRegisteredWithYoga_14sqt": "Apakah YogaGarhi terdaftar di Yoga Alliance?",
       "jalNetiKapalabhatiAndEye_1nkls": "Jal Neti, Kapalabhati, dan pembersihan mata.",
-      "join300HourYogaTeacher_1xp5p": "Ikuti Pelatihan Guru Yoga 300 Jam di Bali, kursus lanjutan bersertifikat Yoga Alliance bagi praktisi berdedikasi yang telah menyelesaikan YTT 200 Jam.",
+      "join300HourYogaTeacher_14ssp": "Ikuti Pelatihan Guru Yoga 300 Jam di Bali, kursus lanjutan terdaftar Yoga Alliance bagi praktisi berdedikasi yang telah menyelesaikan YTT 200 Jam.",
       "joinOurResidential200Hour_ydwuu": "Ikuti Pelatihan Guru Yoga 200 Jam residensial kami di Bali, kursus Yoga Alliance RYT 200 yang menawarkan yoga, asana, pranayama, dan meditasi autentik.",
       "jointStrengtheningAndEnergizingSequence_bnavr": "Rangkaian penguat sendi dan pemberi energi.",
       "kizhiHerbalPouchTherapyOr_1dker": "Terapi kantong herbal Kizhi atau Shirodhara minyak hangat.",
@@ -11267,7 +11267,7 @@
       "specialistInVinyasaFlowIntelligent_1hqni": "Spesialis Vinyasa Flow, sekuens cerdas, dan praktikum mengajar dengan pengalaman mengajar lebih dari 7 tahun di Mysore dan Rishikesh.",
       "strengtheningFlowWithPostureAlignment_kzgvj": "Alur penguatan dengan penjajaran postur dan fokus pranik.",
       "studentsLeadProgressivePeerTeaching_197l8": "Siswa memimpin sesi mengajar antarsesama secara progresif, termasuk kelas lengkap 90 menit Hatha lanjutan, Vinyasa, dan terapeutik. Anda akan menerima kritik analitis terperinci tentang keamanan biomekanis, sentuhan langsung, modulasi suara, dan pengelolaan energi ruangan dari pengajar E-RYT 500.",
-      "studentsMustHaveSuccessfullyCompleted_1o7k2": "Siswa wajib telah menyelesaikan Pelatihan Guru Yoga 200 Jam bersertifikat dari sekolah terakreditasi Yoga Alliance (RYS 200). Anda akan diminta menunjukkan sertifikat 200 Jam saat mendaftar untuk memastikan Anda memiliki dasar anatomi, penjajaran, dan filosofi yang dibutuhkan untuk studi tingkat master.",
+      "studentsMustHaveSuccessfullyCompleted_1alfd": "Siswa wajib telah menyelesaikan Pelatihan Guru Yoga 200 Jam bersertifikat dari Sekolah Yoga Terdaftar Yoga Alliance (RYS 200). Anda akan diminta menunjukkan sertifikat 200 Jam saat mendaftar untuk memastikan Anda memiliki dasar anatomi, penjajaran, dan filosofi yang dibutuhkan untuk studi tingkat master.",
       "studentsStayInCleanAiry_1a1k0": "Siswa menginap di kamar yang bersih dan lapang, hanya beberapa langkah dari tebing, dilengkapi kamar mandi pribadi dengan air panas, Wi-Fi berkecepatan tinggi, serta AC atau kipas angin langit-langit. Kami menyajikan tiga hidangan Sattvic khas Kerala yang bergizi, organik, vegetarian dan vegan setiap hari, disiapkan dengan bahan musiman pesisir seperti kelapa segar, kunyit, nasi merah, buah tropis, dan rempah pencernaan Ayurveda yang memulihkan.",
       "studentsStayInCleanComfortable_5m6f0": "Siswa menginap di kamar yang bersih dan nyaman di dalam ashram kami di Tapovan, dilengkapi kamar mandi pribadi dengan air panas 24/7, Wi-Fi berkecepatan tinggi, serta AC/pemanas. Kami menyajikan tiga hidangan Sattvic vegetarian dan vegan yang segar dan organik setiap hari, disiapkan sesuai prinsip Ayurveda dengan bahan musiman yang bergizi, herbal pencernaan, dan teh herbal.",
       "studentsStayInComfortableCoastal_anvok": "Siswa menginap di kamar resor pesisir yang nyaman, hanya beberapa langkah dari tebing Varkala, dilengkapi kamar mandi dalam, shower air panas 24/7, Wi-Fi berkecepatan tinggi yang andal, dan balkon pribadi menghadap kebun palem atau Laut Arab.",
@@ -11284,8 +11284,8 @@
       "the100HourYogaTeacher_1cxr6": "Pelatihan Guru Yoga 100 Jam di Varkala mulai dari $599 untuk kursus saja, $799 untuk kamar berbagi berempat, $999 untuk kamar berdua, dan $1,199 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 11 malam, tiga kali makan Sattvic khas Kerala setiap hari, materi belajar kursus, pijat Abhyanga Ayurveda tradisional, kunjungan ke kuil suci, dan bantuan transfer bandara dari Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Pelatihan Guru Yoga 100 Jam di Rishikesh seharga €900. Semua paket residensial sudah termasuk kamar ashram Anda di Tapovan, tiga kali makan Sattvic setiap hari, materi belajar, ekskursi suci Ganga Aarti, dan bantuan transfer bandara.",
       "the200HourCourseGives_efp7g": "Kursus 200 jam memberi Anda fondasi yang kuat dan keterampilan mengajar dasar. Kursus 300 jam menggali lebih dalam asana lanjutan, pranayama, meditasi, filosofi, sekuens, penyesuaian, dan topik-topik khusus. Kursus ini lebih berfokus pada pengalaman mengajar, penyempurnaan, dan transformasi pribadi.",
-      "the200HourYogaTeacher_1ouwc": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikasi Yoga Alliance, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
-      "the200HourYogaTeacher_3is2r": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikasi Yoga Alliance, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis.",
+      "the200HourYogaTeacher_1ju2x": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
+      "the200HourYogaTeacher_139q4": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis.",
       "the300HourAdvancedYoga_1wjbr": "Pelatihan Guru Yoga Lanjutan 300 Jam di Rishikesh seharga €1,800 untuk kamar berbagi dan €2,800 untuk kamar pribadi dengan kamar mandi dalam. Semua paket sudah termasuk menginap 28 hari di ashram Tapovan, 3 kali makan Sattvic organik setiap hari, buku panduan lanjutan, sertifikasi jalur Yoga Alliance RYT 500, dan ekskursi.",
       "the300HourCurriculumDelves_1fy0p": "Kurikulum 300 Jam menggali secara mendalam Seri Menengah Ashtanga tingkat lanjut, keseimbangan lengan dan inversi yang rumit, jalur fasia biomekanis, yoga terapeutik untuk gangguan muskuloskeletal kronis, pranayama Kumbhaka lanjutan, kriya Kundalini, Upanishad dan filosofi Vedanta non-dual, sekuens tingkat master, serta Ayurveda klinis Kerala.",
       "the300HourCurriculumGoes_1v1eg": "Kurikulum 300 Jam jauh melampaui dasar-dasar, menyelami Seri Kedua Ashtanga Vinyasa tingkat lanjut (Nadi Shodhana), sekuens kreatif multigaya, penyesuaian terapeutik secara langsung, anatomi fasia fungsional, evaluasi Prakriti Ayurveda, penerapan Terapi Yoga tradisional, energi tubuh halus (Chakra, Nadi, Kundalini), serta filosofi mendalam Yoga Sutra Patanjali dan Bhagavad Gita.",
@@ -11310,8 +11310,8 @@
       "tulsiGingerTeaToAwaken_1sljf": "Teh tulsi-jahe untuk membangkitkan api pencernaan.",
       "understandingHerbsNutritionAndDaily_jwn1m": "Memahami herbal, nutrisi, dan ritme harian (Dinacharya).",
       "undoubtedlyAnAdvanced300Hour_u59qj": "Tentu saja. Sadhana lanjutan 300 jam membutuhkan kemurnian pranik yang mendalam dan silsilah spiritual yang tak terputus. Berlatih di tepi suci Bunda Gangga di Tapovan, Rishikesh membenamkan Anda dalam energi sakral para resi Himalaya, kuil-kuil kuno, dan keilmuan Veda sejati yang mengangkat kemampuan mengajar Anda ke tingkat master.",
-      "uponSuccessfulCompletionOfThe_142vt": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima Sertifikat Imersi Yoga Dasar 100 Jam dari YogaGarhi. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini memberikan pendidikan berkelanjutan bersertifikat dan kredit akademik resmi menuju kredensial 200 Jam Anda yang lengkap.",
-      "uponSuccessfulCompletionOfThe_1ngbv": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima Sertifikat Imersi Yoga Dasar 100 Jam dari YogaGarhi. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini diakui secara resmi untuk kredit pendidikan berkelanjutan Yoga Alliance (YACEP) dan kemajuan akademik menuju kredensial 200 Jam.",
+      "uponSuccessfulCompletionOfThe_dy5rd": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima YogaGarhi Foundation Certificate. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini memberikan pendidikan berkelanjutan bersertifikat dan kredit akademik resmi menuju kredensial 200 Jam Anda yang lengkap.",
+      "uponSuccessfulCompletionOfThe_rci42": "Setelah berhasil menyelesaikan program 12 hari, Anda akan menerima YogaGarhi Foundation Certificate. Meskipun sertifikat 100 Jam tidak memberikan status RYT 200 penuh dengan sendirinya, sertifikat ini diakui secara resmi untuk kredit pendidikan berkelanjutan Yoga Alliance (YACEP) dan kemajuan akademik menuju kredensial 200 Jam.",
       "varkalaIsExceptionallySafeAnd_9c8gq": "Varkala sangat aman dan ramah bagi pelancong solo dari seluruh dunia. Ashram pesisir kami dilengkapi keamanan 24/7, staf layanan yang penuh perhatian, dan komunitas akrab berisi praktisi yang sepemikiran, memastikan Anda merasa nyaman, aman, dan didukung selama menginap.",
       "varkalaIsOneOfThe_6j7sz": "Varkala adalah salah satu suaka yoga pesisir paling indah dan kuat secara spiritual di India. Terkenal dengan Pantai Papanasam yang suci (tempat mata air mineral alami bertemu laut) dan tebing laterit merah yang dramatis, Varkala menawarkan suasana tenang dan santai, jauh dari keramaian pusat wisata komersial. Dipadukan dengan warisan 5.000 tahun Kerala sebagai tanah kelahiran asli Ayurveda, belajar di sini memberikan imersi tak tertandingi dalam disiplin yoga dan peremajaan holistik.",
       "varkalaIsRenownedAcrossIndia_593mq": "Varkala terkenal di seluruh India sebagai salah satu suaka pesisir paling aman dan ramah bagi pelancong solo wanita. Kerala memiliki indeks literasi dan pembangunan sosial tertinggi di India, dan budaya bohemian di tebing Varkala damai serta penuh rasa hormat. Ashram kami menyediakan keamanan 24/7, koordinator khusus untuk siswa wanita, dan ekskursi kelompok yang didampingi sehingga Anda merasa sepenuhnya didukung dan seperti di rumah sendiri.",
@@ -11403,7 +11403,7 @@
       "whatWillILearnDuring_1h0w5": "Apa yang akan saya pelajari selama kursus pelatihan guru yoga 100 jam di Bali?",
       "whatWillILearnIn_9wyp6": "Apa yang akan saya pelajari dalam YTTC 300 jam di Bali?",
       "whatYogaStylesAreTaught_1fvn8": "Gaya yoga apa saja yang diajarkan selama pelatihan guru?",
-      "whenYouCombineYourExisting_1n17w": "Ketika Anda menggabungkan sertifikasi 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terakreditasi Yoga Alliance (200 + 300 = 500 Jam), Anda memenuhi syarat untuk terdaftar di Yoga Alliance USA sebagai Registered Yoga Teacher 500 (RYT 500)—standar internasional tertinggi untuk kredensial pengajar yoga profesional.",
+      "whenYouCombineYourExisting_1n114": "Ketika Anda menggabungkan sertifikasi 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance (200 + 300 = 500 Jam), Anda memenuhi syarat untuk terdaftar di Yoga Alliance USA sebagai Registered Yoga Teacher 500 (RYT 500)—standar internasional tertinggi untuk kredensial pengajar yoga profesional.",
       "whereAreYogagarhiAshramsLocated_rynax": "Di mana lokasi ashram YogaGarhi?",
       "whereIsYogaGarhiLocated_gtfb9": "Di mana lokasi Yoga Garhi di Bali?",
       "whoCanJoinThe300_1mlg8": "Siapa saja yang dapat mengikuti YTTC 300 jam?",
@@ -11432,14 +11432,14 @@
       "yesResidential300HourStudents_eode7": "Ya, siswa residensial 300 Jam menerima dua terapi Ayurveda tradisional khas Kerala—termasuk pijat minyak Abhyanga seluruh tubuh dan sesi Shirodhara minyak hangat autentik yang dirancang untuk kejernihan pikiran yang mendalam dan peremajaan sistem saraf.",
       "yesRishikeshIsRecognizedAs_1bt38": "Ya, Rishikesh diakui sebagai salah satu kota ziarah paling aman di India. Ashram kami memiliki keamanan di dalam kampus 24/7 dan komunitas yang suportif untuk memastikan setiap praktisi internasional merasa benar-benar aman, dihormati, dan seperti di rumah sendiri.",
       "yesThe100HourCourse_16zpl": "Ya, kursus 100 Jam dirancang khusus bagi yogi pemula, profesional yang sibuk, dan praktisi berdedikasi yang ingin merasakan kehidupan ashram yang autentik dan memperdalam latihan pribadi tanpa harus mengikuti jadwal penuh 28 hari. Tidak diperlukan sertifikasi sebelumnya atau kelenturan yang tinggi.",
-      "yesThe100HourCourse_1ub4s": "Ya! Kursus 100 Jam mencakup seluruh paruh pertama silabus 200 Jam kami yang terakreditasi. Anda dapat kembali dalam waktu 24 bulan untuk menyelesaikan 100 jam kedua di kampus Varkala, Rishikesh, atau Bali kami untuk menerima sertifikat Yoga Alliance RYT 200 penuh tanpa mengulang modul dasar.",
+      "yesThe100HourCourse_wkl6m": "Ya! Kursus 100 Jam mencakup seluruh paruh pertama silabus 200 Jam kami yang terdaftar di Yoga Alliance. Anda dapat kembali dalam waktu 24 bulan untuk menyelesaikan 100 jam kedua di kampus Varkala, Rishikesh, atau Bali kami untuk menerima sertifikat Yoga Alliance RYT 200 penuh tanpa mengulang modul dasar.",
       "yesThe100HourCurriculum_3daht": "Ya! Kurikulum 100 Jam mencakup seluruh paruh pertama (Bagian 1) dari silabus 200 Jam penuh kami. Anda dapat menyelesaikan 100 jam kedua dalam 12 hingga 24 bulan di ashram Rishikesh atau Bali kami untuk menerima sertifikasi Yoga Alliance RYT 200 penuh tanpa mengulang modul apa pun.",
       "yesThe100HourYttc_1soj3": "Ya, YTTC 100 jam cocok untuk pemula yang sudah berlatih secara rutin dan untuk siswa tingkat menengah. Anda tidak perlu sangat lentur atau mahir; Anda hanya membutuhkan pikiran terbuka, tubuh yang mau berlatih, dan kesiapan untuk belajar.",
       "yesThereWillBePractical_1o5uw": "Ya. Akan ada penilaian praktik mengajar serta evaluasi tertulis atau lisan sederhana. Penilaian ini digunakan untuk memeriksa pemahaman dan keterampilan Anda, serta membantu Anda berkembang. Guru-guru kami mendukung Anda sepanjang proses dan memberikan umpan balik yang membangun.",
-      "yesWhenYouCombineYour_19087": "Ya. Ketika Anda menggabungkan sertifikat 200 Jam yang sudah dimiliki dengan sertifikasi 300 Jam kami yang terakreditasi, Anda memenuhi seluruh persyaratan akademik untuk terdaftar sebagai Registered Yoga Teacher 500 Jam (RYT 500) di Yoga Alliance, tolok ukur tertinggi yang diakui dalam pendidikan yoga profesional.",
+      "yesWhenYouCombineYour_5sn9u": "Ya. Ketika Anda menggabungkan sertifikat 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance, Anda memenuhi seluruh persyaratan akademik untuk terdaftar sebagai Registered Yoga Teacher 500 Jam (RYT 500) di Yoga Alliance, tolok ukur tertinggi yang diakui dalam pendidikan yoga profesional.",
       "yesYogagarhiIsARegistered_4mlf2": "Ya, YogaGarhi adalah Registered Yoga School (RYS 200) di Yoga Alliance. Setelah berhasil menyelesaikan kursus kami, Anda menerima sertifikat yang diakui secara internasional untuk mendaftar sebagai RYT.",
-      "yesYogagarhiIsARegistered_md9tl": "Ya, YogaGarhi adalah sekolah terdaftar Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan pelatihan 200 Jam kami di Rishikesh, Anda akan menerima sertifikat terakreditasi internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di negara mana pun di dunia.",
-      "yesYogagarhiIsAnAccredited_l35cl": "Ya, YogaGarhi adalah Registered Yoga School Yoga Alliance yang terakreditasi (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan kursus 200 Jam Anda di Varkala, Anda akan menerima sertifikat terakreditasi internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di mana pun di seluruh dunia.",
+      "yesYogagarhiIsARegistered_1uozy": "Ya, YogaGarhi adalah sekolah terdaftar Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan pelatihan 200 Jam kami di Rishikesh, Anda akan menerima sertifikat yang diakui secara internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di negara mana pun di dunia.",
+      "yesYogagarhiIsAYoga_1a57v": "Ya, YogaGarhi adalah Registered Yoga School Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan kursus 200 Jam Anda di Varkala, Anda akan menerima sertifikat yang diakui secara internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di mana pun di seluruh dunia.",
       "yesYouCanReserveYour_t5vy2": "Ya, Anda dapat memesan tempat dengan deposit 20% ($200–$360). Sisa pembayaran harus dilunasi paling lambat 30 hari sebelum kursus dimulai.",
       "yesYouCanReserveYour_ki4w6": "Ya, Anda dapat memesan tempat dengan deposit $250. Sisa pembayaran harus dilunasi paling lambat 30 hari sebelum kursus dimulai.",
       "yesYouCanReserveYour_1ffjd": "Ya, Anda dapat memesan tempat dengan deposit 20% (€310 / €400). Sisa pembayaran harus dilunasi paling lambat 30 hari sebelum kursus dimulai.",
@@ -11447,14 +11447,13 @@
       "yesYouCanReserveYour_qs5dy": "Ya, Anda dapat memesan tempat dengan deposit 20% ($220–$400). Sisa pembayaran harus dilunasi paling lambat 30 hari sebelum kursus dimulai.",
       "yesYouCanReserveYour_1lt6k": "Ya, Anda dapat memesan tempat dengan deposit 20% (€360 / €560). Sisa pembayaran harus dilunasi paling lambat 30 hari sebelum kursus dimulai.",
       "yesYouReceive6Full_1pudu": "Ya! Anda mendapatkan 6 perawatan pijat Bali seluruh tubuh gratis (satu di setiap hari penuh retret Anda).",
-      "yogaAllianceCertified100200_drrwq": "Sekolah Pelatihan Guru Yoga 100, 200 & 300 Jam bersertifikat Yoga Alliance dan ashram spiritual di Gianyar Bali, Rishikesh & Varkala Kerala India.",
-      "yogaAllianceCertifiedResidentialYoga_zgiz4": "Sekolah Pelatihan Guru Yoga residensial bersertifikat Yoga Alliance di Gianyar, Bali.",
-      "yogaAllianceCertifiedYogaTeacher_miwkg": "Sekolah pelatihan guru yoga bersertifikat Yoga Alliance dan imersi Ayurveda autentik di Varkala, Kerala, India.",
+      "yogaAllianceRegistered100200_psbp9": "Sekolah Pelatihan Guru Yoga 100, 200 & 300 Jam terdaftar Yoga Alliance dan ashram spiritual di Gianyar Bali, Rishikesh & Varkala Kerala India.",
+      "yogaAllianceRegisteredResidentialYoga_1orjv": "Sekolah Pelatihan Guru Yoga residensial terdaftar Yoga Alliance di Gianyar, Bali.",
+      "yogaAllianceRegisteredYogaTeacher_1giz4": "Sekolah pelatihan guru yoga terdaftar Yoga Alliance dan imersi Ayurveda autentik di Varkala, Kerala, India.",
       "yogaEnthusiast_1ixaj": "Pencinta Yoga",
       "yogaGarhiIsInGianyar_ly97v": "Yoga Garhi berada di Gianyar, Bali, dikelilingi alam dan kehidupan desa setempat. Kami hanya sekitar 15 km dari Ubud, sehingga Anda dapat menikmati suasana yang damai dengan akses mudah ke pusat yoga, budaya, dan kafe utama di Bali.",
       "yogaPhilosophy_f59x2": "Filosofi Yoga",
       "yogaTeacherTrainingStudentExperience_1tmx9": "Pengalaman & Ulasan Siswa Pelatihan Guru Yoga di YogaGarhi Bali",
-      "yogagarhi100HourFoundationYoga_1czcb": "Sertifikat Imersi Yoga Dasar 100 Jam YogaGarhi",
       "yogagarhiAshramYogaSchoolBali_cl34o": "Ashram & Sekolah Yoga YogaGarhi - Bali",
       "yogagarhiBaliCampus_x2hc0": "Kampus YogaGarhi Bali",
       "yogagarhiTeachingFacultyYogaMasters_n1sbb": "Pengajar & Master Yoga YogaGarhi",
@@ -11546,7 +11545,7 @@
       "7Days6NightsYoga_109by": "retret yoga 7 hari 6 malam ubud",
       "aboutYogagarhiYogaSchoolBali_10o7k": "tentang YogaGarhi, sekolah yoga Bali, kisah ashram yoga, misi pelatihan guru yoga, pusat yoga Ubud",
       "advanceYourTeachingWith300_19bpa": "Tingkatkan kemampuan mengajar Anda dengan pelatihan guru yoga 300 jam di Varkala, Kerala. Imersi Lanjutan, Ayurveda & yoga pantai, pengajar E-RYT 500. Daftar sekarang.",
-      "advanceYourTeachingWithYoga_d48w8": "Tingkatkan kemampuan mengajar Anda dengan pelatihan guru yoga 300 jam bersertifikat Yoga Alliance di Rishikesh. Imersi Lanjutan, pengajar E-RYT 500. Daftar sekarang.",
+      "advanceYourTeachingWithYoga_8lftd": "Tingkatkan kemampuan mengajar Anda dengan pelatihan guru yoga 300 jam terdaftar Yoga Alliance di Rishikesh. Imersi Lanjutan, pengajar E-RYT 500. Daftar sekarang.",
       "advancedYogaTeacherTrainingKerala_fx5fi": "pelatihan guru yoga lanjutan kerala",
       "ashramRetreatRishikesh_zlfea": "retret ashram rishikesh",
       "ayurvedaRetreatRishikesh_lchmy": "retret ayurveda rishikesh",
@@ -11569,7 +11568,7 @@
       "keralaWellnessHoliday_1vvjm": "liburan kebugaran kerala",
       "longTermYogaRetreatBali_x6n3q": "retret yoga jangka panjang bali",
       "longTermYogaRetreatVarkala_ed5s6": "retret yoga jangka panjang varkala",
-      "masterAuthenticYogaWith200_1kgwq": "Kuasai yoga autentik dengan TTC Yoga 200 Jam di Rishikesh. Kursus residensial RYT 200 bersertifikat Yoga Alliance di tepi Sungai Gangga. Daftar sekarang!",
+      "masterAuthenticYogaWith200_7mqw6": "Kuasai yoga autentik dengan TTC Yoga 200 Jam di Rishikesh. Kursus residensial RYT 200 terdaftar Yoga Alliance di tepi Sungai Gangga. Daftar sekarang!",
       "meditatingOnTheRocksBeside_972qc": "Bermeditasi di atas bebatuan di tepi Sungai Gangga yang suci di Rishikesh",
       "meditationTraining_1aeuj": "pelatihan meditasi",
       "panchakarmaRetreatVarkala_1epjf": "retret panchakarma varkala",
@@ -11589,11 +11588,11 @@
       "shortYogaCourseVarkalaKerala_dmaiq": "kursus yoga singkat varkala kerala",
       "shortYogaTeacherTrainingBali_tmps3": "pelatihan guru yoga singkat bali",
       "shortYogaTeacherTrainingRishikesh_1j8fs": "pelatihan guru yoga singkat rishikesh",
-      "startYourYogaJourneyWith_1nnw9": "Mulailah perjalanan yoga Anda dengan pelatihan guru yoga 100 jam di Varkala, Kerala. Intensif 12 hari di tepi pantai, bersertifikat Yoga Alliance, kelompok kecil. Daftar hari ini.",
+      "startYourYogaJourneyWith_14oay": "Mulailah perjalanan yoga Anda dengan pelatihan guru yoga 100 jam di Varkala, Kerala. Intensif 12 hari di tepi pantai, terdaftar di Yoga Alliance, kelompok kecil. Daftar hari ini.",
       "stunningRedCliffsAndOcean_nuddq": "Tebing merah yang memukau dan matahari terbenam di laut Varkala Kerala",
       "sundayYogaScheduleBaliExcursions_1qezg": "Jadwal yoga hari Minggu, ekskursi Bali, Monkey Forest, Yoga Pantai Bali, kegiatan Yogagarhi",
-      "transformYourLifeWithAuthentic_1nleo": "Ubah hidup Anda dengan pelatihan guru yoga autentik di Bali. Program bersertifikat Yoga Alliance 100, 200 & 300 jam.",
-      "transformYourLifeWithAuthentic_zdzk9": "Ubah hidup Anda dengan pelatihan guru yoga autentik di Bali. Program bersertifikat Yoga Alliance 100, 200 & 300 jam di YogaGarhi.",
+      "transformYourLifeWithAuthentic_9zyz6": "Ubah hidup Anda dengan pelatihan guru yoga autentik di Bali. Program terdaftar Yoga Alliance 100, 200 & 300 jam.",
+      "transformYourLifeWithAuthentic_1wqoz": "Ubah hidup Anda dengan pelatihan guru yoga autentik di Bali. Program terdaftar Yoga Alliance 100, 200 & 300 jam di YogaGarhi.",
       "twoWeekYogaRetreatUbud_hr3ya": "retret yoga dua minggu ubud",
       "ubudYogaEscape_1j7ec": "liburan yoga ubud",
       "ubudYogaRetreat7Days_k5kix": "retret yoga ubud 7 hari",
@@ -11605,8 +11604,8 @@
       "womanMeditatingAtSunriseIn_t50p2": "Wanita bermeditasi saat matahari terbit di pusat retret Bali",
       "womanPracticingYogaAtSunset_19e8z": "Wanita berlatih yoga saat matahari terbenam di pantai Varkala Kerala",
       "yogaAlliance200HourRishikesh_12kqa": "yoga alliance 200 jam rishikesh",
-      "yogaAllianceCertified200Hour_k8prz": "Pelatihan guru yoga 200 jam bersertifikat Yoga Alliance di Varkala, Kerala. Ashram tepi pantai, angkatan kecil 8-10 orang, integrasi Ayurveda, guru E-RYT 500. Daftar mulai $999.",
-      "yogaAllianceCertified_9cmbo": "bersertifikat yoga alliance",
+      "yogaAllianceRegistered200Hour_tqtkz": "Pelatihan guru yoga 200 jam terdaftar Yoga Alliance di Varkala, Kerala. Ashram tepi pantai, angkatan kecil 8-10 orang, integrasi Ayurveda, guru E-RYT 500. Daftar mulai $999.",
+      "yogaAllianceRegistered_fduh2": "terdaftar yoga alliance",
       "yogaAshramBali_rkr8o": "ashram yoga Bali",
       "yogaCareerPath_1vauo": "jalur karier yoga",
       "yogaCertificationBali_gektk": "sertifikasi yoga bali",
@@ -11618,7 +11617,7 @@
       "yogaRetreatBali_1kn8e": "retret yoga Bali",
       "yogaSchoolIndonesia_1q8gi": "sekolah yoga Indonesia",
       "yogaTeacherFoundation_1q9eg": "Dasar Guru Yoga",
-      "yogaTeacherTrainingBaliYttc_1l67r": "pelatihan guru yoga Bali, YTTC Ubud, sertifikasi yoga 200 jam, bersertifikat yoga alliance, retret yoga Bali, sekolah yoga Indonesia, RYT 200, ashram yoga Bali, pelatihan meditasi, kursus pranayama, YogaGarhi",
+      "yogaTeacherTrainingBaliYttc_ve4kp": "pelatihan guru yoga Bali, YTTC Ubud, sertifikasi yoga 200 jam, terdaftar yoga alliance, retret yoga Bali, sekolah yoga Indonesia, RYT 200, ashram yoga Bali, pelatihan meditasi, kursus pranayama, YogaGarhi",
       "yogaTeacherTrainingBali_11vwz": "pelatihan guru yoga Bali",
       "yogaTeacherTrainingFoundation_12x9p": "dasar pelatihan guru yoga",
       "yogaTeacherTrainingGianyar_1dlfp": "pelatihan guru yoga Gianyar",

@@ -346,7 +346,7 @@ const inclusions = [
   "Sacred Ganga Aarti & Himalayan excursions",
   "Airport pickup assistance (Dehradun DED airport)",
   "24/7 on-campus ashram support team",
-  "Yoga Alliance accredited RYT certification",
+  "Certificate from a Yoga Alliance Registered Yoga School",
   "Rejuvenating Ayurvedic Abhyanga massage",
   "Ganga Aarti ceremony at Parmarth Niketan",
   "Kunjapuri Himalayan sunrise meditation trek",

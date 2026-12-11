@@ -127,7 +127,7 @@ export default async function Dharamshala100HourPage({
         name: "Can I teach professionally after completing 100 hours?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The 100-hour program is an intensive foundational immersion and deepening retreat. While you receive an official 100-Hour Yoga Foundation Certificate from YogaGarhi upon graduation, international registration as a Registered Yoga Teacher (RYT 200) requires completing a full 200-hour curriculum. The 100-hour course is perfect for personal practice, self-transformation, or as a stepping stone.",
+          text: "The 100-hour program is an intensive foundational immersion and deepening retreat. While you receive an official YogaGarhi Foundation Certificate upon graduation, international registration as a Registered Yoga Teacher (RYT 200) requires completing a full 200-hour curriculum. The 100-hour course is perfect for personal practice, self-transformation, or as a stepping stone.",
         },
       },
       {

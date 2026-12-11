@@ -81,7 +81,7 @@ export async function generateMetadata({
     const title = messages.course300Rishikesh?.metaTitle || tx("meta", "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi");
     const description =
         messages.course300Rishikesh?.metaDesc ||
-        tx("meta", "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now.");
+        tx("meta", "Advance your teaching with Yoga Alliance registered 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now.");
     const url = `https://www.yogagarhi.com/${locale}/300-hour-yoga-teacher-training-in-rishikesh`;
 
     return applyQualityGate({
@@ -217,7 +217,7 @@ export default async function Page({
             : messages.course300Rishikesh?.metaTitle || tx("jsonld", "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi"),
         "description": isEn
             ? EN_DESCRIPTION
-            : messages.course300Rishikesh?.metaDesc || tx("jsonld", "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now."),
+            : messages.course300Rishikesh?.metaDesc || tx("jsonld", "Advance your teaching with Yoga Alliance registered 300 hour yoga teacher training in Rishikesh. Advanced Immersion, E-RYT 500 faculty. Enroll now."),
         "inLanguage": "en",
         "provider": {
             "@type": "Organization",

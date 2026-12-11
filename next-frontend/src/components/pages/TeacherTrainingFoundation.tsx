@@ -667,7 +667,7 @@ export default function TeacherTrainingFoundation({ locale: propLocale }: Teache
                                                 {isEn ? "TTC Pathway" : t("legacy.features.2.title")}
                                             </h3>
                                             <p className="text-muted-foreground">
-                                                {isEn ? "The perfect bridge to our globally recognized Yoga Alliance certifications." : t("legacy.features.2.desc")}
+                                                {isEn ? "The perfect bridge to our Yoga Alliance registered teacher trainings." : t("legacy.features.2.desc")}
                                             </p>
                                         </div>
                                     </div>

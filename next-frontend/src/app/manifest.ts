@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
     return {
         name: 'YogaGarhi - Yoga Teacher Training Bali',
         short_name: 'YogaGarhi',
-        description: 'Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs.',
+        description: 'Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance registered programs.',
         start_url: '/',
         display: 'standalone',
         background_color: '#ffffff',

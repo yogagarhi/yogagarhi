@@ -6,7 +6,7 @@ export interface FAQItem {
 export const RISHIKESH_FAQS_200_HOUR: FAQItem[] = [
   {
     question: "What is the cost of 200-Hour Yoga Teacher Training in Rishikesh?",
-    answer: "The 200-Hour Yoga Teacher Training in Rishikesh is €1,550 for double / shared occupancy and €2,000 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Ganga excursions, and complimentary airport pickup assistance."
+    answer: "The 200-Hour Yoga Teacher Training in Rishikesh is €1,550 for double / shared occupancy and €2,000 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Ganga excursions, and complimentary airport pickup assistance."
   },
   {
     question: "Is Rishikesh good for yoga teacher training?",
@@ -18,7 +18,7 @@ export const RISHIKESH_FAQS_200_HOUR: FAQItem[] = [
   },
   {
     question: "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-    answer: "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+    answer: "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
   },
   {
     question: "How do I get to the YogaGarhi ashram from Delhi?",
@@ -85,7 +85,7 @@ export const RISHIKESH_FAQS_100_HOUR: FAQItem[] = [
   },
   {
     question: "What certification do I receive upon finishing the 100-Hour course?",
-    answer: "Upon successful completion of the 12-day program, you will receive a YogaGarhi 100-Hour Foundation Yoga Immersion Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it provides certified continuing education and official academic credits toward your complete 200-Hour credential."
+    answer: "Upon successful completion of the 12-day program, you will receive a YogaGarhi Foundation Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it provides certified continuing education and official academic credits toward your complete 200-Hour credential."
   },
   {
     question: "How long is the 100-Hour training?",
@@ -136,7 +136,7 @@ export const RISHIKESH_FAQS_300_HOUR: FAQItem[] = [
   },
   {
     question: "What is the RYT 500 pathway and how does this course certify me?",
-    answer: "When you combine your existing 200-Hour certification with our Yoga Alliance accredited 300-Hour training (200 + 300 = 500 Hours), you qualify to register with Yoga Alliance USA as a Registered Yoga Teacher 500 (RYT 500)—the highest international standard of professional yoga teaching credentials."
+    answer: "When you combine your existing 200-Hour certification with our Yoga Alliance registered 300-Hour training (200 + 300 = 500 Hours), you qualify to register with Yoga Alliance USA as a Registered Yoga Teacher 500 (RYT 500)—the highest international standard of professional yoga teaching credentials."
   },
   {
     question: "What advanced topics are covered in the 300-Hour curriculum?",

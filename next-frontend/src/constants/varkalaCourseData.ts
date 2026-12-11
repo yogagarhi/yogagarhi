@@ -6,7 +6,7 @@ export interface FAQItem {
 export const VARKALA_FAQS_200_HOUR: FAQItem[] = [
   {
     question: "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-    answer: "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include 27 nights accommodation overlooking the Arabian Sea, three daily organic Kerala Sattvic meals, study manuals, Yoga Alliance certification, two authentic Ayurvedic body therapies, sacred temple excursions, and complimentary airport pickup from Trivandrum (TRV)."
+    answer: "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include 27 nights accommodation overlooking the Arabian Sea, three daily organic Kerala Sattvic meals, study manuals, your YogaGarhi certificate, two authentic Ayurvedic body therapies, sacred temple excursions, and complimentary airport pickup from Trivandrum (TRV)."
   },
   {
     question: "Is Varkala, Kerala good for yoga teacher training?",
@@ -18,7 +18,7 @@ export const VARKALA_FAQS_200_HOUR: FAQItem[] = [
   },
   {
     question: "Is the Varkala 200-Hour certification internationally recognized by Yoga Alliance?",
-    answer: "Yes, YogaGarhi is an accredited Yoga Alliance Registered Yoga School (RYS 200, RYS 300, RYS 500). Upon successful completion of your 200-Hour course in Varkala, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally anywhere across the globe."
+    answer: "Yes, YogaGarhi is a Yoga Alliance Registered Yoga School (RYS 200, RYS 300, RYS 500). Upon successful completion of your 200-Hour course in Varkala, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally anywhere across the globe."
   },
   {
     question: "How do I get to YogaGarhi Varkala from Trivandrum or Kochi?",
@@ -81,11 +81,11 @@ export const VARKALA_FAQS_100_HOUR: FAQItem[] = [
   },
   {
     question: "Can I convert my 100-Hour training into a full 200-Hour RYT certification later?",
-    answer: "Yes! The 100-Hour course covers the complete first half of our accredited 200-Hour syllabus. You can return within 24 months to complete your second 100 hours at either our Varkala, Rishikesh, or Bali campus to receive your full Yoga Alliance RYT 200 certificate without repeating foundational modules."
+    answer: "Yes! The 100-Hour course covers the complete first half of our Yoga Alliance registered 200-Hour syllabus. You can return within 24 months to complete your second 100 hours at either our Varkala, Rishikesh, or Bali campus to receive your full Yoga Alliance RYT 200 certificate without repeating foundational modules."
   },
   {
     question: "What certification do I receive upon completing the 100-Hour course?",
-    answer: "Upon successful completion of the 12-day program, you will receive a YogaGarhi 100-Hour Foundation Yoga Immersion Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it is officially recognized for Yoga Alliance continuing education (YACEP) credits and academic progress toward the 200-Hour credential."
+    answer: "Upon successful completion of the 12-day program, you will receive a YogaGarhi Foundation Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it is officially recognized for Yoga Alliance continuing education (YACEP) credits and academic progress toward the 200-Hour credential."
   },
   {
     question: "How long does the 100-Hour training take in Varkala?",
@@ -144,11 +144,11 @@ export const VARKALA_FAQS_300_HOUR: FAQItem[] = [
   },
   {
     question: "What are the prerequisites for enrolling in the 300-Hour course?",
-    answer: "Students must have successfully completed a certified 200-Hour Yoga Teacher Training from a Yoga Alliance accredited school (RYS 200). You will be asked to provide your 200-Hour certificate upon enrollment to ensure you possess the foundational anatomy, alignment, and philosophy grounding required for master-level study."
+    answer: "Students must have successfully completed a certified 200-Hour Yoga Teacher Training from a Yoga Alliance Registered Yoga School (RYS 200). You will be asked to provide your 200-Hour certificate upon enrollment to ensure you possess the foundational anatomy, alignment, and philosophy grounding required for master-level study."
   },
   {
     question: "Does the 300-Hour course lead to Yoga Alliance RYT 500 status?",
-    answer: "Yes. When you combine your existing 200-Hour certificate with our accredited 300-Hour certification, you meet all academic requirements to register as a 500-Hour Registered Yoga Teacher (RYT 500) with Yoga Alliance, the highest recognized benchmark in professional yoga education."
+    answer: "Yes. When you combine your existing 200-Hour certificate with our Yoga Alliance registered 300-Hour training, you meet all academic requirements to register as a 500-Hour Registered Yoga Teacher (RYT 500) with Yoga Alliance, the highest recognized benchmark in professional yoga education."
   },
   {
     question: "What advanced topics are covered in the 300-Hour Varkala curriculum?",
@@ -369,7 +369,7 @@ export const VARKALA_SATTVIC_MEALS = {
 export const VARKALA_INCLUSIONS_20_POINTS = [
   "27 nights accommodation in coastal resort near Varkala Cliff (11 nights for 100hr)",
   "Three nourishing, chef-prepared Kerala Sattvic vegetarian & vegan meals daily",
-  "Globally recognized Yoga Alliance accreditation & graduation certificate",
+  "Graduation certificate from a Yoga Alliance Registered Yoga School",
   "Comprehensive course manual, syllabus textbook, and guided study workbook",
   "Complimentary arrival airport pickup from Trivandrum (TRV) Airport",
   "Immediate access to World's First Pre-YTTC online preparation course",

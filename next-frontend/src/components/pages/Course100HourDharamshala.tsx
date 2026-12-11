@@ -49,7 +49,7 @@ export default function Course100HourDharamshala() {
   const faqs = [
     {
       q: "Can I teach professionally after completing 100 hours?",
-      a: "The 100-hour program is an intensive foundational immersion and deepening retreat. While you receive an official 100-Hour Yoga Foundation Certificate from YogaGarhi upon graduation, international registration as a Registered Yoga Teacher (RYT 200) requires completing a full 200-hour curriculum. The 100-hour course is perfect for personal practice, self-transformation, or as a stepping stone.",
+      a: "The 100-hour program is an intensive foundational immersion and deepening retreat. While you receive an official YogaGarhi Foundation Certificate upon graduation, international registration as a Registered Yoga Teacher (RYT 200) requires completing a full 200-hour curriculum. The 100-hour course is perfect for personal practice, self-transformation, or as a stepping stone.",
     },
     {
       q: "Can I continue to the 200 hour course later?",
@@ -213,7 +213,7 @@ export default function Course100HourDharamshala() {
             <div className="p-6 rounded-2xl bg-card border border-border shadow-sm">
               <Award className="w-6 h-6 text-primary mb-3" />
               <h3 className="font-heading font-semibold text-foreground text-base">Certificate</h3>
-              <p className="text-sm text-muted-foreground mt-1">100-Hour Foundation Certificate [[CONFIRM_YA_STATUS]].</p>
+              <p className="text-sm text-muted-foreground mt-1">YogaGarhi Foundation Certificate [[CONFIRM_YA_STATUS]].</p>
             </div>
             <div className="p-6 rounded-2xl bg-card border border-border shadow-sm">
               <Users className="w-6 h-6 text-primary mb-3" />
@@ -318,7 +318,7 @@ export default function Course100HourDharamshala() {
                 </tr>
                 <tr>
                   <td className="py-4 px-6 font-semibold text-foreground">Teaching Credential</td>
-                  <td className="py-4 px-6 text-foreground font-medium">100-Hour Foundation Certificate [[CONFIRM_YA_STATUS]]</td>
+                  <td className="py-4 px-6 text-foreground font-medium">YogaGarhi Foundation Certificate [[CONFIRM_YA_STATUS]]</td>
                   <td className="py-4 px-6 text-muted-foreground">200-Hour Yoga Teacher Diploma [[CONFIRM_YA_STATUS]]</td>
                 </tr>
                 <tr>
@@ -667,7 +667,7 @@ export default function Course100HourDharamshala() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                  <span>100-Hour Yoga Foundation Certificate upon successful course completion</span>
+                  <span>YogaGarhi Foundation Certificate upon successful course completion</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />

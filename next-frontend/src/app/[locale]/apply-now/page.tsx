@@ -31,7 +31,7 @@ export async function generateMetadata({
     }
 
     const enTitle = "Apply for Yoga Teacher Training | YogaGarhi";
-    const enDesc = "Apply for Yoga Alliance certified 100, 200 & 300-hour yoga teacher training courses in Bali, Rishikesh & Varkala. Admissions, prerequisites & dates.";
+    const enDesc = "Apply for Yoga Alliance registered 100, 200 & 300-hour yoga teacher training courses in Bali, Rishikesh & Varkala. Admissions, prerequisites & dates.";
 
     const title = locale === "en" ? enTitle : (messages.applyNow?.metaTitle || enTitle);
     const description = locale === "en" ? enDesc : (messages.applyNow?.metaDesc || enDesc);

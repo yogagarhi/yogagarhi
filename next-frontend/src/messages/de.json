@@ -155,7 +155,7 @@
   },
   "footer": {
     "tagline": "Verändere dich von innen",
-    "description": "Yoga Alliance zertifizierte 100, 200 & 300-Stunden Yogalehrer-Ausbildungsschule und spiritueller Ashram in Ubud Bali & Rishikesh Indien.",
+    "description": "Yoga Alliance registrierte 100, 200 & 300-Stunden Yogalehrer-Ausbildungsschule und spiritueller Ashram in Ubud Bali & Rishikesh Indien.",
     "coursesHeading": "Kurse",
     "retreatsHeading": "Retreats",
     "quickLinksHeading": "Schnelllinks",
@@ -178,7 +178,7 @@
     "message": "Deine Nachricht / Frage (optional)",
     "confirmBooking": "Termin verbindlich anfragen",
     "enrollTitle": "Für Yogalehrer-Ausbildung bewerben",
-    "enrollDesc": "Mache den ersten Schritt auf deiner von der Yoga Alliance zertifizierten Reise.",
+    "enrollDesc": "Mache den ersten Schritt auf deiner bei der Yoga Alliance registrierten Reise.",
     "course": "Kurs auswählen",
     "date": "Bevorzugter Kurstermin",
     "room": "Unterkunftskategorie",
@@ -228,7 +228,7 @@
   "home": {
     "hero": {
       "welcome": "Willkommen Bei",
-      "h1": "Yoga Alliance zertifizierte Yogalehrer-Ausbildung in Bali & Rishikesh",
+      "h1": "Yoga Alliance registrierte Yogalehrer-Ausbildung in Bali & Rishikesh",
       "tagline": "Uralte Weisheit des Himalayas. Authentisches Yoga, gelebt & gelehrt.",
       "statStudents": "Absolventen",
       "statStyle": "Multi-Style",
@@ -236,12 +236,12 @@
       "statBatch": "8–10 Schüler",
       "statBatchSub": "Kleine Gruppengröße",
       "statCert": "100%",
-      "statCertSub": "Offiziell zertifiziert",
+      "statCertSub": "Offiziell registriert",
       "explore200": "200-Stunden YTTC entdecken",
       "bookCall": "Gespräch buchen",
       "quickEnquiry": "Schnellanfrage",
       "chatWhatsApp": "WhatsApp",
-      "statStudentsCount": "500+",
+      "statStudentsCount": "600+",
       "statAlliance": "Yoga Alliance"
     },
     "welcome": {
@@ -261,7 +261,7 @@
         "holisticGrowth": "Ganzheitliches Wachstum",
         "sacredSpace": "Heiliger Raum",
         "innerPeace": "Innerer Frieden",
-        "yaCertified": "Yoga Alliance zertifiziert"
+        "yaCertified": "Yoga Alliance registriert"
       },
       "inTrainingTitle": "In dieser Ausbildung wirst du:",
       "inTraining1": "Hatha, Ashtanga & Vinyasa mit präziser Ausrichtung und Sicherheit erlernen",
@@ -273,7 +273,7 @@
     },
     "courses": {
       "tag": "Zertifizierte Programme",
-      "title": "Yoga Alliance zertifizierte Lehrerausbildungen",
+      "title": "bei der Yoga Alliance registrierte Lehrerausbildungen",
       "subtitle": "Kurse in Bali, Ubud",
       "desc": "Umfassende Intensivkurse mit Unterkunft, konzipiert zur Vertiefung deiner eigenen Praxis und für selbstsicheres weltweites Unterrichten.",
       "c100Title": "100-Stunden Yogalehrer-Ausbildung",
@@ -281,7 +281,7 @@
       "c100Desc": "Ideal für Einsteiger oder Übende mit begrenzter Zeit, die ein solides Fundament aufbauen möchten.",
       "c200Title": "200-Stunden Yogalehrer-Ausbildung",
       "c200Tagline": "Transformiere dich selbst",
-      "c200Desc": "Unser Flaggschiff: die Yoga Alliance RYT 200 zertifizierte Grundausbildung.",
+      "c200Desc": "Unser Flaggschiff: die bei der Yoga Alliance registrierte RYT 200 Grundausbildung.",
       "c300Title": "300-Stunden Yogalehrer-Ausbildung",
       "c300Tagline": "Meistere deine Praxis",
       "c300Desc": "Aufbauausbildung zur Verfeinerung von Lehrkompetenzen und Tiefe.",
@@ -418,7 +418,7 @@
       "sub": "Höre authentische Erfahrungsberichte unserer weltweiten Absolventen.",
       "chatWhatsApp": "Schreib uns auf WhatsApp",
       "emailUs": "Schreib uns eine E-Mail",
-      "certifiedBadge": "Yoga Alliance zertifiziert",
+      "certifiedBadge": "Yoga Alliance registriert",
       "graduates": "Absolventen schulweit",
       "countries": "Länder schulweit",
       "rating": "Bewertung schulweit",
@@ -578,16 +578,16 @@
       "happyStudents": "+600 Absolventen"
     },
     "metaTitle": "Yogalehrer Ausbildung in Bali, Rishikesh & Varkala | YogaGarhi",
-    "metaDesc": "Yoga Alliance zertifizierte 100, 200 & 300 Std. Yogalehrer Ausbildung in Bali, Rishikesh & Varkala. Authentische Himalaya-Tradition, kleine Gruppen 8–10, 1 Jahr Mentoring."
+    "metaDesc": "Yoga Alliance registrierte 100, 200 & 300 Std. Yogalehrer Ausbildung in Bali, Rishikesh & Varkala. Authentische Himalaya-Tradition, kleine Gruppen 8–10, 1 Jahr Mentoring."
   },
   "course200": {
     "balineseDanceImageAlt": "YogaGarhi yoga teacher training students celebrating with Balinese dancers at the ashram in Bali",
     "metaTitle": "200 Stunden Yogalehrer Ausbildung Bali – 24 Tage, ab $999 | YogaGarhi",
     "metaDesc": "24-tägige Yoga Alliance RYT 200 Ausbildung nahe Ubud, Bali. Kleine Gruppen von 8–10, Hatha, Vinyasa & Ashtanga, 1 Jahr Mentoring. 5★ auf Google. Ab $999.",
     "heroTitle": "200-Stunden Yogalehrer-Ausbildung in Bali",
-    "heroSub": "Ein authentisches 24-tägiges Intensivprogramm in Ubud, Bali. Yoga Alliance zertifiziert als RYT 200 mit streng limitiert auf 8–10 Schülern pro Gruppe.",
+    "heroSub": "Ein authentisches 24-tägiges Intensivprogramm in Ubud, Bali. Bei der Yoga Alliance registriert als RYT 200 mit streng limitiert auf 8–10 Schülern pro Gruppe.",
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 200",
+      "badge": "Yoga Alliance registriert · RYT 200",
       "h1": "200-Stunden Yogalehrer-Ausbildung in Bali",
       "sub": "Authentische Himalaya-Tradition, kleine Gruppen (8–10 Schüler), friedvoller Ashram bei Ubud.",
       "quickDuration": "24 Tage",
@@ -970,7 +970,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -1006,7 +1006,7 @@
       },
       {
         "question": "Wie lautet die Rückerstattungs- und Stornierungsrichtlinie?",
-        "answer": "Ihre Anzahlung von 20% ($220–$400) ist nicht erstattungsfähig. Wenn Sie aus einem Notfall stornieren müssen, können Sie diese innerhalb von 12 Monaten auf einen späteren Jahrgang übertragen. Der restliche Betrag ist 30 Tage vor Kursbeginn fällig. Bei einer Stornierung 30 oder mehr Tage vor Kursbeginn erstatten wir den gesamten gezahlten Restbetrag zurück; Bankgebühren werden abgezogen. Bei einer späteren Stornierung wird der Restbetrag als Guthaben für einen beliebigen Kurs innerhalb von 12 Monaten gutgeschrieben. Nach Kursbeginn gibt es keine Rückerstattungen. Falls YogaGarhi einen Jahrgang absagt, können Sie eine vollständige Rückerstattung aller Zahlungen wählen oder ohne Aufpreis in einen anderen Jahrgang wechseln."
+        "answer": "Ihre Anzahlung von 20% ($200–$500) ist nicht erstattungsfähig. Wenn Sie aus einem Notfall stornieren müssen, können Sie diese innerhalb von 12 Monaten auf einen späteren Jahrgang übertragen. Der restliche Betrag ist 30 Tage vor Kursbeginn fällig. Bei einer Stornierung 30 oder mehr Tage vor Kursbeginn erstatten wir den gesamten gezahlten Restbetrag zurück; Bankgebühren werden abgezogen. Bei einer späteren Stornierung wird der Restbetrag als Guthaben für einen beliebigen Kurs innerhalb von 12 Monaten gutgeschrieben. Nach Kursbeginn gibt es keine Rückerstattungen. Falls YogaGarhi einen Jahrgang absagt, können Sie eine vollständige Rückerstattung aller Zahlungen wählen oder ohne Aufpreis in einen anderen Jahrgang wechseln."
       },
       {
         "question": "Welche Verpflegung wird während des Trainings serviert?",
@@ -1259,7 +1259,7 @@
     "foodMenuList": [
       {
         "meal": "Frühstück",
-        "time": "07:00 Uhr",
+        "time": "09:00 Uhr",
         "items": [
           "Frische tropische Früchte",
           "Hausgemachtes Granola mit Kokosjoghurt",
@@ -1269,7 +1269,7 @@
       },
       {
         "meal": "Mittagessen",
-        "time": "12:30 Uhr",
+        "time": "12:00 Uhr",
         "items": [
           "Nahrhafte Buddha Bowls",
           "Frische Tempeh- & Tofu-Gerichte",
@@ -1279,7 +1279,7 @@
       },
       {
         "meal": "Abendessen",
-        "time": "18:30 Uhr",
+        "time": "19:30 Uhr",
         "items": [
           "Wärmende Suppen",
           "Gedämpfte Getreidebowls & Dal",
@@ -1601,7 +1601,7 @@
       "sub": "Alles bereitgestellt für einen sorgenfreien, tiefgreifenden Aufenthalt.",
       "incAccom": "11 Nächte Unterkunft im Ashram",
       "incMeals": "3 täglich frisch zubereitete sattvische Mahlzeiten (vegetarisch/vegan)",
-      "incCert": "100-Stunden-Teilnahmezertifikat von YogaGarhi (Yoga Alliance RYS 200). Diese Stunden können auf Ihre 200-Stunden-Ausbildung bei YogaGarhi angerechnet werden.",
+      "incCert": "YogaGarhi Foundation Certificate (Yoga Alliance RYS 200). Diese Stunden können auf Ihre 200-Stunden-Ausbildung bei YogaGarhi angerechnet werden.",
       "incManuals": "Offizielle Ausbildungshandbücher, Notizbücher und Studienunterlagen",
       "incKit": "Yogamatte und alle Übungshilfsmittel vor Ort bereitgestellt",
       "incExcursions": "Kulturelle Ausflüge (Wassertempel, Reisfelder, balinesischer Tanz)",
@@ -1640,13 +1640,13 @@
     "ethics": {
       "codeOfConduct": "Verhaltenskodex",
       "refundCancellation": "Rückerstattung & Stornierung",
-      "ryt200Title": "100-Stunden-Teilnahmezertifikat",
+      "ryt200Title": "YogaGarhi Foundation Certificate",
       "viewRegistry": "Schulverzeichnis der Yoga Alliance ansehen",
       "meetsStandards": "Ausgestellt von YogaGarhi, einer von der Yoga Alliance registrierten Yogaschule (RYS 200)",
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -1686,7 +1686,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 200",
+      "badge": "Yoga Alliance registrierte Schule · RYT 200",
       "h1": "100-Stunden-Yoga-Lehrerausbildung auf Bali",
       "sub": "Eine herzgeführte 12-tägige Vertiefung in Gianyar, Bali. Authentische Himalaya-Tradition, persönliche Korrekturen und achtsames yogisches Leben ab $1.149 USD.",
       "quickDuration": "12 Tage",
@@ -1990,7 +1990,7 @@
         "description": "Lerne Yoga auf authentische, bewährte Weise. Unsere Lehrer bewahren das traditionelle Wissen."
       },
       {
-        "title": "Yoga Alliance Zertifizierung",
+        "title": "Yoga Alliance registriert",
         "description": "Erhalte ein weltweit anerkanntes Zertifikat und beginne vertrauensvoll überall zu unterrichten."
       },
       {
@@ -2339,7 +2339,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -2371,7 +2371,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 200",
+      "badge": "Yoga Alliance registrierte Schule · RYT 200",
       "h1": "300-Stunden-Yoga-Lehrerausbildung auf Bali",
       "sub": "Fortgeschrittenes 28-tägiges Intensivtraining in Gianyar, Bali. Meistern Sie anspruchsvolle Asanas, Hands-on-Adjustments und yogische Weisheit auf dem Weg zum RYT 500.",
       "quickDuration": "28 Tage",
@@ -2686,7 +2686,7 @@
         "description": "Lerne Yoga auf authentische, bewährte Weise. Unsere Lehrer bewahren das traditionelle Wissen."
       },
       {
-        "title": "Yoga Alliance Zertifizierung",
+        "title": "Yoga Alliance registriert",
         "description": "Erhalte ein weltweit anerkanntes Zertifikat und beginne vertrauensvoll überall zu unterrichten."
       },
       {
@@ -3035,7 +3035,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -3055,7 +3055,7 @@
       },
       {
         "question": "Welches Zertifikat erhalte ich nach dem 100-Stunden-Kurs?",
-        "answer": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi 100-Stunden-Zertifikat für die Grundlagen-Immersion. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, bietet aber zertifizierte Weiterbildung und offizielle Anrechnungspunkte für deine vollständige 200-Stunden-Qualifikation."
+        "answer": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi Foundation Certificate. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, bietet aber zertifizierte Weiterbildung und offizielle Anrechnungspunkte für deine vollständige 200-Stunden-Qualifikation."
       },
       {
         "question": "Wie lange dauert die 100-Stunden-Ausbildung?",
@@ -3095,12 +3095,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 200",
+      "badge": "Yoga Alliance registrierte Schule · RYT 200",
       "h1": "100-Stunden-Yoga-Lehrerausbildung in Rishikesh",
       "sub": "Eine authentische 12-tägige Yogareise in Rishikesh, der Welthauptstadt des Yoga. Lernen Sie von traditionellen Meistern am heiligen Ganges.",
       "quickDuration": "12 Tage",
       "quickLevel": "Anfänger bis Fortgeschrittene",
-      "quickCert": "Yoga Alliance Zertifikat",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "Englisch",
       "quickBatch": "8–10 Schüler",
       "quickLocation": "Tapovan, Rishikesh",
@@ -3376,7 +3376,7 @@
       "Heilige Ganga Aarti & Ausflüge im Himalaya",
       "Hilfe bei der Flughafenabholung (Flughafen Dehradun DED)",
       "24/7 Ashram-Support-Team vor Ort",
-      "Yoga Alliance akkreditierte RYT-Zertifizierung",
+      "Zertifikat einer bei der Yoga Alliance registrierten Yogaschule",
       "Verjüngende ayurvedische Abhyanga-Massage",
       "Ganga Aarti Zeremonie in Parmarth Niketan",
       "Kunjapuri Himalaya Sonnenaufgangs-Meditations-Trekking",
@@ -3585,7 +3585,7 @@
     "metaTitle": "200-Stunden-Yoga-Lehrerausbildung in Rishikesh | RYT 200 Indien",
     "metaDesc": "Meistern Sie authentisches Yoga mit der 200-Stunden-TTC in Rishikesh. Yoga Alliance RYT 200 Wohnkurs am heiligen Ganges. Jetzt anmelden!",
     "heroTitle": "200-Stunden-Yoga-Lehrerausbildung in Rishikesh",
-    "heroSub": "22-tägige Yoga Alliance zertifizierte RYT 200 Ausbildung in der Welthauptstadt des Yoga. Himalaya-Linie, Ganga-Ashram ab €1550.",
+    "heroSub": "22-tägige Yoga Alliance registrierte RYT 200 Ausbildung in der Welthauptstadt des Yoga. Himalaya-Linie, Ganga-Ashram ab €1550.",
     "quickInfo": {
       "course": "Kurs",
       "courseVal": "200-Stunden Rishikesh YTTC",
@@ -3800,7 +3800,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -3808,7 +3808,7 @@
     "faqs": [
       {
         "question": "Was kostet die 200-Stunden Yogalehrer-Ausbildung in Rishikesh?",
-        "answer": "Die 200-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,550 im Doppelzimmer / geteilten Zimmer und €2,000 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer in Tapovan, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, die Zertifizierung der Yoga Alliance, Ausflüge an den heiligen Ganges und kostenlose Unterstützung bei der Flughafenabholung."
+        "answer": "Die 200-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,550 im Doppelzimmer / geteilten Zimmer und €2,000 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer in Tapovan, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, dein YogaGarhi-Zertifikat, Ausflüge an den heiligen Ganges und kostenlose Unterstützung bei der Flughafenabholung."
       },
       {
         "question": "Ist Rishikesh gut für eine Yogalehrer-Ausbildung?",
@@ -3820,7 +3820,7 @@
       },
       {
         "question": "Ist die 200-Stunden-Zertifizierung international von der Yoga Alliance anerkannt?",
-        "answer": "Ja, YogaGarhi ist eine bei der Yoga Alliance registrierte Schule (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss unserer 200-Stunden-Ausbildung in Rishikesh erhältst du ein international akkreditiertes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und in jedem Land der Welt legal unterrichten kannst."
+        "answer": "Ja, YogaGarhi ist eine bei der Yoga Alliance registrierte Schule (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss unserer 200-Stunden-Ausbildung in Rishikesh erhältst du ein international anerkanntes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und in jedem Land der Welt legal unterrichten kannst."
       },
       {
         "question": "Wie komme ich von Delhi zum YogaGarhi Ashram?",
@@ -3872,7 +3872,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 200",
+      "badge": "Yoga Alliance registrierte Schule · RYT 200",
       "h1": "200-Stunden-Yoga-Lehrerausbildung in Rishikesh",
       "sub": "Eine transformative 24-tägige Vertiefung in Rishikesh, Indien. Authentische Himalaya-Lehrer, tägliche Ganga Aarti und RYT 200 Zertifizierung.",
       "quickDuration": "24 Tage",
@@ -4158,7 +4158,7 @@
       "Heilige Ganga Aarti & Ausflüge im Himalaya",
       "Hilfe bei der Flughafenabholung (Flughafen Dehradun DED)",
       "24/7 Ashram-Support-Team vor Ort",
-      "Yoga Alliance akkreditierte RYT-Zertifizierung",
+      "Zertifikat einer bei der Yoga Alliance registrierten Yogaschule",
       "Verjüngende ayurvedische Abhyanga-Massage",
       "Ganga Aarti Zeremonie in Parmarth Niketan",
       "Kunjapuri Himalaya Sonnenaufgangs-Meditations-Trekking",
@@ -4614,7 +4614,7 @@
     "travelRishikeshText": "Fliegen Sie zum Flughafen Dehradun Jolly Grant (DED) (35 Min. entfernt) oder nehmen Sie den Direktzug von Neu-Delhi (DEL) nach Haridwar/Rishikesh. Eigene Campus-Transfers werden bei Ankunft organisiert.",
     "offerBadge": "Besonderes Saisonangebot 🎉 Glatte $300 Rabatt",
     "formHeading": "Senden Sie uns eine Nachricht & beginnen Sie Ihre Transformation",
-    "formSub": "Egal ob Sie Fragen zu Lehrmodulen, Yoga Alliance Akkreditierung, Zimmeroptionen oder Verfügbarkeit kommender Termine haben – unsere Zulassungsberater sind jederzeit für Sie da.",
+    "formSub": "Egal ob Sie Fragen zu Lehrmodulen, Yoga Alliance Registrierung, Zimmeroptionen oder Verfügbarkeit kommender Termine haben – unsere Zulassungsberater sind jederzeit für Sie da.",
     "responseTime": "Typische Antwortzeit: unter 2 Stunden",
     "syllabusNote": "Alle Anfragen erhalten kostenlos den Yoga-Lehrplan- und Informationsleitfaden 2026 per E-Mail.",
     "nameLabel": "Vollständiger Name",
@@ -4630,7 +4630,7 @@
   },
   "applyNow": {
     "metaTitle": "Für Yogalehrer-Ausbildung bewerben | YogaGarhi",
-    "metaDesc": "Bewerben Sie sich für Yoga Alliance zertifizierte 100-, 200- und 300-Stunden-Yogalehrer-Ausbildungen in Bali und Rishikesh. Zulassung, Voraussetzungen & Termine.",
+    "metaDesc": "Bewerben Sie sich für Yoga Alliance registrierte 100-, 200- und 300-Stunden-Yogalehrer-Ausbildungen in Bali und Rishikesh. Zulassung, Voraussetzungen & Termine.",
     "badge": "Yoga Alliance RYS registrierte Schule • Anmeldungen offen 2026–2027",
     "heroHeading": "Für Yogalehrer-Ausbildung bewerben",
     "heroSub": "Beginnen Sie Ihre Reise zu einem authentischen, zertifizierten Yogalehrer. Wählen Sie Ihr Programm, prüfen Sie die Voraussetzungen und sichern Sie sich Ihren Platz in unseren intimen Gruppen.",
@@ -4686,7 +4686,7 @@
     "q3": "Was passiert, wenn sich meine Reisedaten oder Pläne ändern?",
     "a3": "Wenn Sie aus einem Notfall stornieren müssen, können Sie Ihre Anzahlung von 20 % der Gesamtgebühr innerhalb von 12 Monaten auf einen späteren Jahrgang übertragen. Bitte kontaktieren Sie unser Zulassungsteam baldmöglichst, um Ihren neuen Termin abzustimmen.",
     "q4": "Was ist in meiner Anmeldung enthalten?",
-    "a4": "Wohnpakete beinhalten den vollen Unterricht, das von der Yoga Alliance akkreditierte Zertifikat, das gedruckte Ausbildungshandbuch, die Unterkunft für die gesamte Kursdauer, 3 tägliche nährende Sattvic/vegetarische Mahlzeiten, Wochenendausflüge und sofortigen Zugang zum Pre-YTTC Online-Portal. Nur-Unterricht-Optionen sind ebenfalls verfügbar.",
+    "a4": "Wohnpakete beinhalten den vollen Unterricht, das Zertifikat einer bei der Yoga Alliance registrierten Yogaschule, das gedruckte Ausbildungshandbuch, die Unterkunft für die gesamte Kursdauer, 3 tägliche nährende Sattvic/vegetarische Mahlzeiten, Wochenendausflüge und sofortigen Zugang zum Pre-YTTC Online-Portal. Nur-Unterricht-Optionen sind ebenfalls verfügbar.",
     "q5": "Wie viele Schüler sind in jeder Gruppe?",
     "a5": "Um persönliche Aufmerksamkeit, individuelles Feedback zur Ausrichtung und tiefes Lernen zu gewährleisten, halten unsere Gruppen intime Klassengrößen mit engagierter Mentorenschaft der Lehrer ein.",
     "ctaHeading": "Brauchen Sie Beratung bei der Auswahl der richtigen Ausbildung?",
@@ -6428,7 +6428,7 @@
     "accommodationTitleDefault": "Details zu Unterkunft & Campus",
     "teachersEyebrow": "Authentisches Mentoring",
     "faqEyebrow": "Hast du Fragen?",
-    "yogaAlliancePrograms": "Yoga Alliance zertifizierte Programme",
+    "yogaAlliancePrograms": "Yoga Alliance registrierte Programme",
     "crossLinkTitles": {
       "varkala100": "100-Stunden-YTT Varkala",
       "varkala200": "200-Stunden-YTT Varkala",
@@ -6533,10 +6533,10 @@
       "kapha": "Kapha"
     },
     "ctaReveal": "Meinen Yogischen Energietyp Enthüllen",
-    "ctaSub": "Kostenlos · Keine Kreditkarte erforderlich · Über 500+ Yogaschülern weltweit vertraut",
+    "ctaSub": "Kostenlos · Keine Kreditkarte erforderlich · Über 600+ Yogaschülern weltweit vertraut",
     "trust": {
       "accreditation": "Yoga Alliance",
-      "accreditationSub": "Zertifizierte Schule",
+      "accreditationSub": "Registrierte Schule",
       "graduates": "600+ Absolventen",
       "graduatesSub": "Weltweit",
       "rating": "5★ Bewertung",
@@ -6788,7 +6788,7 @@
         },
         {
           "title": "TTC-Wegweiser",
-          "desc": "Die ideale Brücke zu unseren weltweit anerkannten Yoga Alliance Zertifizierungen."
+          "desc": "Die ideale Brücke zu unseren bei der Yoga Alliance registrierten Lehrerausbildungen."
         }
       ]
     },
@@ -7079,9 +7079,9 @@
   },
   "course300Rishikesh": {
     "metaTitle": "300-Stunden-Yoga-Lehrerausbildung in Rishikesh | RYT 500 Indien",
-    "metaDesc": "Erweitern Sie Ihren Unterricht mit der Yoga Alliance zertifizierten 300-Stunden-Ausbildung in Tapovan, Rishikesh. RYT 500 Weg am heiligen Ganges.",
+    "metaDesc": "Erweitern Sie Ihren Unterricht mit der Yoga Alliance registrierten 300-Stunden-Ausbildung in Tapovan, Rishikesh. RYT 500 Weg am heiligen Ganges.",
     "heroTitle": "300-Stunden-Yoga-Lehrerausbildung in Rishikesh, Indien",
-    "heroSub": "28-tägige Yoga Alliance zertifizierte 300-Stunden-Intensivausbildung in Tapovan, Rishikesh. Weg zu RYT 500 mit E-RYT 500 Meistern ab 1.099 USD.",
+    "heroSub": "28-tägige Yoga Alliance registrierte 300-Stunden-Intensivausbildung in Tapovan, Rishikesh. Weg zu RYT 500 mit E-RYT 500 Meistern ab 1.099 USD.",
     "quickInfo": {
       "course": "Kurs",
       "courseVal": "300-Stunden Fortgeschrittenes YTTC Rishikesh",
@@ -7296,7 +7296,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -7304,7 +7304,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Rishikesh?",
-        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Ganga excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Ganga excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Rishikesh good for yoga teacher training?",
@@ -7316,7 +7316,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Delhi?",
@@ -7368,7 +7368,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 500",
+      "badge": "Yoga Alliance registrierte Schule · RYT 500",
       "h1": "300-Stunden-Yoga-Lehrerausbildung in Rishikesh",
       "sub": "Erweitern Sie Ihren Unterricht mit einer intensiven 28-tägigen 300-Stunden-Ausbildung in Tapovan, Rishikesh. Lernen Sie von Meisterlehrern am heiligen Ganges.",
       "quickDuration": "28 Tage",
@@ -7663,7 +7663,7 @@
       "Heilige Ganga Aarti & Ausflüge im Himalaya",
       "Hilfe bei der Flughafenabholung (Flughafen Dehradun DED)",
       "24/7 Ashram-Support-Team vor Ort",
-      "Yoga Alliance akkreditierte RYT-Zertifizierung",
+      "Zertifikat einer bei der Yoga Alliance registrierten Yogaschule",
       "Verjüngende ayurvedische Abhyanga-Massage",
       "Ganga Aarti Zeremonie in Parmarth Niketan",
       "Kunjapuri Himalaya Sonnenaufgangs-Meditations-Trekking",
@@ -8041,7 +8041,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -8061,7 +8061,7 @@
       },
       {
         "question": "Welches Zertifikat erhalte ich nach dem 100-Stunden-Kurs?",
-        "answer": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi 100-Stunden-Zertifikat für die Grundlagen-Immersion. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, bietet aber zertifizierte Weiterbildung und offizielle Anrechnungspunkte für deine vollständige 200-Stunden-Qualifikation."
+        "answer": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi Foundation Certificate. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, bietet aber zertifizierte Weiterbildung und offizielle Anrechnungspunkte für deine vollständige 200-Stunden-Qualifikation."
       },
       {
         "question": "Wie lange dauert die 100-Stunden-Ausbildung?",
@@ -8101,12 +8101,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 200",
+      "badge": "Yoga Alliance registrierte Schule · RYT 200",
       "h1": "100-Stunden-Yoga-Lehrerausbildung in Varkala",
       "sub": "Eine authentische 12-tägige Yoga-Reise an den Klippen von Varkala, Kerala. Lernen Sie traditionelles Yoga, Pranayama und Ayurveda am Arabischen Meer.",
       "quickDuration": "12 Tage",
       "quickLevel": "Anfänger bis Fortgeschrittene",
-      "quickCert": "Yoga Alliance Zertifikat",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "Englisch",
       "quickBatch": "8–10 Schüler",
       "quickLocation": "Varkala Cliff, Varkala",
@@ -8382,7 +8382,7 @@
       "Sonnenuntergangs-Meditation am Papanasam Beach & Kerala-Kulturausflüge",
       "Hilfe bei der Flughafenabholung (Flughafen Trivandrum TRV)",
       "24/7 Ashram-Support-Team vor Ort",
-      "Yoga Alliance akkreditierte RYT-Zertifizierung",
+      "Zertifikat einer bei der Yoga Alliance registrierten Yogaschule",
       "Verjüngende ayurvedische Abhyanga-Massage",
       "Besuch des historischen Janardhana Swamy Tempels & Klippenspaziergang",
       "Tagesausflug in die Kerala Backwaters & Kanu-Meditation",
@@ -8806,7 +8806,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -8814,7 +8814,7 @@
     "faqs": [
       {
         "question": "Was kostet die 200-Stunden Yogalehrer-Ausbildung in Varkala?",
-        "answer": "Die 200-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $999 nur für den Unterricht, $1,299 im geteilten Vierbettzimmer, $1,499 im Doppelzimmer mit zwei Betten und $1,799 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer an den Klippen von Varkala, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, die Zertifizierung der Yoga Alliance, Ausflüge ans heilige Arabische Meer und kostenlose Unterstützung bei der Flughafenabholung."
+        "answer": "Die 200-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $999 nur für den Unterricht, $1,299 im geteilten Vierbettzimmer, $1,499 im Doppelzimmer mit zwei Betten und $1,799 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer an den Klippen von Varkala, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, dein YogaGarhi-Zertifikat, Ausflüge ans heilige Arabische Meer und kostenlose Unterstützung bei der Flughafenabholung."
       },
       {
         "question": "Ist Varkala gut für eine Yogalehrer-Ausbildung?",
@@ -8826,7 +8826,7 @@
       },
       {
         "question": "Ist die 200-Stunden-Zertifizierung international von der Yoga Alliance anerkannt?",
-        "answer": "Ja, YogaGarhi ist eine bei der Yoga Alliance registrierte Schule (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss unserer 200-Stunden-Ausbildung in Varkala erhältst du ein international akkreditiertes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und in jedem Land der Welt legal unterrichten kannst."
+        "answer": "Ja, YogaGarhi ist eine bei der Yoga Alliance registrierte Schule (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss unserer 200-Stunden-Ausbildung in Varkala erhältst du ein international anerkanntes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und in jedem Land der Welt legal unterrichten kannst."
       },
       {
         "question": "Wie erreiche ich den Ashram in Varkala?",
@@ -8878,7 +8878,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 200",
+      "badge": "Yoga Alliance registrierte Schule · RYT 200",
       "h1": "200-Stunden-Yoga-Lehrerausbildung in Varkala",
       "sub": "Eine transformative 24-tägige Vertiefung an den Klippen von Varkala, Kerala. Traditionelle Meister, Ayurveda-Integration, Meditation bei Sonnenuntergang am Arabischen Meer und RYT 200-Zertifizierung.",
       "quickDuration": "24 Tage",
@@ -9164,7 +9164,7 @@
       "Sonnenuntergangs-Meditation am Papanasam Beach & Kerala-Kulturausflüge",
       "Hilfe bei der Flughafenabholung (Flughafen Trivandrum TRV)",
       "24/7 Ashram-Support-Team vor Ort",
-      "Yoga Alliance akkreditierte RYT-Zertifizierung",
+      "Zertifikat einer bei der Yoga Alliance registrierten Yogaschule",
       "Verjüngende ayurvedische Abhyanga-Massage",
       "Besuch des historischen Janardhana Swamy Tempels & Klippenspaziergang",
       "Tagesausflug in die Kerala Backwaters & Kanu-Meditation",
@@ -9371,9 +9371,9 @@
   },
   "course300Varkala": {
     "metaTitle": "300-Stunden-Yoga-Lehrerausbildung in Varkala | RYT 500 Indien",
-    "metaDesc": "Erweitern Sie Ihren Unterricht mit der Yoga Alliance zertifizierten 300-Stunden-Ausbildung an den Klippen von Varkala, Kerala. 28 Tage Intensivkurs am Arabischen Meer mit Ayurveda.",
+    "metaDesc": "Erweitern Sie Ihren Unterricht mit der Yoga Alliance registrierten 300-Stunden-Ausbildung an den Klippen von Varkala, Kerala. 28 Tage Intensivkurs am Arabischen Meer mit Ayurveda.",
     "heroTitle": "300-Stunden-Yoga-Lehrerausbildung in Varkala, Indien",
-    "heroSub": "28-tägige Yoga Alliance zertifizierte 300-Stunden-Ausbildung an den Klippen von Varkala, Kerala. Weg zu RYT 500 ab 1.499 USD.",
+    "heroSub": "28-tägige bei der Yoga Alliance registrierte 300-Stunden-Ausbildung an den Klippen von Varkala, Kerala. Weg zu RYT 500 ab 1.499 USD.",
     "quickInfo": {
       "course": "Kurs",
       "courseVal": "300-Stunden Fortgeschrittenes YTTC Varkala",
@@ -9588,7 +9588,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registrierte Schule (RYS 200)",
       "yaRegisteredSchoolDesc": "Unsere Schule, YogaGarhi, ist bei der Yoga Alliance USA registriert. Nach Abschluss dieses Kurses erhalten Sie ein international anerkanntes Zertifikat, das Sie berechtigt, Registered Yoga Teacher (RYT) zu werden. Dieses Zertifikat öffnet Ihnen weltweit Türen zum Unterrichten.",
       "rysLabel": "RYS (Registrierte Yoga-Schule)",
-      "rysDesc": "YogaGarhi ist eine akkreditierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
+      "rysDesc": "YogaGarhi ist eine bei der Yoga Alliance registrierte Schule, die qualifiziert ist, Yogalehrer nach den strengen globalen Lehrplanstandards der Yoga Alliance auszubilden und zu zertifizieren.",
       "rytLabel": "RYT (Registrierte/r Yogalehrer/in)",
       "rytDesc": "Die internationale Qualifikation, die Sie mit dem Abschluss erwerben und die Sie berechtigt, sich bei der Yoga Alliance zu registrieren und weltweit Kurse zu leiten."
     },
@@ -9596,7 +9596,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Ist Varkala gut für eine Yogalehrer-Ausbildung?",
@@ -9608,7 +9608,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "Wie erreiche ich den Ashram in Varkala?",
@@ -9660,7 +9660,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance zertifiziert RYT 500",
+      "badge": "Yoga Alliance registrierte Schule · RYT 500",
       "h1": "300-Stunden-Yoga-Lehrerausbildung in Varkala",
       "sub": "Bringen Sie Ihren Unterricht auf die nächste Stufe mit einer intensiven 28-tägigen 300-Stunden-Ausbildung an den Klippen von Varkala, Kerala. Lernen Sie mit Meisterlehrern am Arabischen Meer.",
       "quickDuration": "28 Tage",
@@ -9955,7 +9955,7 @@
       "Sonnenuntergangs-Meditation am Papanasam Beach & Kerala-Kulturausflüge",
       "Hilfe bei der Flughafenabholung (Flughafen Trivandrum TRV)",
       "24/7 Ashram-Support-Team vor Ort",
-      "Yoga Alliance akkreditierte RYT-Zertifizierung",
+      "Zertifikat einer bei der Yoga Alliance registrierten Yogaschule",
       "Verjüngende ayurvedische Abhyanga-Massage",
       "Besuch des historischen Janardhana Swamy Tempels & Klippenspaziergang",
       "Tagesausflug in die Kerala Backwaters & Kanu-Meditation",
@@ -10256,11 +10256,11 @@
       },
       {
         "tag": "5.0★ Bewertung",
-        "title": "500+ Absolventen weltweit"
+        "title": "600+ Absolventen weltweit"
       },
       {
         "tag": "100% Abschlussquote",
-        "title": "Akkreditierter Ausbildungsweg"
+        "title": "Registrierte Schule"
       }
     ]
   },
@@ -10292,7 +10292,7 @@
   "exploreMoreCourses": {
     "badge": "Wachsen Sie Weiter",
     "title": "Entdecken Sie Weitere Yogalehrer-Ausbildungen",
-    "subtitle": "Entdecken Sie unser gesamtes Angebot an Yoga Alliance akkreditierten Ausbildungen in Rishikesh und auf Bali.",
+    "subtitle": "Entdecken Sie unser gesamtes Angebot an Yoga Alliance registrierten Ausbildungen in Rishikesh und auf Bali.",
     "exploreCourse": "Kurs Entdecken"
   },
   "bestTimeToVisit": {
@@ -10334,7 +10334,7 @@
     "galleryTitle": "Bildergalerie YogaGarhi {loc}",
     "galleryDesc": "Einblicke in das Leben in unserem friedvollen Ashram in {loc}, die tropischen Pools und spirituellen Workshops.",
     "teacherTrainingTitle": "Möchten Sie zertifizierter Yogalehrer in {loc} werden?",
-    "teacherTrainingDesc": "Vertiefen Sie Ihre Praxis mit unseren Yoga Alliance zertifizierten Ausbildungen (100, 200 und 300 Stunden) in {loc}."
+    "teacherTrainingDesc": "Vertiefen Sie Ihre Praxis mit unseren Yoga Alliance registrierten Ausbildungen (100, 200 und 300 Stunden) in {loc}."
   },
   "sachinjiResearch": "Yogacharya Sachins Forschung über personalisiertes Yoga und Prakriti",
   "idAudit": {
@@ -10451,7 +10451,7 @@
       "eveningGangaAartiFireCeremony_1wnbt": "Abendliche Ganga-Aarti-Feuerzeremonie in Parmarth Niketan, Rishikesh",
       "fernandaYogagarhi200HourGraduate_xdoci": "Fernanda – Bewertung einer YogaGarhi 200-Stunden-Absolventin",
       "foodThatPromotesClarityPeace_3clho": "Essen, das Klarheit & Frieden fördert",
-      "foundationCertificate_8mykm": "Grundlagenzertifikat",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "foundationImmersion_1c53v": "Grundlagen-Immersion",
       "foundationalSeasideTrainingCombiningClassical_1ohvp": "Grundlagenausbildung am Meer, die klassisches Hatha-Alignment mit einer Einführung in Kerala-Ayurveda auf den Klippen am Arabischen Meer verbindet.",
       "foundationsSelfPractice_n7slr": "Grundlagen & Eigenpraxis",
@@ -10479,7 +10479,7 @@
       "immerseInTropicalJungleSerenity_mtnxw": "Tauche ein in die Ruhe des tropischen Dschungels, heilige Wasserreinigung, Klangheilung und eine ganzheitliche Yogalehrer-Ausbildung in Bali.",
       "includedInDailyAshramSchedule_kxf5j": "Im täglichen Ashram-Programm enthalten",
       "intermediateToAdvanced_1rbjc": "Mittelstufe bis Fortgeschrittene",
-      "internationallyAccreditedFlagshipTeacherTraining_hsitr": "Unsere international akkreditierte Flaggschiff-Lehrerausbildung. Meistere Asanas verschiedener Stile, Anatomie, Philosophie und Alignment in einer Gruppe von 8–10 Teilnehmenden.",
+      "yogaAllianceRegisteredFlagshipTeacher_exufr": "Unsere bei der Yoga Alliance registrierte Flaggschiff-Lehrerausbildung. Meistere Asanas verschiedener Stile, Anatomie, Philosophie und Alignment in einer Gruppe von 8–10 Teilnehmenden.",
       "isRishikeshGoodForYoga_wck5g": "Ist Rishikesh gut für eine Yogalehrer-Ausbildung?",
       "isRishikeshSafeForInternational_1ianz": "Ist Rishikesh sicher für internationale Alleinreisende?",
       "isRishikeshSafeForSolo_1qks5": "Ist Rishikesh sicher für Alleinreisende?",
@@ -10507,7 +10507,7 @@
       "nutritionHealthyFood_1g4q3": "Ernährung & gesundes Essen",
       "octoberMarch_vqjad": "Oktober – März",
       "otherDietsOnRequest_1mbvf": "Andere Ernährungsformen auf Anfrage",
-      "ourFlagshipAccreditedTeacherTraining_18qcl": "Unsere akkreditierte Flaggschiff-Lehrerausbildung. Meistere Asanas verschiedener Stile, Kerala-Ayurveda, Anatomie und Unterrichtspraxis am Meer.",
+      "ourFlagshipYogaAllianceRegistered_1ymck": "Unsere bei der Yoga Alliance registrierte Flaggschiff-Lehrerausbildung. Meistere Asanas verschiedener Stile, Kerala-Ayurveda, Anatomie und Unterrichtspraxis am Meer.",
       "ourRishikeshCampusOpensIn_yqu84": "Unser Campus in Rishikesh eröffnet im März 2027. Diese Bewertungen stammen von Teilnehmenden, die mit demselben Gründer, Yogacharya Sachin, und derselben Lehrmethode an unserer Schule in Bali ausgebildet wurden.",
       "ourVarkalaCampusOpensIn_xkzxq": "Unser Campus in Varkala eröffnet im Juli 2027. Diese Bewertungen stammen von Teilnehmenden, die mit demselben Gründer, Yogacharya Sachin, und derselben Lehrmethode an unserer Schule in Bali ausgebildet wurden.",
       "ourYogaAllianceRegisteredCurriculum_1xu18": "Unser bei der Yoga Alliance registrierter Lehrplan verbindet systematisch traditionelle yogische Sadhana mit Kerala-Ayurveda, Biomechanik, Praxis am Strand und professioneller Unterrichtsmethodik.",
@@ -10544,8 +10544,8 @@
       "teachingSkillsAnatomy_njeby": "Unterrichtskompetenz & Anatomie",
       "the100HourYogaTeacher_1cxr6": "Die 100-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $599 nur für den Unterricht, $799 im geteilten Vierbettzimmer, $999 im Doppelzimmer und $1,199 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 11 Übernachtungen, drei sattvische Kerala-Mahlzeiten täglich, Kursmaterialien, eine traditionelle ayurvedische Abhyanga-Massage, Besuche heiliger Tempel und Unterstützung beim Flughafentransfer ab Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Die 100-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €900. Alle Pakete mit Unterkunft beinhalten dein Ashram-Zimmer in Tapovan, drei sattvische Mahlzeiten täglich, Studienmaterialien, Ausflüge zur heiligen Ganga Aarti und Unterstützung beim Flughafentransfer.",
-      "the200HourYogaTeacher_1ouwc": "Die 200-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $999 nur für den Unterricht, $1,299 im geteilten Vierbettzimmer, $1,499 im Doppelzimmer mit zwei Betten und $1,799 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 27 Übernachtungen mit Blick auf das Arabische Meer, drei biologische sattvische Kerala-Mahlzeiten täglich, Studienhandbücher, die Zertifizierung der Yoga Alliance, zwei authentische ayurvedische Körpertherapien, Ausflüge zu heiligen Tempeln und eine kostenlose Flughafenabholung ab Trivandrum (TRV).",
-      "the200HourYogaTeacher_3is2r": "Die 200-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,550 im Doppelzimmer / geteilten Zimmer und €2,000 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer in Tapovan, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, die Zertifizierung der Yoga Alliance, Ausflüge an den heiligen Ganges und kostenlose Unterstützung bei der Flughafenabholung.",
+      "the200HourYogaTeacher_1ju2x": "Die 200-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $999 nur für den Unterricht, $1,299 im geteilten Vierbettzimmer, $1,499 im Doppelzimmer mit zwei Betten und $1,799 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 27 Übernachtungen mit Blick auf das Arabische Meer, drei biologische sattvische Kerala-Mahlzeiten täglich, Studienhandbücher, dein YogaGarhi-Zertifikat, zwei authentische ayurvedische Körpertherapien, Ausflüge zu heiligen Tempeln und eine kostenlose Flughafenabholung ab Trivandrum (TRV).",
+      "the200HourYogaTeacher_139q4": "Die 200-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,550 im Doppelzimmer / geteilten Zimmer und €2,000 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer in Tapovan, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, dein YogaGarhi-Zertifikat, Ausflüge an den heiligen Ganges und kostenlose Unterstützung bei der Flughafenabholung.",
       "the300HourAdvancedYoga_1wjbr": "Die fortgeschrittene 300-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,800 im geteilten Zimmer und €2,800 im Einzelzimmer mit eigenem Bad. Alle Pakete beinhalten deinen 28-tägigen Ashram-Aufenthalt in Tapovan, 3 biologische sattvische Mahlzeiten täglich, fortgeschrittene Handbücher, die Zertifizierung auf dem Weg zum Yoga Alliance RYT 500 und Ausflüge.",
       "the300HourYogaTeacher_1jpd0": "Die 300-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $1,099 nur für den Unterricht, $1,399 im geteilten Vierbettzimmer, $1,699 im Doppelzimmer mit zwei Betten und $1,999 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 27 Übernachtungen, drei biologische sattvische Kerala-Mahlzeiten täglich, ein Handbuch für die Meisterausbildung, zwei spezielle ayurvedische Therapien, eine Bootsfahrt durch die Backwaters und eine kostenlose Flughafenabholung ab Trivandrum (TRV).",
       "thisBatchIsFullyBooked_1p2op": "Dieser Termin ist ausgebucht.",
@@ -10612,7 +10612,7 @@
       "wiFi_3zkq7": "WLAN",
       "willILearnAboutAyurvedic_18pa0": "Lerne ich im Kurs etwas über ayurvedische Ernährung?",
       "willILearnHowTo_1kqi8": "Lerne ich, wie man internationale Retreats und Workshops organisiert?",
-      "yogaAllianceUsaCertifiedSchool_37zp9": "Von der Yoga Alliance USA zertifizierte Schule in Bali",
+      "yogaAllianceRegisteredSchoolIn_k6k45": "Bei der Yoga Alliance registrierte Schule in Bali",
       "yogagarhi200HourYttc_1rd6k": "\"YOGAGARHI – 200-Stunden-YTTC\"",
       "yogagarhiAshramTapovanRishikesh249192_1hj7v": "YogaGarhi Ashram, Tapovan, Rishikesh 249192, Uttarakhand, Indien (30.1312, 78.3245)",
       "yogagarhiAshramTapovanRishikeshGoogle_syvox": "YogaGarhi Ashram Tapovan Rishikesh Google Maps",
@@ -10962,7 +10962,7 @@
       "aNormalDayUsuallyIncludes_b4pd3": "Ein normaler Tag beginnt meist mit Pranayama, Meditation und Asana-Praxis am Morgen, gefolgt von Theorieeinheiten wie Philosophie oder Anatomie sowie Workshops am Nachmittag zu Unterrichtsmethodik, Hilfestellungen oder sanfter Praxis. Abends gibt es Entspannung, Mantra-Chanting oder Gesprächskreise.",
       "aTypicalTrainingDayBegins_1dk3k": "Ein typischer Ausbildungstag beginnt um 6:00 Uhr mit Kräutertee und reinigenden Kriyas am Morgen, gefolgt von Pranayama und Meditation um 6:30 Uhr. Die morgendliche Asana-Praxis dauert von 7:30 bis 9:00 Uhr, danach gibt es ein vollwertiges ayurvedisches Frühstück. Mittags stehen Yogaphilosophie, Anatomie und Alignment-Workshops auf dem Programm, danach Mittagessen und Ruhe. Der Nachmittag geht mit Unterrichtsmethodik und abendlichem Ashtanga weiter und endet mit dem Abendessen um 19:30 Uhr und stiller Reflexion.",
       "aTypicalTrainingDayBegins_rcsmm": "Ein typischer Ausbildungstag beginnt um 6:00 Uhr mit Kräutertee und morgendlicher Atemarbeit mit Blick aufs Meer, gefolgt von belebender Asana-Praxis um 7:00 Uhr. Um 9:00 Uhr wird ein nährendes sattvisches Kerala-Frühstück serviert. Mittags stehen Yogaphilosophie, funktionelle Anatomie und Ayurveda-Workshops auf dem Programm, danach Mittagessen und Ruhe. Am Nachmittag folgen Praxiseinheiten zur Unterrichtsmethodik und Strand-Yoga bei Sonnenuntergang; der Tag endet mit dem Abendessen um 19:30 Uhr.",
-      "advanceYourTeachingWithYoga_d48w8": "Vertiefe dein Unterrichten mit der Yoga Alliance zertifizierten 300-Stunden Yogalehrer-Ausbildung in Rishikesh. Fortgeschrittene Immersion, E-RYT 500 Dozenten. Jetzt anmelden.",
+      "advanceYourTeachingWithYoga_8lftd": "Vertiefe dein Unterrichten mit der Yoga Alliance registrierten 300-Stunden Yogalehrer-Ausbildung in Rishikesh. Fortgeschrittene Immersion, E-RYT 500 Dozenten. Jetzt anmelden.",
       "advancedPranayama_13a79": "Fortgeschrittenes Pranayama",
       "afterCompletingAllRequirementsYou_1tm9i": "Nach Erfüllung aller Anforderungen erhältst du ein Zertifikat über die 300-Stunden Yogalehrer-Ausbildung von Yoga Garhi. Zusammen mit deinen 200 Stunden ergibt das insgesamt 500 Ausbildungsstunden – ein Nachweis für ein höheres Maß an Ausbildung und Erfahrung.",
       "alignmentAdjustment_192zf": "Alignment & Hilfestellung",
@@ -10984,8 +10984,8 @@
       "beginnerToAdvancedYogaPractitioners_39t62": "Yogapraktizierende vom Anfänger bis Fortgeschrittenen",
       "beginnerToIntermediateYogaPractitioners_ojh7u": "Yogapraktizierende vom Anfänger bis zur Mittelstufe",
       "beginnerYogaPractitioners_1u8wf": "Yoga-Anfänger",
-      "bornInDevprayagAndRaised_ivuf0": "Geboren in Devprayag und aufgewachsen in Rishikesh, mit Masterabschluss in Yogawissenschaft und 500-Stunden-Zertifizierung der Yoga Alliance.",
-      "bornInTheFoothillsOf_2ko7y": "Geboren am Fuße des Himalaya, widmet sich Yogacharya Sachin seit über 15 Jahren der authentischen Sadhana in Hatha, Ashtanga, Pranayama und Yogaphilosophie. E-RYT 500 akkreditiert.",
+      "bornInDevprayagAndRaised_qhmid": "Geboren in Devprayag und aufgewachsen in Rishikesh, mit Masterabschluss in Yogawissenschaft und 500-Stunden-Registrierung bei der Yoga Alliance.",
+      "bornInTheFoothillsOf_1hsa6": "Geboren am Fuße des Himalaya, widmet sich Yogacharya Sachin seit über 15 Jahren der authentischen Sadhana in Hatha, Ashtanga, Pranayama und Yogaphilosophie. E-RYT 500 registriert.",
       "canBeginnersJoinThe200_yrq6k": "Können Anfänger an der 200-Stunden Yogalehrer-Ausbildung teilnehmen?",
       "canIAttendFutureCourses_mplns": "Kann ich im Rahmen der lebenslangen Wiederholungsregelung künftige Kurse besuchen?",
       "canIAttendIfI_1ajtn": "Kann ich teilnehmen, wenn Yogaphilosophie neu für mich ist?",
@@ -10998,7 +10998,7 @@
       "canITeachYogaAfter_vyshx": "Kann ich nach dem 100-Stunden-YTTC Yoga unterrichten?",
       "canSpecialDietaryNeedsBe_1ru07": "Können besondere Ernährungswünsche berücksichtigt werden?",
       "centeringBreathworkAndMorningSilence_8xalm": "Zentrierende Atemarbeit und morgendliche Stille.",
-      "certificateOfCompletion100Hour_b9mjv": "Abschlusszertifikat – 100-Stunden Yogalehrer-Ausbildung",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "certified200HourYogaTeachers_1f61r": "Zertifizierte 200-Stunden-Yogalehrer",
       "chantingOfGayatriMantraAnd_1gpp0": "Rezitation des Gayatri-Mantras und Pranayama, während die Sonne über den Gipfeln aufgeht.",
       "checkInIsAt12_1kj43": "Check-in ist um 12:00 Uhr an Tag 1, Check-out um 12:00 Uhr an Tag 3.",
@@ -11088,9 +11088,9 @@
       "isVarkalaKeralaGoodFor_1tqzp": "Ist Varkala, Kerala, gut für eine Yogalehrer-Ausbildung?",
       "isVarkalaKeralaSafeFor_1idqk": "Ist Varkala, Kerala, sicher für alleinreisende Frauen?",
       "isVarkalaSafeForSolo_hmihz": "Ist Varkala sicher für Alleinreisende?",
-      "isYogagarhiAccreditedWithYoga_1lgqd": "Ist YogaGarhi bei der Yoga Alliance akkreditiert?",
+      "isYogagarhiRegisteredWithYoga_14sqt": "Ist YogaGarhi bei der Yoga Alliance registriert?",
       "jalNetiKapalabhatiAndEye_1nkls": "Jal Neti, Kapalabhati und Augenreinigung.",
-      "join300HourYogaTeacher_1xp5p": "Nimm an der 300-Stunden Yogalehrer-Ausbildung in Bali teil – ein fortgeschrittener, Yoga Alliance zertifizierter Kurs für engagierte Praktizierende, die bereits ein 200-Stunden-YTT abgeschlossen haben.",
+      "join300HourYogaTeacher_14ssp": "Nimm an der 300-Stunden Yogalehrer-Ausbildung in Bali teil – ein fortgeschrittener, Yoga Alliance registrierter Kurs für engagierte Praktizierende, die bereits ein 200-Stunden-YTT abgeschlossen haben.",
       "joinOurResidential200Hour_ydwuu": "Nimm an unserer 200-Stunden Yogalehrer-Ausbildung mit Unterkunft in Bali teil – ein Yoga Alliance RYT 200 Kurs mit authentischem Yoga, Asana, Pranayama und Meditation.",
       "jointStrengtheningAndEnergizingSequence_bnavr": "Gelenkstärkende und energetisierende Sequenz.",
       "kizhiHerbalPouchTherapyOr_1dker": "Kizhi-Kräuterstempeltherapie oder Shirodhara mit warmem Öl.",
@@ -11150,7 +11150,7 @@
       "specialistInVinyasaFlowIntelligent_1hqni": "Spezialist für Vinyasa Flow, durchdachte Sequenzierung und Unterrichtspraxis mit über 7 Jahren Lehrerfahrung in Mysore und Rishikesh.",
       "strengtheningFlowWithPostureAlignment_kzgvj": "Kräftigender Flow mit Haltungs-Alignment und Fokus auf Prana.",
       "studentsLeadProgressivePeerTeaching_197l8": "Die Teilnehmenden leiten aufbauende Unterrichtseinheiten füreinander, darunter vollständige 90-minütige fortgeschrittene Hatha-, Vinyasa- und therapeutische Stunden. Du erhältst von E-RYT 500 Dozenten detailliertes, analytisches Feedback zu biomechanischer Sicherheit, Hilfestellungen durch Berührung, Stimmführung und energetischer Raumführung.",
-      "studentsMustHaveSuccessfullyCompleted_1o7k2": "Die Teilnehmenden müssen eine zertifizierte 200-Stunden Yogalehrer-Ausbildung an einer von der Yoga Alliance akkreditierten Schule (RYS 200) erfolgreich abgeschlossen haben. Bei der Anmeldung bitten wir um dein 200-Stunden-Zertifikat, um sicherzustellen, dass du die für ein Studium auf Meisterniveau nötigen Grundlagen in Anatomie, Alignment und Philosophie mitbringst.",
+      "studentsMustHaveSuccessfullyCompleted_1alfd": "Die Teilnehmenden müssen eine zertifizierte 200-Stunden Yogalehrer-Ausbildung an einer bei der Yoga Alliance registrierten Yogaschule (RYS 200) erfolgreich abgeschlossen haben. Bei der Anmeldung bitten wir um dein 200-Stunden-Zertifikat, um sicherzustellen, dass du die für ein Studium auf Meisterniveau nötigen Grundlagen in Anatomie, Alignment und Philosophie mitbringst.",
       "studentsStayInCleanAiry_1a1k0": "Die Teilnehmenden wohnen in sauberen, luftigen Zimmern nur wenige Schritte von den Klippen entfernt – mit eigenem Bad mit Warmwasser, Highspeed-WLAN sowie Klimaanlage oder Deckenventilator. Wir servieren täglich drei vollwertige, biologische vegetarische und vegane sattvische Kerala-Mahlzeiten, zubereitet mit saisonalen Zutaten der Küste wie frischer Kokosnuss, Kurkuma, rotem Reis, tropischen Früchten und regenerierenden ayurvedischen Verdauungsgewürzen.",
       "studentsStayInCleanComfortable_5m6f0": "Die Teilnehmenden wohnen in sauberen, komfortablen Zimmern in unserem Tapovan Ashram – mit eigenem Bad mit Warmwasser rund um die Uhr, Highspeed-WLAN und Klimaanlage/Heizung. Wir servieren täglich drei frische, biologische vegetarische und vegane sattvische Mahlzeiten, zubereitet nach ayurvedischen Prinzipien mit vollwertigen saisonalen Zutaten, verdauungsfördernden Kräutern und Kräutertees.",
       "studentsStayInComfortableCoastal_anvok": "Die Teilnehmenden wohnen in komfortablen Zimmern eines Küstenresorts nur wenige Schritte von den Klippen von Varkala entfernt – mit eigenem Bad, warmer Dusche rund um die Uhr, zuverlässigem Highspeed-WLAN und privatem Balkon mit Blick auf Palmenhaine oder das Arabische Meer.",
@@ -11167,8 +11167,8 @@
       "the100HourYogaTeacher_1cxr6": "Die 100-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $599 nur für den Unterricht, $799 im geteilten Vierbettzimmer, $999 im Doppelzimmer und $1,199 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 11 Übernachtungen, drei sattvische Kerala-Mahlzeiten täglich, Kursmaterialien, eine traditionelle ayurvedische Abhyanga-Massage, Besuche heiliger Tempel und Unterstützung beim Flughafentransfer ab Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Die 100-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €900. Alle Pakete mit Unterkunft beinhalten dein Ashram-Zimmer in Tapovan, drei sattvische Mahlzeiten täglich, Studienmaterialien, Ausflüge zur heiligen Ganga Aarti und Unterstützung beim Flughafentransfer.",
       "the200HourCourseGives_efp7g": "Der 200-Stunden-Kurs gibt dir eine solide Grundlage und grundlegende Unterrichtsfähigkeiten. Der 300-Stunden-Kurs geht tiefer in fortgeschrittene Asanas, Pranayama, Meditation, Philosophie, Sequenzierung, Hilfestellungen und Spezialthemen. Der Schwerpunkt liegt stärker auf Unterrichtserfahrung, Verfeinerung und persönlicher Transformation.",
-      "the200HourYogaTeacher_1ouwc": "Die 200-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $999 nur für den Unterricht, $1,299 im geteilten Vierbettzimmer, $1,499 im Doppelzimmer mit zwei Betten und $1,799 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 27 Übernachtungen mit Blick auf das Arabische Meer, drei biologische sattvische Kerala-Mahlzeiten täglich, Studienhandbücher, die Zertifizierung der Yoga Alliance, zwei authentische ayurvedische Körpertherapien, Ausflüge zu heiligen Tempeln und eine kostenlose Flughafenabholung ab Trivandrum (TRV).",
-      "the200HourYogaTeacher_3is2r": "Die 200-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,550 im Doppelzimmer / geteilten Zimmer und €2,000 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer in Tapovan, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, die Zertifizierung der Yoga Alliance, Ausflüge an den heiligen Ganges und kostenlose Unterstützung bei der Flughafenabholung.",
+      "the200HourYogaTeacher_1ju2x": "Die 200-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $999 nur für den Unterricht, $1,299 im geteilten Vierbettzimmer, $1,499 im Doppelzimmer mit zwei Betten und $1,799 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 27 Übernachtungen mit Blick auf das Arabische Meer, drei biologische sattvische Kerala-Mahlzeiten täglich, Studienhandbücher, dein YogaGarhi-Zertifikat, zwei authentische ayurvedische Körpertherapien, Ausflüge zu heiligen Tempeln und eine kostenlose Flughafenabholung ab Trivandrum (TRV).",
+      "the200HourYogaTeacher_139q4": "Die 200-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,550 im Doppelzimmer / geteilten Zimmer und €2,000 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten dein Zimmer in Tapovan, drei sattvische ayurvedische Mahlzeiten täglich, Studienhandbücher, dein YogaGarhi-Zertifikat, Ausflüge an den heiligen Ganges und kostenlose Unterstützung bei der Flughafenabholung.",
       "the300HourAdvancedYoga_1wjbr": "Die fortgeschrittene 300-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €1,800 im geteilten Zimmer und €2,800 im Einzelzimmer mit eigenem Bad. Alle Pakete beinhalten deinen 28-tägigen Ashram-Aufenthalt in Tapovan, 3 biologische sattvische Mahlzeiten täglich, fortgeschrittene Handbücher, die Zertifizierung auf dem Weg zum Yoga Alliance RYT 500 und Ausflüge.",
       "the300HourCurriculumDelves_1fy0p": "Der 300-Stunden-Lehrplan taucht tief ein in die fortgeschrittene Ashtanga-Intermediate-Serie, anspruchsvolle Armbalancen und Umkehrhaltungen, biomechanische Faszienketten, therapeutisches Yoga bei chronischen Muskel-Skelett-Beschwerden, fortgeschrittenes Kumbhaka-Pranayama, Kundalini-Kriyas, die Upanishaden und die nicht-duale Vedanta-Philosophie, Sequenzierung auf Meisterniveau und klinisches Kerala-Ayurveda.",
       "the300HourCurriculumGoes_1v1eg": "Der 300-Stunden-Lehrplan geht weit über die Grundlagen hinaus und umfasst die fortgeschrittene Zweite Serie des Ashtanga Vinyasa (Nadi Shodhana), kreative Multi-Style-Sequenzierung, therapeutische Hilfestellungen, funktionelle Faszienanatomie, ayurvedische Prakriti-Bestimmung, traditionelle Anwendungen der Yogatherapie, Energetik des feinstofflichen Körpers (Chakren, Nadis, Kundalini) sowie die tiefgründige Philosophie der Yoga-Sutras des Patanjali und der Bhagavad Gita.",
@@ -11193,8 +11193,8 @@
       "tulsiGingerTeaToAwaken_1sljf": "Tulsi-Ingwer-Tee, um das Verdauungsfeuer zu wecken.",
       "understandingHerbsNutritionAndDaily_jwn1m": "Kräuter, Ernährung und Tagesrhythmus (Dinacharya) verstehen.",
       "undoubtedlyAnAdvanced300Hour_u59qj": "Ohne Zweifel. Eine fortgeschrittene 300-Stunden-Sadhana erfordert tiefe pranische Reinheit und eine ununterbrochene spirituelle Linie. Die Ausbildung an den heiligen Ufern von Mutter Ganga in Tapovan, Rishikesh, lässt dich eintauchen in die heilige Energie der Himalaya-Weisen, alter Tempel und echter vedischer Gelehrsamkeit, die dein Unterrichten auf Meisterniveau heben.",
-      "uponSuccessfulCompletionOfThe_142vt": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi 100-Stunden-Zertifikat für die Grundlagen-Immersion. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, bietet aber zertifizierte Weiterbildung und offizielle Anrechnungspunkte für deine vollständige 200-Stunden-Qualifikation.",
-      "uponSuccessfulCompletionOfThe_1ngbv": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi 100-Stunden-Zertifikat für die Grundlagen-Immersion. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, ist aber offiziell für Weiterbildungspunkte der Yoga Alliance (YACEP) anerkannt und wird auf dem Weg zur 200-Stunden-Qualifikation angerechnet.",
+      "uponSuccessfulCompletionOfThe_dy5rd": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi Foundation Certificate. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, bietet aber zertifizierte Weiterbildung und offizielle Anrechnungspunkte für deine vollständige 200-Stunden-Qualifikation.",
+      "uponSuccessfulCompletionOfThe_rci42": "Nach erfolgreichem Abschluss des 12-tägigen Programms erhältst du das YogaGarhi Foundation Certificate. Das 100-Stunden-Zertifikat verleiht für sich allein zwar keinen vollen RYT-200-Status, ist aber offiziell für Weiterbildungspunkte der Yoga Alliance (YACEP) anerkannt und wird auf dem Weg zur 200-Stunden-Qualifikation angerechnet.",
       "varkalaIsExceptionallySafeAnd_9c8gq": "Varkala ist außergewöhnlich sicher und gastfreundlich für Alleinreisende aus aller Welt. Unser Küsten-Ashram bietet Sicherheit rund um die Uhr, aufmerksames Gastgeberteam und eine familiäre Gemeinschaft Gleichgesinnter, damit du dich während deines gesamten Aufenthalts wohl, sicher und gut betreut fühlst.",
       "varkalaIsOneOfThe_6j7sz": "Varkala ist eines der idyllischsten und spirituell kraftvollsten Yoga-Refugien an der Küste Indiens. Bekannt für den heiligen Papanasam Beach (wo natürliche Mineralquellen auf das Meer treffen) und die eindrucksvollen roten Laterit-Klippen, bietet Varkala eine ruhige, entschleunigte Atmosphäre fernab der Menschenmassen kommerzieller Touristenhochburgen. Zusammen mit Keralas 5.000-jährigem Erbe als authentischer Geburtsstätte des Ayurveda bietet ein Studium hier ein einzigartiges Eintauchen in yogische Disziplin und ganzheitliche Erneuerung.",
       "varkalaIsRenownedAcrossIndia_593mq": "Varkala ist in ganz Indien als eines der sichersten und gastfreundlichsten Küstenrefugien für alleinreisende Frauen bekannt. Kerala weist die höchsten Bildungs- und Sozialentwicklungsindizes Indiens auf, und die bohemische Klippenkultur Varkalas ist friedlich und respektvoll. Unser Ashram bietet Sicherheit rund um die Uhr, eigene Koordinatorinnen für Teilnehmerinnen und begleitete Gruppenausflüge, damit du dich rundum unterstützt und zu Hause fühlst.",
@@ -11286,7 +11286,7 @@
       "whatWillILearnDuring_1h0w5": "Was lerne ich in der 100-Stunden Yogalehrer-Ausbildung in Bali?",
       "whatWillILearnIn_9wyp6": "Was lerne ich im 300-Stunden-YTTC in Bali?",
       "whatYogaStylesAreTaught_1fvn8": "Welche Yogastile werden in der Lehrerausbildung unterrichtet?",
-      "whenYouCombineYourExisting_1n17w": "Wenn du deine bestehende 200-Stunden-Zertifizierung mit unserer von der Yoga Alliance akkreditierten 300-Stunden-Ausbildung kombinierst (200 + 300 = 500 Stunden), kannst du dich bei der Yoga Alliance USA als Registered Yoga Teacher 500 (RYT 500) registrieren – der höchste internationale Standard für professionelle Yogalehrer-Qualifikationen.",
+      "whenYouCombineYourExisting_1n114": "Wenn du deine bestehende 200-Stunden-Zertifizierung mit unserer von der Yoga Alliance registrierten 300-Stunden-Ausbildung kombinierst (200 + 300 = 500 Stunden), kannst du dich bei der Yoga Alliance USA als Registered Yoga Teacher 500 (RYT 500) registrieren – der höchste internationale Standard für professionelle Yogalehrer-Qualifikationen.",
       "whereAreYogagarhiAshramsLocated_rynax": "Wo befinden sich die YogaGarhi Ashrams?",
       "whereIsYogaGarhiLocated_gtfb9": "Wo befindet sich Yoga Garhi in Bali?",
       "whoCanJoinThe300_1mlg8": "Wer kann am 300-Stunden-YTTC teilnehmen?",
@@ -11315,14 +11315,14 @@
       "yesResidential300HourStudents_eode7": "Ja, Teilnehmende der 300-Stunden-Ausbildung mit Unterkunft erhalten zwei spezielle traditionelle ayurvedische Kerala-Therapien – darunter eine Abhyanga-Ganzkörperölmassage und eine authentische Shirodhara-Behandlung mit warmem Öl für tiefe geistige Klarheit und die Regeneration des Nervensystems.",
       "yesRishikeshIsRecognizedAs_1bt38": "Ja, Rishikesh gilt als eine der sichersten Pilgerstädte Indiens. Unser Ashram verfügt über Sicherheitspersonal rund um die Uhr und eine unterstützende Gemeinschaft, damit sich alle internationalen Praktizierenden absolut sicher, respektiert und zu Hause fühlen.",
       "yesThe100HourCourse_16zpl": "Ja, der 100-Stunden-Kurs wurde speziell für Yoga-Anfänger, vielbeschäftigte Berufstätige und engagierte Praktizierende entwickelt, die authentisches Ashram-Leben erleben und ihre persönliche Praxis vertiefen möchten, ohne sich auf das volle 28-tägige Programm festzulegen. Vorherige Zertifizierungen oder besondere Beweglichkeit sind nicht erforderlich.",
-      "yesThe100HourCourse_1ub4s": "Ja! Der 100-Stunden-Kurs deckt die komplette erste Hälfte unseres akkreditierten 200-Stunden-Lehrplans ab. Du kannst innerhalb von 24 Monaten an unserem Campus in Varkala, Rishikesh oder Bali zurückkehren, um deine zweiten 100 Stunden abzuschließen und dein vollständiges Yoga Alliance RYT 200 Zertifikat zu erhalten, ohne die Grundlagenmodule wiederholen zu müssen.",
+      "yesThe100HourCourse_wkl6m": "Ja! Der 100-Stunden-Kurs deckt die komplette erste Hälfte unseres bei der Yoga Alliance registrierten 200-Stunden-Lehrplans ab. Du kannst innerhalb von 24 Monaten an unserem Campus in Varkala, Rishikesh oder Bali zurückkehren, um deine zweiten 100 Stunden abzuschließen und dein vollständiges Yoga Alliance RYT 200 Zertifikat zu erhalten, ohne die Grundlagenmodule wiederholen zu müssen.",
       "yesThe100HourCurriculum_3daht": "Ja! Der 100-Stunden-Lehrplan deckt die komplette erste Hälfte (Teil 1) unseres 200-Stunden-Lehrplans ab. Du kannst deine zweiten 100 Stunden innerhalb von 12 bis 24 Monaten in unserem Ashram in Rishikesh oder Bali absolvieren und erhältst deine vollständige Yoga Alliance RYT 200 Zertifizierung, ohne Module wiederholen zu müssen.",
       "yesThe100HourYttc_1soj3": "Ja, das 100-Stunden-YTTC eignet sich für Anfänger mit etwas regelmäßiger Praxis und für Teilnehmende der Mittelstufe. Du musst weder sehr beweglich noch fortgeschritten sein – du brauchst nur einen offenen Geist, einen bereitwilligen Körper und Lust zu lernen.",
       "yesThereWillBePractical_1o5uw": "Ja. Es gibt praktische Lehrprüfungen und einfache schriftliche oder mündliche Bewertungen. Sie dienen dazu, dein Verständnis und deine Fähigkeiten zu überprüfen und dir beim Wachsen zu helfen. Unsere Lehrer unterstützen dich die ganze Zeit und geben dir konstruktives Feedback.",
-      "yesWhenYouCombineYour_19087": "Ja. Wenn du dein bestehendes 200-Stunden-Zertifikat mit unserer akkreditierten 300-Stunden-Zertifizierung kombinierst, erfüllst du alle Voraussetzungen, um dich bei der Yoga Alliance als 500-Stunden Registered Yoga Teacher (RYT 500) zu registrieren – der höchste anerkannte Standard in der professionellen Yogaausbildung.",
+      "yesWhenYouCombineYour_5sn9u": "Ja. Wenn du dein bestehendes 200-Stunden-Zertifikat mit unserer bei der Yoga Alliance registrierten 300-Stunden-Ausbildung kombinierst, erfüllst du alle Voraussetzungen, um dich bei der Yoga Alliance als 500-Stunden Registered Yoga Teacher (RYT 500) zu registrieren – der höchste anerkannte Standard in der professionellen Yogaausbildung.",
       "yesYogagarhiIsARegistered_4mlf2": "Ja, YogaGarhi ist eine bei der Yoga Alliance registrierte Yogaschule (RYS 200). Nach erfolgreichem Abschluss unserer Kurse erhältst du ein international anerkanntes Zertifikat, mit dem du dich als RYT registrieren kannst.",
-      "yesYogagarhiIsARegistered_md9tl": "Ja, YogaGarhi ist eine bei der Yoga Alliance registrierte Schule (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss unserer 200-Stunden-Ausbildung in Rishikesh erhältst du ein international akkreditiertes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und in jedem Land der Welt legal unterrichten kannst.",
-      "yesYogagarhiIsAnAccredited_l35cl": "Ja, YogaGarhi ist eine akkreditierte Registered Yoga School der Yoga Alliance (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss deines 200-Stunden-Kurses in Varkala erhältst du ein international akkreditiertes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und überall auf der Welt legal unterrichten kannst.",
+      "yesYogagarhiIsARegistered_1uozy": "Ja, YogaGarhi ist eine bei der Yoga Alliance registrierte Schule (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss unserer 200-Stunden-Ausbildung in Rishikesh erhältst du ein international anerkanntes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und in jedem Land der Welt legal unterrichten kannst.",
+      "yesYogagarhiIsAYoga_1a57v": "Ja, YogaGarhi ist eine Registered Yoga School der Yoga Alliance (RYS 200, RYS 300, RYS 500). Nach erfolgreichem Abschluss deines 200-Stunden-Kurses in Varkala erhältst du ein international anerkanntes Zertifikat, mit dem du dich als Registered Yoga Teacher (RYT 200) registrieren und überall auf der Welt legal unterrichten kannst.",
       "yesYouCanReserveYour_t5vy2": "Ja, du kannst deinen Platz mit einer Anzahlung von 20% ($200–$360) reservieren. Der Restbetrag ist spätestens 30 Tage vor Kursbeginn fällig.",
       "yesYouCanReserveYour_ki4w6": "Ja, du kannst deinen Platz mit einer Anzahlung von $250 reservieren. Der Restbetrag ist spätestens 30 Tage vor Kursbeginn fällig.",
       "yesYouCanReserveYour_1ffjd": "Ja, du kannst deinen Platz mit einer Anzahlung von 20% (€310 / €400) reservieren. Der Restbetrag ist spätestens 30 Tage vor Kursbeginn fällig.",
@@ -11330,14 +11330,13 @@
       "yesYouCanReserveYour_qs5dy": "Ja, du kannst deinen Platz mit einer Anzahlung von 20% ($220–$400) reservieren. Der Restbetrag ist spätestens 30 Tage vor Kursbeginn fällig.",
       "yesYouCanReserveYour_1lt6k": "Ja, du kannst deinen Platz mit einer Anzahlung von 20% (€360 / €560) reservieren. Der Restbetrag ist spätestens 30 Tage vor Kursbeginn fällig.",
       "yesYouReceive6Full_1pudu": "Ja! Du erhältst 6 kostenlose balinesische Ganzkörpermassagen (eine an jedem vollen Tag deines Retreats).",
-      "yogaAllianceCertified100200_drrwq": "Yoga Alliance zertifizierte 100-, 200- & 300-Stunden Yogalehrer-Ausbildungsschule und spiritueller Ashram in Gianyar (Bali), Rishikesh & Varkala (Kerala, Indien).",
-      "yogaAllianceCertifiedResidentialYoga_zgiz4": "Yoga Alliance zertifizierte Yogalehrer-Ausbildungsschule mit Unterkunft in Gianyar, Bali.",
-      "yogaAllianceCertifiedYogaTeacher_miwkg": "Yoga Alliance zertifizierte Schule für Yogalehrer-Ausbildung und authentische Ayurveda-Immersion in Varkala, Kerala, Indien.",
+      "yogaAllianceRegistered100200_psbp9": "Yoga Alliance registrierte 100-, 200- & 300-Stunden Yogalehrer-Ausbildungsschule und spiritueller Ashram in Gianyar (Bali), Rishikesh & Varkala (Kerala, Indien).",
+      "yogaAllianceRegisteredResidentialYoga_1orjv": "Yoga Alliance registrierte Yogalehrer-Ausbildungsschule mit Unterkunft in Gianyar, Bali.",
+      "yogaAllianceRegisteredYogaTeacher_1giz4": "Yoga Alliance registrierte Schule für Yogalehrer-Ausbildung und authentische Ayurveda-Immersion in Varkala, Kerala, Indien.",
       "yogaEnthusiast_1ixaj": "Yoga-Begeisterte:r",
       "yogaGarhiIsInGianyar_ly97v": "Yoga Garhi liegt in Gianyar, Bali, umgeben von Natur und dörflichem Leben. Wir sind nur etwa 15 km von Ubud entfernt – so genießt du eine ruhige Umgebung und erreichst trotzdem leicht Balis bekannte Yoga-, Kultur- und Café-Szene.",
       "yogaPhilosophy_f59x2": "Yogaphilosophie",
       "yogaTeacherTrainingStudentExperience_1tmx9": "Erfahrungsbericht & Bewertung zur Yogalehrer-Ausbildung bei YogaGarhi Bali",
-      "yogagarhi100HourFoundationYoga_1czcb": "YogaGarhi 100-Stunden-Zertifikat Grundlagen-Yoga-Immersion",
       "yogagarhiAshramYogaSchoolBali_cl34o": "YogaGarhi Ashram & Yogaschule - Bali",
       "yogagarhiTeachingFacultyYogaMasters_n1sbb": "YogaGarhi Lehrteam & Yogameister",
       "yogagarhiYogaSchoolRishikesh_1q123": "YogaGarhi Yogaschule - Rishikesh",
@@ -11428,7 +11427,7 @@
       "7Days6NightsYoga_109by": "7 Tage 6 Nächte Yoga Retreat Ubud",
       "aboutYogagarhiYogaSchoolBali_10o7k": "über YogaGarhi, Yogaschule Bali, Geschichte des Yoga-Ashrams, Mission Yogalehrer-Ausbildung, Yogazentrum Ubud",
       "advanceYourTeachingWith300_19bpa": "Vertiefe dein Unterrichten mit der 300-Stunden Yogalehrer-Ausbildung in Varkala, Kerala. Fortgeschrittene Immersion, Ayurveda & Strand-Yoga, E-RYT 500 Dozenten. Jetzt anmelden.",
-      "advanceYourTeachingWithYoga_d48w8": "Vertiefe dein Unterrichten mit der Yoga Alliance zertifizierten 300-Stunden Yogalehrer-Ausbildung in Rishikesh. Fortgeschrittene Immersion, E-RYT 500 Dozenten. Jetzt anmelden.",
+      "advanceYourTeachingWithYoga_8lftd": "Vertiefe dein Unterrichten mit der Yoga Alliance registrierten 300-Stunden Yogalehrer-Ausbildung in Rishikesh. Fortgeschrittene Immersion, E-RYT 500 Dozenten. Jetzt anmelden.",
       "advancedYogaTeacherTrainingKerala_fx5fi": "fortgeschrittene Yogalehrer-Ausbildung Kerala",
       "ashramRetreatRishikesh_zlfea": "Ashram Retreat Rishikesh",
       "ayurvedaRetreatRishikesh_lchmy": "Ayurveda Retreat Rishikesh",
@@ -11451,7 +11450,7 @@
       "keralaWellnessHoliday_1vvjm": "Wellnessurlaub Kerala",
       "longTermYogaRetreatBali_x6n3q": "langes Yoga Retreat Bali",
       "longTermYogaRetreatVarkala_ed5s6": "langes Yoga Retreat Varkala",
-      "masterAuthenticYogaWith200_1kgwq": "Meistere authentisches Yoga mit dem 200-Stunden Yoga TTC in Rishikesh. Yoga Alliance zertifizierter RYT 200 Kurs mit Unterkunft am Ganges. Jetzt anmelden!",
+      "masterAuthenticYogaWith200_7mqw6": "Meistere authentisches Yoga mit dem 200-Stunden Yoga TTC in Rishikesh. Yoga Alliance registrierter RYT 200 Kurs mit Unterkunft am Ganges. Jetzt anmelden!",
       "meditatingOnTheRocksBeside_972qc": "Meditation auf den Felsen am heiligen Fluss Ganga in Rishikesh",
       "meditationTraining_1aeuj": "Meditationsausbildung",
       "panchakarmaRetreatVarkala_1epjf": "Panchakarma Retreat Varkala",
@@ -11469,11 +11468,11 @@
       "shortYogaCourseVarkalaKerala_dmaiq": "kurzer Yogakurs Varkala Kerala",
       "shortYogaTeacherTrainingBali_tmps3": "kurze Yogalehrer-Ausbildung Bali",
       "shortYogaTeacherTrainingRishikesh_1j8fs": "kurze Yogalehrer-Ausbildung Rishikesh",
-      "startYourYogaJourneyWith_1nnw9": "Beginne deine Yogareise mit der 100-Stunden Yogalehrer-Ausbildung in Varkala, Kerala. 12-tägiges Intensivprogramm am Strand, Yoga Alliance zertifiziert, kleine Gruppe. Jetzt bewerben.",
+      "startYourYogaJourneyWith_14oay": "Beginne deine Yogareise mit der 100-Stunden Yogalehrer-Ausbildung in Varkala, Kerala. 12-tägiges Intensivprogramm am Strand, Yoga Alliance registriert, kleine Gruppe. Jetzt bewerben.",
       "stunningRedCliffsAndOcean_nuddq": "Atemberaubende rote Klippen und Sonnenuntergang über dem Meer in Varkala, Kerala",
       "sundayYogaScheduleBaliExcursions_1qezg": "Yoga-Programm am Sonntag, Ausflüge auf Bali, Monkey Forest, Strand-Yoga auf Bali, Aktivitäten bei Yogagarhi",
-      "transformYourLifeWithAuthentic_1nleo": "Verändere dein Leben mit einer authentischen Yogalehrer-Ausbildung in Bali. Yoga Alliance zertifizierte 100-, 200- & 300-Stunden-Programme.",
-      "transformYourLifeWithAuthentic_zdzk9": "Verändere dein Leben mit einer authentischen Yogalehrer-Ausbildung in Bali. Yoga Alliance zertifizierte 100-, 200- & 300-Stunden-Programme bei YogaGarhi.",
+      "transformYourLifeWithAuthentic_9zyz6": "Verändere dein Leben mit einer authentischen Yogalehrer-Ausbildung in Bali. Yoga Alliance registrierte 100-, 200- & 300-Stunden-Programme.",
+      "transformYourLifeWithAuthentic_1wqoz": "Verändere dein Leben mit einer authentischen Yogalehrer-Ausbildung in Bali. Yoga Alliance registrierte 100-, 200- & 300-Stunden-Programme bei YogaGarhi.",
       "twoWeekYogaRetreatUbud_hr3ya": "zweiwöchiges Yoga Retreat Ubud",
       "ubudYogaEscape_1j7ec": "Yoga-Auszeit Ubud",
       "ubudYogaRetreat7Days_k5kix": "Yoga Retreat Ubud 7 Tage",
@@ -11485,8 +11484,8 @@
       "womanMeditatingAtSunriseIn_t50p2": "Frau meditiert bei Sonnenaufgang im Retreat-Zentrum auf Bali",
       "womanPracticingYogaAtSunset_19e8z": "Frau praktiziert Yoga bei Sonnenuntergang am Strand in Varkala, Kerala",
       "yogaAlliance200HourRishikesh_12kqa": "Yoga Alliance 200 Stunden Rishikesh",
-      "yogaAllianceCertified200Hour_k8prz": "Yoga Alliance zertifizierte 200-Stunden Yogalehrer-Ausbildung in Varkala, Kerala. Ashram am Strand, kleine Gruppen mit 8-10 Teilnehmenden, Ayurveda-Integration, E-RYT 500 Lehrer. Anmeldung ab $999.",
-      "yogaAllianceCertified_9cmbo": "Yoga Alliance zertifiziert",
+      "yogaAllianceRegistered200Hour_tqtkz": "Yoga Alliance registrierte 200-Stunden Yogalehrer-Ausbildung in Varkala, Kerala. Ashram am Strand, kleine Gruppen mit 8-10 Teilnehmenden, Ayurveda-Integration, E-RYT 500 Lehrer. Anmeldung ab $999.",
+      "yogaAllianceRegistered_fduh2": "Yoga Alliance registriert",
       "yogaAshramBali_rkr8o": "Yoga Ashram Bali",
       "yogaCareerPath_1vauo": "Karriereweg Yoga",
       "yogaCertificationBali_gektk": "Yoga-Zertifizierung Bali",
@@ -11498,7 +11497,7 @@
       "yogaRetreatBali_1kn8e": "Yoga Retreat Bali",
       "yogaSchoolIndonesia_1q8gi": "Yogaschule Indonesien",
       "yogaTeacherFoundation_1q9eg": "Grundlagen für Yogalehrer",
-      "yogaTeacherTrainingBaliYttc_1l67r": "Yogalehrer-Ausbildung Bali, YTTC Ubud, 200 Stunden Yoga-Zertifizierung, Yoga Alliance zertifiziert, Yoga Retreat Bali, Yogaschule Indonesien, RYT 200, Yoga Ashram Bali, Meditationsausbildung, Pranayama-Kurs, YogaGarhi",
+      "yogaTeacherTrainingBaliYttc_ve4kp": "Yogalehrer-Ausbildung Bali, YTTC Ubud, 200 Stunden Yoga-Zertifizierung, Yoga Alliance registriert, Yoga Retreat Bali, Yogaschule Indonesien, RYT 200, Yoga Ashram Bali, Meditationsausbildung, Pranayama-Kurs, YogaGarhi",
       "yogaTeacherTrainingBali_11vwz": "Yogalehrer-Ausbildung Bali",
       "yogaTeacherTrainingFoundation_12x9p": "Grundlagen Yogalehrer-Ausbildung",
       "yogaTeacherTrainingGianyar_1dlfp": "Yogalehrer-Ausbildung Gianyar",

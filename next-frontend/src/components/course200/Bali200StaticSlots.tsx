@@ -959,7 +959,7 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
         >
           <Image
             src={apartYogaAllianceGraduates}
-            alt={tx("course", "Yoga Alliance USA Certified School in Bali")}
+            alt={tx("course", "Yoga Alliance Registered School in Bali")}
             fill
             sizes="100vw"
             loading="lazy"

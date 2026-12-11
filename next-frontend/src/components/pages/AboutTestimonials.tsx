@@ -55,7 +55,7 @@ export default function AboutTestimonials() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto text-center">
             <div>
-              <div className="font-heading text-4xl md:text-5xl font-bold text-primary mb-2">500+</div>
+              <div className="font-heading text-4xl md:text-5xl font-bold text-primary mb-2">600+</div>
               <p className="text-muted-foreground text-sm">{t("statsGraduates")}</p>
             </div>
             <div>

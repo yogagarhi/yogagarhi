@@ -51,7 +51,7 @@ export default function ExploreMoreVarkalaCoursesSection({ currentCourse = "200-
       certification: "Yoga Alliance RYT 200",
       image: varkalaBeachYoga,
       href: "/200-hour-yoga-teacher-training-in-varkala",
-      description: "Our flagship accredited teacher training. Master multi-style asana, Kerala Ayurveda, anatomy, and oceanfront teaching practice."
+      description: "Our flagship Yoga Alliance registered teacher training. Master multi-style asana, Kerala Ayurveda, anatomy, and oceanfront teaching practice."
     },
     {
       id: "300-varkala",

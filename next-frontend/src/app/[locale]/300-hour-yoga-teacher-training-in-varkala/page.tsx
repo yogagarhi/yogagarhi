@@ -278,7 +278,7 @@ export default async function Page({
         },
         "url": pageUrl,
         "image": "https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto/yogagarhi/assets/beach-yoga.jpg",
-        "description": tx("jsonld", "Yoga Alliance certified yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India."),
+        "description": tx("jsonld", "Yoga Alliance registered yoga teacher training and authentic Ayurveda immersion school in Varkala, Kerala, India."),
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Varkala Cliff, Papanasam Beach",

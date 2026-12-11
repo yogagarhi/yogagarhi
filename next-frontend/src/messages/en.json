@@ -142,7 +142,7 @@
   },
   "footer": {
     "tagline": "Transform Within",
-    "description": "Yoga Alliance certified 100, 200 & 300 Hour Yoga Teacher Training school and spiritual ashram in Ubud Bali & Rishikesh India.",
+    "description": "Yoga Alliance registered 100, 200 & 300 Hour Yoga Teacher Training school and spiritual ashram in Ubud Bali & Rishikesh India.",
     "coursesHeading": "Courses",
     "retreatsHeading": "Retreats",
     "quickLinksHeading": "Quick Links",
@@ -165,7 +165,7 @@
     "message": "Your Message / Question (Optional)",
     "confirmBooking": "Confirm Call Reservation",
     "enrollTitle": "Apply for Yoga Teacher Training",
-    "enrollDesc": "Take the first step toward your Yoga Alliance certified journey.",
+    "enrollDesc": "Take the first step toward your Yoga Alliance registered journey.",
     "course": "Select Course",
     "date": "Preferred Batch Date",
     "room": "Accommodation Type",
@@ -215,7 +215,7 @@
   "home": {
     "hero": {
       "welcome": "Welcome To",
-      "h1": "Yoga Alliance Certified Yoga Teacher Training in Bali & Rishikesh",
+      "h1": "Yoga Alliance Registered Yoga Teacher Training in Bali & Rishikesh",
       "tagline": "Ancient Himalayan wisdom. Authentic yoga, lived & taught.",
       "statStudents": "Graduated Students",
       "statStyle": "Multi-Style",
@@ -223,12 +223,12 @@
       "statBatch": "8–10 Students",
       "statBatchSub": "Small Group Size",
       "statCert": "100%",
-      "statCertSub": "Officially Certified",
+      "statCertSub": "Officially Registered",
       "explore200": "Explore 200-Hour YTTC",
       "bookCall": "Book a Call",
       "quickEnquiry": "Quick Enquiry",
       "chatWhatsApp": "WhatsApp",
-      "statStudentsCount": "500+",
+      "statStudentsCount": "600+",
       "statAlliance": "Yoga Alliance"
     },
     "welcome": {
@@ -248,7 +248,7 @@
         "holisticGrowth": "Holistic Growth",
         "sacredSpace": "Sacred Space",
         "innerPeace": "Inner Peace",
-        "yaCertified": "Yoga Alliance Certified"
+        "yaCertified": "Yoga Alliance Registered"
       },
       "inTrainingTitle": "In this training, you will:",
       "inTraining1": "Learn Hatha, Ashtanga & Vinyasa with alignment and safety",
@@ -405,7 +405,7 @@
       "sub": "Hear authentic stories from our graduates worldwide.",
       "chatWhatsApp": "WhatsApp Us",
       "emailUs": "Email Us",
-      "certifiedBadge": "Yoga Alliance Certified",
+      "certifiedBadge": "Yoga Alliance Registered",
       "graduates": "YogaGarhi graduates",
       "countries": "Countries across our school",
       "rating": "Rating across our school",
@@ -565,7 +565,7 @@
       "happyStudents": "+600 graduates"
     },
     "metaTitle": "Yoga Teacher Training in Bali, Rishikesh & Varkala | YogaGarhi",
-    "metaDesc": "Yoga Alliance certified 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship."
+    "metaDesc": "Yoga Alliance registered 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship."
   },
   "course200": {
     "balineseDanceImageAlt": "YogaGarhi yoga teacher training students celebrating with Balinese dancers at the ashram in Bali",
@@ -1588,7 +1588,7 @@
       "sub": "Everything provided to ensure a worry-free, deeply transformative stay.",
       "incAccom": "11 Nights residential accommodation",
       "incMeals": "3 Freshly prepared sattvic vegetarian/vegan meals daily",
-      "incCert": "100-Hour Certificate of Completion from YogaGarhi (Yoga Alliance RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.",
+      "incCert": "YogaGarhi Foundation Certificate (Yoga Alliance RYS 200). These hours can count toward your 200-Hour training at YogaGarhi.",
       "incManuals": "Official course manuals, notebooks, and study materials",
       "incKit": "Yoga mat and practice props provided",
       "incExcursions": "Sacred cultural excursions (water temple, rice fields, Balinese dance)",
@@ -1627,13 +1627,13 @@
     "ethics": {
       "codeOfConduct": "Code of Conduct",
       "refundCancellation": "Refund & Cancellation",
-      "ryt200Title": "100-Hour Certificate of Completion",
+      "ryt200Title": "YogaGarhi Foundation Certificate",
       "viewRegistry": "View Yoga Alliance School Registry",
       "meetsStandards": "Issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200)",
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -1673,7 +1673,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 200",
+      "badge": "Yoga Alliance Registered School · RYT 200",
       "h1": "100 Hour Yoga Teacher Training in Bali",
       "sub": "A heart-led 12-day immersion in Gianyar, Bali. Authentic Himalayan teachings, personal alignment, and mindful yogic living from $1,149 USD.",
       "quickDuration": "12 Days",
@@ -1977,7 +1977,7 @@
         "description": "Learn yoga in its authentic, time-tested way. Our teachers preserve the wisdom of yogic tradition."
       },
       {
-        "title": "Yoga Alliance Certified",
+        "title": "Yoga Alliance Registered",
         "description": "Receive globally recognized certification. Begin teaching yoga with confidence worldwide."
       },
       {
@@ -2326,7 +2326,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -2358,7 +2358,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 200",
+      "badge": "Yoga Alliance Registered School · RYT 200",
       "h1": "300 Hour Yoga Teacher Training Bali",
       "sub": "Advanced residential 28-day immersion in Gianyar, Bali. Deepen into advanced asana, hands-on adjustments, and yogic wisdom leading to RYT 500.",
       "quickDuration": "28 Days",
@@ -2673,7 +2673,7 @@
         "description": "Learn yoga in its authentic, time-tested way. Our teachers preserve the wisdom of yogic tradition."
       },
       {
-        "title": "Yoga Alliance Certified",
+        "title": "Yoga Alliance Registered",
         "description": "Receive globally recognized certification. Begin teaching yoga with confidence worldwide."
       },
       {
@@ -2851,7 +2851,7 @@
   },
   "course100Rishikesh": {
     "metaTitle": "100 Hour Yoga Teacher Training in Rishikesh | YogaGarhi",
-    "metaDesc": "Start your yoga journey with Yoga Alliance certified 100 hour yoga teacher training in Rishikesh. 12-day intensive, small group, Himalayan ashram. Apply today.",
+    "metaDesc": "Start your yoga journey with Yoga Alliance registered 100 hour yoga teacher training in Rishikesh. 12-day intensive, small group, Himalayan ashram. Apply today.",
     "heroTitle": "100 Hour Yoga Teacher Training in Rishikesh, India",
     "heroSub": "An authentic 12-day yoga journey in Rishikesh, the Yoga Capital of the World. Learn from traditional Himalayan masters by the holy Ganges from €900.",
     "quickInfo": {
@@ -3022,7 +3022,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -3042,7 +3042,7 @@
       },
       {
         "question": "What certification do I receive upon finishing the 100-Hour course?",
-        "answer": "Upon successful completion of the 12-day program, you will receive a YogaGarhi 100-Hour Foundation Yoga Immersion Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it provides certified continuing education and official academic credits toward your complete 200-Hour credential."
+        "answer": "Upon successful completion of the 12-day program, you will receive a YogaGarhi Foundation Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it provides certified continuing education and official academic credits toward your complete 200-Hour credential."
       },
       {
         "question": "How long is the 100-Hour training?",
@@ -3082,12 +3082,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 200",
+      "badge": "Yoga Alliance Registered School · RYT 200",
       "h1": "100 Hour Yoga Teacher Training in Rishikesh, India",
       "sub": "An authentic 12-day yoga journey in Rishikesh, the Yoga Capital of the World. Learn from traditional Himalayan masters by the holy Ganges.",
       "quickDuration": "12 Days",
       "quickLevel": "Beginner to Intermediate",
-      "quickCert": "Yoga Alliance Certificate of Completion",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "English",
       "quickBatch": "8–10 Students",
       "quickLocation": "Tapovan, Rishikesh",
@@ -3363,7 +3363,7 @@
       "Sacred Ganga Aarti & Himalayan excursions",
       "Airport pickup assistance (Dehradun DED airport)",
       "24/7 on-campus ashram support team",
-      "Yoga Alliance accredited RYT certification",
+      "Certificate from a Yoga Alliance Registered Yoga School",
       "Rejuvenating Ayurvedic Abhyanga massage",
       "Ganga Aarti ceremony at Parmarth Niketan",
       "Kunjapuri Himalayan sunrise meditation trek",
@@ -3570,9 +3570,9 @@
   },
   "course200Rishikesh": {
     "metaTitle": "200 Hour Yoga Teacher Training in Rishikesh | YogaGarhi",
-    "metaDesc": "Yoga Alliance certified 200 hour yoga teacher training in Rishikesh, India. Small batches 8-10, E-RYT 500 teachers, Himalayan ashram. Enroll from €1550.",
+    "metaDesc": "Yoga Alliance registered 200 hour yoga teacher training in Rishikesh, India. Small batches 8-10, E-RYT 500 teachers, Himalayan ashram. Enroll from €1550.",
     "heroTitle": "200 Hour Yoga Teacher Training in Rishikesh, India",
-    "heroSub": "22-day residential Yoga Alliance certified RYT 200 in the Yoga Capital of the World. Himalayan lineage, Ganga ashram from €1550.",
+    "heroSub": "22-day residential Yoga Alliance registered RYT 200 in the Yoga Capital of the World. Himalayan lineage, Ganga ashram from €1550.",
     "quickInfo": {
       "course": "Course",
       "courseVal": "200-Hour Rishikesh YTTC",
@@ -3787,7 +3787,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -3795,7 +3795,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Rishikesh?",
-        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh is €1,550 for double / shared occupancy and €2,000 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Ganga excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh is €1,550 for double / shared occupancy and €2,000 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Ganga excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Rishikesh good for yoga teacher training?",
@@ -3807,7 +3807,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Delhi?",
@@ -3859,7 +3859,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 200",
+      "badge": "Yoga Alliance Registered School · RYT 200",
       "h1": "200 Hour Yoga Teacher Training in Rishikesh, India",
       "sub": "A transformative 24-day immersion in Rishikesh, India. Authentic Himalayan master teachers, daily Ganga Aarti, and Yoga Alliance RYT 200 certification.",
       "quickDuration": "24 Days",
@@ -4145,7 +4145,7 @@
       "Sacred Ganga Aarti & Himalayan excursions",
       "Airport pickup assistance (Dehradun DED airport)",
       "24/7 on-campus ashram support team",
-      "Yoga Alliance accredited RYT certification",
+      "Certificate from a Yoga Alliance Registered Yoga School",
       "Rejuvenating Ayurvedic Abhyanga massage",
       "Ganga Aarti ceremony at Parmarth Niketan",
       "Kunjapuri Himalayan sunrise meditation trek",
@@ -4601,7 +4601,7 @@
     "travelRishikeshText": "Fly into <strong>Dehradun Jolly Grant Airport (DED)</strong> (35 mins away) or take a direct train from New Delhi (DEL) to Haridwar/Rishikesh. Dedicated campus transfers are arranged upon arrival.",
     "offerBadge": "Special Seasonal Offer 🎉 Flat $300 OFF",
     "formHeading": "Send Us a Message & Begin Your Transformation",
-    "formSub": "Whether you have questions regarding syllabus modules, Yoga Alliance accreditation, accommodation choices, or upcoming batch availability, our admissions advisors are ready to assist.",
+    "formSub": "Whether you have questions regarding syllabus modules, Yoga Alliance registration, accommodation choices, or upcoming batch availability, our admissions advisors are ready to assist.",
     "responseTime": "Typical response time: under 2 hours",
     "syllabusNote": "All enquiries receive a free 2026 Yoga Teacher Training Prospectus & Syllabus Guide via email.",
     "nameLabel": "Full Name",
@@ -4617,7 +4617,7 @@
   },
   "applyNow": {
     "metaTitle": "Apply for Yoga Teacher Training | YogaGarhi",
-    "metaDesc": "Apply for Yoga Alliance certified 100, 200 & 300-hour yoga teacher training courses in Bali and Rishikesh. Admissions, prerequisites & dates.",
+    "metaDesc": "Apply for Yoga Alliance registered 100, 200 & 300-hour yoga teacher training courses in Bali and Rishikesh. Admissions, prerequisites & dates.",
     "badge": "Yoga Alliance RYS Registered School • Admissions Open 2026–2027",
     "heroHeading": "Apply for Yoga Teacher Training",
     "heroSub": "Begin your journey to becoming an authentic, certified yoga teacher. Select your program, explore prerequisites, and reserve your seat in our intimate cohorts.",
@@ -4673,7 +4673,7 @@
     "q3": "What if my travel dates or schedule change?",
     "a3": "If you must cancel because of an emergency, you can move your deposit of 20% of the total fee to a future batch within 12 months. Please contact our admissions team as soon as possible to arrange your new dates.",
     "q4": "What is included with my enrollment?",
-    "a4": "Residential packages include full tuition, Yoga Alliance accredited certificate, printed training manual, accommodation for the full course duration, 3 daily nourishing Sattvic/vegetarian meals, weekend excursions, and immediate access to the Pre-YTTC online prep portal. Tuition-only options are also available.",
+    "a4": "Residential packages include full tuition, certificate from a Yoga Alliance Registered Yoga School, printed training manual, accommodation for the full course duration, 3 daily nourishing Sattvic/vegetarian meals, weekend excursions, and immediate access to the Pre-YTTC online prep portal. Tuition-only options are also available.",
     "q5": "How many students are in each cohort?",
     "a5": "To ensure personal attention, individual alignment feedback, and deep learning, our cohorts maintain intimate class sizes with dedicated teacher mentorship.",
     "ctaHeading": "Need Guidance Choosing the Right Training?",
@@ -4821,10 +4821,10 @@
       "kapha": "Kapha"
     },
     "ctaReveal": "Reveal My Yogic Energy Type",
-    "ctaSub": "Free · No credit card · Trusted by 500+ yoga students worldwide",
+    "ctaSub": "Free · No credit card · Trusted by 600+ yoga students worldwide",
     "trust": {
       "accreditation": "Yoga Alliance",
-      "accreditationSub": "Certified School",
+      "accreditationSub": "Registered School",
       "graduates": "600+ Graduates",
       "graduatesSub": "Worldwide",
       "rating": "5★ Rated",
@@ -5076,7 +5076,7 @@
         },
         {
           "title": "TTC Pathway",
-          "desc": "The perfect bridge to our globally recognized Yoga Alliance certifications."
+          "desc": "The perfect bridge to our Yoga Alliance registered teacher trainings."
         }
       ]
     },
@@ -5367,9 +5367,9 @@
   },
   "course300Rishikesh": {
     "metaTitle": "300 Hour Yoga Teacher Training in Rishikesh | YogaGarhi",
-    "metaDesc": "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Rishikesh. Pathway to RYT 500, E-RYT 500 faculty. Enroll now.",
+    "metaDesc": "Advance your teaching with Yoga Alliance registered 300 hour yoga teacher training in Rishikesh. Pathway to RYT 500, E-RYT 500 faculty. Enroll now.",
     "heroTitle": "300 Hour Yoga Teacher Training in Rishikesh, India",
-    "heroSub": "28-day residential Yoga Alliance certified 300-hour training in Tapovan, Rishikesh. Pathway to RYT 500 with E-RYT 500 masters from $1,099 USD.",
+    "heroSub": "28-day residential Yoga Alliance registered 300-hour training in Tapovan, Rishikesh. Pathway to RYT 500 with E-RYT 500 masters from $1,099 USD.",
     "quickInfo": {
       "course": "Course",
       "courseVal": "300-Hour Advanced YTTC Rishikesh",
@@ -5538,7 +5538,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -5554,7 +5554,7 @@
       },
       {
         "question": "What is the RYT 500 pathway and how does this course certify me?",
-        "answer": "When you combine your existing 200-Hour certification with our Yoga Alliance accredited 300-Hour training (200 + 300 = 500 Hours), you qualify to register with Yoga Alliance USA as a Registered Yoga Teacher 500 (RYT 500)—the highest international standard of professional yoga teaching credentials."
+        "answer": "When you combine your existing 200-Hour certification with our Yoga Alliance registered 300-Hour training (200 + 300 = 500 Hours), you qualify to register with Yoga Alliance USA as a Registered Yoga Teacher 500 (RYT 500)—the highest international standard of professional yoga teaching credentials."
       },
       {
         "question": "What advanced topics are covered in the 300-Hour curriculum?",
@@ -5610,7 +5610,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 500 Pathway",
+      "badge": "Yoga Alliance Registered School · RYT 500 Pathway",
       "h1": "300 Hour Yoga Teacher Training in Rishikesh, India",
       "sub": "Advance your teaching with an intensive 28-day residential 300-hour training in Tapovan, Rishikesh. Study with master teachers by the sacred Ganges.",
       "quickDuration": "28 Days",
@@ -5902,7 +5902,7 @@
       "Sacred Ganga Aarti & Himalayan excursions",
       "Airport pickup assistance (Dehradun DED airport)",
       "24/7 on-campus ashram support team",
-      "Yoga Alliance accredited RYT certification",
+      "Certificate from a Yoga Alliance Registered Yoga School",
       "Rejuvenating Ayurvedic Abhyanga massage",
       "Ganga Aarti ceremony at Parmarth Niketan",
       "Kunjapuri Himalayan sunrise meditation trek",
@@ -6109,7 +6109,7 @@
   },
   "course100Varkala": {
     "metaTitle": "100 Hour Yoga Teacher Training in Varkala | YogaGarhi",
-    "metaDesc": "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance certified, small group. Apply today.",
+    "metaDesc": "Start your yoga journey with 100 hour yoga teacher training in Varkala, Kerala. 12-day beachside intensive, Yoga Alliance registered, small group. Apply today.",
     "heroTitle": "100 Hour Yoga Teacher Training in Varkala, India",
     "heroSub": "An authentic 12-day beachside yoga immersion in Varkala Cliff, Kerala. Study traditional yoga, pranayama, and Ayurveda by the Arabian Sea from $599 USD.",
     "quickInfo": {
@@ -6280,7 +6280,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -6300,7 +6300,7 @@
       },
       {
         "question": "What certification do I receive upon finishing the 100-Hour course?",
-        "answer": "Upon successful completion of the 12-day program, you will receive a YogaGarhi 100-Hour Foundation Yoga Immersion Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it provides certified continuing education and official academic credits toward your complete 200-Hour credential."
+        "answer": "Upon successful completion of the 12-day program, you will receive a YogaGarhi Foundation Certificate. While the 100-Hour certificate does not grant full RYT 200 status on its own, it provides certified continuing education and official academic credits toward your complete 200-Hour credential."
       },
       {
         "question": "How long is the 100-Hour training?",
@@ -6340,12 +6340,12 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 200",
+      "badge": "Yoga Alliance Registered School · RYT 200",
       "h1": "100 Hour Yoga Teacher Training in Varkala, India",
       "sub": "An authentic 12-day beachside yoga immersion in Varkala Cliff, Kerala. Study traditional yoga, pranayama, and Ayurveda by the Arabian Sea.",
       "quickDuration": "12 Days",
       "quickLevel": "Beginner to Intermediate",
-      "quickCert": "Yoga Alliance Certificate of Completion",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "English",
       "quickBatch": "8–10 Students",
       "quickLocation": "Varkala Cliff, Varkala",
@@ -6621,7 +6621,7 @@
       "Papanasam Beach sunset meditation & Kerala cultural excursions",
       "Airport pickup assistance (Trivandrum TRV airport)",
       "24/7 on-campus ashram support team",
-      "Yoga Alliance accredited RYT certification",
+      "Certificate from a Yoga Alliance Registered Yoga School",
       "Rejuvenating Ayurvedic Abhyanga massage",
       "Janardhana Swamy ancient temple & cliff sunset walk",
       "Kerala backwaters day trip & canoe meditation",
@@ -6828,7 +6828,7 @@
   },
   "course200Varkala": {
     "metaTitle": "200 Hour Yoga Teacher Training in Varkala | YogaGarhi",
-    "metaDesc": "Yoga Alliance certified 200 hour yoga teacher training in Varkala, Kerala. Beachside ashram, small batches 8-10, Ayurveda integration, E-RYT 500 teachers. Enroll from $999.",
+    "metaDesc": "Yoga Alliance registered 200 hour yoga teacher training in Varkala, Kerala. Beachside ashram, small batches 8-10, Ayurveda integration, E-RYT 500 teachers. Enroll from $999.",
     "heroTitle": "200 Hour Yoga Teacher Training in Varkala, India",
     "heroSub": "A transformative 24-day beachside immersion in Varkala Cliff, Kerala. Traditional yoga practices, Ayurveda integration, sunset meditation by the Arabian Sea, and Yoga Alliance RYT 200 certification from $999 USD.",
     "quickInfo": {
@@ -7045,7 +7045,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -7053,7 +7053,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Varkala good for yoga teacher training?",
@@ -7065,7 +7065,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I reach the ashram in Varkala?",
@@ -7117,7 +7117,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 200",
+      "badge": "Yoga Alliance Registered School · RYT 200",
       "h1": "200 Hour Yoga Teacher Training in Varkala, India",
       "sub": "A transformative 24-day beachside immersion in Varkala Cliff, Kerala. Traditional yoga practices, Ayurveda integration, sunset meditation by the Arabian Sea, and Yoga Alliance RYT 200 certification.",
       "quickDuration": "24 Days",
@@ -7403,7 +7403,7 @@
       "Papanasam Beach sunset meditation & Kerala cultural excursions",
       "Airport pickup assistance (Trivandrum TRV airport)",
       "24/7 on-campus ashram support team",
-      "Yoga Alliance accredited RYT certification",
+      "Certificate from a Yoga Alliance Registered Yoga School",
       "Rejuvenating Ayurvedic Abhyanga massage",
       "Janardhana Swamy ancient temple & cliff sunset walk",
       "Kerala backwaters day trip & canoe meditation",
@@ -7610,7 +7610,7 @@
   },
   "course300Varkala": {
     "metaTitle": "300 Hour Yoga Teacher Training in Varkala | YogaGarhi",
-    "metaDesc": "Advance your teaching with Yoga Alliance certified 300 hour yoga teacher training in Varkala, Kerala. 28-day beachside intensive, small group 8-10, Ayurveda & advanced alignment.",
+    "metaDesc": "Advance your teaching with Yoga Alliance registered 300 hour yoga teacher training in Varkala, Kerala. 28-day beachside intensive, small group 8-10, Ayurveda & advanced alignment.",
     "heroTitle": "300 Hour Yoga Teacher Training in Varkala, India",
     "heroSub": "Advance your teaching with an intensive 28-day residential 300-hour training in Varkala Cliff, Kerala. Study advanced alignment, pranayama, and Ayurveda by the Arabian Sea from $1,499 USD.",
     "quickInfo": {
@@ -7781,7 +7781,7 @@
       "yaRegisteredSchoolTitle": "Yoga Alliance USA Registered School (RYS 200)",
       "yaRegisteredSchoolDesc": "Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course, you will receive an internationally recognized certification, allowing you to become a Registered Yoga Teacher (RYT). This certification opens doors for you to teach yoga anywhere in the world.",
       "rysLabel": "RYS (Registered Yoga School)",
-      "rysDesc": "YogaGarhi is an accredited school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
+      "rysDesc": "YogaGarhi is a Yoga Alliance registered school qualified to train and certify yoga teachers according to rigorous global Yoga Alliance curriculum standards.",
       "rytLabel": "RYT (Registered Yoga Teacher)",
       "rytDesc": "The international credential you earn upon graduation, empowering you to register with Yoga Alliance and lead classes worldwide."
     },
@@ -7797,7 +7797,7 @@
       },
       {
         "question": "What is the RYT 500 pathway and how does this course certify me?",
-        "answer": "When you combine your existing 200-Hour certification with our Yoga Alliance accredited 300-Hour training (200 + 300 = 500 Hours), you qualify to register with Yoga Alliance USA as a Registered Yoga Teacher 500 (RYT 500)—the highest international standard of professional yoga teaching credentials."
+        "answer": "When you combine your existing 200-Hour certification with our Yoga Alliance registered 300-Hour training (200 + 300 = 500 Hours), you qualify to register with Yoga Alliance USA as a Registered Yoga Teacher 500 (RYT 500)—the highest international standard of professional yoga teaching credentials."
       },
       {
         "question": "What advanced topics are covered in the 300-Hour curriculum?",
@@ -7853,7 +7853,7 @@
       }
     ],
     "hero": {
-      "badge": "Yoga Alliance Certified RYT 500 Pathway",
+      "badge": "Yoga Alliance Registered School · RYT 500 Pathway",
       "h1": "300 Hour Yoga Teacher Training in Varkala, India",
       "sub": "Advance your teaching with an intensive 28-day residential 300-hour training in Varkala Cliff, Kerala. Study with master teachers by the sacred Arabian Sea.",
       "quickDuration": "28 Days",
@@ -8145,7 +8145,7 @@
       "Papanasam Beach sunset meditation & Kerala cultural excursions",
       "Airport pickup assistance (Trivandrum TRV airport)",
       "24/7 on-campus ashram support team",
-      "Yoga Alliance accredited RYT certification",
+      "Certificate from a Yoga Alliance Registered Yoga School",
       "Rejuvenating Ayurvedic Abhyanga massage",
       "Janardhana Swamy ancient temple & cliff sunset walk",
       "Kerala backwaters day trip & canoe meditation",
@@ -8446,11 +8446,11 @@
       },
       {
         "tag": "5.0★ Rated",
-        "title": "500+ Global Grads"
+        "title": "600+ Global Grads"
       },
       {
         "tag": "100% Completion",
-        "title": "Accredited Pathway"
+        "title": "Registered School"
       }
     ]
   },
@@ -8482,7 +8482,7 @@
   "exploreMoreCourses": {
     "badge": "Continue Your Growth",
     "title": "Explore More Yoga Teacher Training Courses",
-    "subtitle": "Discover our full spectrum of Yoga Alliance accredited trainings across Rishikesh and Bali.",
+    "subtitle": "Discover our full spectrum of Yoga Alliance registered trainings across Rishikesh and Bali.",
     "exploreCourse": "Explore Course"
   },
   "bestTimeToVisit": {
@@ -8524,7 +8524,7 @@
     "galleryTitle": "YogaGarhi {loc} Gallery",
     "galleryDesc": "Glimpses of life inside our peaceful {loc} sanctuary, lush tropical pools, and spiritual workshops.",
     "teacherTrainingTitle": "Looking to Become a Certified Yoga Teacher in {loc}?",
-    "teacherTrainingDesc": "Explore our internationally accredited Yoga Alliance teacher training immersions in {loc}."
+    "teacherTrainingDesc": "Explore our Yoga Alliance registered teacher training immersions in {loc}."
   },
   "sachinjiResearch": "Yogacharya Sachin's Research on Personalized Yoga and Prakriti"
 }

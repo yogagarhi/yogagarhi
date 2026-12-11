@@ -127,7 +127,7 @@ export default async function Dharamshala300HourPage({
         name: "What is the prerequisite for the 300 hour yoga teacher training?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Applicants must hold a verifiable 200-hour yoga teacher training diploma from a recognized school. Whether you graduated from YogaGarhi or another accredited institution, your 200-hour certification provides the foundational framework in anatomy, alignment, and basic teaching pedagogy necessary to engage with this master-level curriculum.",
+          text: "Applicants must hold a verifiable 200-hour yoga teacher training diploma from a recognized school. Whether you graduated from YogaGarhi or another Yoga Alliance registered school, your 200-hour certification provides the foundational framework in anatomy, alignment, and basic teaching pedagogy necessary to engage with this master-level curriculum.",
         },
       },
       {

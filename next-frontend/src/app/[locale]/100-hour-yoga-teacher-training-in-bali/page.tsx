@@ -233,7 +233,7 @@ export default async function Page({
             : messages.course100?.metaDesc || tx("jsonld", fullDescription),
         "inLanguage": "en",
         "educationalCredentialAwarded":
-            tx("jsonld", "Certificate of Completion – 100 Hour Yoga Teacher Training"),
+            tx("jsonld", "YogaGarhi Foundation Certificate"),
         "provider": {
             "@type": "Organization",
             "name": "YogaGarhi",

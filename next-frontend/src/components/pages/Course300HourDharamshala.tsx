@@ -50,7 +50,7 @@ export default function Course300HourDharamshala() {
   const faqs = [
     {
       q: "What is the prerequisite for the 300 hour yoga teacher training?",
-      a: "Applicants must hold a verifiable 200-hour yoga teacher training diploma from a recognized school. Whether you graduated from YogaGarhi or another accredited institution, your 200-hour certification provides the foundational framework in anatomy, alignment, and basic teaching pedagogy necessary to engage with this master-level curriculum.",
+      a: "Applicants must hold a verifiable 200-hour yoga teacher training diploma from a recognized school. Whether you graduated from YogaGarhi or another Yoga Alliance registered school, your 200-hour certification provides the foundational framework in anatomy, alignment, and basic teaching pedagogy necessary to engage with this master-level curriculum.",
     },
     {
       q: "Does this course qualify me for the Yoga Alliance RYT 500 credential?",
@@ -898,8 +898,8 @@ export default function Course300HourDharamshala() {
               <strong className="text-foreground block">How the 500-Hour Pathway Operates:</strong>
               <p>
                 To hold the prestigious <strong>Registered Yoga Teacher 500 (RYT 500)</strong> credential through Yoga Alliance 
-                [[CONFIRM_YA_STATUS]], an instructor must complete two essential educational benchmarks: an accredited 200-Hour 
-                training followed by an accredited 300-Hour advanced training.
+                [[CONFIRM_YA_STATUS]], an instructor must complete two essential educational benchmarks: a 200-Hour 
+                training followed by a 300-Hour advanced training at Yoga Alliance registered schools.
               </p>
               <p>
                 This 300-hour program fulfills the advanced educational requirement. Combined with your existing 200-hour 

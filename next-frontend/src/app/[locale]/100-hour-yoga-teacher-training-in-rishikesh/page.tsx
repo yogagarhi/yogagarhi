@@ -220,7 +220,7 @@ export default async function Page({
         "inLanguage": "en",
         "educationalCredentialAwarded": isEn
             ? RISHIKESH_100_CERTIFICATE
-            : tx("jsonld", "Certificate of Completion – 100 Hour Yoga Teacher Training"),
+            : tx("jsonld", "YogaGarhi Foundation Certificate"),
         "provider": {
             "@type": "Organization",
             "name": "YogaGarhi",

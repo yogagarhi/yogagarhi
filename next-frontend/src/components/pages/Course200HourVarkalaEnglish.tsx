@@ -344,7 +344,7 @@ const inclusions = [
   "Papanasam Beach sunset yoga & meditation sessions",
   "Airport pickup assistance (Trivandrum TRV airport)",
   "24/7 on-campus ashram support team & female coordinator",
-  "Yoga Alliance accredited certification upon graduation",
+  "Graduation certificate from a Yoga Alliance Registered Yoga School",
   "Rejuvenating traditional Kerala Ayurvedic Abhyanga massage",
   "Golden Island (Ponnumthuruthu) backwater boat cruise",
   "Varkala red cliff walking meditation & lighthouse sunset",

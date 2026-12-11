@@ -17,8 +17,8 @@ const SITE_NAME = 'YogaGarhi';
 
 export default function SEO({
   title,
-  description = 'Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance certified programs at YogaGarhi.',
-  keywords = 'yoga teacher training, YTTC Bali, 200 hour yoga training, yoga certification, Ubud yoga, Yoga Alliance certified, yoga retreat Bali',
+  description = 'Transform your life with authentic yoga teacher training in Bali. 100, 200 & 300 hour Yoga Alliance registered programs at YogaGarhi.',
+  keywords = 'yoga teacher training, YTTC Bali, 200 hour yoga training, yoga certification, Ubud yoga, Yoga Alliance registered, yoga retreat Bali',
   canonicalUrl,
   ogImage = DEFAULT_IMAGE,
   ogType = 'website',
@@ -33,7 +33,7 @@ export default function SEO({
     '@context': 'https://schema.org',
     '@type': 'EducationalOrganization',
     name: 'YogaGarhi',
-    description: 'Authentic Yoga Teacher Training in Bali, Ubud. Yoga Alliance certified 100, 200 & 300 hour programs.',
+    description: 'Authentic Yoga Teacher Training in Bali, Ubud. Yoga Alliance registered 100, 200 & 300 hour programs.',
     url: BASE_URL,
     logo: `${BASE_URL}/favicon.png`,
     image: ogImage,

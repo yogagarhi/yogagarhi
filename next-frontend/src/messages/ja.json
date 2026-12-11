@@ -155,7 +155,7 @@
   },
   "footer": {
     "tagline": "内なる変容",
-    "description": "バリ島ウブドとインド・リシケシにある全米ヨガアライアンス認定（100時間・200時間・300時間）ヨガ指導者養成スクール＆スピリチュアルアシュラム。",
+    "description": "バリ島ウブドとインド・リシケシにある全米ヨガアライアンス登録（100時間・200時間・300時間）ヨガ指導者養成スクール＆スピリチュアルアシュラム。",
     "coursesHeading": "コース一覧",
     "retreatsHeading": "リトリート",
     "quickLinksHeading": "クイックリンク",
@@ -178,7 +178,7 @@
     "message": "ご質問・メッセージ（任意）",
     "confirmBooking": "無料相談を確定する",
     "enrollTitle": "ヨガ指導者養成講座のお申し込み",
-    "enrollDesc": "Yoga Alliance 認定への第一歩を踏み出しましょう。",
+    "enrollDesc": "Yoga Alliance 登録への第一歩を踏み出しましょう。",
     "course": "コースを選択",
     "date": "希望日程（期）",
     "room": "お部屋タイプ",
@@ -228,7 +228,7 @@
   "home": {
     "hero": {
       "welcome": "ようこそ",
-      "h1": "バリ島＆リシケシ全米ヨガアライアンス認定ヨガ指導者養成講座",
+      "h1": "バリ島＆リシケシ全米ヨガアライアンス登録ヨガ指導者養成講座",
       "tagline": "ヒマラヤの叡智。生き方として実践され、伝えられる本物のヨガ。",
       "statStudents": "修了生",
       "statStyle": "マルチスタイル",
@@ -236,12 +236,12 @@
       "statBatch": "8〜10名",
       "statBatchSub": "少人数限定",
       "statCert": "100%",
-      "statCertSub": "公式認定",
+      "statCertSub": "公式登録",
       "explore200": "200時間 YTTC を見る",
       "bookCall": "無料相談を予約",
       "quickEnquiry": "クイック相談",
       "chatWhatsApp": "WhatsApp",
-      "statStudentsCount": "500+",
+      "statStudentsCount": "600+",
       "statAlliance": "Yoga Alliance"
     },
     "welcome": {
@@ -261,7 +261,7 @@
         "holisticGrowth": "ホリスティックな成長",
         "sacredSpace": "神聖な空間",
         "innerPeace": "内なる静寂",
-        "yaCertified": "Yoga Alliance 認定"
+        "yaCertified": "Yoga Alliance 登録"
       },
       "inTrainingTitle": "このトレーニングで得られること：",
       "inTraining1": "Hatha、Ashtanga、Vinyasaを安全かつ正確なアライメントで習得",
@@ -273,7 +273,7 @@
     },
     "courses": {
       "tag": "認定プログラム",
-      "title": "全米ヨガアライアンス認定指導者養成講座",
+      "title": "全米ヨガアライアンス登録指導者養成講座",
       "subtitle": "バリ島・ウブド開催コース",
       "desc": "個人の練習を深め、世界中で自信を持って教えられる力を身につける包括的な滞在型コース。",
       "c100Title": "100時間ヨガ指導者養成講座",
@@ -281,7 +281,7 @@
       "c100Desc": "初心者や時間に制約があり、まずは基礎をしっかり固めたい方に最適。",
       "c200Title": "200時間ヨガ指導者養成講座",
       "c200Tagline": "自身を変容させる",
-      "c200Desc": "当校のフラッグシップである全米ヨガアライアンス RYT 200 認定基礎コース。",
+      "c200Desc": "当校のフラッグシップである全米ヨガアライアンス RYT 200 登録基礎コース。",
       "c300Title": "300時間ヨガ指導者養成講座",
       "c300Tagline": "ヨガの深淵を極める",
       "c300Desc": "指導力と精神的探求をさらに高めるための上級トレーニング。",
@@ -418,7 +418,7 @@
       "sub": "世界中から集まった卒業生たちの飾らない声をお聞きください。",
       "chatWhatsApp": "WhatsAppで問い合わせる",
       "emailUs": "メールで問い合わせる",
-      "certifiedBadge": "Yoga Alliance 認定",
+      "certifiedBadge": "Yoga Alliance 登録",
       "graduates": "全校の卒業生",
       "countries": "全校の出身国",
       "rating": "全校の評価",
@@ -578,16 +578,16 @@
       "happyStudents": "+600名の卒業生"
     },
     "metaTitle": "バリ島・リシケシ・ヴァルカラ ヨガ指導者養成講座 | YogaGarhi",
-    "metaDesc": "バリ島、リシケシ、ヴァルカラで開催される全米ヨガアライアンス認定100・200・300時間ヨガ指導者養成講座。正統ヒマラヤの伝統、8〜10名の少人数制、1年間の指導付き。"
+    "metaDesc": "バリ島、リシケシ、ヴァルカラで開催される全米ヨガアライアンス登録100・200・300時間ヨガ指導者養成講座。正統ヒマラヤの伝統、8〜10名の少人数制、1年間の指導付き。"
   },
   "course200": {
     "balineseDanceImageAlt": "YogaGarhi yoga teacher training students celebrating with Balinese dancers at the ashram in Bali",
     "metaTitle": "バリ島200時間ヨガ指導者養成講座 – 24日間・$999〜 | YogaGarhi",
-    "metaDesc": "全米ヨガアライアンスRYT 200認定24日間コース（バリ島ウブド近郊）。8〜10名の少人数制、ハタ・ヴィンヤサ・アシュタンガ、1年メンターシップ。Google評価5★。$999から。",
+    "metaDesc": "全米ヨガアライアンスRYT 200登録24日間コース（バリ島ウブド近郊）。8〜10名の少人数制、ハタ・ヴィンヤサ・アシュタンガ、1年メンターシップ。Google評価5★。$999から。",
     "heroTitle": "バリ島200時間ヨガ指導者養成講座",
-    "heroSub": "バリ島ウブドで開催される24日間の本格的宿泊型マルチスタイル養成コース。全米ヨガアライアンスRYT 200認定、1クラス最大8〜10名の厳格な少人数制。",
+    "heroSub": "バリ島ウブドで開催される24日間の本格的宿泊型マルチスタイル養成コース。全米ヨガアライアンスRYT 200登録、1クラス最大8〜10名の厳格な少人数制。",
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 200 認定",
+      "badge": "全米ヨガアライアンス RYT 200 登録",
       "h1": "バリ島200時間ヨガ指導者養成講座",
       "sub": "ヒマラヤ直系の本物のヨガ、8〜10名の親身な少人数指導、ウブド近郊の静かなギャニャールのアシュラム。",
       "quickDuration": "24日間",
@@ -967,10 +967,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -1006,7 +1006,7 @@
       },
       {
         "question": "返金・キャンセルポリシーはどうなっていますか？",
-        "answer": "20%（$220–$400）の予約金は返金不可です。緊急事態によりキャンセルされる場合は、12ヶ月以内の別日程へ移行いただけます。残金はコース開始の30日前までにお支払いいただきます。開始日の30日以上前にキャンセルされた場合は、お支払い済みの残金を全額返金いたします（銀行送金手数料は差し引かれます）。それ以降のキャンセルの場合、残金は12ヶ月間有効なクレジットとして保存されます。コース開始後の返金はございません。万が一YogaGarhiが開講を中止した場合は、全額返金または追加料金なしでの他日程への振替をお選びいただけます。"
+        "answer": "20%（$200–$500）の予約金は返金不可です。緊急事態によりキャンセルされる場合は、12ヶ月以内の別日程へ移行いただけます。残金はコース開始の30日前までにお支払いいただきます。開始日の30日以上前にキャンセルされた場合は、お支払い済みの残金を全額返金いたします（銀行送金手数料は差し引かれます）。それ以降のキャンセルの場合、残金は12ヶ月間有効なクレジットとして保存されます。コース開始後の返金はございません。万が一YogaGarhiが開講を中止した場合は、全額返金または追加料金なしでの他日程への振替をお選びいただけます。"
       },
       {
         "question": "コース期間中はどのような食事が提供されますか？",
@@ -1259,7 +1259,7 @@
     "foodMenuList": [
       {
         "meal": "朝食",
-        "time": "午前 07:00",
+        "time": "午前 09:00",
         "items": [
           "新鮮な旬のトロピカルフルーツ",
           "自家製グラノーラとココナッツヨーグルト",
@@ -1269,7 +1269,7 @@
       },
       {
         "meal": "昼食",
-        "time": "午後 12:30",
+        "time": "午後 12:00",
         "items": [
           "彩り豊かなブッダボウル",
           "作りたてのテンペ＆豆腐料理",
@@ -1279,7 +1279,7 @@
       },
       {
         "meal": "夕食",
-        "time": "午後 18:30",
+        "time": "午後 19:30",
         "items": [
           "身体を温める滋養スープ",
           "蒸し雑穀ボウル＆特製ダール",
@@ -1601,7 +1601,7 @@
       "sub": "受講期間中、余計な心配なく学びに専念できるようすべてが整えられています。",
       "incAccom": "アシュラム宿泊（11泊分）",
       "incMeals": "毎日のサットヴァ料理（ベジタリアン/ヴィーガン）3食",
-      "incCert": "YogaGarhi（Yoga Alliance RYS 200）発行の100時間修了証明書。この時間はYogaGarhiでの200時間トレーニングにカウントできます。",
+      "incCert": "YogaGarhi Foundation Certificate（Yoga Alliance RYS 200）。この時間はYogaGarhiでの200時間トレーニングにカウントできます。",
       "incManuals": "公式トレーニングテキスト・ノート・学習資料一式",
       "incKit": "ヨガマットおよび各種プロップスの無料貸出",
       "incExcursions": "聖なる文化体験（ティルタエンプル寺院、ライステラス、バリ舞踊）",
@@ -1640,13 +1640,13 @@
     "ethics": {
       "codeOfConduct": "受講生行動規範",
       "refundCancellation": "キャンセル・返金規定",
-      "ryt200Title": "100時間修了証明書",
+      "ryt200Title": "YogaGarhi Foundation Certificate",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "meetsStandards": "ヨガアライアンス認定校（RYS 200）YogaGarhi発行",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "meetsStandards": "ヨガアライアンス登録校（RYS 200）YogaGarhi発行",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -1686,7 +1686,7 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 200 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 200",
       "h1": "バリ島 100時間 ヨガ指導者養成コース",
       "sub": "バリ島ジャンヤールでの心温まる12日間の集中講座。ヒマラヤ伝統の教え、丁寧なアライメント指導とヨガ的生活 ($1,149 USD〜)。",
       "quickDuration": "12日間",
@@ -1990,7 +1990,7 @@
         "description": "伝統的かつ確かな方法でヨガを学びます。古代から受け継がれる叡智を正しく伝承します。"
       },
       {
-        "title": "全米ヨガアライアンス認定",
+        "title": "全米ヨガアライアンス登録",
         "description": "国際的に認められた修了資格を取得し、世界中で自信を持って指導を始めることができます。"
       },
       {
@@ -2336,10 +2336,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -2371,7 +2371,7 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 200 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 200",
       "h1": "バリ島 300時間 ヨガ指導者養成コース",
       "sub": "バリ島ジャンヤールでの28日間の上級合宿講座。上級アサナ、実践的アジャストメント、深いヨガ哲学を通じて RYT 500 を目指します。",
       "quickDuration": "28日間",
@@ -2686,7 +2686,7 @@
         "description": "伝統的かつ確かな方法でヨガを学びます。古代から受け継がれる叡智を正しく伝承します。"
       },
       {
-        "title": "全米ヨガアライアンス認定",
+        "title": "全米ヨガアライアンス登録",
         "description": "国際的に認められた修了資格を取得し、世界中で自信を持って指導を始めることができます。"
       },
       {
@@ -2864,7 +2864,7 @@
   },
   "course100Rishikesh": {
     "metaTitle": "リシケシ 100時間 ヨガ指導者養成コース | インド短期合宿",
-    "metaDesc": "インド・リシケシでの100時間合宿ヨガ指導者養成コース。正統なヒマラヤの巨匠、聖なるガンジス川のアシュラム、公式認定。",
+    "metaDesc": "インド・リシケシでの100時間合宿ヨガ指導者養成コース。正統なヒマラヤの巨匠、聖なるガンジス川のアシュラム、全米ヨガアライアンス登録。",
     "heroTitle": "リシケシ 100時間 ヨガ指導者養成コース",
     "heroSub": "聖なるガンジス川のほとりで本物のヒマラヤヨガを体験。インド・リシケシでの12日間基礎コース。",
     "quickInfo": {
@@ -3032,10 +3032,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -3055,7 +3055,7 @@
       },
       {
         "question": "100時間コースを終えるとどのような資格が得られますか？",
-        "answer": "12日間のプログラムを修了すると、YogaGarhi 100時間ファンデーション・ヨガ集中コース修了証が授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、認定された継続教育として、また200時間資格の取得に向けた公式な単位として活用できます。"
+        "answer": "12日間のプログラムを修了すると、YogaGarhi Foundation Certificateが授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、認定された継続教育として、また200時間資格の取得に向けた公式な単位として活用できます。"
       },
       {
         "question": "100時間トレーニングの期間はどのくらいですか？",
@@ -3095,12 +3095,12 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 200 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 200",
       "h1": "リシケシ 100時間 ヨガ指導者養成コース",
       "sub": "世界のヨガの聖地リシケシで過ごす12日間の神聖な旅。ガンジス川沿いのアシュラムで伝統的なマスターから直接学びます。",
       "quickDuration": "12日間",
       "quickLevel": "初心者〜中級者",
-      "quickCert": "Yoga Alliance 修了認定証",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "英語（平易な表現）",
       "quickBatch": "8〜10名",
       "quickLocation": "リシケシ・タポーヴァン",
@@ -3376,7 +3376,7 @@
       "神聖なガンガーアールティ見学＆ヒマラヤ聖地ツアー",
       "空港送迎サポート（デヘラードゥーンDED空港）",
       "アシュラム敷地内での24時間常駐サポートチーム",
-      "全米ヨガアライアンス認定RYT修了証書",
+      "全米ヨガアライアンス登録校の修了証書",
       "心身を活性化する伝統的なアーユルヴェーダ・アビヤンガマッサージ",
       "パルマールト・ニケタンでの本格ガンガーアールティ体験",
       "クンジャプリ寺院ヒマラヤご来光瞑想トレッキング",
@@ -3583,9 +3583,9 @@
   },
   "course200Rishikesh": {
     "metaTitle": "リシケシ 200時間 ヨガ指導者養成コース | RYT 200 インド",
-    "metaDesc": "リシケシでの200時間ヨガTTCで本物のヨガを極める。ガンジス川沿い合宿型 Yoga Alliance RYT 200 認定。今すぐ参加登録！",
+    "metaDesc": "リシケシでの200時間ヨガTTCで本物のヨガを極める。ガンジス川沿い合宿型 Yoga Alliance 登録 RYT 200。今すぐ参加登録！",
     "heroTitle": "リシケシ 200時間 ヨガ指導者養成コース",
-    "heroSub": "ヨガの聖地リシケシでの22日間 Yoga Alliance RYT 200 認定合宿。ヒマラヤの系譜、ガンジス川アシュラム（€1550〜）。",
+    "heroSub": "ヨガの聖地リシケシでの22日間 Yoga Alliance 登録 RYT 200 合宿。ヒマラヤの系譜、ガンジス川アシュラム（€1550〜）。",
     "quickInfo": {
       "course": "コース",
       "courseVal": "リシケシ 200時間 ヨガTTC",
@@ -3797,10 +3797,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -3808,7 +3808,7 @@
     "faqs": [
       {
         "question": "リシケシの200時間ヨガ指導者養成講座の費用はいくらですか？",
-        "answer": "リシケシの200時間ヨガ指導者養成講座は、2人部屋／相部屋が€1,550、専用バスルーム付き個室が€2,000です。宿泊付きパッケージにはすべて、タポーヴァンのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、全米ヨガアライアンス資格、聖なるガンガーへの小旅行、無料の空港送迎サポートが含まれます。"
+        "answer": "リシケシの200時間ヨガ指導者養成講座は、2人部屋／相部屋が€1,550、専用バスルーム付き個室が€2,000です。宿泊付きパッケージにはすべて、タポーヴァンのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、YogaGarhi修了証、聖なるガンガーへの小旅行、無料の空港送迎サポートが含まれます。"
       },
       {
         "question": "リシケシはヨガ指導者養成講座に適していますか？",
@@ -3820,7 +3820,7 @@
       },
       {
         "question": "200時間の資格は全米ヨガアライアンスにより国際的に認められていますか？",
-        "answer": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200、RYS 300、RYS 500）です。リシケシでの200時間トレーニングを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中のどの国でも正式に教えることができる国際認定の修了証が授与されます。"
+        "answer": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200、RYS 300、RYS 500）です。リシケシでの200時間トレーニングを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中のどの国でも正式に教えることができる国際的に認められた修了証が授与されます。"
       },
       {
         "question": "デリーからYogaGarhiのアシュラムへはどうやって行けばよいですか？",
@@ -3872,7 +3872,7 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 200 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 200",
       "h1": "リシケシ 200時間 ヨガ指導者養成コース",
       "sub": "インド・リシケシで体験する変容の24日間。ヒマラヤのマスター指導、毎日のガンガー・アールティ、国際認定 RYT 200 を取得。",
       "quickDuration": "24日間",
@@ -4158,7 +4158,7 @@
       "神聖なガンガーアールティ見学＆ヒマラヤ聖地ツアー",
       "空港送迎サポート（デヘラードゥーンDED空港）",
       "アシュラム敷地内での24時間常駐サポートチーム",
-      "全米ヨガアライアンス認定RYT修了証書",
+      "全米ヨガアライアンス登録校の修了証書",
       "心身を活性化する伝統的なアーユルヴェーダ・アビヤンガマッサージ",
       "パルマールト・ニケタンでの本格ガンガーアールティ体験",
       "クンジャプリ寺院ヒマラヤご来光瞑想トレッキング",
@@ -4614,7 +4614,7 @@
     "travelRishikeshText": "デヘラードゥーンのジョリー・グラント空港（DED、車で約35分）をご利用いただくか、ニューデリー（DEL）からハリドワール／リシケシ行きの直通列車をご利用ください。ご到着時に送迎を手配いたします。",
     "offerBadge": "季節限定特別割引 🎉 今なら$300割引",
     "formHeading": "メッセージを送信して新たな一歩を踏み出しましょう",
-    "formSub": "カリキュラム、Yoga Allianceの認定、お部屋の選択、開催日程の空き状況など、入学相談アドバイザーが丁寧にご案内いたします。",
+    "formSub": "カリキュラム、Yoga Allianceの登録、お部屋の選択、開催日程の空き状況など、入学相談アドバイザーが丁寧にご案内いたします。",
     "responseTime": "平均返信時間：2時間以内",
     "syllabusNote": "お問い合わせいただいたすべての方に、2026年度版ヨガ指導者養成シラバス資料（無料）をメールでお送りします。",
     "nameLabel": "お名前（フルネーム）",
@@ -4630,8 +4630,8 @@
   },
   "applyNow": {
     "metaTitle": "ヨガ指導者養成コースのお申し込み | YogaGarhi",
-    "metaDesc": "バリ島およびリシケシでの全米ヨガアライアンス認定100時間・200時間・300時間ヨガ指導者養成コースにお申し込みください。入学案内、受講資格、日程。",
-    "badge": "全米ヨガアライアンス認定校 RYS • 2026–2027年度受講生募集中",
+    "metaDesc": "バリ島およびリシケシでの全米ヨガアライアンス登録100時間・200時間・300時間ヨガ指導者養成コースにお申し込みください。入学案内、受講資格、日程。",
+    "badge": "全米ヨガアライアンス登録校 RYS • 2026–2027年度受講生募集中",
     "heroHeading": "ヨガ指導者養成コースのお申し込み",
     "heroSub": "本物の認定ヨガ講師への旅をここから始めましょう。プログラムを選択し、受講資格を確認し、少人数制クラスの受講枠を確保してください。",
     "smallCohorts": "8〜10名の少人数クラス",
@@ -4686,7 +4686,7 @@
     "q3": "旅行日程や予定が変更になった場合はどうなりますか？",
     "a3": "緊急の理由でキャンセルせざるを得ない場合、総額の20%の予約金を12ヶ月以内の将来のコースへ移行できます。新しい日程の手配については、お早めに入学事務局までご連絡ください。",
     "q4": "受講料には何が含まれていますか？",
-    "a4": "滞在型パッケージには、全授業料、Yoga Alliance認定証、製本トレーニングマニュアル、全期間の宿泊、毎日の滋養豊かなSattvicベジタリアンミール3食、週末のエクスカーション、Pre-YTTCオンラインポータルへの即時アクセスが含まれます。通学のみのオプションもございます。",
+    "a4": "滞在型パッケージには、全授業料、Yoga Alliance登録校の修了証、製本トレーニングマニュアル、全期間の宿泊、毎日の滋養豊かなSattvicベジタリアンミール3食、週末のエクスカーション、Pre-YTTCオンラインポータルへの即時アクセスが含まれます。通学のみのオプションもございます。",
     "q5": "1クラスの生徒数は何名ですか？",
     "a5": "個別のアライメント指導ときめ細やかな指導を徹底するため、受講者数を厳格に8〜10名に限定しています。",
     "ctaHeading": "最適なコース選びのご相談",
@@ -6432,7 +6432,7 @@
     "campusTwoLabel": "キャンパスII",
     "teachersEyebrow": "本物のメンターシップ",
     "faqEyebrow": "ご質問はありますか？",
-    "yogaAlliancePrograms": "全米ヨガアライアンス認定プログラム",
+    "yogaAlliancePrograms": "全米ヨガアライアンス登録プログラム",
     "crossLinkTitles": {
       "varkala100": "ヴァルカラ 100時間 YTT",
       "varkala200": "ヴァルカラ 200時間 YTT",
@@ -6540,7 +6540,7 @@
     "ctaSub": "完全無料 · クレジットカード不要 · 世界中で500名以上の卒業生から信頼されています",
     "trust": {
       "accreditation": "Yoga Alliance",
-      "accreditationSub": "認定校",
+      "accreditationSub": "登録校",
       "graduates": "600+ 名の卒業生",
       "graduatesSub": "世界各地で活躍",
       "rating": "5★ の高評価",
@@ -6792,7 +6792,7 @@
         },
         {
           "title": "TTCへの確実なステップ",
-          "desc": "国際的に広く認知されているYoga Alliance認定資格への理想的な架け橋。"
+          "desc": "Yoga Alliance登録の指導者養成講座への理想的な架け橋。"
         }
       ]
     },
@@ -7083,9 +7083,9 @@
   },
   "course300Rishikesh": {
     "metaTitle": "リシケシ300時間ヨガ指導者養成コース | RYT 500 インド",
-    "metaDesc": "リシケシのタポヴァンにて、全米ヨガアライアンス認定300時間ヨガ指導者養成コースで指導力を高めましょう。聖なるガンジス河畔でRYT 500を目指す集中コース。",
+    "metaDesc": "リシケシのタポヴァンにて、全米ヨガアライアンス登録300時間ヨガ指導者養成コースで指導力を高めましょう。聖なるガンジス河畔でRYT 500を目指す集中コース。",
     "heroTitle": "インド・リシケシ 300時間ヨガ指導者養成コース",
-    "heroSub": "リシケシ・タポヴァンでの全米ヨガアライアンス認定300時間レジデンシャルコース。E-RYT 500マスター講師陣によるRYT 500への道。$1,099 USDより。",
+    "heroSub": "リシケシ・タポヴァンでの全米ヨガアライアンス登録300時間レジデンシャルコース。E-RYT 500マスター講師陣によるRYT 500への道。$1,099 USDより。",
     "quickInfo": {
       "course": "コース",
       "courseVal": "リシケシ300時間上級YTTC",
@@ -7297,10 +7297,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -7308,7 +7308,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Rishikesh?",
-        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Ganga excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Rishikesh starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Tapovan, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Ganga excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Rishikesh good for yoga teacher training?",
@@ -7320,7 +7320,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Rishikesh, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Delhi?",
@@ -7372,7 +7372,7 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 500 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 500",
       "h1": "リシケシ 300時間ヨガ指導者養成コース",
       "sub": "リシケシのタポヴァンにて、28日間の300時間上級集中レジデンシャルコース。聖なるガンジス川の畔で伝統あるマスター講師陣から学びます。",
       "quickDuration": "28日間",
@@ -7667,7 +7667,7 @@
       "神聖なガンガーアールティ見学＆ヒマラヤ聖地ツアー",
       "空港送迎サポート（デヘラードゥーンDED空港）",
       "アシュラム敷地内での24時間常駐サポートチーム",
-      "全米ヨガアライアンス認定RYT修了証書",
+      "全米ヨガアライアンス登録校の修了証書",
       "心身を活性化する伝統的なアーユルヴェーダ・アビヤンガマッサージ",
       "パルマールト・ニケタンでの本格ガンガーアールティ体験",
       "クンジャプリ寺院ヒマラヤご来光瞑想トレッキング",
@@ -7874,7 +7874,7 @@
   },
   "course100Varkala": {
     "metaTitle": "ヴァルカラ100時間ヨガ指導者養成コース | 初心者向けインド短期TTC",
-    "metaDesc": "ケララ州ヴァルカラでの100時間ヨガ指導者養成コース。アラビア海を望む12日間のビーチサイド集中講座。アーユルヴェーダ統合と公式認定。",
+    "metaDesc": "ケララ州ヴァルカラでの100時間ヨガ指導者養成コース。アラビア海を望む12日間のビーチサイド集中講座。アーユルヴェーダ統合と全米ヨガアライアンス登録。",
     "heroTitle": "ヴァルカラ 100時間 ヨガ指導者養成コース",
     "heroSub": "ケララ州ヴァルカラの崖で過ごす12日間の本格的なヨガの旅。アラビア海を望みながら伝統的なヨガ、プラーナヤーマ、アーユルヴェーダを学びます。",
     "quickInfo": {
@@ -8042,10 +8042,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -8065,7 +8065,7 @@
       },
       {
         "question": "100時間コースを終えるとどのような資格が得られますか？",
-        "answer": "12日間のプログラムを修了すると、YogaGarhi 100時間ファンデーション・ヨガ集中コース修了証が授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、認定された継続教育として、また200時間資格の取得に向けた公式な単位として活用できます。"
+        "answer": "12日間のプログラムを修了すると、YogaGarhi Foundation Certificateが授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、認定された継続教育として、また200時間資格の取得に向けた公式な単位として活用できます。"
       },
       {
         "question": "100時間トレーニングの期間はどのくらいですか？",
@@ -8105,12 +8105,12 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 200 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 200",
       "h1": "ヴァルカラ 100時間ヨガ指導者養成コース",
       "sub": "ケララ州ヴァルカラの崖で過ごす12日間の本格的なヨガの旅。アラビア海を望みながら伝統的なヨガ、プラーナヤーマ、アーユルヴェーダを学びます。",
       "quickDuration": "12日間",
       "quickLevel": "初心者〜中級者",
-      "quickCert": "Yoga Alliance 修了認定証",
+      "quickCert": "YogaGarhi Foundation Certificate",
       "quickLang": "英語（平易な表現）",
       "quickBatch": "8〜10名",
       "quickLocation": "ヴァルカラ・クリフ、ヴァルカラ",
@@ -8386,7 +8386,7 @@
       "パパナサムビーチでの夕日瞑想＆ケララ文化体験ツアー",
       "空港送迎サポート（トリヴァンドラムTRV空港）",
       "アシュラム敷地内での24時間常駐サポートチーム",
-      "全米ヨガアライアンス認定RYT修了証書",
+      "全米ヨガアライアンス登録校の修了証書",
       "心身を活性化する伝統的なアーユルヴェーダ・アビヤンガマッサージ",
       "歴史あるジャナルダナ・スワミ寺院参拝と夕暮れの断崖散策",
       "ケララ名物バックウォーター日帰りツアー＆カヌー瞑想",
@@ -8807,10 +8807,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -8818,7 +8818,7 @@
     "faqs": [
       {
         "question": "ヴァルカラの200時間ヨガ指導者養成講座の費用はいくらですか？",
-        "answer": "ヴァルカラの200時間ヨガ指導者養成講座は、受講のみ$999、4人部屋$1,299、ツインの2人部屋$1,499、専用バスルーム付き個室$1,799からご用意しています。宿泊付きパッケージにはすべて、ヴァルカラ・クリフのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、全米ヨガアライアンス資格、アラビア海の聖地への小旅行、無料の空港送迎サポートが含まれます。"
+        "answer": "ヴァルカラの200時間ヨガ指導者養成講座は、受講のみ$999、4人部屋$1,299、ツインの2人部屋$1,499、専用バスルーム付き個室$1,799からご用意しています。宿泊付きパッケージにはすべて、ヴァルカラ・クリフのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、YogaGarhi修了証、アラビア海の聖地への小旅行、無料の空港送迎サポートが含まれます。"
       },
       {
         "question": "ヴァルカラはヨガ指導者養成コースに適した場所ですか？",
@@ -8830,7 +8830,7 @@
       },
       {
         "question": "200時間の資格は全米ヨガアライアンスにより国際的に認められていますか？",
-        "answer": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200、RYS 300、RYS 500）です。ヴァルカラでの200時間トレーニングを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中のどの国でも正式に教えることができる国際認定の修了証が授与されます。"
+        "answer": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200、RYS 300、RYS 500）です。ヴァルカラでの200時間トレーニングを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中のどの国でも正式に教えることができる国際的に認められた修了証が授与されます。"
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Varkala?",
@@ -8882,7 +8882,7 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 200 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 200",
       "h1": "ヴァルカラ 200時間ヨガ指導者養成コース",
       "sub": "ケララ州ヴァルカラの崖での変容をもたらす24日間集中講座。伝統的指導、アーユルヴェーダ統合、アラビア海の夕日瞑想、全米ヨガアライアンスRYT 200認定。",
       "quickDuration": "24日間",
@@ -9168,7 +9168,7 @@
       "パパナサムビーチでの夕日瞑想＆ケララ文化体験ツアー",
       "空港送迎サポート（トリヴァンドラムTRV空港）",
       "アシュラム敷地内での24時間常駐サポートチーム",
-      "全米ヨガアライアンス認定RYT修了証書",
+      "全米ヨガアライアンス登録校の修了証書",
       "心身を活性化する伝統的なアーユルヴェーダ・アビヤンガマッサージ",
       "歴史あるジャナルダナ・スワミ寺院参拝と夕暮れの断崖散策",
       "ケララ名物バックウォーター日帰りツアー＆カヌー瞑想",
@@ -9375,9 +9375,9 @@
   },
   "course300Varkala": {
     "metaTitle": "ヴァルカラ300時間ヨガ指導者養成コース | RYT 500 インド",
-    "metaDesc": "ケララ州ヴァルカラの崖にて、全米ヨガアライアンス認定300時間ヨガ指導者養成コースで指導力を高めましょう。アラビア海を望むアーユルヴェーダ統合型の28日間集中コース。",
+    "metaDesc": "ケララ州ヴァルカラの崖にて、全米ヨガアライアンス登録300時間ヨガ指導者養成コースで指導力を高めましょう。アラビア海を望むアーユルヴェーダ統合型の28日間集中コース。",
     "heroTitle": "インド・ヴァルカラ 300時間ヨガ指導者養成コース",
-    "heroSub": "ケララ州ヴァルカラクリフでの全米ヨガアライアンス認定300時間レジデンシャルコース。RYT 500への道。$1,499 USDより。",
+    "heroSub": "ケララ州ヴァルカラクリフでの全米ヨガアライアンス登録300時間レジデンシャルコース。RYT 500への道。$1,499 USDより。",
     "quickInfo": {
       "course": "コース",
       "courseVal": "ヴァルカラ300時間上級YTTC",
@@ -9589,10 +9589,10 @@
       "refundCancellation": "キャンセル・返金規定",
       "ryt200Title": "登録ヨガ指導者（RYT 200）",
       "viewRegistry": "全米ヨガアライアンス公式登録校ページを見る",
-      "yaRegisteredSchoolTitle": "Yoga Alliance USA 認定校 (RYS 200)",
-      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの認定校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
-      "rysLabel": "RYS (全米ヨガアライアンス認定校)",
-      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つ認定校です。",
+      "yaRegisteredSchoolTitle": "Yoga Alliance USA 登録校 (RYS 200)",
+      "yaRegisteredSchoolDesc": "ヨガガーヒはYoga Alliance USAの登録校です。本コース修了後、世界的に認知された修了証が授与され、Registered Yoga Teacher (RYT) として登録することが可能になります。世界中どこでもヨガを指導できる道が開かれます。",
+      "rysLabel": "RYS (全米ヨガアライアンス登録校)",
+      "rysDesc": "ヨガガーヒは、Yoga Allianceの厳格なグローバルカリキュラム基準に基づき、ヨガ指導者を育成・認定する資格を持つYoga Alliance登録校です。",
       "rytLabel": "RYT (全米ヨガアライアンス認定指導者)",
       "rytDesc": "卒業時に取得できる国際資格であり、全米ヨガアライアンスに登録して世界中でレッスンを指導する権利を得られます。"
     },
@@ -9600,7 +9600,7 @@
     "faqs": [
       {
         "question": "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, Yoga Alliance certification, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
+        "answer": "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include your room in Varkala Cliff, three daily Sattvic Ayurvedic meals, study manuals, your YogaGarhi certificate, sacred Arabian Sea excursions, and complimentary airport pickup assistance."
       },
       {
         "question": "Is Varkala good for yoga teacher training?",
@@ -9612,7 +9612,7 @@
       },
       {
         "question": "Is the 200-Hour certification internationally recognized by Yoga Alliance?",
-        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally accredited certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
+        "answer": "Yes, YogaGarhi is a registered Yoga Alliance school (RYS 200, RYS 300, RYS 500). Upon successful completion of our 200-Hour training in Varkala, you will receive an internationally recognized certificate that qualifies you to register as a Registered Yoga Teacher (RYT 200) and teach legally in any country worldwide."
       },
       {
         "question": "How do I get to the YogaGarhi ashram from Varkala?",
@@ -9664,7 +9664,7 @@
       }
     ],
     "hero": {
-      "badge": "全米ヨガアライアンス RYT 500 認定",
+      "badge": "全米ヨガアライアンス登録校 · RYT 500",
       "h1": "ヴァルカラ 300時間ヨガ指導者養成コース",
       "sub": "ケララ州ヴァルカラの崖で、28日間の300時間上級集中レジデンシャルコース。アラビア海を望み、アーユルヴェーダを取り入れながらマスター講師陣から深く学びます。",
       "quickDuration": "28日間",
@@ -9959,7 +9959,7 @@
       "パパナサムビーチでの夕日瞑想＆ケララ文化体験ツアー",
       "空港送迎サポート（トリヴァンドラムTRV空港）",
       "アシュラム敷地内での24時間常駐サポートチーム",
-      "全米ヨガアライアンス認定RYT修了証書",
+      "全米ヨガアライアンス登録校の修了証書",
       "心身を活性化する伝統的なアーユルヴェーダ・アビヤンガマッサージ",
       "歴史あるジャナルダナ・スワミ寺院参拝と夕暮れの断崖散策",
       "ケララ名物バックウォーター日帰りツアー＆カヌー瞑想",
@@ -10264,7 +10264,7 @@
       },
       {
         "tag": "修了率100%",
-        "title": "認定資格取得コース"
+        "title": "登録校"
       }
     ]
   },
@@ -10296,7 +10296,7 @@
   "exploreMoreCourses": {
     "badge": "さらなる成長へ",
     "title": "その他のヨガ指導者養成コースを探す",
-    "subtitle": "リシケシとバリ島で開催される全米ヨガアライアンス認定コースの全ラインナップをご覧ください。",
+    "subtitle": "リシケシとバリ島で開催される全米ヨガアライアンス登録コースの全ラインナップをご覧ください。",
     "exploreCourse": "コースを見る"
   },
   "bestTimeToVisit": {
@@ -10338,7 +10338,7 @@
     "galleryTitle": "YogaGarhi {loc}校 フォトギャラリー",
     "galleryDesc": "{loc}の静寂なアシュラムでの生活、緑豊かなプール、スピリチュアルなワークショップの様子をご覧ください。",
     "teacherTrainingTitle": "{loc}で全米ヨガアライアンス認定指導者を目指しませんか？",
-    "teacherTrainingDesc": "{loc}で開催される国際公認の全米ヨガアライアンス認定コースで学びを深めましょう。"
+    "teacherTrainingDesc": "{loc}で開催される全米ヨガアライアンス登録コースで学びを深めましょう。"
   },
   "sachinjiResearch": "パーソナライズされたヨガとプラクリティに関するヨガチャリア・サチンの研究",
   "idAudit": {
@@ -10455,7 +10455,7 @@
       "eveningGangaAartiFireCeremony_1wnbt": "リシケシのパルマート・ニケタンでの夕べのガンガー・アールティ火の儀式",
       "fernandaYogagarhi200HourGraduate_xdoci": "Fernanda - YogaGarhi 200時間修了生のレビュー",
       "foodThatPromotesClarityPeace_3clho": "心の明晰さと安らぎをもたらす食事",
-      "foundationCertificate_8mykm": "基礎修了証",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "foundationImmersion_1c53v": "基礎集中コース",
       "foundationalSeasideTrainingCombiningClassical_1ohvp": "アラビア海の崖の上で、伝統的なハタのアライメントとケーララ・アーユルヴェーダ入門を組み合わせた海辺の基礎トレーニング。",
       "foundationsSelfPractice_n7slr": "基礎＆セルフプラクティス",
@@ -10484,7 +10484,7 @@
       "immerseInTropicalJungleSerenity_mtnxw": "バリ島で、熱帯のジャングルの静けさ、聖なる水による浄化、サウンドヒーリング、ホリスティックなヨガ指導者養成講座に浸りましょう。",
       "includedInDailyAshramSchedule_kxf5j": "アシュラムの毎日のスケジュールに含まれます",
       "intermediateToAdvanced_1rbjc": "中級〜上級",
-      "internationallyAccreditedFlagshipTeacherTraining_hsitr": "国際認定を受けた当校の代表的な指導者養成講座。8〜10名の少人数制で、多様なスタイルのアーサナ、解剖学、哲学、アライメントを習得します。",
+      "yogaAllianceRegisteredFlagshipTeacher_exufr": "全米ヨガアライアンス登録の当校の代表的な指導者養成講座。8〜10名の少人数制で、多様なスタイルのアーサナ、解剖学、哲学、アライメントを習得します。",
       "isRishikeshGoodForYoga_wck5g": "リシケシはヨガ指導者養成講座に適していますか？",
       "isRishikeshSafeForInternational_1ianz": "リシケシは海外からの一人旅でも安全ですか？",
       "isRishikeshSafeForSolo_1qks5": "リシケシは一人旅でも安全ですか？",
@@ -10513,7 +10513,7 @@
       "nutritionHealthyFood_1g4q3": "栄養＆ヘルシーな食事",
       "octoberMarch_vqjad": "10月 – 3月",
       "otherDietsOnRequest_1mbvf": "その他の食事はご要望に応じて対応",
-      "ourFlagshipAccreditedTeacherTraining_18qcl": "国際認定を受けた当校の代表的な指導者養成講座。多様なスタイルのアーサナ、ケーララ・アーユルヴェーダ、解剖学、海辺での指導実習を習得します。",
+      "ourFlagshipYogaAllianceRegistered_1ymck": "全米ヨガアライアンス登録の当校の代表的な指導者養成講座。多様なスタイルのアーサナ、ケーララ・アーユルヴェーダ、解剖学、海辺での指導実習を習得します。",
       "ourRishikeshCampusOpensIn_yqu84": "リシケシのキャンパスは2027年3月に開校します。これらのレビューは、同じ創設者ヨガチャリヤ・サチンのもと、同じ指導法でバリ島の当校で学んだ受講生からのものです。",
       "ourVarkalaCampusOpensIn_xkzxq": "ヴァルカラのキャンパスは2027年7月に開校します。これらのレビューは、同じ創設者ヨガチャリヤ・サチンのもと、同じ指導法でバリ島の当校で学んだ受講生からのものです。",
       "ourYogaAllianceRegisteredCurriculum_1xu18": "全米ヨガアライアンス登録の当校カリキュラムは、伝統的なヨガのサーダナにケーララ・アーユルヴェーダ、バイオメカニクス、ビーチでの実践、プロの指導法を体系的に融合させています。",
@@ -10553,8 +10553,8 @@
       "teachingSkillsAnatomy_njeby": "指導スキル＆解剖学",
       "the100HourYogaTeacher_1cxr6": "ヴァルカラの100時間ヨガ指導者養成講座は、受講のみ$599、4人部屋$799、2人部屋$999、専用バスルーム付き個室$1,199からご用意しています。宿泊付きパッケージにはすべて、11泊の宿泊、1日3食のケーララ・サットヴィック料理、コースの学習教材、伝統的なアーユルヴェーダ・アビヤンガマッサージ、聖なる寺院への訪問、トリヴァンドラム（TRV）からの空港送迎のサポートが含まれます。",
       "the100HourYogaTeacher_1ssxm": "リシケシの100時間ヨガ指導者養成講座は€900です。宿泊付きパッケージにはすべて、タポーヴァンのアシュラムのお部屋、1日3食のサットヴィックな食事、学習教材、聖なるガンガー・アールティへの小旅行、空港送迎のサポートが含まれます。",
-      "the200HourYogaTeacher_1ouwc": "ヴァルカラの200時間ヨガ指導者養成講座は、受講のみ$999、4人部屋$1,299、ツインの2人部屋$1,499、専用バスルーム付き個室$1,799からご用意しています。宿泊付きパッケージにはすべて、アラビア海を望む27泊の宿泊、1日3食のオーガニックなケーララ・サットヴィック料理、学習マニュアル、全米ヨガアライアンス資格、本格アーユルヴェーダのボディセラピー2回、聖なる寺院への小旅行、トリヴァンドラム（TRV）からの無料空港送迎が含まれます。",
-      "the200HourYogaTeacher_3is2r": "リシケシの200時間ヨガ指導者養成講座は、2人部屋／相部屋が€1,550、専用バスルーム付き個室が€2,000です。宿泊付きパッケージにはすべて、タポーヴァンのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、全米ヨガアライアンス資格、聖なるガンガーへの小旅行、無料の空港送迎サポートが含まれます。",
+      "the200HourYogaTeacher_1ju2x": "ヴァルカラの200時間ヨガ指導者養成講座は、受講のみ$999、4人部屋$1,299、ツインの2人部屋$1,499、専用バスルーム付き個室$1,799からご用意しています。宿泊付きパッケージにはすべて、アラビア海を望む27泊の宿泊、1日3食のオーガニックなケーララ・サットヴィック料理、学習マニュアル、YogaGarhi修了証、本格アーユルヴェーダのボディセラピー2回、聖なる寺院への小旅行、トリヴァンドラム（TRV）からの無料空港送迎が含まれます。",
+      "the200HourYogaTeacher_139q4": "リシケシの200時間ヨガ指導者養成講座は、2人部屋／相部屋が€1,550、専用バスルーム付き個室が€2,000です。宿泊付きパッケージにはすべて、タポーヴァンのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、YogaGarhi修了証、聖なるガンガーへの小旅行、無料の空港送迎サポートが含まれます。",
       "the300HourAdvancedYoga_1wjbr": "リシケシの300時間上級ヨガ指導者養成講座は、相部屋€1,800、専用バスルーム付き個室€2,800でご用意しています。すべてのパッケージに、タポーヴァンのアシュラムでの28日間の滞在、1日3食のオーガニックなサットヴィック料理、上級マニュアル、全米ヨガアライアンスRYT 500への道となる資格、小旅行が含まれます。",
       "the300HourYogaTeacher_1jpd0": "ヴァルカラの300時間ヨガ指導者養成講座は、受講のみ$1,099、4人部屋$1,399、ツインの2人部屋$1,699、専用バスルーム付き個室$1,999からご用意しています。宿泊付きパッケージにはすべて、27泊の宿泊、1日3食のオーガニックなケーララ・サットヴィック料理、マスタートレーニング・マニュアル、専門的なアーユルヴェーダ療法2回、バックウォーターのボート小旅行、トリヴァンドラム（TRV）からの無料空港送迎が含まれます。",
       "thisBatchIsFullyBooked_1p2op": "この期は満員です。",
@@ -10623,7 +10623,7 @@
       "willILearnHowTo_1kqi8": "国際的なリトリートやワークショップの企画方法を学べますか？",
       "yogaAllianceRyt200_1fg1o": "全米ヨガアライアンス RYT 200",
       "yogaAllianceRyt500_1fg1q": "全米ヨガアライアンス RYT 500",
-      "yogaAllianceUsaCertifiedSchool_37zp9": "バリ島の全米ヨガアライアンス（米国）認定校",
+      "yogaAllianceRegisteredSchoolIn_k6k45": "バリ島の全米ヨガアライアンス登録校",
       "yogaShala_1azms": "ヨガシャラ",
       "yogagarhi200HourYttc_1rd6k": "\"YOGAGARHI – 200時間 YTTC\"",
       "yogagarhiAshramTapovanRishikeshGoogle_syvox": "YogaGarhi アシュラム リシケシ・タポーヴァン Googleマップ",
@@ -11020,7 +11020,7 @@
       "aNormalDayUsuallyIncludes_b4pd3": "通常の1日は、朝のプラーナヤーマ、瞑想、アーサナの実践から始まり、続いて哲学や解剖学などの座学、午後には指導法やアジャストメント、やさしい実践のワークショップがあります。夜はリラクゼーション、マントラ・チャンティング、シェアリングサークルなどが行われることもあります。",
       "aTypicalTrainingDayBegins_1dk3k": "トレーニングの1日は、午前6:00のハーブティーと朝の浄化クリヤから始まり、午前6:30からはプラーナヤーマと瞑想を行います。午前7:30から9:00まで朝のアーサナを実践し、その後体にやさしいアーユルヴェーダの朝食をいただきます。日中はヨガ哲学、解剖学、アライメントのワークショップ、その後ランチと休憩です。午後は指導法と夕方のアシュタンガが続き、午後7:30のディナーと静かな振り返りの時間で1日を終えます。",
       "aTypicalTrainingDayBegins_rcsmm": "トレーニングの1日は、午前6:00に海を望みながらのハーブティーと朝の呼吸法から始まり、午前7:00からは活力あふれるアーサナの実践を行います。午前9:00には滋養豊かなケーララのサットヴィックな朝食をお出しします。日中はヨガ哲学、機能解剖学、アーユルヴェーダのワークショップを行い、その後ランチと休憩です。午後は指導法の実習と夕暮れのビーチヨガがあり、午後7:30のディナーで1日を締めくくります。",
-      "advanceYourTeachingWithYoga_d48w8": "リシケシの全米ヨガアライアンス認定300時間ヨガ指導者養成講座で指導力をさらに高めましょう。上級集中コース、E-RYT 500の講師陣。今すぐお申し込みください。",
+      "advanceYourTeachingWithYoga_8lftd": "リシケシの全米ヨガアライアンス登録300時間ヨガ指導者養成講座で指導力をさらに高めましょう。上級集中コース、E-RYT 500の講師陣。今すぐお申し込みください。",
       "advancedPranayama_13a79": "上級プラーナヤーマ",
       "afterCompletingAllRequirementsYou_1tm9i": "すべての要件を修了すると、Yoga Garhiより300時間ヨガ指導者養成講座の修了証が授与されます。200時間と合わせて計500時間のトレーニングとなり、より高いレベルの教育と経験を証明できます。",
       "alignmentAdjustment_192zf": "アライメント＆アジャストメント",
@@ -11042,8 +11042,8 @@
       "beginnerToAdvancedYogaPractitioners_39t62": "初心者から上級者まで",
       "beginnerToIntermediateYogaPractitioners_ojh7u": "初級〜中級のヨガ実践者",
       "beginnerYogaPractitioners_1u8wf": "初心者のヨガ実践者",
-      "bornInDevprayagAndRaised_ivuf0": "デーヴプラヤーグ生まれ、リシケシ育ち。ヨガ科学の修士号と全米ヨガアライアンス500時間の資格を保有しています。",
-      "bornInTheFoothillsOf_2ko7y": "ヒマラヤの麓に生まれたヨガチャリヤ・サチンは、15年以上にわたり本格的なハタ、アシュタンガ、プラーナヤーマ、ヨガ哲学のサーダナに身を捧げてきました。E-RYT 500認定。",
+      "bornInDevprayagAndRaised_qhmid": "デーヴプラヤーグ生まれ、リシケシ育ち。ヨガ科学の修士号と全米ヨガアライアンス500時間の登録を保有しています。",
+      "bornInTheFoothillsOf_1hsa6": "ヒマラヤの麓に生まれたヨガチャリヤ・サチンは、15年以上にわたり本格的なハタ、アシュタンガ、プラーナヤーマ、ヨガ哲学のサーダナに身を捧げてきました。E-RYT 500登録。",
       "canBeginnersJoinThe200_yrq6k": "初心者でも200時間ヨガ指導者養成講座に参加できますか？",
       "canIAttendFutureCourses_mplns": "生涯再受講制度で今後のコースを受講できますか？",
       "canIAttendIfI_1ajtn": "ヨガ哲学が初めてでも参加できますか？",
@@ -11056,7 +11056,7 @@
       "canITeachYogaAfter_vyshx": "100時間YTTC修了後にヨガを教えることはできますか？",
       "canSpecialDietaryNeedsBe_1ru07": "特別な食事制限に対応してもらえますか？",
       "centeringBreathworkAndMorningSilence_8xalm": "心を整える呼吸法と朝の静寂。",
-      "certificateOfCompletion100Hour_b9mjv": "修了証 – 100時間ヨガ指導者養成講座",
+      "yogagarhiFoundationCertificate_5h5p6": "YogaGarhi Foundation Certificate",
       "certified200HourYogaTeachers_1f61r": "200時間認定ヨガ指導者",
       "chantingOfGayatriMantraAnd_1gpp0": "山々の頂から昇る朝日とともに、ガーヤトリー・マントラのチャンティングとプラーナヤーマ。",
       "checkInIsAt12_1kj43": "チェックインは1日目の午後12:00、チェックアウトは3日目の午後12:00です。",
@@ -11147,9 +11147,9 @@
       "isVarkalaKeralaGoodFor_1tqzp": "ケーララ州ヴァルカラはヨガ指導者養成講座に適していますか？",
       "isVarkalaKeralaSafeFor_1idqk": "ケーララ州ヴァルカラは女性の一人旅でも安全ですか？",
       "isVarkalaSafeForSolo_hmihz": "ヴァルカラは一人旅でも安全ですか？",
-      "isYogagarhiAccreditedWithYoga_1lgqd": "YogaGarhiは全米ヨガアライアンスの認定校ですか？",
+      "isYogagarhiRegisteredWithYoga_14sqt": "YogaGarhiは全米ヨガアライアンスの登録校ですか？",
       "jalNetiKapalabhatiAndEye_1nkls": "ジャラネティ、カパラバティ、目の浄化。",
-      "join300HourYogaTeacher_1xp5p": "バリ島の300時間ヨガ指導者養成講座にご参加ください。すでに200時間YTTを修了した熱心な実践者のための、全米ヨガアライアンス認定の上級コースです。",
+      "join300HourYogaTeacher_14ssp": "バリ島の300時間ヨガ指導者養成講座にご参加ください。すでに200時間YTTを修了した熱心な実践者のための、全米ヨガアライアンス登録の上級コースです。",
       "joinOurResidential200Hour_ydwuu": "バリ島での滞在型200時間ヨガ指導者養成講座にご参加ください。本格的なヨガ、アーサナ、プラーナヤーマ、瞑想を学べる全米ヨガアライアンスRYT 200コースです。",
       "jointStrengtheningAndEnergizingSequence_bnavr": "関節を強化し、エネルギーを高めるシークエンス。",
       "kizhiHerbalPouchTherapyOr_1dker": "キリ（ハーブボール）療法または温かいオイルのシロダーラ。",
@@ -11211,7 +11211,7 @@
       "specialistInVinyasaFlowIntelligent_1hqni": "ヴィンヤサフロー、理にかなったシークエンス、指導実習のスペシャリスト。マイソールとリシケシで7年以上の指導経験があります。",
       "strengtheningFlowWithPostureAlignment_kzgvj": "姿勢のアライメントとプラーナへの集中で体を強くするフロー。",
       "studentsLeadProgressivePeerTeaching_197l8": "受講生は段階的なピアティーチングを担当し、90分間の上級ハタ、ヴィンヤサ、セラピークラスをフルでリードします。E-RYT 500の講師陣から、バイオメカニクス上の安全性、ハンズオンのタッチ、声の抑揚、場のエネルギーの扱い方について、詳細で分析的な講評を受けられます。",
-      "studentsMustHaveSuccessfullyCompleted_1o7k2": "受講生は、全米ヨガアライアンス認定校（RYS 200）で認定200時間ヨガ指導者養成講座を修了している必要があります。マスターレベルの学びに必要な解剖学、アライメント、哲学の基礎を備えていることを確認するため、お申し込みの際に200時間の修了証のご提出をお願いしています。",
+      "studentsMustHaveSuccessfullyCompleted_1alfd": "受講生は、全米ヨガアライアンス登録校（RYS 200）で認定200時間ヨガ指導者養成講座を修了している必要があります。マスターレベルの学びに必要な解剖学、アライメント、哲学の基礎を備えていることを確認するため、お申し込みの際に200時間の修了証のご提出をお願いしています。",
       "studentsStayInCleanAiry_1a1k0": "受講生は崖から歩いてすぐの清潔で風通しのよいお部屋に滞在します。温水付きの専用バスルーム、高速Wi-Fi、エアコンまたはシーリングファンを備えています。新鮮なココナッツ、ターメリック、赤米、トロピカルフルーツ、回復を促すアーユルヴェーダの消化スパイスなど、海辺の旬の食材を使った、体にやさしいオーガニックのベジタリアン＆ヴィーガンのケーララ・サットヴィック料理を1日3食ご提供します。",
       "studentsStayInCleanComfortable_5m6f0": "受講生はタポーヴァンのアシュラム内にある清潔で快適なお部屋に滞在します。24時間温水が使える専用バスルーム、高速Wi-Fi、冷暖房を備えています。アーユルヴェーダの原則に従い、旬の食材、消化を助けるハーブ、ハーブティーを使った、新鮮なオーガニックのベジタリアン＆ヴィーガンのサットヴィック料理を1日3食ご提供します。",
       "studentsStayInComfortableCoastal_anvok": "受講生はヴァルカラの崖から歩いてすぐの快適な海辺のリゾートのお部屋に滞在します。専用バスルーム、24時間温水シャワー、安定した高速Wi-Fi、ヤシ林やアラビア海を望む専用バルコニーを備えています。",
@@ -11228,8 +11228,8 @@
       "the100HourYogaTeacher_1cxr6": "ヴァルカラの100時間ヨガ指導者養成講座は、受講のみ$599、4人部屋$799、2人部屋$999、専用バスルーム付き個室$1,199からご用意しています。宿泊付きパッケージにはすべて、11泊の宿泊、1日3食のケーララ・サットヴィック料理、コースの学習教材、伝統的なアーユルヴェーダ・アビヤンガマッサージ、聖なる寺院への訪問、トリヴァンドラム（TRV）からの空港送迎のサポートが含まれます。",
       "the100HourYogaTeacher_1ssxm": "リシケシの100時間ヨガ指導者養成講座は€900です。宿泊付きパッケージにはすべて、タポーヴァンのアシュラムのお部屋、1日3食のサットヴィックな食事、学習教材、聖なるガンガー・アールティへの小旅行、空港送迎のサポートが含まれます。",
       "the200HourCourseGives_efp7g": "200時間コースでは、しっかりとした基礎と基本的な指導スキルが身につきます。300時間コースでは、上級アーサナ、プラーナヤーマ、瞑想、哲学、シークエンス、アジャストメント、専門的なテーマをさらに深く学びます。指導経験、技術の洗練、そして自己変容により重点を置いています。",
-      "the200HourYogaTeacher_1ouwc": "ヴァルカラの200時間ヨガ指導者養成講座は、受講のみ$999、4人部屋$1,299、ツインの2人部屋$1,499、専用バスルーム付き個室$1,799からご用意しています。宿泊付きパッケージにはすべて、アラビア海を望む27泊の宿泊、1日3食のオーガニックなケーララ・サットヴィック料理、学習マニュアル、全米ヨガアライアンス資格、本格アーユルヴェーダのボディセラピー2回、聖なる寺院への小旅行、トリヴァンドラム（TRV）からの無料空港送迎が含まれます。",
-      "the200HourYogaTeacher_3is2r": "リシケシの200時間ヨガ指導者養成講座は、2人部屋／相部屋が€1,550、専用バスルーム付き個室が€2,000です。宿泊付きパッケージにはすべて、タポーヴァンのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、全米ヨガアライアンス資格、聖なるガンガーへの小旅行、無料の空港送迎サポートが含まれます。",
+      "the200HourYogaTeacher_1ju2x": "ヴァルカラの200時間ヨガ指導者養成講座は、受講のみ$999、4人部屋$1,299、ツインの2人部屋$1,499、専用バスルーム付き個室$1,799からご用意しています。宿泊付きパッケージにはすべて、アラビア海を望む27泊の宿泊、1日3食のオーガニックなケーララ・サットヴィック料理、学習マニュアル、YogaGarhi修了証、本格アーユルヴェーダのボディセラピー2回、聖なる寺院への小旅行、トリヴァンドラム（TRV）からの無料空港送迎が含まれます。",
+      "the200HourYogaTeacher_139q4": "リシケシの200時間ヨガ指導者養成講座は、2人部屋／相部屋が€1,550、専用バスルーム付き個室が€2,000です。宿泊付きパッケージにはすべて、タポーヴァンのお部屋、1日3食のサットヴィックなアーユルヴェーダ料理、学習マニュアル、YogaGarhi修了証、聖なるガンガーへの小旅行、無料の空港送迎サポートが含まれます。",
       "the300HourAdvancedYoga_1wjbr": "リシケシの300時間上級ヨガ指導者養成講座は、相部屋€1,800、専用バスルーム付き個室€2,800でご用意しています。すべてのパッケージに、タポーヴァンのアシュラムでの28日間の滞在、1日3食のオーガニックなサットヴィック料理、上級マニュアル、全米ヨガアライアンスRYT 500への道となる資格、小旅行が含まれます。",
       "the300HourCurriculumDelves_1fy0p": "300時間のカリキュラムでは、上級のアシュタンガ・インターミディエイトシリーズ、複雑なアームバランスと逆転のポーズ、筋膜のバイオメカニクス、慢性的な筋骨格系の不調に対するセラピーヨガ、上級クンバカのプラーナヤーマ、クンダリーニ・クリヤ、ウパニシャッドと不二一元論のヴェーダーンタ哲学、マスターレベルのシークエンス、臨床的なケーララ・アーユルヴェーダを深く学びます。",
       "the300HourCurriculumGoes_1v1eg": "300時間のカリキュラムは基礎をはるかに超え、上級アシュタンガ・ヴィンヤサのセカンドシリーズ（ナーディ・ショーダナ）、マルチスタイルの創造的なシークエンス、ハンズオンのセラピー的アジャストメント、機能的な筋膜解剖学、アーユルヴェーダのプラクリティ評価、伝統的なヨガセラピーの応用、微細身のエネルギー（チャクラ、ナーディ、クンダリーニ）、そしてパタンジャリのヨガ・スートラとバガヴァッド・ギーターの奥深い哲学を学びます。",
@@ -11254,8 +11254,8 @@
       "tulsiGingerTeaToAwaken_1sljf": "消化の火を目覚めさせるトゥルシー・ジンジャーティー。",
       "understandingHerbsNutritionAndDaily_jwn1m": "ハーブ、栄養、日々のリズム（ディナチャリヤ）を理解する。",
       "undoubtedlyAnAdvanced300Hour_u59qj": "間違いなくそうです。上級300時間のサーダナには、深いプラーナの純粋さと途切れることのないスピリチュアルな系譜が必要です。リシケシ・タポーヴァンの聖なる母なるガンガーのほとりでのトレーニングは、ヒマラヤの聖者、古代の寺院、真のヴェーダの学問という聖なるエネルギーにあなたを浸し、指導力をマスターレベルへと高めます。",
-      "uponSuccessfulCompletionOfThe_142vt": "12日間のプログラムを修了すると、YogaGarhi 100時間ファンデーション・ヨガ集中コース修了証が授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、認定された継続教育として、また200時間資格の取得に向けた公式な単位として活用できます。",
-      "uponSuccessfulCompletionOfThe_1ngbv": "12日間のプログラムを修了すると、YogaGarhi 100時間ファンデーション・ヨガ集中コース修了証が授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、全米ヨガアライアンスの継続教育（YACEP）単位として、また200時間資格に向けた学習実績として公式に認められています。",
+      "uponSuccessfulCompletionOfThe_dy5rd": "12日間のプログラムを修了すると、YogaGarhi Foundation Certificateが授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、認定された継続教育として、また200時間資格の取得に向けた公式な単位として活用できます。",
+      "uponSuccessfulCompletionOfThe_rci42": "12日間のプログラムを修了すると、YogaGarhi Foundation Certificateが授与されます。100時間の修了証だけではRYT 200の正式資格にはなりませんが、全米ヨガアライアンスの継続教育（YACEP）単位として、また200時間資格に向けた学習実績として公式に認められています。",
       "varkalaIsExceptionallySafeAnd_9c8gq": "ヴァルカラは世界中からの一人旅の方にとって、非常に安全で温かく迎えてくれる場所です。海辺の当校アシュラムには24時間体制の警備、細やかなスタッフ、志を同じくする実践者たちの親密なコミュニティがあり、滞在中ずっと快適に、安全に、安心して過ごせます。",
       "varkalaIsOneOfThe_6j7sz": "ヴァルカラはインドで最ものどかで、スピリチュアルな力に満ちた海辺のヨガ・サンクチュアリのひとつです。天然のミネラル湧き水が海と出会う聖なるパパナサムビーチと雄大な赤いラテライトの崖で知られ、商業的な観光地の混雑とは無縁の、静かでゆったりとした雰囲気があります。アーユルヴェーダ発祥の地として5,000年の歴史を持つケーララの伝統と相まって、ここでの学びはヨガの修練とホリスティックな若返りに比類なく深く浸れる体験となります。",
       "varkalaIsRenownedAcrossIndia_593mq": "ヴァルカラは女性の一人旅にとって最も安全で温かい海辺のサンクチュアリのひとつとして、インド全土で知られています。ケーララ州はインドで最も高い識字率と社会開発指数を誇り、ヴァルカラの崖沿いのボヘミアンな文化は穏やかで礼儀正しいものです。当校のアシュラムでは24時間体制の警備、女性専任の受講生コーディネーター、同行付きのグループ小旅行をご用意しており、しっかりとサポートされ、我が家のようにくつろげます。",
@@ -11347,7 +11347,7 @@
       "whatWillILearnDuring_1h0w5": "バリ島の100時間ヨガ指導者養成講座では何を学びますか？",
       "whatWillILearnIn_9wyp6": "バリ島の300時間YTTCでは何を学びますか？",
       "whatYogaStylesAreTaught_1fvn8": "指導者養成講座ではどのスタイルのヨガを教えていますか？",
-      "whenYouCombineYourExisting_1n17w": "お持ちの200時間資格と、全米ヨガアライアンス認定の当校300時間トレーニングを組み合わせると（200＋300＝500時間）、全米ヨガアライアンス（米国）に全米ヨガアライアンス登録指導者500（RYT 500）として登録する資格が得られます。これはプロのヨガ指導資格における最高の国際基準です。",
+      "whenYouCombineYourExisting_1n114": "お持ちの200時間資格と、全米ヨガアライアンス登録の当校300時間トレーニングを組み合わせると（200＋300＝500時間）、全米ヨガアライアンス（米国）に全米ヨガアライアンス登録指導者500（RYT 500）として登録する資格が得られます。これはプロのヨガ指導資格における最高の国際基準です。",
       "whereAreYogagarhiAshramsLocated_rynax": "YogaGarhiのアシュラムはどこにありますか？",
       "whereIsYogaGarhiLocated_gtfb9": "バリ島のYoga Garhiはどこにありますか？",
       "whoCanJoinThe300_1mlg8": "300時間YTTCには誰が参加できますか？",
@@ -11376,14 +11376,14 @@
       "yesResidential300HourStudents_eode7": "はい。宿泊付きの300時間コース受講生は、伝統的なケーララ式アーユルヴェーダの専門療法を2回受けられます。全身のアビヤンガ・オイルマッサージと、心の深い明晰さと神経系の若返りのために考えられた本格的な温かいオイルのシロダーラです。",
       "yesRishikeshIsRecognizedAs_1bt38": "はい。リシケシはインドで最も安全な巡礼都市のひとつとして知られています。当校のアシュラムでは24時間体制のキャンパス警備と温かなコミュニティにより、海外からのすべての実践者が完全に安全で尊重され、我が家のようにくつろげる環境を整えています。",
       "yesThe100HourCourse_16zpl": "はい。100時間コースは、28日間のフルスケジュールに参加することなく、本物のアシュラム生活を体験し、自身の実践を深めたい初心者のヨギー、忙しい社会人、熱心な実践者のために特別に作られています。事前の資格や高い柔軟性は必要ありません。",
-      "yesThe100HourCourse_1ub4s": "はい！100時間コースは、認定200時間シラバスの前半すべてをカバーしています。24か月以内にヴァルカラ、リシケシ、バリ島のいずれかのキャンパスに戻って残りの100時間を修了すれば、基礎モジュールを繰り返すことなく全米ヨガアライアンスRYT 200の正式な修了証を取得できます。",
+      "yesThe100HourCourse_wkl6m": "はい！100時間コースは、全米ヨガアライアンス登録の200時間シラバスの前半すべてをカバーしています。24か月以内にヴァルカラ、リシケシ、バリ島のいずれかのキャンパスに戻って残りの100時間を修了すれば、基礎モジュールを繰り返すことなく全米ヨガアライアンスRYT 200の正式な修了証を取得できます。",
       "yesThe100HourCurriculum_3daht": "はい！100時間カリキュラムは、200時間シラバス全体の前半（パート1）すべてをカバーしています。12〜24か月以内にリシケシまたはバリ島のアシュラムで残りの100時間を修了すれば、どのモジュールも繰り返すことなく全米ヨガアライアンスRYT 200の正式資格を取得できます。",
       "yesThe100HourYttc_1soj3": "はい。100時間YTTCは、ある程度定期的に練習している初心者や中級者に適しています。とても柔軟だったり上級者だったりする必要はなく、オープンな心、前向きな体、そして学ぶ意欲があれば大丈夫です。",
       "yesThereWillBePractical_1o5uw": "はい。実技の指導評価と、簡単な筆記または口頭試験があります。これらは理解度やスキルを確認し、成長を助けるためのものです。講師が終始サポートし、建設的なフィードバックをお伝えします。",
-      "yesWhenYouCombineYour_19087": "はい。お持ちの200時間修了証と当校認定の300時間資格を組み合わせると、プロのヨガ教育における最高水準として認められる、全米ヨガアライアンスの500時間登録指導者（RYT 500）として登録するためのすべての学習要件を満たします。",
+      "yesWhenYouCombineYour_5sn9u": "はい。お持ちの200時間修了証と当校の全米ヨガアライアンス登録300時間トレーニングを組み合わせると、プロのヨガ教育における最高水準として認められる、全米ヨガアライアンスの500時間登録指導者（RYT 500）として登録するためのすべての学習要件を満たします。",
       "yesYogagarhiIsARegistered_4mlf2": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200）です。コースを修了すると、RYTとして登録できる国際的に認められた修了証が授与されます。",
-      "yesYogagarhiIsARegistered_md9tl": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200、RYS 300、RYS 500）です。リシケシでの200時間トレーニングを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中のどの国でも正式に教えることができる国際認定の修了証が授与されます。",
-      "yesYogagarhiIsAnAccredited_l35cl": "はい。YogaGarhiは全米ヨガアライアンスの認定登録校（RYS 200、RYS 300、RYS 500）です。ヴァルカラでの200時間コースを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中どこでも正式に教えることができる国際認定の修了証が授与されます。",
+      "yesYogagarhiIsARegistered_1uozy": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200、RYS 300、RYS 500）です。リシケシでの200時間トレーニングを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中のどの国でも正式に教えることができる国際的に認められた修了証が授与されます。",
+      "yesYogagarhiIsAYoga_1a57v": "はい。YogaGarhiは全米ヨガアライアンスの登録校（RYS 200、RYS 300、RYS 500）です。ヴァルカラでの200時間コースを修了すると、全米ヨガアライアンス登録指導者（RYT 200）として登録し、世界中どこでも正式に教えることができる国際的に認められた修了証が授与されます。",
       "yesYouCanReserveYour_t5vy2": "はい。20%（$200–$360）のデポジットで席を確保できます。残金はコース開始の30日前までにお支払いください。",
       "yesYouCanReserveYour_ki4w6": "はい。$250のデポジットで席を確保できます。残金はコース開始の30日前までにお支払いください。",
       "yesYouCanReserveYour_1ffjd": "はい。20%（€310 / €400）のデポジットで席を確保できます。残金はコース開始の30日前までにお支払いください。",
@@ -11391,14 +11391,13 @@
       "yesYouCanReserveYour_qs5dy": "はい。20%（$220–$400）のデポジットで席を確保できます。残金はコース開始の30日前までにお支払いください。",
       "yesYouCanReserveYour_1lt6k": "はい。20%（€360 / €560）のデポジットで席を確保できます。残金はコース開始の30日前までにお支払いください。",
       "yesYouReceive6Full_1pudu": "はい！無料の全身バリニーズマッサージを6回（リトリートの終日滞在日ごとに1回）受けられます。",
-      "yogaAllianceCertified100200_drrwq": "バリ島ギャニャール、インド・リシケシ、ケーララ州ヴァルカラにある、全米ヨガアライアンス認定の100・200・300時間ヨガ指導者養成スクール＆スピリチュアルアシュラム。",
-      "yogaAllianceCertifiedResidentialYoga_zgiz4": "バリ島ギャニャールにある全米ヨガアライアンス認定の滞在型ヨガ指導者養成スクール。",
-      "yogaAllianceCertifiedYogaTeacher_miwkg": "インド・ケーララ州ヴァルカラにある、全米ヨガアライアンス認定のヨガ指導者養成＆本格アーユルヴェーダ集中スクール。",
+      "yogaAllianceRegistered100200_psbp9": "バリ島ギャニャール、インド・リシケシ、ケーララ州ヴァルカラにある、全米ヨガアライアンス登録の100・200・300時間ヨガ指導者養成スクール＆スピリチュアルアシュラム。",
+      "yogaAllianceRegisteredResidentialYoga_1orjv": "バリ島ギャニャールにある全米ヨガアライアンス登録の滞在型ヨガ指導者養成スクール。",
+      "yogaAllianceRegisteredYogaTeacher_1giz4": "インド・ケーララ州ヴァルカラにある、全米ヨガアライアンス登録のヨガ指導者養成＆本格アーユルヴェーダ集中スクール。",
       "yogaEnthusiast_1ixaj": "ヨガ愛好家",
       "yogaGarhiIsInGianyar_ly97v": "Yoga Garhiはバリ島ギャニャールにあり、自然と地元の村の暮らしに囲まれています。ウブドからわずか約15kmなので、穏やかな環境を楽しみながら、バリ島の主要なヨガ、文化、カフェシーンにも気軽にアクセスできます。",
       "yogaPhilosophy_f59x2": "ヨガ哲学",
       "yogaTeacherTrainingStudentExperience_1tmx9": "YogaGarhiバリ島でのヨガ指導者養成講座 受講生の体験＆レビュー",
-      "yogagarhi100HourFoundationYoga_1czcb": "YogaGarhi 100時間ファンデーション・ヨガ集中コース修了証",
       "yogagarhiAshramYogaSchoolBali_cl34o": "YogaGarhi アシュラム＆ヨガスクール - バリ島",
       "yogagarhiBaliCampus_x2hc0": "YogaGarhi バリ島キャンパス",
       "yogagarhiTeachingFacultyYogaMasters_n1sbb": "YogaGarhiの講師陣＆ヨガマスター",
@@ -11490,7 +11489,7 @@
       "7Days6NightsYoga_109by": "ウブド 7日間6泊 ヨガリトリート",
       "aboutYogagarhiYogaSchoolBali_10o7k": "YogaGarhiについて, バリ島 ヨガスクール, ヨガ アシュラム ストーリー, ヨガ指導者養成講座 ミッション, ウブド ヨガセンター",
       "advanceYourTeachingWith300_19bpa": "ケーララ州ヴァルカラの300時間ヨガ指導者養成講座で指導力をさらに高めましょう。上級集中コース、アーユルヴェーダ＆ビーチヨガ、E-RYT 500の講師陣。今すぐお申し込みください。",
-      "advanceYourTeachingWithYoga_d48w8": "リシケシの全米ヨガアライアンス認定300時間ヨガ指導者養成講座で指導力をさらに高めましょう。上級集中コース、E-RYT 500の講師陣。今すぐお申し込みください。",
+      "advanceYourTeachingWithYoga_8lftd": "リシケシの全米ヨガアライアンス登録300時間ヨガ指導者養成講座で指導力をさらに高めましょう。上級集中コース、E-RYT 500の講師陣。今すぐお申し込みください。",
       "advancedYogaTeacherTrainingKerala_fx5fi": "ケーララ 上級 ヨガ指導者養成講座",
       "ashramRetreatRishikesh_zlfea": "リシケシ アシュラム リトリート",
       "ayurvedaRetreatRishikesh_lchmy": "リシケシ アーユルヴェーダ リトリート",
@@ -11513,7 +11512,7 @@
       "keralaWellnessHoliday_1vvjm": "ケーララ ウェルネス 旅行",
       "longTermYogaRetreatBali_x6n3q": "バリ島 長期 ヨガリトリート",
       "longTermYogaRetreatVarkala_ed5s6": "ヴァルカラ 長期 ヨガリトリート",
-      "masterAuthenticYogaWith200_1kgwq": "リシケシの200時間ヨガTTCで本物のヨガを習得しましょう。ガンジス川のほとりで行う、全米ヨガアライアンス認定RYT 200の滞在型コースです。今すぐお申し込みを！",
+      "masterAuthenticYogaWith200_7mqw6": "リシケシの200時間ヨガTTCで本物のヨガを習得しましょう。ガンジス川のほとりで行う、全米ヨガアライアンス登録RYT 200の滞在型コースです。今すぐお申し込みを！",
       "meditatingOnTheRocksBeside_972qc": "リシケシの聖なるガンガーのほとりの岩の上で瞑想",
       "meditationTraining_1aeuj": "瞑想トレーニング",
       "panchakarmaRetreatVarkala_1epjf": "ヴァルカラ パンチャカルマ リトリート",
@@ -11531,11 +11530,11 @@
       "shortYogaCourseVarkalaKerala_dmaiq": "ケーララ ヴァルカラ 短期 ヨガ講座",
       "shortYogaTeacherTrainingBali_tmps3": "バリ島 短期 ヨガ指導者養成講座",
       "shortYogaTeacherTrainingRishikesh_1j8fs": "リシケシ 短期 ヨガ指導者養成講座",
-      "startYourYogaJourneyWith_1nnw9": "ケーララ州ヴァルカラの100時間ヨガ指導者養成講座でヨガの旅を始めましょう。12日間のビーチサイド集中講座、全米ヨガアライアンス認定、少人数制。今すぐお申し込みください。",
+      "startYourYogaJourneyWith_14oay": "ケーララ州ヴァルカラの100時間ヨガ指導者養成講座でヨガの旅を始めましょう。12日間のビーチサイド集中講座、全米ヨガアライアンス登録、少人数制。今すぐお申し込みください。",
       "stunningRedCliffsAndOcean_nuddq": "ケーララ州ヴァルカラの美しい赤い崖と海に沈む夕日",
       "sundayYogaScheduleBaliExcursions_1qezg": "日曜日のヨガスケジュール、バリ島の小旅行、モンキーフォレスト、バリ島のビーチヨガ、Yogagarhiのアクティビティ",
-      "transformYourLifeWithAuthentic_1nleo": "バリ島での本格ヨガ指導者養成講座で人生を変えましょう。全米ヨガアライアンス認定の100・200・300時間プログラム。",
-      "transformYourLifeWithAuthentic_zdzk9": "バリ島での本格ヨガ指導者養成講座で人生を変えましょう。YogaGarhiの全米ヨガアライアンス認定100・200・300時間プログラム。",
+      "transformYourLifeWithAuthentic_9zyz6": "バリ島での本格ヨガ指導者養成講座で人生を変えましょう。全米ヨガアライアンス登録の100・200・300時間プログラム。",
+      "transformYourLifeWithAuthentic_1wqoz": "バリ島での本格ヨガ指導者養成講座で人生を変えましょう。YogaGarhiの全米ヨガアライアンス登録100・200・300時間プログラム。",
       "twoWeekYogaRetreatUbud_hr3ya": "ウブド 2週間 ヨガリトリート",
       "ubudYogaEscape_1j7ec": "ウブド ヨガ 休暇",
       "ubudYogaRetreat7Days_k5kix": "ウブド ヨガリトリート 7日間",
@@ -11547,8 +11546,8 @@
       "womanMeditatingAtSunriseIn_t50p2": "バリ島のリトリートセンターで朝日を浴びて瞑想する女性",
       "womanPracticingYogaAtSunset_19e8z": "ケーララ州ヴァルカラのビーチで夕暮れにヨガを練習する女性",
       "yogaAlliance200HourRishikesh_12kqa": "リシケシ 全米ヨガアライアンス 200時間",
-      "yogaAllianceCertified200Hour_k8prz": "ケーララ州ヴァルカラの全米ヨガアライアンス認定200時間ヨガ指導者養成講座。ビーチサイドのアシュラム、8〜10名の少人数制、アーユルヴェーダの統合、E-RYT 500の講師陣。$999からお申し込みいただけます。",
-      "yogaAllianceCertified_9cmbo": "全米ヨガアライアンス認定",
+      "yogaAllianceRegistered200Hour_tqtkz": "ケーララ州ヴァルカラの全米ヨガアライアンス登録200時間ヨガ指導者養成講座。ビーチサイドのアシュラム、8〜10名の少人数制、アーユルヴェーダの統合、E-RYT 500の講師陣。$999からお申し込みいただけます。",
+      "yogaAllianceRegistered_fduh2": "全米ヨガアライアンス登録",
       "yogaAshramBali_rkr8o": "バリ島 ヨガ アシュラム",
       "yogaCareerPath_1vauo": "ヨガのキャリアパス",
       "yogaCertificationBali_gektk": "バリ島 ヨガ資格",
@@ -11560,7 +11559,7 @@
       "yogaRetreatBali_1kn8e": "バリ島 ヨガリトリート",
       "yogaSchoolIndonesia_1q8gi": "インドネシア ヨガスクール",
       "yogaTeacherFoundation_1q9eg": "ヨガ指導者の基礎",
-      "yogaTeacherTrainingBaliYttc_1l67r": "バリ島 ヨガ指導者養成講座, YTTC ウブド, 200時間 ヨガ資格, 全米ヨガアライアンス認定, バリ島 ヨガリトリート, インドネシア ヨガスクール, RYT 200, バリ島 ヨガ アシュラム, 瞑想トレーニング, プラーナヤーマ講座, YogaGarhi",
+      "yogaTeacherTrainingBaliYttc_ve4kp": "バリ島 ヨガ指導者養成講座, YTTC ウブド, 200時間 ヨガ資格, 全米ヨガアライアンス登録, バリ島 ヨガリトリート, インドネシア ヨガスクール, RYT 200, バリ島 ヨガ アシュラム, 瞑想トレーニング, プラーナヤーマ講座, YogaGarhi",
       "yogaTeacherTrainingBali_11vwz": "バリ島 ヨガ指導者養成講座",
       "yogaTeacherTrainingFoundation_12x9p": "ヨガ指導者養成 基礎",
       "yogaTeacherTrainingGianyar_1dlfp": "ギャニャール ヨガ指導者養成講座",
