@@ -26,11 +26,11 @@ export const VARKALA_FAQS_200_HOUR: FAQItem[] = [
   },
   {
     question: "Can I pay my course fees in installments?",
-    answer: "Yes, you can reserve your seat with a 20% deposit ($199.80–$359.80, depending on your package). The remaining balance is due at least 30 days before your course starts."
+    answer: "Yes, you can reserve your seat with a 20% deposit ($200–$360, depending on your package). The remaining balance is due at least 30 days before your course starts."
   },
   {
     question: "What is the refund and cancellation policy?",
-    answer: "Your 20% deposit ($199.80–$359.80, depending on your package) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
+    answer: "Your 20% deposit ($200–$360, depending on your package) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
   },
   {
     question: "What is the best time of year to undertake yoga training in Varkala?",
@@ -121,7 +121,7 @@ export const VARKALA_FAQS_100_HOUR: FAQItem[] = [
   },
   {
     question: "What happens if I need to reschedule my dates?",
-    answer: "Your 20% deposit ($119.80–$239.80, depending on your package) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
+    answer: "Your 20% deposit ($120–$240, depending on your package) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
   },
   {
     question: "Will I learn about Ayurvedic diets during the course?",
@@ -184,7 +184,7 @@ export const VARKALA_FAQS_300_HOUR: FAQItem[] = [
   },
   {
     question: "Can I pay my fees in installments?",
-    answer: "Yes, you can reserve your seat with a 20% deposit ($219.80–$399.80, depending on your package). The remaining balance is due at least 30 days before your course starts."
+    answer: "Yes, you can reserve your seat with a 20% deposit ($220–$400, depending on your package). The remaining balance is due at least 30 days before your course starts."
   },
   {
     question: "What is YogaGarhi's Lifetime Re-attendance policy for 300-Hour graduates?",
@@ -200,7 +200,7 @@ export const VARKALA_FAQS_300_HOUR: FAQItem[] = [
   },
   {
     question: "What is the policy for deposit transfer if my dates change?",
-    answer: "Your 20% deposit ($219.80–$399.80, depending on your package) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
+    answer: "Your 20% deposit ($220–$400, depending on your package) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
   }
 ];
 

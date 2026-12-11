@@ -235,7 +235,7 @@ export const RETREATS_DATA: Record<string, RetreatPackage> = {
       { meal: 'Dinner', time: '07:00 PM – 08:00 PM', notes: 'Warm soul soups, roasted vegetables, curries, and herbal digestion tonics' }
     ],
     policy: {
-      reschedule: 'Your 20% deposit ($59.80–$78, depending on your room) is non-refundable. If you cancel due to an emergency, your deposit can be moved to a future date within 12 months. If you cancel 30 or more days before the start date, we refund the full balance you paid; bank fees are deducted. If you cancel less than 30 days before the start date, your balance becomes credit valid for 12 months. No refunds are given after the retreat begins. If YogaGarhi cancels a retreat, you will receive a full refund of all payments or a free date transfer.',
+      reschedule: 'Your 20% deposit ($60–$78, depending on your room) is non-refundable. If you cancel due to an emergency, your deposit can be moved to a future date within 12 months. If you cancel 30 or more days before the start date, we refund the full balance you paid; bank fees are deducted. If you cancel less than 30 days before the start date, your balance becomes credit valid for 12 months. No refunds are given after the retreat begins. If YogaGarhi cancels a retreat, you will receive a full refund of all payments or a free date transfer.',
       airportGuide: 'The best and most convenient way to travel to YogaGarhi Bali is to take a flight to Denpasar Bali Airport (DPS). Denpasar Airport is merely 38 km away from our Ubud campus.',
       arrivalInfo: 'Campus check-in begins at 12:00 PM on your arrival day. Early arrival and luggage storage are gladly assisted.'
     },
