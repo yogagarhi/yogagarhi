@@ -17,7 +17,7 @@ export async function generateMetadata({
     title: {
       absolute: tx("meta", "Payment & Booking Information | YogaGarhi"),
     },
-    description: tx("meta", "Secure payment options, $250 booking deposit, and payment methods for YogaGarhi yoga teacher training courses and retreats in Bali & India."),
+    description: tx("meta", "Secure payment options, 20% booking deposit, and payment methods for YogaGarhi yoga teacher training courses and retreats in Bali & India."),
     alternates: {
       canonical: "https://www.yogagarhi.com/payment",
     },
@@ -50,9 +50,9 @@ export default function Payment() {
             <div className="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center font-bold text-lg mx-auto">
               1
             </div>
-            <h3 className="font-heading text-xl font-bold text-foreground">{tx("payment", "Reserve Seat ($250)")}</h3>
+            <h3 className="font-heading text-xl font-bold text-foreground">{tx("payment", "Reserve Seat (20% Deposit)")}</h3>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              {tx("payment", "Pay an advance deposit of $250 USD to lock your early-bird pricing and reserve your private or shared room.")}
+              {tx("payment", "Pay an advance deposit of 20% of the total course fee to lock your early-bird pricing and reserve your private or shared room.")}
             </p>
           </div>
 
@@ -133,7 +133,7 @@ export default function Payment() {
             <CheckCircle2 className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
             <div>
               <strong className="text-foreground text-sm block mb-1">{tx("payment", "Emergency Deposit Transfer")}</strong>
-              <p>{tx("payment", "If you must cancel because of an emergency, you can move your $250 deposit to a future batch within 12 months. The rest of your fee is due 30 days before your course starts.")}</p>
+              <p>{tx("payment", "If you must cancel because of an emergency, you can move your deposit of 20% of the total fee to a future batch within 12 months. The rest of your fee is due 30 days before your course starts.")}</p>
             </div>
           </div>
 

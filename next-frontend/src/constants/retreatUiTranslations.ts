@@ -225,7 +225,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "✓ Private sun deck and lounger area"
     ],
     "studentGuaranteeTitle": "Emergency Deposit Protection:",
-    "studentGuaranteeText": "If you must cancel due to a flight or medical emergency, your $250 deposit can be moved to any future retreat date within 12 months.",
+    "studentGuaranteeText": "If you must cancel due to a flight or medical emergency, your deposit (20% of the total fee) can be moved to any future retreat date within 12 months.",
     "airportPickupTitle": "Private Airport Pickup:",
     "airportPickupText": "We arrange reliable, air-conditioned private taxi transfers directly from airport arrivals to our campus reception.",
     "durationButtons": {
@@ -470,7 +470,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "✓ Area berjemur dan bersantai pribadi"
     ],
     "studentGuaranteeTitle": "Perlindungan Deposit Keadaan Darurat:",
-    "studentGuaranteeText": "Jika Anda terpaksa membatalkan karena kendala penerbangan atau keadaan darurat medis, deposit $250 USD Anda dapat dialihkan ke jadwal retret mana pun dalam waktu 12 bulan.",
+    "studentGuaranteeText": "Jika Anda terpaksa membatalkan karena kendala penerbangan atau keadaan darurat medis, deposit 20% dari total biaya Anda dapat dialihkan ke jadwal retret mana pun dalam waktu 12 bulan.",
     "airportPickupTitle": "Penjemputan Bandara Pribadi:",
     "airportPickupText": "Kami menyediakan layanan taksi pribadi ber-AC yang nyaman langsung dari area kedatangan bandara menuju resepsionis kampus kami.",
     "durationButtons": {
@@ -715,7 +715,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "✓ Eigene Sonnenterrasse mit Liegen"
     ],
     "studentGuaranteeTitle": "Notfall-Schutz für Ihre Anzahlung:",
-    "studentGuaranteeText": "Wenn Sie aufgrund eines Flugausfalls oder eines medizinischen Notfalls stornieren müssen, kann Ihre Anzahlung von 250 USD auf jeden späteren Retreat-Termin innerhalb von 12 Monaten übertragen werden.",
+    "studentGuaranteeText": "Wenn Sie aufgrund eines Flugausfalls oder eines medizinischen Notfalls stornieren müssen, kann Ihre Anzahlung von 20 % der Gesamtgebühr auf jeden späteren Retreat-Termin innerhalb von 12 Monaten übertragen werden.",
     "airportPickupTitle": "Privater Flughafentransfer:",
     "airportPickupText": "Wir organisieren zuverlässige, klimatisierte Taxis direkt von der Ankunftshalle zum Retreat.",
     "durationButtons": {
@@ -967,7 +967,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "Ideaal voor stille contemplatie en herstel"
     ],
     "studentGuaranteeTitle": "Noodgeval-Aanbetalingsgarantie:",
-    "studentGuaranteeText": "Mocht u door een vluchtprobleem of een medische noodsituatie moeten annuleren, dan kan uw aanbetaling van $250 USD binnen 12 maanden worden overgezet naar elke toekomstige retraitedatum.",
+    "studentGuaranteeText": "Mocht u door een vluchtprobleem of een medische noodsituatie moeten annuleren, dan kan uw aanbetaling van 20% van het totaalbedrag binnen 12 maanden worden overgezet naar elke toekomstige retraitedatum.",
     "airportPickupTitle": "Inbegrepen Luchthaventransfer",
     "airportPickupText": "Je retraite begint zorgeloos. Wij zorgen voor een vriendelijke privéchauffeur die je opwacht bij aankomst op de luchthaven.",
     "durationButtons": {
@@ -1224,7 +1224,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "Parfait pour la méditation et le repos réparateur"
     ],
     "studentGuaranteeTitle": "Protection d'Acompte en Cas d'Urgence :",
-    "studentGuaranteeText": "Si vous devez annuler en raison d'un problème de vol ou d'une urgence médicale, votre acompte de 250 USD peut être reporté à toute date de retraite future dans un délai de 12 mois.",
+    "studentGuaranteeText": "Si vous devez annuler en raison d'un problème de vol ou d'une urgence médicale, votre acompte de 20 % du prix total peut être reporté à toute date de retraite future dans un délai de 12 mois.",
     "airportPickupTitle": "Transfert Aéroport Inclus",
     "airportPickupText": "Votre voyage commence l'esprit serein : notre chauffeur privé vous accueille personnellement à la sortie de l'aéroport.",
     "durationButtons": {
@@ -1481,7 +1481,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "Entorno idóneo para la meditación y el sosiego"
     ],
     "studentGuaranteeTitle": "Protección de Depósito por Emergencia:",
-    "studentGuaranteeText": "Si debe cancelar por una emergencia médica o problema de vuelo, su depósito de $250 USD puede trasladarse a cualquier fecha de retiro futura en un plazo de 12 meses.",
+    "studentGuaranteeText": "Si debe cancelar por una emergencia médica o problema de vuelo, su depósito del 20 % del precio total puede trasladarse a cualquier fecha de retiro futura en un plazo de 12 meses.",
     "airportPickupTitle": "Traslado desde el Aeropuerto Incluido",
     "airportPickupText": "Inicia tu retiro sin preocupaciones: un conductor privado te esperará en la terminal a tu llegada.",
     "durationButtons": {
@@ -1738,7 +1738,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "Atmosfera ideale per il raccoglimento e il riposo"
     ],
     "studentGuaranteeTitle": "Protezione del Deposito per Emergenze:",
-    "studentGuaranteeText": "In caso di cancellazione per problemi di volo o emergenza medica, il deposito di $250 USD può essere posticipato a qualsiasi data di ritiro successiva entro 12 mesi.",
+    "studentGuaranteeText": "In caso di cancellazione per problemi di volo o emergenza medica, il deposito del 20% del prezzo totale può essere posticipato a qualsiasi data di ritiro successiva entro 12 mesi.",
     "airportPickupTitle": "Transfer Aeroportuale Incluso",
     "airportPickupText": "Inizia la tua esperienza in tutta tranquillità: un autista privato ti attenderà all'uscita del terminal.",
     "durationButtons": {
@@ -1995,7 +1995,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "Идеально для медитации и безмятежного отдыха"
     ],
     "studentGuaranteeTitle": "Защита Депозита при Форс-Мажоре:",
-    "studentGuaranteeText": "Если вам необходимо отменить поездку из-за отмены рейса или проблем со здоровьем, депозит $250 USD можно перенести на любую будущую дату ретрита в течение 12 месяцев.",
+    "studentGuaranteeText": "Если вам необходимо отменить поездку из-за отмены рейса или проблем со здоровьем, депозит в размере 20% от общей стоимости можно перенести на любую будущую дату ретрита в течение 12 месяцев.",
     "airportPickupTitle": "Трансфер из Аэропорта Включен",
     "airportPickupText": "Ваш отдых начнется без лишних забот: персональный водитель встретит вас с табличкой в зоне прилета.",
     "durationButtons": {
@@ -2252,7 +2252,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "静かな瞑想や心身の休息に最適なロケーション"
     ],
     "studentGuaranteeTitle": "緊急時の予約金保護保証：",
-    "studentGuaranteeText": "フライトの欠航や急病などの緊急事態によりキャンセルが必要な場合、250米ドルの予約金を12ヶ月以内の任意のリトリート日程へ移行できます。",
+    "studentGuaranteeText": "フライトの欠航や急病などの緊急事態によりキャンセルが必要な場合、総額の20%の予約金を12ヶ月以内の任意のリトリート日程へ移行できます。",
     "airportPickupTitle": "空港送迎サービス完備",
     "airportPickupText": "ご到着時からリラックスしていただけるよう、空港出口にて専用ドライバーがお出迎えいたします。",
     "durationButtons": {
@@ -2509,7 +2509,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "깊은 명상과 쉼에 최적화된 고요한 환경"
     ],
     "studentGuaranteeTitle": "응급 상황 예약금 보호 보장:",
-    "studentGuaranteeText": "항공 결항이나 질병 등 불가피한 사유로 취소하셔야 하는 경우, $250 예약금을 12개월 이내의 향후 리트릿 일정으로 이월하실 수 있습니다.",
+    "studentGuaranteeText": "항공 결항이나 질병 등 불가피한 사유로 취소하셔야 하는 경우, 총 금액의 20% 예약금을 12개월 이내의 향후 리트릿 일정으로 이월하실 수 있습니다.",
     "airportPickupTitle": "공항 픽업 서비스 무료 포함",
     "airportPickupText": "도착하시는 순간부터 안심하실 수 있도록 전용 기사가 공항 출구에서 직접 마중을 나갑니다.",
     "durationButtons": {
@@ -2766,7 +2766,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
       "静思默想、身心深度修复的理想世外桃源"
     ],
     "studentGuaranteeTitle": "紧急情况定金保障：",
-    "studentGuaranteeText": "如因航班延误或医疗紧急情况必须取消，您的250美元定金可在12个月内顺延至未来的任何静修营期次。",
+    "studentGuaranteeText": "如因航班延误或医疗紧急情况必须取消，您的总费用20%的定金可在12个月内顺延至未来的任何静修营期次。",
     "airportPickupTitle": "全流程贴心免费机场接送",
     "airportPickupText": "从抵埗之刻起便安心无忧：专属私家车司机将在机场出口举牌恭候，安全送达校区。",
     "durationButtons": {

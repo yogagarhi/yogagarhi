@@ -54,7 +54,7 @@ export const FAQ_300_BALI: CourseFaq[] = [
   {
     question: "What is the refund and cancellation policy?",
     answer:
-      "The $250 booking deposit is non-refundable. If you must cancel due to an emergency, you can move your deposit to a future batch within 12 months. If you cancel 30 or more days before the start date, we refund the full balance you paid; bank fees are deducted. If you cancel less than 30 days before the start date, the balance becomes credit valid for 12 months. Once the course starts, we cannot give refunds or credits. Read the full refund policy for details.",
+      "The 20% booking deposit ($499.80–$699.80, depending on your room) is non-refundable. If you must cancel due to an emergency, you can move your deposit to a future batch within 12 months. If you cancel 30 or more days before the start date, we refund the full balance you paid; bank fees are deducted. If you cancel less than 30 days before the start date, the balance becomes credit valid for 12 months. Once the course starts, we cannot give refunds or credits. Read the full refund policy for details.",
     link: { text: "refund policy", href: "/refund-policy" },
   },
 ];

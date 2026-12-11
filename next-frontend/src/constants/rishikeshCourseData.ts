@@ -26,11 +26,11 @@ export const RISHIKESH_FAQS_200_HOUR: FAQItem[] = [
   },
   {
     question: "Can I pay my course fees in installments?",
-    answer: "Yes, you can reserve your seat with a $250 deposit. The remaining balance is due at least 30 days before your course starts."
+    answer: "Yes, you can reserve your seat with a 20% deposit (€310 shared room / €400 private room). The remaining balance is due at least 30 days before your course starts."
   },
   {
     question: "What is the refund and cancellation policy?",
-    answer: "Your $250 deposit is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
+    answer: "Your 20% deposit (€310 shared room / €400 private room) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
   },
   {
     question: "What is the best time of year to visit Rishikesh for yoga training?",
@@ -101,11 +101,11 @@ export const RISHIKESH_FAQS_100_HOUR: FAQItem[] = [
   },
   {
     question: "Can I pay in installments?",
-    answer: "Yes, you can reserve your seat with a $250 deposit. The remaining balance is due at least 30 days before your course starts."
+    answer: "Yes, you can reserve your seat with a 20% deposit (€180). The remaining balance is due at least 30 days before your course starts."
   },
   {
     question: "What is the refund policy?",
-    answer: "Your $250 deposit is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
+    answer: "Your 20% deposit (€180) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
   },
   {
     question: "What is the best time of year to visit Rishikesh?",
@@ -201,7 +201,7 @@ const DROP_200_EN = ["What is the cost of 200-Hour Yoga Teacher Training in Rish
 const DROP_300_EN = ["What is the cost of 300-Hour Yoga Teacher Training in Rishikesh?", "Do I need to complete a 200-Hour YTT before joining the 300-Hour course?", "What is the RYT 500 pathway and how does this course certify me?", "How do I get to the ashram from Delhi?", "What is the best time of year to take the 300-Hour training?", "What kind of accommodation and food is included?"];
 
 export const RISHIKESH_FAQS_200_HOUR_EN: FAQItem[] = [
-  { question: "How much does the 200 hour yoga teacher training in Rishikesh cost?", answer: "The 200 hour yoga teacher training in Rishikesh costs €1,550 in a double / shared room or €2,000 in a private room. Both packages include your room in Tapovan with an attached bathroom, three sattvic vegetarian meals a day, study manuals, your Yoga Alliance certificate, the Ganga Aarti, Kunjapuri and Vashistha Cave excursions, and airport pickup assistance from Dehradun. You can reserve your seat with a $250 deposit; the balance is due at least 30 days before the course starts." },
+  { question: "How much does the 200 hour yoga teacher training in Rishikesh cost?", answer: "The 200 hour yoga teacher training in Rishikesh costs €1,550 in a double / shared room or €2,000 in a private room. Both packages include your room in Tapovan with an attached bathroom, three sattvic vegetarian meals a day, study manuals, your Yoga Alliance certificate, the Ganga Aarti, Kunjapuri and Vashistha Cave excursions, and airport pickup assistance from Dehradun. You can reserve your seat with a 20% deposit (€310 shared room / €400 private room); the balance is due at least 30 days before the course starts." },
   { question: "How long is the course and what are the 2027 dates?", answer: "The course runs for 22 days / 21 nights, and a new batch starts on the 1st of every month from March to December 2027. The 2027 batches are 1–22 March, 1–22 April, 1–22 May, 1–22 June, 1–22 July, 1–22 August, 1–22 September, 1–22 October, 1–22 November and 1–22 December. Our Rishikesh campus opens with the March 2027 batch." },
   { question: "Is YogaGarhi registered with Yoga Alliance? Will I become RYT 200?", answer: "Yes, YogaGarhi is a Yoga Alliance Registered Yoga School (RYS 200 and RYS 300), so after graduating from this course you can register with Yoga Alliance as an RYT 200. The certificate is internationally recognised, so you can teach in studios, at retreats or online around the world." },
   { question: "Can a beginner join the 200 hour course?", answer: "Yes, beginners can join: you don't need teaching experience or advanced flexibility. The curriculum builds your practice step by step from foundations to intermediate level, and every enrolled student gets our free Pre-YTTC online preparation modules to build strength, mobility and Sanskrit familiarity before arrival." },

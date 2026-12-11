@@ -1012,7 +1012,7 @@ export function RishikeshLowerStaticSlot() {
                 </div>
                 <div className="flex flex-wrap gap-3">
                   {[
-                    "$250 deposit is non-refundable",
+                    "20% deposit (€310 shared room / €400 private room) is non-refundable",
                     "Deposit transferable within 12 months (emergencies)",
                     "Balance refundable 30+ days before start",
                     "No refund after the course begins",

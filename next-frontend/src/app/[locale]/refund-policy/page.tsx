@@ -146,8 +146,8 @@ export default async function RefundPolicy({
             </h2>
             <p className="text-sm text-muted-foreground leading-relaxed">
               {isEn
-                ? "To reserve your place and your room, we ask for a $250 USD deposit once your application is approved. This deposit is non-refundable. We use it right away to book your room and plan meals and staff for your batch."
-                : (t.section1Text || "To reserve your place and your room, we ask for a $250 USD deposit once your application is approved. This deposit is non-refundable. We use it right away to book your room and plan meals and staff for your batch.")}
+                ? "To reserve your place and your room, we ask for a deposit of 20% of the total fee once your application is approved. This deposit is non-refundable. We use it right away to book your room and plan meals and staff for your batch."
+                : (t.section1Text || "To reserve your place and your room, we ask for a deposit of 20% of the total fee once your application is approved. This deposit is non-refundable. We use it right away to book your room and plan meals and staff for your batch.")}
             </p>
           </div>
 
@@ -176,8 +176,8 @@ export default async function RefundPolicy({
             <ul className="list-disc pl-5 space-y-2 mt-3 text-sm text-muted-foreground leading-relaxed">
               <li>
                 {isEn
-                  ? "If you cancel 30 or more days before the start date: We refund the full balance you paid. The $250 deposit is non-refundable, and any bank fees are deducted."
-                  : (t.section3Bullet1 || "If you cancel 30 or more days before the start date: We refund the full balance you paid. The $250 deposit is non-refundable, and any bank fees are deducted.")}
+                  ? "If you cancel 30 or more days before the start date: We refund the full balance you paid. The deposit of 20% of the total fee is non-refundable, and any bank fees are deducted."
+                  : (t.section3Bullet1 || "If you cancel 30 or more days before the start date: We refund the full balance you paid. The deposit of 20% of the total fee is non-refundable, and any bank fees are deducted.")}
               </li>
               <li>
                 {isEn
