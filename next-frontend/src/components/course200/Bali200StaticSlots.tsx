@@ -520,7 +520,7 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
                 {/* Special Offer Box */}
                 <div className="bg-amber-100/95 dark:bg-amber-900/40 border border-amber-200/50 dark:border-amber-800/50 px-6 py-3 rounded-xl shadow-xl animate-bounce-subtle backdrop-blur-md text-center max-w-lg mx-auto">
                   <p className="text-amber-900 dark:text-amber-100 text-base font-bold leading-[1.65]">
-                    {locale === "it" ? <>Prenota il tuo corso da marzo a luglio 2027 e ricevi servizio fotografico professionale, tour dei templi sacri, trasferimento dall'aeroporto e attività culturali – <span className="text-amber-700 dark:text-amber-400">tutto incluso gratuitamente.</span></> : <>{tx("course", "Book your March to July 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities – ")}<span className="text-amber-700 dark:text-amber-400">{tx("course", "all included for free.")}</span></>}
+                    {locale === "it" ? <>Prenota il tuo corso da marzo a dicembre 2027 e ricevi servizio fotografico professionale, tour dei templi sacri, trasferimento dall'aeroporto e attività culturali – <span className="text-amber-700 dark:text-amber-400">tutto incluso gratuitamente.</span></> : <>{tx("course", "Book your March to December 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities – ")}<span className="text-amber-700 dark:text-amber-400">{tx("course", "all included for free.")}</span></>}
                   </p>
                 </div>
               </div>

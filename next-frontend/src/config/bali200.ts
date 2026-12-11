@@ -5,7 +5,7 @@ export const bali200 = {
   sale: {
     active: true,
     label: "Early Bird Sale",
-    headline: "Flat $300 OFF on March to July 2027 batches",
+    headline: "Flat $300 OFF on March to December 2027 batches",
     discount: 300,
     get endsAt() {
       return getOfferCycleEnd().toISOString();
