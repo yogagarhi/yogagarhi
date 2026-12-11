@@ -1,4 +1,5 @@
 import React from "react";
+import type { WhyLocationData } from "@/constants/whyLocationTranslations";
 import Image from "next/image";
 import Link from "next/link";
 import { Mountain, Compass } from "lucide-react";
@@ -13,9 +14,11 @@ const himalayanMountain = getCloudinaryImage("mountain-pose.png");
 
 interface WhyRishikeshSectionProps {
   locale?: string;
+  /** English only: page-specific copy (e.g. the 100-hour page's simpler wording). */
+  enData?: WhyLocationData;
 }
 
-export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps = {}) {
+export default function WhyRishikeshSection({ locale, enData }: WhyRishikeshSectionProps = {}) {
   const tx = useIdText();
   let activeLocale = locale;
   try {
@@ -25,7 +28,7 @@ export default function WhyRishikeshSection({ locale }: WhyRishikeshSectionProps
 
   const isEn = !activeLocale || activeLocale === "en";
   const { WHY_RISHIKESH_TRANSLATIONS } = useLocaleRecords();
-  const data = (isEn ? null : WHY_RISHIKESH_TRANSLATIONS[activeLocale || "en"]) || WHY_RISHIKESH_TRANSLATIONS.en;
+  const data = (isEn ? enData : WHY_RISHIKESH_TRANSLATIONS[activeLocale || "en"]) || WHY_RISHIKESH_TRANSLATIONS.en;
 
   return (
     <section className="py-20 bg-background relative overflow-hidden" id="why-rishikesh" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 950px" }}>

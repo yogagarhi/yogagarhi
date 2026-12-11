@@ -10,9 +10,11 @@ interface CompareCoursesTableProps {
   locale?: string;
   /** English Rishikesh pages only: card prices match the course pages (100hr €900, 200hr €1,550). */
   rishikeshEnPrices?: boolean;
+  /** Path of the page showing the table: its own button renders as plain text (no self-link). */
+  currentPath?: string;
 }
 
-export default function CompareCoursesTable({ locale, rishikeshEnPrices }: CompareCoursesTableProps = {}) {
+export default function CompareCoursesTable({ locale, rishikeshEnPrices, currentPath }: CompareCoursesTableProps = {}) {
   const tx = useIdText();
   let activeLocale = locale;
   try {
@@ -44,6 +46,11 @@ export default function CompareCoursesTable({ locale, rishikeshEnPrices }: Compa
     if (isEn) return path;
     return `/${activeLocale}${path}`;
   };
+  const NavLink = ({ href, className, children }: { href: string; className?: string; children: React.ReactNode }) =>
+    currentPath && href === getHref(currentPath)
+      ? <span className={className} aria-current="page">{children}</span>
+      : <Link href={href} className={className}>{children}</Link>;
+
 
   return (
     <section className="py-20 bg-secondary/30 relative overflow-hidden" id="compare-courses" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 800px" }}>
@@ -106,31 +113,31 @@ export default function CompareCoursesTable({ locale, rishikeshEnPrices }: Compa
                 <tr className="bg-muted/40">
                   <td className="py-5 px-6 font-bold text-foreground">{ui.viewDetails}</td>
                   <td className="py-5 px-6 text-center">
-                    <Link
+                    <NavLink
                       href={getHref("/100-hour-yoga-teacher-training-in-rishikesh")}
                       className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-secondary text-foreground text-xs font-bold hover:bg-primary hover:text-primary-foreground transition-all"
                     >
                       <span>{ui.c100Btn}</span>
                       <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
+                    </NavLink>
                   </td>
                   <td className="py-5 px-6 text-center bg-primary/10 border-x border-primary/30">
-                    <Link
+                    <NavLink
                       href={getHref("/200-hour-yoga-teacher-training-in-rishikesh")}
                       className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-primary text-primary-foreground text-xs font-bold shadow-md hover:opacity-90 transition-all hover:scale-105"
                     >
                       <span>{ui.c200Btn}</span>
                       <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
+                    </NavLink>
                   </td>
                   <td className="py-5 px-6 text-center">
-                    <Link
+                    <NavLink
                       href={getHref("/300-hour-yoga-teacher-training-in-rishikesh")}
                       className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-secondary text-foreground text-xs font-bold hover:bg-primary hover:text-primary-foreground transition-all"
                     >
                       <span>{ui.c300Btn}</span>
                       <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
+                    </NavLink>
                   </td>
                 </tr>
               </tbody>
@@ -164,13 +171,13 @@ export default function CompareCoursesTable({ locale, rishikeshEnPrices }: Compa
                   <span>{ui.f_batch}: {tx("course", rows[5]?.c100 || "8–10 Students Max")}</span>
                 </li>
               </ul>
-              <Link
+              <NavLink
                 href={getHref("/100-hour-yoga-teacher-training-in-rishikesh")}
                 className="w-full py-3 bg-secondary text-foreground text-center text-sm font-bold rounded-xl flex items-center justify-center gap-2"
               >
                 <span>{ui.explore100}</span>
                 <ArrowRight className="w-4 h-4" />
-              </Link>
+              </NavLink>
             </div>
 
             {/* 200-Hour Card (Featured) */}
@@ -201,13 +208,13 @@ export default function CompareCoursesTable({ locale, rishikeshEnPrices }: Compa
                   <span>{ui.f_batch}: {tx("course", rows[5]?.c100 || "8–10 Students Max")}</span>
                 </li>
               </ul>
-              <Link
+              <NavLink
                 href={getHref("/200-hour-yoga-teacher-training-in-rishikesh")}
                 className="w-full py-3 bg-primary text-primary-foreground text-center text-sm font-bold rounded-xl flex items-center justify-center gap-2 shadow-md"
               >
                 <span>{ui.explore200}</span>
                 <ArrowRight className="w-4 h-4" />
-              </Link>
+              </NavLink>
             </div>
 
             {/* 300-Hour Card */}
@@ -235,13 +242,13 @@ export default function CompareCoursesTable({ locale, rishikeshEnPrices }: Compa
                   <span>{ui.f_prereq}{tx("course", ": 200-Hour YTT Certificate")}</span>
                 </li>
               </ul>
-              <Link
+              <NavLink
                 href={getHref("/300-hour-yoga-teacher-training-in-rishikesh")}
                 className="w-full py-3 bg-secondary text-foreground text-center text-sm font-bold rounded-xl flex items-center justify-center gap-2"
               >
                 <span>{ui.explore300}</span>
                 <ArrowRight className="w-4 h-4" />
-              </Link>
+              </NavLink>
             </div>
           </div>
         </div>

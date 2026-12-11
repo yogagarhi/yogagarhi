@@ -5,7 +5,7 @@ import { cosDeg, sinDeg } from "@/utils/ornament";
 import { useCourseDateOptions } from "@/utils/courseDateOptions";
 import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Layout from "@/components/layout/Layout";
@@ -52,6 +52,13 @@ import YogaGarhiDifferenceSection from "@/components/course-rishikesh/YogaGarhiD
 import HowToReachRishikeshSection from "@/components/course-rishikesh/HowToReachRishikeshSection";
 import BestTimeToVisitRishikeshSection from "@/components/course-rishikesh/BestTimeToVisitRishikeshSection";
 import RishikeshFAQSection from "@/components/course-rishikesh/RishikeshFAQSection";
+import {
+  RISHIKESH_100_CERTIFICATE,
+  RISHIKESH_FAQS_100_HOUR_EN,
+  WHY_RISHIKESH_100_EN,
+  DIFFERENCE_RISHIKESH_100_EN,
+  STUDY_GUIDE_RISHIKESH_100_EN,
+} from "@/constants/rishikesh100EnCopy";
 import CompareCoursesTable from "@/components/course-rishikesh/CompareCoursesTable";
 import ExploreMoreCoursesSection from "@/components/course-rishikesh/ExploreMoreCoursesSection";
 import AlsoAvailableInVarkalaSection from "@/components/course-varkala/AlsoAvailableInVarkalaSection";
@@ -223,7 +230,7 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "Foundation Certificate", subtitle: "100 Hours" },
+  { icon: Award, title: "100-Hour Certificate", subtitle: "Certificate of Completion" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Authentic Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
   { icon: Users, title: "Small Batch", subtitle: "8-10 Students" },
@@ -333,7 +340,7 @@ const inclusions = [
   "Sacred Ganga Aarti & Himalayan excursions",
   "Airport pickup assistance (Dehradun DED airport)",
   "24/7 on-campus ashram support team",
-  "Yoga Alliance accredited RYT certification",
+  "YogaGarhi 100-Hour Certificate of Completion (Yoga Alliance registered school)",
   "Rejuvenating Ayurvedic Abhyanga massage",
   "Ganga Aarti ceremony at Parmarth Niketan",
   "Kunjapuri Himalayan sunrise meditation trek",
@@ -562,6 +569,18 @@ const quizQuestions = [
 
 export default function Course100HourRishikesh({ initialBatches, syllabusSlot }: { initialBatches?: CourseBatch[]; syllabusSlot?: React.ReactNode }) {
   const clientBatches = useUpcomingBatches(BATCHES_100_HOUR_RISHIKESH);
+  // "1st–12th of each month, March–December 2027" from the batch list (Quick Facts).
+  const quickFactsDates = useMemo(() => {
+    const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    const starts = clientBatches.filter((b) => b.startDate).map((b) => b.startDate!.split("-").map(Number));
+    if (starts.length === 0) return "";
+    const [fy, fm] = starts[0];
+    const [ly, lm] = starts[starts.length - 1];
+    const range = fy === ly
+      ? `${months[fm - 1]}–${months[lm - 1]} ${ly}`
+      : `${months[fm - 1]} ${fy} – ${months[lm - 1]} ${ly}`;
+    return starts.length === 1 ? `${months[fm - 1]} ${fy}` : `1st–12th of each month, ${range}`;
+  }, [clientBatches]);
   const upcomingDates = initialBatches && initialBatches.length > 0 ? initialBatches : clientBatches;
   const { toast } = useToast();
   const { setShowBookingDialog: openBookingDialog } = useBooking();
@@ -991,12 +1010,12 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
 
 
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight opacity-0 animate-fade-in text-primary-foreground/95 leading-tight mb-8" style={{ animationDelay: '1.2s', animationFillMode: 'forwards' }}>
-                100 Hour Yoga Teacher Training in Rishikesh, India
+                100 Hour Yoga Teacher Training in Rishikesh
               </h1>
 
               <div className="space-y-10 opacity-0 animate-fade-in mb-12" style={{ animationDelay: '1.4s', animationFillMode: 'forwards' }}>
                 <p className="text-2xl md:text-4xl font-medium max-w-5xl mx-auto leading-relaxed text-white">
-                  Perfect for anyone looking to start their Yoga journey in a systematic way or for wellness seekers aiming to cultivate a healthy and balanced lifestyle.
+                  Our 100 hour yoga teacher training in Rishikesh is for anyone who wants to start yoga in a structured way, and for wellness seekers who want a healthy, balanced lifestyle.
                 </p>
                 <p className="text-xl md:text-3xl font-light max-w-3xl mx-auto italic text-white/90">
                   Ancient Himalayan wisdom. Authentic yoga, lived & taught.
@@ -1025,7 +1044,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
               <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10">
                 <div className="text-center">
                   <p className="font-heading text-3xl md:text-4xl font-bold">Yoga Alliance</p>
-                  <p className="text-xs md:text-sm opacity-80">Certified School</p>
+                  <p className="text-xs md:text-sm opacity-80">Registered School</p>
                 </div>
                 <div className="w-px h-10 bg-primary-foreground/30 hidden sm:block" />
                 <div className="text-center">
@@ -1088,6 +1107,25 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
           <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
         </section>
 
+        {/* ===== QUICK FACTS ===== */}
+        <section aria-label="Quick facts" className="py-8 bg-background">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <p className="font-heading text-[20px] md:text-[22px] font-semibold text-foreground mb-4">Quick facts</p>
+            <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-base md:text-[17px] leading-[1.65] text-foreground">
+              <div className="flex gap-2"><dt className="font-semibold shrink-0">Training:</dt><dd>100 hours</dd></div>
+              <div className="flex gap-2"><dt className="font-semibold shrink-0">Duration:</dt><dd>12 days / 11 nights</dd></div>
+              <div className="flex gap-2"><dt className="font-semibold shrink-0">Location:</dt><dd>Tapovan, Rishikesh, near Lakshman Jhula and the Ganga</dd></div>
+              <div className="flex gap-2"><dt className="font-semibold shrink-0">Group size:</dt><dd>8–10 students per batch</dd></div>
+              {quickFactsDates && (
+                <div className="flex gap-2"><dt className="font-semibold shrink-0">Dates:</dt><dd>{quickFactsDates}</dd></div>
+              )}
+              <div className="flex gap-2"><dt className="font-semibold shrink-0">Level:</dt><dd>Beginner friendly, no prerequisites</dd></div>
+              <div className="flex gap-2 sm:col-span-2"><dt className="font-semibold shrink-0">Price:</dt><dd>€900, including your ashram room, three Sattvic meals a day and study materials. Reserve with a 20% deposit (€180).</dd></div>
+              <div className="flex gap-2 sm:col-span-2"><dt className="font-semibold shrink-0">Certificate:</dt><dd>{RISHIKESH_100_CERTIFICATE}, from a Yoga Alliance Registered Yoga School (RYS 200)</dd></div>
+            </dl>
+          </div>
+        </section>
+
         {/* ===== COURSE DETAILS BAR ===== */}
         <section className="py-8 bg-secondary/50 border-b border-border/50">
           <div className="container mx-auto px-4">
@@ -1122,7 +1160,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                   {/* Certification */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Certification</p>
-                    <p className="font-heading font-semibold text-foreground">YogaGarhi 100-Hour Yoga Foundation Certificate</p>
+                    <p className="font-heading font-semibold text-foreground">{RISHIKESH_100_CERTIFICATE}</p>
                   </div>
 
                   {/* Price */}
@@ -1200,10 +1238,10 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
         <TrustBadgesRow />
 
         {/* ===== WHY CHOOSE RISHIKESH ===== */}
-        <WhyRishikeshSection />
+        <WhyRishikeshSection enData={WHY_RISHIKESH_100_EN} />
 
         {/* ===== THE YOGAGARHI DIFFERENCE ===== */}
-        <YogaGarhiDifferenceSection />
+        <YogaGarhiDifferenceSection enData={DIFFERENCE_RISHIKESH_100_EN} />
 
         {/* ===== ICON HIGHLIGHTS ===== */}
         <section className="py-16 bg-background">
@@ -1241,21 +1279,20 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                 {/* YouTube Video - Shows here on mobile, hidden on desktop */}
                 <div className="relative w-full mb-6 lg:hidden">
                   <div className="aspect-video rounded-lg overflow-hidden shadow-card bg-muted">
-                    <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="100 Hour Yoga Teacher Training in Rishikesh" />
+                    <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="YogaGarhi yoga teacher training, filmed at our Bali school" />
                   </div>
+                  <p className="text-sm text-muted-foreground mt-2">Filmed at our Bali school: the same founder and teaching method as our Rishikesh course.</p>
                 </div>
 
                 <div className="space-y-6 text-muted-foreground leading-relaxed text-left mb-8">
                   {/* First 2 paragraphs - always visible */}
                   <p className="text-base sm:text-lg text-foreground/80 font-medium">
-                    Earn your YogaGarhi 100-Hour Yoga Foundation Certificate through Yogagarhi's
-                    100-Hour Yoga Teacher Training in Rishikesh and join a life-changing journey
-                    of yoga and self-realization.
+                    Earn the {RISHIKESH_100_CERTIFICATE} on our 100 hour yoga teacher
+                    training in Rishikesh. Join a life-changing journey of yoga and self-realization.
                   </p>
                   <p>
-                    Our professional course is made for both beginners and intermediate practitioners.
-                    This course covers all essential aspects of yoga, including asanas, pranayama,
-                    anatomy, and teaching methodology.
+                    The course is made for beginners and intermediate practitioners. It covers the
+                    essentials of yoga: asanas, pranayama, anatomy and teaching methodology.
                   </p>
                   <p>
                     The 100 hours cover the first half of our 200-hour syllabus, so when you are ready you can{" "}
@@ -1271,9 +1308,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                       }`}
                   >
                     <p className="pt-2">
-                      Become a part of this transformative once in a lifetime experience in the
-                      mesmerizing beauty of Rishikesh. This holistic program prepares you to become a
-                      professional yoga teacher having expertise, skills, and confidence.
+                      Be part of a once-in-a-lifetime experience in beautiful Rishikesh. The course builds the knowledge, skills and confidence to deepen your practice and take your first steps toward teaching.
                     </p>
                   </div>
 
@@ -1333,14 +1368,12 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                 <div className="space-y-6 text-muted-foreground leading-relaxed">
                   {/* First 2 paragraphs - always visible */}
                   <p>
-                    Earn your YogaGarhi 100-Hour Yoga Foundation Certificate through Yogagarhi's
-                    100-Hour Yoga Teacher Training IN RISHIKESH Rishikesh and join a life-changing journey
-                    of yoga and self-realization.
+                    Earn the {RISHIKESH_100_CERTIFICATE} on our 100 hour yoga teacher
+                    training in Rishikesh. Join a life-changing journey of yoga and self-realization.
                   </p>
                   <p>
-                    Our professional course is made for both beginners and intermediate practitioners.
-                    This course covers all essential aspects of yoga, including asanas, pranayama,
-                    anatomy, and teaching methodology.
+                    The course is made for beginners and intermediate practitioners. It covers the
+                    essentials of yoga: asanas, pranayama, anatomy and teaching methodology.
                   </p>
 
                   {/* Expandable content */}
@@ -1349,9 +1382,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
                       }`}
                   >
                     <p className="pt-6">
-                      Become a part of this transformative once in a lifetime experience in the
-                      mesmerizing beauty of Rishikesh. This holistic program prepares you to become a
-                      professional yoga teacher having expertise, skills, and confidence.
+                      Be part of a once-in-a-lifetime experience in beautiful Rishikesh. The course builds the knowledge, skills and confidence to deepen your practice and take your first steps toward teaching.
                     </p>
                   </div>
 
@@ -1404,8 +1435,9 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
               {/* Right Column - YouTube Video & Pre-YTTC Support (desktop only) */}
               <div className="relative w-full order-2 lg:order-1 hidden lg:block sticky top-24 self-start space-y-8">
                 <div className="aspect-video rounded-lg overflow-hidden shadow-card bg-muted">
-                  <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="100 Hour Yoga Teacher Training in Rishikesh" />
+                  <CourseVideoFacade youtubeVideoId="U1r2mQRmWXM" title="YogaGarhi yoga teacher training, filmed at our Bali school" />
                 </div>
+                <p className="text-sm text-muted-foreground -mt-6">Filmed at our Bali school: the same founder and teaching method as our Rishikesh course.</p>
 
                 {/* Desktop-only Pre-YTTC Section */}
                 <div className="p-8 rounded-3xl bg-primary/[0.07] border-2 border-primary/20 relative overflow-hidden group shadow-xl shadow-primary/5">
@@ -1474,6 +1506,57 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
           </div>
         </section>
 
+
+        {/* ===== WHO IT IS FOR · 100 VS 200 · CERTIFICATE ===== */}
+        <section className="py-16 bg-background" id="who-is-it-for">
+          <div className="container mx-auto px-4 max-w-4xl space-y-14 text-base md:text-[17px] leading-[1.7] text-muted-foreground">
+            <div>
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">Who Is the 100 Hour Yoga Teacher Training in Rishikesh For?</h2>
+              <p className="mb-4">The course is a good fit if you are:</p>
+              <ul className="space-y-2 list-disc pl-6">
+                <li><span className="text-foreground font-medium">A beginner</span> who wants a structured start in yoga. No certificate or special flexibility is needed.</li>
+                <li><span className="text-foreground font-medium">A regular practitioner</span> who wants to deepen your own practice.</li>
+                <li><span className="text-foreground font-medium">A wellness seeker or busy professional</span> who wants 12 days of ashram life in Rishikesh.</li>
+                <li><span className="text-foreground font-medium">A future teacher</span> who wants to start with the first half of the 200-hour syllabus.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">100 Hour vs 200 Hour Yoga Teacher Training</h2>
+              <p className="mb-6">The 100-hour course is the first half of our 200-hour course. Both run at our Tapovan ashram in small groups of 8–10 students.</p>
+              <div className="overflow-x-auto rounded-xl border border-border">
+                <table className="w-full text-left text-sm md:text-base">
+                  <thead className="bg-secondary/50 text-foreground">
+                    <tr>
+                      <th scope="col" className="p-3 md:p-4"></th>
+                      <th scope="col" className="p-3 md:p-4">100 Hour</th>
+                      <th scope="col" className="p-3 md:p-4">200 Hour</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-border">
+                    <tr><th scope="row" className="p-3 md:p-4 text-foreground">Duration</th><td className="p-3 md:p-4">12 days / 11 nights</td><td className="p-3 md:p-4">22 days / 21 nights</td></tr>
+                    <tr><th scope="row" className="p-3 md:p-4 text-foreground">Level</th><td className="p-3 md:p-4">Beginner friendly</td><td className="p-3 md:p-4">All levels (beginner to intermediate)</td></tr>
+                    <tr><th scope="row" className="p-3 md:p-4 text-foreground">Certificate</th><td className="p-3 md:p-4">{RISHIKESH_100_CERTIFICATE}</td><td className="p-3 md:p-4">200-hour certificate; you can register with Yoga Alliance as an RYT 200</td></tr>
+                    <tr><th scope="row" className="p-3 md:p-4 text-foreground">Best for</th><td className="p-3 md:p-4">A first step, or deepening your own practice</td><td className="p-3 md:p-4">Becoming a yoga teacher</td></tr>
+                    <tr><th scope="row" className="p-3 md:p-4 text-foreground">Price</th><td className="p-3 md:p-4">€900</td><td className="p-3 md:p-4">From €1,550 (shared) / €2,000 (private)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-6">
+                Your 100 hours can count toward the full course. When you are ready, join our{" "}
+                <Link href="/200-hour-yoga-teacher-training-in-rishikesh" className="text-primary font-semibold underline decoration-primary/40 underline-offset-2 hover:decoration-primary">200 hour yoga teacher training in Rishikesh</Link>.
+                {" "}Not sure which country to choose? Read our guide to{" "}
+                <Link href="/blogs/yoga-teacher-training-in-india" className="text-primary font-semibold underline decoration-primary/40 underline-offset-2 hover:decoration-primary">yoga teacher training in India</Link>.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">The Certificate You Receive</h2>
+              <p className="mb-3">You receive the {RISHIKESH_100_CERTIFICATE}. It is issued by YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200).</p>
+              <p>A 100-hour certificate on its own does not make you a Registered Yoga Teacher (RYT). Its hours can count toward our 200-hour training, which lets you register as an RYT 200.</p>
+            </div>
+          </div>
+        </section>
 
         {/* ===== WHAT YOU’LL CARRY HOME - UNIQUE COMPACT DESIGN ===== */}
         <section className="py-16 bg-muted/30 relative overflow-hidden">
@@ -1694,7 +1777,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
             {syllabusSlot}
 
             {/* Comprehensive Curriculum & Academic Modules */}
-            <RishikeshCourseStudyGuide />
+            <RishikeshCourseStudyGuide enData={STUDY_GUIDE_RISHIKESH_100_EN} />
 
             <div className="text-center mt-12">
               <Dialog open={showSyllabusDialog} onOpenChange={setShowSyllabusDialog}>
@@ -1916,7 +1999,7 @@ export default function Course100HourRishikesh({ initialBatches, syllabusSlot }:
 
             <div className="max-w-2xl mx-auto mb-12">
               <div className="relative aspect-video rounded-lg overflow-hidden bg-muted shadow-card">
-                <CourseVideoFacade youtubeVideoId="OGmWr_aC4WA" title="Student Testimonial" />
+                <CourseVideoFacade youtubeVideoId="OGmWr_aC4WA" title="Student review: 300 hour yoga teacher training in Bali" />
               </div>
             </div>
 
@@ -3116,8 +3199,14 @@ This is not a transactional relationship — it is a lifelong connection.`}
               Accommodation & Campus
             </h2>
             <p className="font-heading text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Accommodation and venue details will be shared soon.
+              You stay at our ashram in Tapovan, Rishikesh, a short walk from the Ganga and Lakshman Jhula.
             </p>
+            <ul className="mt-6 inline-flex flex-col items-start gap-2 text-left text-muted-foreground text-base md:text-lg">
+              <li>• Clean, comfortable ashram room with an attached private bathroom and 24/7 hot water</li>
+              <li>• Air conditioning / heating and a ceiling fan</li>
+              <li>• Free high-speed Wi-Fi and a 24/7 on-campus support team</li>
+              <li>• Three healthy organic vegetarian meals every day</li>
+            </ul>
           </div>
         </section>
 
@@ -3410,7 +3499,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
                         <p className="font-heading text-2xl font-bold text-foreground">
                           €900
                         </p>
-                        
+                        <p className="text-xs text-muted-foreground mt-1">Reserve your seat with a 20% deposit (€180)</p>
                       </div>
 
                       {/* CTA */}
@@ -4059,13 +4148,13 @@ This is not a transactional relationship — it is a lifelong connection.`}
         <HowToReachRishikeshSection />
 
         {/* ===== BEST TIME TO VISIT ===== */}
-        <BestTimeToVisitRishikeshSection />
+        <BestTimeToVisitRishikeshSection showBlogLink />
 
         {/* ===== FREQUENTLY ASKED QUESTIONS ===== */}
-        <RishikeshFAQSection courseHours="100" />
+        <RishikeshFAQSection courseHours="100" faqsOverride={RISHIKESH_FAQS_100_HOUR_EN} ssrAllAnswers />
 
         {/* ===== PROGRAM COMPARISON TABLE ===== */}
-        <CompareCoursesTable rishikeshEnPrices />
+        <CompareCoursesTable rishikeshEnPrices currentPath="/100-hour-yoga-teacher-training-in-rishikesh" />
 
         {/* ===== EXPLORE MORE COURSES ===== */}
         <ExploreMoreCoursesSection currentCourse="100-rishikesh" rishikeshEnPrices />

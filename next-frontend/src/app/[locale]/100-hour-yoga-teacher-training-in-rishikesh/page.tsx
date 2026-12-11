@@ -9,6 +9,7 @@ import CourseSyllabusDetails from "@/components/course200/CourseSyllabusDetails"
 import { courseData } from "@/constants/courses";
 import { BATCHES_100_HOUR_RISHIKESH, filterUpcomingBatches } from "@/constants/courseDates";
 import { RISHIKESH_FAQS_100_HOUR } from "@/constants/rishikeshCourseData";
+import { RISHIKESH_100_CERTIFICATE, RISHIKESH_FAQS_100_HOUR_EN } from "@/constants/rishikesh100EnCopy";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 
@@ -30,9 +31,9 @@ export async function generateMetadata({
     }
 
     if (locale === "en") {
-        const title = "100 Hour Yoga Teacher Training in Rishikesh | YogaGarhi";
+        const title = "100 Hour Yoga Teacher Training in Rishikesh 2027 | YogaGarhi";
         const description =
-            "Start your yoga journey with Yoga Alliance certified 100 hour yoga teacher training in Rishikesh. 12-day intensive, small group, Himalayan ashram. Apply today.";
+            "100 hour yoga teacher training in Rishikesh: 12 days in a Tapovan ashram, 8–10 students, from €900. Batches March–December 2027. Yoga Alliance registered school.";
         return {
             metadataBase: new URL("https://www.yogagarhi.com"),
             title: {
@@ -214,11 +215,12 @@ export default async function Page({
             ? "100 Hour Yoga Teacher Training in Rishikesh"
             : messages.course100Rishikesh?.metaTitle || tx("jsonld", "100 Hour Yoga Teacher Training in Rishikesh"),
         "description": isEn
-            ? course.welcomeText
+            ? "A 12-day, 100 hour yoga teacher training in Rishikesh for beginners and regular practitioners. It covers the first half of YogaGarhi's 200-hour syllabus: asana, pranayama, meditation, anatomy, philosophy and teaching methodology."
             : messages.course100Rishikesh?.metaDesc || tx("jsonld", course.welcomeText),
         "inLanguage": "en",
-        "educationalCredentialAwarded":
-            tx("jsonld", "Certificate of Completion – 100 Hour Yoga Teacher Training"),
+        "educationalCredentialAwarded": isEn
+            ? RISHIKESH_100_CERTIFICATE
+            : tx("jsonld", "Certificate of Completion – 100 Hour Yoga Teacher Training"),
         "provider": {
             "@type": "Organization",
             "name": "YogaGarhi",
@@ -246,14 +248,20 @@ export default async function Page({
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": RISHIKESH_FAQS_100_HOUR.map((faq) => ({
-            "@type": "Question",
-            "name": tx("jsonld", faq.question),
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": tx("jsonld", faq.answer)
-            }
-        }))
+        "mainEntity": isEn
+            ? RISHIKESH_FAQS_100_HOUR_EN.map((faq) => ({
+                "@type": "Question",
+                "name": faq.question,
+                "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
+            }))
+            : RISHIKESH_FAQS_100_HOUR.map((faq) => ({
+                "@type": "Question",
+                "name": tx("jsonld", faq.question),
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": tx("jsonld", faq.answer)
+                }
+            }))
     };
 
     /* =========================

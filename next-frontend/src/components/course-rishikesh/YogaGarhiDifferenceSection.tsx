@@ -1,13 +1,16 @@
 import React from "react";
+import type { DifferenceSectionData } from "@/constants/courseSectionsTranslations";
 import { Users, Sparkles, GraduationCap, BookOpen, RefreshCw, CheckCircle2 } from "lucide-react";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
 
 interface YogaGarhiDifferenceSectionProps {
   locale?: string;
+  /** English only: page-specific copy (e.g. the 100-hour page's simpler wording). */
+  enData?: DifferenceSectionData;
 }
 
-export default function YogaGarhiDifferenceSection({ locale }: YogaGarhiDifferenceSectionProps = {}) {
+export default function YogaGarhiDifferenceSection({ locale, enData }: YogaGarhiDifferenceSectionProps = {}) {
   let activeLocale = locale;
   try {
     const intlLoc = useLocale();
@@ -16,7 +19,7 @@ export default function YogaGarhiDifferenceSection({ locale }: YogaGarhiDifferen
 
   const isEn = !activeLocale || activeLocale === "en";
   const { YOGAGARHI_DIFFERENCE_RISHIKESH } = useLocaleRecords();
-  const data = (isEn ? null : YOGAGARHI_DIFFERENCE_RISHIKESH[activeLocale || "en"]) || YOGAGARHI_DIFFERENCE_RISHIKESH.en;
+  const data = (isEn ? enData : YOGAGARHI_DIFFERENCE_RISHIKESH[activeLocale || "en"]) || YOGAGARHI_DIFFERENCE_RISHIKESH.en;
 
   const icons = [Users, Sparkles, GraduationCap, BookOpen, RefreshCw];
 

@@ -1,4 +1,5 @@
 import React from "react";
+import type { StudyGuideData } from "@/constants/courseStudyGuidesTranslations";
 import { BookOpen, Brain, Activity, HeartHandshake, Compass, CheckCircle2, Clock } from "lucide-react";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
@@ -6,9 +7,11 @@ import { useIdText } from "#id-text";
 
 interface RishikeshCourseStudyGuideProps {
   locale?: string;
+  /** English only: page-specific copy (e.g. the 100-hour page's simpler wording). */
+  enData?: StudyGuideData;
 }
 
-export default function RishikeshCourseStudyGuide({ locale }: RishikeshCourseStudyGuideProps = {}) {
+export default function RishikeshCourseStudyGuide({ locale, enData }: RishikeshCourseStudyGuideProps = {}) {
   const tx = useIdText();
   let activeLocale = locale;
   try {
@@ -18,7 +21,7 @@ export default function RishikeshCourseStudyGuide({ locale }: RishikeshCourseStu
 
   const isEn = !activeLocale || activeLocale === "en";
   const { STUDY_GUIDE_RISHIKESH } = useLocaleRecords();
-  const data = (isEn ? null : STUDY_GUIDE_RISHIKESH[activeLocale || "en"]) || STUDY_GUIDE_RISHIKESH.en;
+  const data = (isEn ? enData : STUDY_GUIDE_RISHIKESH[activeLocale || "en"]) || STUDY_GUIDE_RISHIKESH.en;
 
   const icons = [Activity, Compass, Brain, BookOpen, HeartHandshake];
 

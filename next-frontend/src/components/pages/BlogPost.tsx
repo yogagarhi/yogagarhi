@@ -1641,7 +1641,7 @@ Compare programs with questions that show how learning really happens:
 | Is the school registered with Yoga Alliance? | Needed if you want the RYT 200 credential. |
 | What is included in the price? | Food, room, books, and transfers vary a lot. |
 
-**Intensive or part-time?** An intensive course lets you focus fully, often in places like Bali or India. Our [200 hour yoga teacher training in Bali](https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali) runs for 24 days and starts from $999. If you want to train in the birthplace of yoga, our [200-hour course in Rishikesh](https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh) starts from €1550. Not ready for 200 hours yet? A [100-hour foundation course in Bali](https://www.yogagarhi.com/100-hour-yoga-teacher-training-in-bali) is a good first step.
+**Intensive or part-time?** An intensive course lets you focus fully, often in places like Bali or India. Our [200 hour yoga teacher training in Bali](https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-bali) runs for 24 days and starts from $999. If you want to train in the birthplace of yoga, our [200-hour course in Rishikesh](https://www.yogagarhi.com/200-hour-yoga-teacher-training-in-rishikesh) starts from €1550. Not ready for 200 hours yet? A [100-hour foundation course in Bali](https://www.yogagarhi.com/100-hour-yoga-teacher-training-in-bali) or our [100 hour yoga TTC in Rishikesh](https://www.yogagarhi.com/100-hour-yoga-teacher-training-in-rishikesh) is a good first step.
 
 ![Serene traditional Balinese stone temple steps and lush tropical gardens at our yoga teacher training sanctuary in Bali](/images/blogs/peaceful-bali-yoga-training-sanctuary.jpg)
 
