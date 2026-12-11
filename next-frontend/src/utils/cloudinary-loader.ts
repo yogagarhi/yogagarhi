@@ -84,7 +84,7 @@ const OPTIMIZED_WIDTHS = [480, 828, 1200];
 const EXTRA_WIDTHS: Record<string, number[]> = { '/yogagarhi-logo-hd-preview.png': [192] };
 const widthsFor = (src: string): number[] => [...(EXTRA_WIDTHS[src] ?? []), ...OPTIMIZED_WIDTHS];
 const OPTIMIZED_LOCAL =
-  /^\/(?:images\/(?:blogs|sound-healing|teachers|stock)\/[^/?#]+|sachin-anatomy-projection\.jpg|sachin-ji-instructor\.jpg|quiz-trikonasana-[ab]\.jpg|yogagarhi-logo-hd-preview\.png)$/i;
+  /^\/(?:images\/(?:blogs|sound-healing|teachers|stock)\/[^/?#]+|sachin-anatomy-projection\.jpg|sachin-ji-instructor\.jpg|quiz-trikonasana-[ab]\.jpg|yogagarhi-logo-hd-preview\.png|yogagarhi-bali-yoga-students-balinese-dance\.jpg)$/i;
 
 /** Resized WebP variant for a /public image, or null when it has none. */
 export function optimizedLocalUrl(src: string, width: number): string | null {

@@ -754,8 +754,14 @@ export default function Course200Hour({
     const sameDays = parsed.every((d) => d.s.getUTCDate() === 1 && d.e.getUTCDate() === 24 && d.s.getUTCMonth() === d.e.getUTCMonth());
     const years = Array.from(new Set(parsed.map((d) => d.e.getUTCFullYear())));
     if (!sameDays || years.length !== 1) return upcomingDates.map((b) => b.date).join(", ");
-    const names = parsed.map((d) => months[d.s.getUTCMonth()]);
-    const list = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0];
+    const idx = parsed.map((d) => d.s.getUTCMonth());
+    const names = idx.map((m) => months[m]);
+    const consecutive = idx.every((m, i) => i === 0 || m === idx[i - 1] + 1);
+    const list = names.length === 1
+      ? names[0]
+      : consecutive
+        ? `${names[0]}–${names[names.length - 1]}`
+        : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
     return `${list} ${years[0]} (1st to 24th of each month)`;
   }, [upcomingDates]);
   const enPrice = (p: { sale: number; original: number }) => `$${(saleLive ? p.sale : p.original).toLocaleString("en-US")}`;
@@ -1807,6 +1813,7 @@ export default function Course200Hour({
                           .replace(/Jun/g, "Giu")
                           .replace(/Jul/g, "Lug")
                           .replace(/Aug/g, "Ago")
+                          .replace(/Sept/g, "Set")
                           .replace(/Sep/g, "Set")
                           .replace(/Oct/g, "Ott")
                           .replace(/Dec/g, "Dic")

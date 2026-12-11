@@ -29,6 +29,7 @@ const FILES = [
   "quiz-trikonasana-a.jpg",
   "quiz-trikonasana-b.jpg",
   "yogagarhi-logo-hd-preview.png",
+  "yogagarhi-bali-yoga-students-balinese-dance.jpg",
 ];
 const EXT = /\.(png|jpe?g|webp)$/i;
 const check = process.argv.includes("--check");

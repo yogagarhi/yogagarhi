@@ -23,6 +23,11 @@ export const bali200 = {
     { start: "2027-05-01", end: "2027-05-24", seatsLeft: 10 },
     { start: "2027-06-01", end: "2027-06-24", seatsLeft: 10 },
     { start: "2027-07-01", end: "2027-07-24", seatsLeft: 10 },
+    { start: "2027-08-01", end: "2027-08-24", seatsLeft: 10 },
+    { start: "2027-09-01", end: "2027-09-24", seatsLeft: 10 },
+    { start: "2027-10-01", end: "2027-10-24", seatsLeft: 10 },
+    { start: "2027-11-01", end: "2027-11-24", seatsLeft: 10 },
+    { start: "2027-12-01", end: "2027-12-24", seatsLeft: 10 },
   ],
 };
 

@@ -33,7 +33,9 @@ const apartSeatedTalk = getCloudinaryImage("seated-talk.png");
 const apartRiceFieldTrek = getCloudinaryImage("rice-field-trek.png");
 const apartPoolVilla = getCloudinaryImage("pool-villa.png");
 const apartYogaAllianceGraduates = getCloudinaryImage("yoga-alliance-graduates.png");
-const apartKecakDance = getCloudinaryImage("bali-dance.jpg");
+// Local photo in /public (the old /bali-dance.jpg did not exist and returned 404).
+const apartKecakDance = { src: "/yogagarhi-bali-yoga-students-balinese-dance.jpg", width: 1024, height: 768 };
+const BALINESE_DANCE_ALT_EN = "YogaGarhi yoga teacher training students celebrating with Balinese dancers at the ashram in Bali";
 const activityWaterfall = getCloudinaryImage("activity-waterfall-new.jpg");
 const postSupport1 = getCloudinaryImage("post-support-1.jpg");
 const postSupport2 = getCloudinaryImage("post-support-2.jpg");
@@ -784,6 +786,11 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
   const tx = idText(locale);
   const t = await getTranslations({ locale, namespace: "course200" });
   const tCommon = await getTranslations({ locale, namespace: "common" });
+  // Uses the translated alt once a locale has its own text; until then non-English pages keep the translated card title.
+  const balineseDanceAlt = (fallback: string) => {
+    const alt = t("balineseDanceImageAlt");
+    return locale === "en" || alt !== BALINESE_DANCE_ALT_EN ? alt : fallback;
+  };
   let localizedExcursions = excursions;
   try {
     const list = t.raw("excursionsList");
@@ -915,7 +922,7 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
                       <div className="relative aspect-square max-w-[280px] mx-auto overflow-hidden rounded-[2.5rem] shadow-card group-hover:shadow-elevated transition-shadow duration-500">
                         <Image
                           src={excursion.image}
-                          alt={excursion.title}
+                          alt={excursion.image === apartKecakDance ? balineseDanceAlt(excursion.title) : excursion.title}
                           fill sizes="(max-width: 640px) 100vw, 280px"
                           className="object-cover transition-transform duration-700 group-hover:scale-110"
                         />
