@@ -66,7 +66,7 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
       title: "300 Hour Yoga Teacher Training in Rishikesh",
       location: "Tapovan, Rishikesh, India",
       duration: "28 Days (27 Nights)",
-      price: "$1,099",
+      price: "€1,800",
       certification: "300-Hour Certificate",
       image: warriorSequence,
       href: "/300-hour-yoga-teacher-training-in-rishikesh",

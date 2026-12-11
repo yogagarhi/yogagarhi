@@ -1183,7 +1183,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                         
                         <div className="relative group">
                           <span className="font-heading text-4xl md:text-5xl font-extrabold text-primary drop-shadow-[0_0_15px_rgba(255,140,0,0.3)] animate-pulse inline-block">
-                            $1,099
+                            €1,800
                           </span>
                           <div className="absolute -inset-1 bg-primary/20 blur-lg rounded-full opacity-0 group-hover:opacity-100 transition-opacity -z-10" />
                         </div>
@@ -2175,29 +2175,11 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                         Course Duration: 27 Nights / 28 Days
                       </p>
 
-                      {/* Tuition Fees */}
-                      <div className="text-center p-4 bg-secondary/30 rounded-lg">
-                        <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">Tuition Fees</p>
-                        <p className="font-heading text-2xl font-bold text-foreground">
-                          $1,099
-                        </p>
-                        
-                      </div>
-
                       {/* Shared Room */}
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
                         <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">Shared Room</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
-                          $1,399
-                        </p>
-                        
-                      </div>
-
-                      {/* Double Sharing */}
-                      <div className="text-center p-4 bg-secondary/30 rounded-lg">
-                        <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">Double Sharing</p>
-                        <p className="font-heading text-2xl font-bold text-foreground">
-                          $1,699
+                          €1,800
                         </p>
                         
                       </div>
@@ -2206,7 +2188,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                       <div className="text-center p-4 bg-secondary/30 rounded-lg">
                         <p className="text-xs text-muted-foreground uppercase tracking-wider mb-2">Private Room</p>
                         <p className="font-heading text-2xl font-bold text-foreground">
-                          $1,999
+                          €2,800
                         </p>
                         
                       </div>
@@ -3057,7 +3039,7 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
                 </div>
                 <div className="flex flex-wrap gap-3">
                   {[
-                    "$250 deposit is non-refundable",
+                    "20% deposit (€360 shared / €560 private) is non-refundable",
                     "Deposit transferable within 12 months (emergencies)",
                     "Balance refundable 30+ days before start",
                     "No refund after the course begins",

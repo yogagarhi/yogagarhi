@@ -608,7 +608,7 @@ export interface CoursePageTemplateProps {
     datesCard?: {
       tuition?: CoursePricingTier;
       triple: CoursePricingTier;
-      double: CoursePricingTier;
+      double?: CoursePricingTier;
       private: CoursePricingTier;
     };
   };

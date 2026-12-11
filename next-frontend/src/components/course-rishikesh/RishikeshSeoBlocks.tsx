@@ -28,7 +28,7 @@ const FACTS: Record<Hours, { label: string; value: React.ReactNode }[]> = {
     },
     {
       label: "Price",
-      value: "From $1,099 (tuition only) · $1,399 shared room · $1,699 double sharing · $1,999 private room",
+      value: "€1,800 shared room · €2,800 private room",
     },
     {
       label: "Included",
@@ -36,7 +36,7 @@ const FACTS: Record<Hours, { label: string; value: React.ReactNode }[]> = {
         "Room in Tapovan with attached bathroom, three sattvic vegetarian meals daily, manuals and study material, Ganga Aarti, Kunjapuri sunrise trek and Vashistha Cave excursions, Ayurvedic massage, airport pickup assistance from Dehradun (DED)",
     },
     { label: "Prerequisite", value: "A completed 200 hour yoga teacher training" },
-    { label: "Booking", value: "Reserve your seat with a $250 deposit; the balance is due 30 days before the course starts" },
+    { label: "Booking", value: "Reserve your seat with a 20% deposit (€360 shared room / €560 private room); the balance is due 30 days before the course starts" },
   ],
   "200": [
     { label: "Hours & length", value: "200 hours, 22 days / 21 nights, residential" },

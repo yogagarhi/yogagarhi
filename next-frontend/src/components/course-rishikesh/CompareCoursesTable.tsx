@@ -216,7 +216,7 @@ export default function CompareCoursesTable({ locale, rishikeshEnPrices }: Compa
                 {ui.masterLevel}
               </span>
               <h3 className="font-heading text-2xl font-bold text-foreground mb-2">{tx("course", "300-Hour YTT")}</h3>
-              <p className="text-primary font-bold text-lg mb-4">{ui.from} $1,099</p>
+              <p className="text-primary font-bold text-lg mb-4">{ui.from} €1,800</p>
               <ul className="space-y-2 text-sm text-muted-foreground mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />

@@ -5,7 +5,6 @@ import { Metadata } from "next";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import Course300HourRishikesh from "@/components/pages/Course300HourRishikesh";
 import CourseSyllabusDetails from "@/components/course200/CourseSyllabusDetails";
-import { courseData } from "@/constants/courses";
 import { BATCHES_300_HOUR_RISHIKESH, filterUpcomingBatches } from "@/constants/courseDates";
 import { RISHIKESH_FAQS_300_HOUR, RISHIKESH_FAQS_300_HOUR_EN } from "@/constants/rishikeshCourseData";
 import { COURSE_300_HOUR_RISHIKESH_PRICING } from "@/constants/pricing";
@@ -13,7 +12,7 @@ import { COURSE_300_HOUR_RISHIKESH_PRICING } from "@/constants/pricing";
 // English (no-prefix) page only. Facts: pricing.ts, courseDates.ts, rishikeshCourseData.ts.
 const EN_TITLE = "300 Hour Yoga Teacher Training in Rishikesh 2027 | RYT 500";
 const EN_DESCRIPTION =
-    "300 hour yoga teacher training in Rishikesh, India by a Yoga Alliance RYS 300 school, your path to RYT 500. 28 days, Mar–Dec 2027 batches, from $1,099.";
+    "300 hour yoga teacher training in Rishikesh, India by a Yoga Alliance RYS 300 school, your path to RYT 500. 28 days, Mar–Dec 2027 batches, from €1,800.";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 
@@ -185,7 +184,6 @@ export default async function Page({
     };
 
     const upcomingBatches = filterUpcomingBatches(BATCHES_300_HOUR_RISHIKESH);
-    const course = courseData["300-hour-rishikesh"];
     const isEn = locale === "en";
     const pageUrl = isEn
         ? "https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-rishikesh"
@@ -234,23 +232,21 @@ export default async function Page({
         ...(courseInstances.length > 0 ? { "hasCourseInstance": courseInstances } : {}),
         "offers": isEn
             ? [
-                  { name: "Tuition only", tier: COURSE_300_HOUR_RISHIKESH_PRICING.shared },
-                  { name: "Shared room", tier: COURSE_300_HOUR_RISHIKESH_PRICING.triple },
-                  { name: "Double sharing", tier: COURSE_300_HOUR_RISHIKESH_PRICING.deluxe },
-                  { name: "Private room", tier: COURSE_300_HOUR_RISHIKESH_PRICING.vip },
+                  { name: "Shared room", tier: COURSE_300_HOUR_RISHIKESH_PRICING.shared },
+                  { name: "Private room", tier: COURSE_300_HOUR_RISHIKESH_PRICING.private },
               ].map(({ name, tier }) => ({
                   "@type": "Offer",
                   "name": name,
                   "category": "Paid",
                   "price": String(tier.numericPrice),
-                  "priceCurrency": "USD",
+                  "priceCurrency": "EUR",
                   "availability": "https://schema.org/PreOrder",
                   "url": pageUrl
               }))
             : {
                   "@type": "Offer",
-                  "price": course.price.replace("$", ""),
-                  "priceCurrency": "USD",
+                  "price": String(COURSE_300_HOUR_RISHIKESH_PRICING.shared.numericPrice),
+                  "priceCurrency": "EUR",
                   "availability": "https://schema.org/PreOrder",
                   "url": pageUrl
               },

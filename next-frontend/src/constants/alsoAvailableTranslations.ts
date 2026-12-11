@@ -48,7 +48,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "300 Hour Yoga Teacher Training in Rishikesh",
         "duration": "28 Days (27 Nights)",
-        "price": "$1,099",
+        "price": "€1,800",
         "certification": "300-Hour Certificate",
         "description": "Advanced 300-hour master training with Himalayan lineage masters. 300-Hour Certificate of Completion from YogaGarhi."
       }
@@ -82,7 +82,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "300-Stunden Yogalehrerausbildung in Rishikesh",
         "duration": "28 Tage (27 Nächte)",
-        "price": "$1.099",
+        "price": "€1,800",
         "certification": "300-Stunden-Zertifikat",
         "description": "Fortgeschrittene 300-Stunden-Ausbildung mit erfahrenen Himalaya-Meistern zur Erlangung des Yoga Alliance RYT 500."
       }
@@ -116,7 +116,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "Formation Supérieure de Yoga 300 Heures à Rishikesh",
         "duration": "28 Jours (27 Nuits)",
-        "price": "$1 099",
+        "price": "€1,800",
         "certification": "Vers le RYT 500",
         "description": "Formation avancée de niveau maître avec des maîtres himalayens vers le statut Yoga Alliance RYT 500."
       }
@@ -150,7 +150,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "Formación Avanzada de Yoga 300 Horas en Rishikesh",
         "duration": "28 Días (27 Noches)",
-        "price": "$1.099",
+        "price": "€1,800",
         "certification": "Hacia RYT 500",
         "description": "Formación superior de 300 horas con maestros tradicionales del Himalaya para alcanzar el nivel Yoga Alliance RYT 500."
       }
@@ -184,7 +184,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "300時間ヨガ指導者養成コース（リシケシ）",
         "duration": "28日間（27泊）",
-        "price": "$1,099",
+        "price": "€1,800",
         "certification": "RYT 500 取得コース",
         "description": "ヒマラヤ伝統のマスターから直伝で学ぶ300時間上級コース。全米ヨガアライアンス最高峰RYT 500へ。"
       }
@@ -218,7 +218,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "리시케시 300시간 요가 지도자 과정",
         "duration": "28일 (27박)",
-        "price": "$1,099",
+        "price": "€1,800",
         "certification": "RYT 500 취득 과정",
         "description": "히말라야 정통 스승들과 함께하는 심화 300시간 마스터 과정. 요가 얼라이언스 최고 등급 RYT 500 취득."
       }
@@ -252,7 +252,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "瑞诗凯诗300小时进阶瑜伽导师培训",
         "duration": "28天（27晚）",
-        "price": "$1,099",
+        "price": "€1,800",
         "certification": "通往 RYT 500 阶梯",
         "description": "跟随喜马拉雅传统大师进修的高阶300小时大师课，迈向全美瑜伽联盟RYT 500最高认证。"
       }
@@ -286,7 +286,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "300-часовой продвинутый курс йоги в Ришикеше",
         "duration": "28 дней (27 ночей)",
-        "price": "$1 099",
+        "price": "€1,800",
         "certification": "Путь к RYT 500",
         "description": "Продвинутый мастер-курс с гималайскими учителями для получения наивысшего статуса Yoga Alliance RYT 500."
       }
@@ -320,7 +320,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "Corso Superiore di Yoga 300 Ore a Rishikesh",
         "duration": "28 Giorni (27 Notti)",
-        "price": "$1.099",
+        "price": "€1,800",
         "certification": "Verso RYT 500",
         "description": "Corso avanzato di 300 ore con maestri himalayani per raggiungere la certificazione Yoga Alliance RYT 500."
       }
@@ -354,7 +354,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "300-Uurs Yogadocentenopleiding in Rishikesh",
         "duration": "28 Dagen (27 Nachten)",
-        "price": "$1.099",
+        "price": "€1,800",
         "certification": "Traject naar RYT 500",
         "description": "Geavanceerde 300-uurs masteropleiding met traditionele Himalaya-meesters. Directe weg naar Yoga Alliance RYT 500."
       }
@@ -388,7 +388,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
         "id": "300-rishikesh",
         "title": "Pelatihan Guru Yoga 300 Jam di Rishikesh",
         "duration": "28 Hari (27 Malam)",
-        "price": "$1.099",
+        "price": "€1,800",
         "certification": "Jalur Menuju RYT 500",
         "description": "Pelatihan tingkat lanjut 300 jam bersama para master garis keturunan Himalaya menuju status bergengsi Yoga Alliance RYT 500."
       }

@@ -128,7 +128,7 @@ export const RISHIKESH_FAQS_100_HOUR: FAQItem[] = [
 export const RISHIKESH_FAQS_300_HOUR: FAQItem[] = [
   {
     question: "What is the cost of 300-Hour Yoga Teacher Training in Rishikesh?",
-    answer: "The 300-Hour Advanced Yoga Teacher Training in Rishikesh starts from $1,099 for tuition-only, $1,399 for a shared quad room, $1,699 for a twin double room, and $1,999 for a private room with private en-suite bath. All packages include your 28-day ashram stay in Tapovan, 3 daily organic Sattvic meals, advanced manuals, Yoga Alliance RYT 500 pathway certification, and excursions."
+    answer: "The 300-Hour Advanced Yoga Teacher Training in Rishikesh costs €1,800 for a shared room and €2,800 for a private room with private en-suite bath. All packages include your 28-day ashram stay in Tapovan, 3 daily organic Sattvic meals, advanced manuals, Yoga Alliance RYT 500 pathway certification, and excursions."
   },
   {
     question: "Do I need to complete a 200-Hour YTT before joining the 300-Hour course?",
@@ -152,11 +152,11 @@ export const RISHIKESH_FAQS_300_HOUR: FAQItem[] = [
   },
   {
     question: "Can I pay in installments?",
-    answer: "Yes, you can reserve your seat with a $250 deposit. The remaining balance is due at least 30 days before your course starts."
+    answer: "Yes, you can reserve your seat with a 20% deposit: €360 for a shared room or €560 for a private room. The remaining balance is due at least 30 days before your course starts."
   },
   {
     question: "What is the refund and rescheduling policy?",
-    answer: "Your $250 deposit is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
+    answer: "Your 20% deposit (€360 for a shared room, €560 for a private room) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
   },
   {
     question: "What is the best time of year to take the 300-Hour training?",
@@ -212,7 +212,7 @@ export const RISHIKESH_FAQS_200_HOUR_EN: FAQItem[] = [
 ];
 
 export const RISHIKESH_FAQS_300_HOUR_EN: FAQItem[] = [
-  { question: "How much does the 300 hour yoga teacher training in Rishikesh cost?", answer: "The 300 hour yoga teacher training in Rishikesh starts from $1,099 for tuition only; with accommodation it is $1,399 (shared room), $1,699 (double sharing) or $1,999 (private room with attached bathroom). Room packages include your 28-day stay in our Tapovan ashram and three sattvic meals a day. You can reserve your seat with a $250 deposit; the balance is due at least 30 days before the course starts." },
+  { question: "How much does the 300 hour yoga teacher training in Rishikesh cost?", answer: "The 300 hour yoga teacher training in Rishikesh costs €1,800 in a shared room or €2,800 in a private room with attached bathroom. Both packages include your 28-day stay in our Tapovan ashram and three sattvic meals a day. You can reserve your seat with a 20% deposit (€360 shared room / €560 private room); the balance is due at least 30 days before the course starts." },
   { question: "How long is the course and what are the 2027 dates?", answer: "The course runs for 28 days / 27 nights, and a new batch starts on the 1st of every month from March to December 2027. The 2027 batches are 1–28 March, 1–28 April, 1–28 May, 1–28 June, 1–28 July, 1–28 August, 1–28 September, 1–28 October, 1–28 November and 1–28 December. Our Rishikesh campus opens with the March 2027 batch." },
   { question: "Is YogaGarhi registered with Yoga Alliance? Will I become RYT 500?", answer: "Yes, YogaGarhi is a Yoga Alliance Registered Yoga School (RYS 200 and RYS 300), so this course can take you to RYT 500. When you combine your 200 hour certificate from a Yoga Alliance registered school with our 300 hour training (200 + 300 = 500 hours), you can register with Yoga Alliance as an RYT 500." },
   { question: "Do I need a 200 hour certificate first?", answer: "Yes, you need a completed 200 hour yoga teacher training before joining the 300 hour course. It should be from a Yoga Alliance registered school (or an equivalent registered school), and you will be asked for a copy of your certificate when you enrol. If you haven't done it yet, start with our 200 hour yoga teacher training in Rishikesh." },
@@ -335,7 +335,7 @@ export const COMPARE_COURSES_DATA = [
     feature: "Starting Price",
     c100: "€900",
     c200: "€1,550 (Shared) / €2,000 (Private)",
-    c300: "$1,099 (Tuition) / $1,399 (Room)"
+    c300: "€1,800 (Shared) / €2,800 (Private)"
   },
   {
     feature: "Course Page",

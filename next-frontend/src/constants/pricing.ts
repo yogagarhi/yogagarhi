@@ -39,41 +39,29 @@ export const PRICING_200_HOUR_TIERS = {
 
 // 300 Hour Yoga Teacher Training Rishikesh Pricing
 export const COURSE_300_HOUR_RISHIKESH_PRICING = {
+  // Two room options only (Tuition only and Double sharing were removed).
+  // Deposit = 20% of the chosen option.
   shared: {
-    originalPrice: "$1,099",
-    price: "$1,099",
-    savings: 0,
-    roomType: "Tuition Only",
-    numericPrice: 1099
-  },
-  triple: {
-    originalPrice: "$1,399",
-    price: "$1,399",
+    originalPrice: "€1,800",
+    price: "€1,800",
     savings: 0,
     roomType: "Shared Room",
-    numericPrice: 1399
+    numericPrice: 1800,
+    deposit: "€360"
   },
-  deluxe: {
-    originalPrice: "$1,699",
-    price: "$1,699",
-    savings: 0,
-    roomType: "Double Sharing",
-    numericPrice: 1699
-  },
-  vip: {
-    originalPrice: "$1,999",
-    price: "$1,999",
+  private: {
+    originalPrice: "€2,800",
+    price: "€2,800",
     savings: 0,
     roomType: "Private Room",
-    numericPrice: 1999
+    numericPrice: 2800,
+    deposit: "€560"
   }
 };
 
 export const PRICING_300_HOUR_RISHIKESH_TIERS = {
-  tuition: COURSE_300_HOUR_RISHIKESH_PRICING.shared,
-  triple: COURSE_300_HOUR_RISHIKESH_PRICING.triple,
-  double: COURSE_300_HOUR_RISHIKESH_PRICING.deluxe,
-  private: COURSE_300_HOUR_RISHIKESH_PRICING.vip,
+  shared: COURSE_300_HOUR_RISHIKESH_PRICING.shared,
+  private: COURSE_300_HOUR_RISHIKESH_PRICING.private,
 };
 
 // 100 Hour Yoga Teacher Training Varkala Pricing (12 days)

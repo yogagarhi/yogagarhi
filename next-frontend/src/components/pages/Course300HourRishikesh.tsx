@@ -28,43 +28,14 @@ export default async function Course300HourRishikesh({
       initialBatches={initialBatches}
       syllabusSlot={syllabusSlot}
       pricingConfig={{
-        heroStartingPrice: {
-          originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.shared.originalPrice,
-          price: COURSE_300_HOUR_RISHIKESH_PRICING.shared.price
-        },
-        tuition: {
-          originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.shared.originalPrice,
-          price: COURSE_300_HOUR_RISHIKESH_PRICING.shared.price
-        },
-        triple: {
-          originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.triple.originalPrice,
-          price: COURSE_300_HOUR_RISHIKESH_PRICING.triple.price
-        },
-        double: {
-          originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.deluxe.originalPrice,
-          price: COURSE_300_HOUR_RISHIKESH_PRICING.deluxe.price
-        },
-        private: {
-          originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.vip.originalPrice,
-          price: COURSE_300_HOUR_RISHIKESH_PRICING.vip.price
-        },
+        heroStartingPrice: { originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.shared.originalPrice, price: COURSE_300_HOUR_RISHIKESH_PRICING.shared.price },
+        // Room cards are not shown on Rishikesh pages; only shared and private exist.
+        triple: { originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.shared.originalPrice, price: COURSE_300_HOUR_RISHIKESH_PRICING.shared.price },
+        double: { originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.shared.originalPrice, price: COURSE_300_HOUR_RISHIKESH_PRICING.shared.price },
+        private: { originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.private.originalPrice, price: COURSE_300_HOUR_RISHIKESH_PRICING.private.price },
         datesCard: {
-          tuition: {
-            originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.shared.originalPrice,
-            price: COURSE_300_HOUR_RISHIKESH_PRICING.shared.price
-          },
-          triple: {
-            originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.triple.originalPrice,
-            price: COURSE_300_HOUR_RISHIKESH_PRICING.triple.price
-          },
-          double: {
-            originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.deluxe.originalPrice,
-            price: COURSE_300_HOUR_RISHIKESH_PRICING.deluxe.price
-          },
-          private: {
-            originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.vip.originalPrice,
-            price: COURSE_300_HOUR_RISHIKESH_PRICING.vip.price
-          },
+          triple: { originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.shared.originalPrice, price: COURSE_300_HOUR_RISHIKESH_PRICING.shared.price },
+          private: { originalPrice: COURSE_300_HOUR_RISHIKESH_PRICING.private.originalPrice, price: COURSE_300_HOUR_RISHIKESH_PRICING.private.price },
         }
       }}
     />
