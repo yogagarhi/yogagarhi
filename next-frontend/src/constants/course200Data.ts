@@ -88,50 +88,50 @@ export interface FAQItem {
 export const COURSE_200_FAQS: FAQItem[] = [
   {
     "question": "Is this 200-Hour Yoga Teacher Training suitable for beginners?",
-    "answer": "Yes, this course is great for beginners. We build your practice step by step from basic postures to intermediate flows. You also get free access to our online preparation course to build strength and flexibility before you fly to Bali. New to teaching? Start with our step-by-step guide on how to become a yoga instructor."
+    "answer": "Yes, this course is a great fit for beginners. We build your practice step by step, from basic postures to intermediate flows. Before you fly to Bali, you also get free access to our online preparation course. It helps you build strength and flexibility. New to teaching? Start with our step-by-step guide on how to become a yoga instructor."
   },
   {
     "question": "What styles of yoga are taught in this 200-Hour TTC?",
-    "answer": "You will study traditional Himalayan yoga across several styles. These include Classical Hatha, energetic Vinyasa Flow, the Ashtanga Primary Series, and Iyengar alignment with props."
+    "answer": "You learn four styles of traditional Himalayan yoga. They are Classical Hatha, energetic Vinyasa Flow, the Ashtanga Primary Series, and Iyengar alignment with props."
   },
   {
     "question": "What is the daily schedule during the training?",
-    "answer": "A typical training day at YogaGarhi follows our verified daily schedule:\n• 6:00 AM – Wake Up & Morning Cleansing\n• 6:30 AM – Pranayama & Meditation\n• 7:30 AM – Hatha & Vinyasa\n• 9:00 AM – Breakfast\n• 10:00 AM – Yoga Philosophy\n• 12:00 PM – Lunch & Rest\n• 3:00 PM – Applied Anatomy & Bio Mechanics\n• 4:30 PM – Alignment, Adjustments & Teaching Methodology\n• 6:00 PM – Ashtanga & Iyengar with Yoga Therapy\n• 7:30 PM – Dinner\n• 9:00 PM – Self-Study / Lights Off"
+    "answer": "A typical training day runs from 6:00 AM to 9:00 PM:\n• 6:00 AM – Wake Up & Morning Cleansing\n• 6:30 AM – Pranayama & Meditation\n• 7:30 AM – Hatha & Vinyasa\n• 9:00 AM – Breakfast\n• 10:00 AM – Yoga Philosophy\n• 12:00 PM – Lunch & Rest\n• 3:00 PM – Applied Anatomy & Bio Mechanics\n• 4:30 PM – Alignment, Adjustments & Teaching Methodology\n• 6:00 PM – Ashtanga & Iyengar with Yoga Therapy\n• 7:30 PM – Dinner\n• 9:00 PM – Self-Study / Lights Off"
   },
   {
     "question": "What is the batch size at YogaGarhi Bali?",
-    "answer": "We keep our groups small with only 8 to 10 students per batch. This small class size ensures you get personal care, hands-on posture adjustments, and direct feedback from your lead teachers."
+    "answer": "Each batch has only 8 to 10 students. Small groups mean you get personal care, hands-on posture adjustments and direct feedback from your lead teachers."
   },
   {
     "question": "What certification will I receive, and is it globally recognized?",
-    "answer": "Upon completing all contact hours and passing practical assessments, you receive a 200-Hour Certificate of Completion from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200). Graduates are eligible to register with Yoga Alliance as RYT 200, qualifying you to teach yoga professionally worldwide."
+    "answer": "Yes, you receive a certificate that is recognized worldwide. When you complete all contact hours and pass the practical assessments, you get a 200-Hour Certificate of Completion from YogaGarhi. YogaGarhi is a Yoga Alliance Registered Yoga School (RYS 200). As a graduate, you can register with Yoga Alliance as RYT 200 and teach yoga professionally around the world."
   },
   {
     "question": "What room accommodation options and prices are available?",
-    "answer": "We offer four clear package options. Tuition-Only is regular $1,299 USD (early-bird $999 USD), with meals and room arranged off-campus on your own. For residential stays, choose Triple Sharing (regular $2,050 USD, early-bird $1,750 USD), Double Sharing (regular $2,199 USD, early-bird $1,899 USD), or Private Room (regular $2,799 USD, early-bird $2,499 USD). All residential room packages include 23 nights accommodation and 3 daily meals."
+    "answer": "There are four packages, from $999 USD for tuition only to $2,499 USD for a private room (early-bird prices).\n• Tuition Only: $999 USD early-bird (regular $1,299 USD). You arrange your own room and meals off-campus.\n• Triple Sharing: $1,750 USD early-bird (regular $2,050 USD)\n• Double Sharing: $1,899 USD early-bird (regular $2,199 USD)\n• Private Room: $2,499 USD early-bird (regular $2,799 USD)\nAll residential room packages include 23 nights of accommodation and 3 meals a day."
   },
   {
     "question": "What is included in the course fee?",
-    "answer": "For residential packages, the fee includes everything you need for your stay:\n• 23 nights accommodation (with attached bathroom, hot water, AC or fan, Wi-Fi, and daily cleaning)\n• 3 healthy vegetarian meals daily, plus herbal teas and drinking water\n• Official study manuals and notebooks\n• Yoga mats and props for practice\n• Airport pickup from DPS\n• Cultural excursions (rice field trek, Balinese dance show, and sacred water temple visits)\n• A Balinese massage\n• Pre-TTC online preparation\n• Special workshops in Arm Balance and Ayurveda\n• YogaGarhi 35+ creative sequencing book\n• Certificate of Completion from YogaGarhi (RYS 200), eligible to register with Yoga Alliance as RYT 200\n• Lifetime course repetition privileges\nFor the Tuition-Only package ($999 USD), accommodation and meals are not included."
+    "answer": "Residential packages include the full training, your room, 3 meals a day and many extras:\n• 23 nights accommodation (with attached bathroom, hot water, AC or fan, Wi-Fi, and daily cleaning)\n• 3 healthy vegetarian meals daily, plus herbal teas and drinking water\n• Official study manuals and notebooks\n• Yoga mats and props for practice\n• Airport pickup from DPS\n• Cultural excursions (rice field trek, Balinese dance show, and sacred water temple visits)\n• A Balinese massage\n• Pre-TTC online preparation\n• Special workshops in Arm Balance and Ayurveda\n• YogaGarhi 35+ creative sequencing book\n• Certificate of Completion from YogaGarhi (RYS 200), eligible to register with Yoga Alliance as RYT 200\n• Lifetime course repetition privileges\nThe Tuition-Only package ($999 USD) does not include accommodation or meals."
   },
   {
     "question": "What is the refund and cancellation policy?",
-    "answer": "Your 20% deposit ($200–$500, depending on your package) is non-refundable. If you must cancel because of an emergency, you can move it to a future batch within 12 months. The rest of the fee is due 30 days before the course starts. If you cancel 30 or more days before the start, we refund the full balance you paid; bank fees are deducted. If you cancel later, the balance becomes credit for any course within 12 months. There are no refunds after the course begins. If YogaGarhi cancels a batch, you can choose a full refund of everything you paid or move to another batch at no extra cost."
+    "answer": "Your deposit is non-refundable, but the rest of your fee can be refunded or kept as credit, depending on when you cancel.\n• Deposit: 20% of your package ($200–$500). It is non-refundable. In an emergency, you can move it to a future batch within 12 months.\n• Balance: due 30 days before the course starts.\n• Cancel 30 or more days before the start: we refund the full balance you paid, minus bank fees.\n• Cancel later: the balance becomes credit for any course within 12 months.\n• After the course begins: there are no refunds.\n• If YogaGarhi cancels a batch: you choose a full refund of everything you paid, or a move to another batch at no extra cost."
   },
   {
     "question": "What kind of food is served during the training?",
-    "answer": "We serve three fresh, delicious vegetarian and vegan meals each day. Our kitchen uses local organic produce and follows Ayurvedic principles. Every meal is wholesome, balanced, and easy to digest to keep your energy high."
+    "answer": "We serve three fresh vegetarian and vegan meals every day. Our kitchen uses local organic produce and follows Ayurvedic principles. Every meal is wholesome, balanced and easy to digest, so your energy stays high."
   },
   {
     "question": "How do I get to the ashram from Bali airport?",
-    "answer": "Fly into Ngurah Rai International Airport (DPS) in Denpasar. From the airport it is around 1.5 to 2 hours by car to Gianyar. Airport pickup from DPS is included for residential packages; tuition-only students can arrange a transfer or book an airport taxi directly."
+    "answer": "Fly into Ngurah Rai International Airport (DPS) in Denpasar, then drive about 1.5 to 2 hours to Gianyar. Airport pickup from DPS is included in residential packages. Tuition-only students can arrange a transfer or book an airport taxi directly."
   },
   {
     "question": "What is the best month for yoga teacher training in Bali?",
-    "answer": "April to October offers the driest weather and mild humidity, ideal for outdoor practice and coastal excursions. November to March brings warmer afternoons and short tropical showers, quieter beaches and lush greenery."
+    "answer": "April to October is best if you want dry weather. These months have mild humidity, which is ideal for outdoor practice and coastal excursions. November to March brings warmer afternoons and short tropical showers. It also has quieter beaches and lush greenery."
   },
   {
     "question": "Do I need a visa for Bali?",
-    "answer": "Most nationalities can get an Indonesian e-VOA (Electronic Visa on Arrival) or visa on arrival for 30 days, which covers our 24-day course. Always check your passport's current entry rules with official Indonesian immigration before travelling."
+    "answer": "Most nationalities can get a 30-day visa on arrival, which covers our 24-day course. You can get it as an Indonesian e-VOA (Electronic Visa on Arrival) or as a visa on arrival. Always check your passport's current entry rules with official Indonesian immigration before you travel."
   }
 ];

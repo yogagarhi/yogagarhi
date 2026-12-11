@@ -19,6 +19,15 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 
+/* English-only, easier-to-read copy of the two "YogaGarhi Difference" cards on this page.
+   Other pages and locales keep the shared home.whyChoose text. */
+const BALI200_EN_WHY_CHOOSE = {
+    preTtcDesc:
+        "Not sure if you are ready for a Yoga Teacher Training Course (TTC)? This program helps you find out. Most schools start on day one. We start weeks earlier, online and completely free.\n\nYou build a solid base before the course. So you arrive in Bali confident, grounded and stress-free.",
+    postTtcDesc:
+        "Most schools say goodbye on graduation day. We don't. For 12 months after your training, you join monthly live sessions with us. If you teach, you get feedback on your real classes. If you don't, you get guidance on your own practice. You also have a teacher to write to when you're stuck.\n\nThis is not a marketing idea. Students from our founder's past trainings still practice with him online, three, four, even five years after their course. We simply made it a promise.",
+};
+
 /* =========================
    SEO METADATA
 ========================= */
@@ -159,7 +168,12 @@ export default async function Page({
         footer: messages.footer,
         faq: messages.faq,
         reviews: messages.reviews,
-        home: messages.home,
+        home: locale === "en"
+            ? {
+                ...messages.home,
+                whyChoose: { ...messages.home?.whyChoose, ...BALI200_EN_WHY_CHOOSE },
+            }
+            : messages.home,
     };
 
     const course = courseData["200-hour"];

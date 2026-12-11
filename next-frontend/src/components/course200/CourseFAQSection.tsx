@@ -15,13 +15,16 @@ export default function CourseFAQSection({
   namespace = "course200",
   fallbackFaqs = COURSE_200_FAQS,
   faqs: givenFaqs,
-  heading
+  heading,
+  intro
 }: {
   namespace?: string;
   fallbackFaqs?: Array<{ question: string; answer: string }>;
   /** A page that keeps its questions in code passes them (and the heading) here instead of in the messages. */
   faqs?: Faq[];
   heading?: string;
+  /** Optional one-line section intro under the heading. */
+  intro?: string;
 } = {}) {
   const t = useTranslations(namespace as any);
   const locale = useLocale();
@@ -41,6 +44,11 @@ export default function CourseFAQSection({
             <h2 className="font-heading text-[28px] md:text-[36px] font-bold text-foreground mb-4">
               {heading || t("faqsHeading")}
             </h2>
+            {intro && (
+              <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-2xl mx-auto">
+                {intro}
+              </p>
+            )}
           </div>
 
           {/* Accordion / Details List */}

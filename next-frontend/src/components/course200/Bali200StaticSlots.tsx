@@ -128,6 +128,12 @@ const ITALIAN_REVIEWS_MAP: Record<string, { date: string; text: string; location
 
 
 
+/** English display only: fixes two typos in the copied Google review text.
+ * The source text stays unchanged because other locales look up translations by it. */
+function fixEnReviewTypos(text: string) {
+  return text.replace(/\bXachin\b/g, "Sachin").replace(/\bYogaGhari\b/g, "YogaGarhi");
+}
+
 function BaliReviewCard({ review, locale }: { review: { name: string; location: string; avatar: string; rating: number; date: string; text: string }; locale: string }) {
   const activeReview = (locale === "it" && ITALIAN_REVIEWS_MAP[review.name])
     ? { ...review, ...ITALIAN_REVIEWS_MAP[review.name] }
@@ -171,7 +177,7 @@ function BaliReviewCard({ review, locale }: { review: { name: string; location: 
 
       {/* Review Text */}
       <p className="text-base md:text-[17px] text-muted-foreground leading-[1.65] max-w-[70ch] break-words">
-        {tx("reviews", activeReview.text)}
+        {locale === "en" ? fixEnReviewTypos(activeReview.text) : tx("reviews", activeReview.text)}
       </p>
     </div>
   );
@@ -191,10 +197,10 @@ export async function BaliWhyTrainSlot({ locale = "en" }: { locale?: string }) {
               </h2>
               <div className="space-y-4 text-base md:text-[17px] leading-[1.65] text-foreground">
                 <p>
-                  Our 200 hour yoga teacher training in Bali gives you the discipline of a traditional Himalayan lineage inside the quiet rhythms of island life. Practicing in Gianyar—away from the tourist rush of Seminyak and Canggu—lets you wake up to temple bells, breathe clean morning air, and stay focused on philosophy, pranayama and teaching practice.
+                  Our 200 hour yoga teacher training in Bali joins the discipline of a traditional Himalayan lineage with the calm rhythm of island life. You train in Gianyar, near Ubud, away from the tourist rush of Seminyak and Canggu. You wake up to temple bells and clean morning air. It is easy to stay focused on philosophy, pranayama and teaching practice.
                 </p>
                 <p>
-                  You learn in a small cohort capped at 8 to 10 students, led by Indian teachers alongside senior assistants. Every student teaches real sequences in peer practicums and leaves ready to lead a 60–90 minute class with confidence.
+                  You learn in a small group of 8 to 10 students. Indian teachers lead the classes, with help from senior assistants. Every student teaches real sequences to classmates. You leave ready to lead a 60–90 minute class with confidence.
                 </p>
                 <p>
                   Ubud is a short drive away for your free day; our guide to{" "}
@@ -308,6 +314,11 @@ export async function BaliMidWorkshopsSupportScheduleSlot({ locale = "en" }: { l
               <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
                 {locale === "it" ? "Supporto post-formazione" : tx("course", "Post-Program Support")}
               </h2>
+              {locale === "en" && (
+                <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-2xl mx-auto mb-4">
+                  Our support does not end on graduation day. Here is how we stay with you after the course.
+                </p>
+              )}
               {/* Decorative Flourish */}
               <div className="flex items-center justify-center gap-2">
                 <div className="h-px w-16 bg-gradient-to-r from-transparent to-primary/60" />
@@ -1130,6 +1141,11 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
               <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-4">
                 {t("ethicsExtra.reviewsHeading")}
               </h2>
+              {locale === "en" && (
+                <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-2xl mx-auto mb-4">
+                  These are reviews our graduates wrote about us on Google.
+                </p>
+              )}
 
               {/* Overall Rating */}
               <div className="flex items-center justify-center gap-4 mb-2">
@@ -1336,7 +1352,9 @@ export async function BaliBottomStaticSlot({ locale = "en" }: { locale?: string 
         )}
 
         {/* ===== FREQUENTLY ASKED QUESTIONS ===== */}
-        <CourseFAQSection />
+        <CourseFAQSection
+          intro={locale === "en" ? "Short, direct answers to the questions students ask us most about this course." : undefined}
+        />
 
         {/* ===== ALSO AVAILABLE IN RISHIKESH & VARKALA ===== */}
         <AlsoAvailableInRishikeshSection locale={locale} showBaliVsRishikeshLink />

@@ -29,7 +29,14 @@ const LotusDecor = ({ className }: { className?: string }) => (
 import { useTranslations } from "next-intl";
 import { useIdText } from "#id-text";
 
-export default function WhyChooseUs() {
+/** Renders text with "\n\n" breaks as separate blocks; plain text renders unchanged. */
+function withBreaks(text: string) {
+  const parts = text.split("\n\n");
+  if (parts.length === 1) return text;
+  return parts.map((part, i) => (i === 0 ? part : <span key={i} className="block mt-3">{part}</span>));
+}
+
+export default function WhyChooseUs({ intro }: { intro?: string } = {}) {
   const t = useTranslations("home.whyChoose");
   const tx = useIdText();
   return (
@@ -50,6 +57,11 @@ export default function WhyChooseUs() {
           <h2 className="font-heading text-[28px] md:text-[36px] font-black text-foreground mb-6 tracking-widest uppercase">
             {t("heading")}
           </h2>
+          {intro && (
+            <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-2xl mx-auto mb-6">
+              {intro}
+            </p>
+          )}
           <LotusDecor className="w-16 h-10 mx-auto text-primary/40" />
         </div>
 
@@ -81,11 +93,11 @@ export default function WhyChooseUs() {
                     </h4>
                     {/* Desktop full text */}
                     <p className="hidden md:block text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch]">
-                      {t("preTtcDesc")}
+                      {withBreaks(t("preTtcDesc"))}
                     </p>
                     {/* Mobile accordion */}
                     <div className="md:hidden text-muted-foreground text-base leading-[1.65]">
-                      <p>{t("preTtcDesc")}</p>
+                      <p>{withBreaks(t("preTtcDesc"))}</p>
                     </div>
                   </div>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
@@ -133,7 +145,7 @@ export default function WhyChooseUs() {
                     </h4>
                     {/* Full text on both desktop and mobile */}
                     <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-[70ch] break-words">
-                      {t("postTtcDesc")}
+                      {withBreaks(t("postTtcDesc"))}
                     </p>
                   </div>
                   <div className="flex items-center gap-3">

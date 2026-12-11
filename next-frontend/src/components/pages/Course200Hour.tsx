@@ -746,6 +746,19 @@ export default function Course200Hour({
   const triplePricing = useMemo(() => getBali200Price("Triple Sharing"), []);
   const doublePricing = useMemo(() => getBali200Price("Double Sharing"), []);
   const privatePricing = useMemo(() => getBali200Price("Private Room"), []);
+  // English-only "Quick Facts": the batch months, built from the real batch list.
+  const enBatchDatesText = useMemo(() => {
+    if (!upcomingDates || upcomingDates.length === 0) return "";
+    const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    const parsed = upcomingDates.map((b) => ({ s: new Date(b.startDate + "T00:00:00Z"), e: new Date(b.endDate + "T00:00:00Z") }));
+    const sameDays = parsed.every((d) => d.s.getUTCDate() === 1 && d.e.getUTCDate() === 24 && d.s.getUTCMonth() === d.e.getUTCMonth());
+    const years = Array.from(new Set(parsed.map((d) => d.e.getUTCFullYear())));
+    if (!sameDays || years.length !== 1) return upcomingDates.map((b) => b.date).join(", ");
+    const names = parsed.map((d) => months[d.s.getUTCMonth()]);
+    const list = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0];
+    return `${list} ${years[0]} (1st to 24th of each month)`;
+  }, [upcomingDates]);
+  const enPrice = (p: { sale: number; original: number }) => `$${(saleLive ? p.sale : p.original).toLocaleString("en-US")}`;
   const formattedDates = useMemo(() => {
     if (!firstBatch?.startDate || !firstBatch?.endDate) {
       return { startDate: "", endDate: "" };
@@ -1319,6 +1332,26 @@ export default function Course200Hour({
           <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
         </section>
 
+        {/* ===== QUICK FACTS (ENGLISH ONLY, PLAIN HTML) ===== */}
+        {locale === "en" && (
+          <section aria-label="Quick facts" className="py-8 bg-background">
+            <div className="container mx-auto px-4 max-w-4xl">
+              <p className="font-heading text-[20px] md:text-[22px] font-semibold text-foreground mb-4">Quick facts</p>
+              <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-base md:text-[17px] leading-[1.65] text-foreground">
+                <div className="flex gap-2"><dt className="font-semibold shrink-0">Training:</dt><dd>200 hours</dd></div>
+                <div className="flex gap-2"><dt className="font-semibold shrink-0">Duration:</dt><dd>24 days / 23 nights</dd></div>
+                <div className="flex gap-2"><dt className="font-semibold shrink-0">Certification:</dt><dd>Yoga Alliance RYS 200 school; graduates can register as RYT 200</dd></div>
+                <div className="flex gap-2"><dt className="font-semibold shrink-0">Location:</dt><dd>Gianyar, about 15 km from Ubud</dd></div>
+                <div className="flex gap-2"><dt className="font-semibold shrink-0">Group size:</dt><dd>8–10 students per batch</dd></div>
+                {enBatchDatesText && (
+                  <div className="flex gap-2"><dt className="font-semibold shrink-0">Dates:</dt><dd>{enBatchDatesText}</dd></div>
+                )}
+                <div className="flex gap-2 sm:col-span-2"><dt className="font-semibold shrink-0">Price:</dt><dd>Tuition {enPrice(tuitionPricing)}. Residential from {enPrice(triplePricing)}, incl. accommodation and 3 vegetarian meals a day.</dd></div>
+              </dl>
+            </div>
+          </section>
+        )}
+
         {/* ===== COURSE DETAILS BAR ===== */}
         <section className="py-8 bg-secondary/50 border-b border-border/50">
           <div className="container mx-auto px-4">
@@ -1461,7 +1494,7 @@ export default function Course200Hour({
           }}
         />
 
-        <WhyChooseUs />
+        <WhyChooseUs intro={locale === "en" ? "What makes our training different: support before, during and after your course." : undefined} />
 
         {/* ===== WELCOME SECTION ===== */}
         <section className="py-20 bg-background" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 750px" }}>
@@ -1497,9 +1530,11 @@ export default function Course200Hour({
                   className={`overflow-hidden transition-all duration-500 ease-in-out ${showWelcomeExpanded ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
                     }`}
                 >
-                  <p className="pt-6">
-                    {t("overview.story")}
-                  </p>
+                  {t("overview.story").split("\n\n").map((part, i) => (
+                    <p key={i} className={i === 0 ? "pt-6" : "pt-4"}>
+                      {part}
+                    </p>
+                  ))}
                 </div>
 
                 {/* Read More / Read Less Button */}
@@ -1738,6 +1773,11 @@ export default function Course200Hour({
             <p className="text-center text-primary font-heading text-lg tracking-[0.3em] uppercase mb-2">
               {locale === "it" ? "Prossime date" : tx("course", "Upcoming Dates")}
             </p>
+            {locale === "en" && (
+              <p className="text-center text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-2xl mx-auto mb-2">
+                Choose your start date and package. Every batch runs for 24 days.
+              </p>
+            )}
             {/* Decorative Calendar Icon */}
             <div className="flex items-center justify-center gap-2 mb-4">
               <div className="h-px w-12 bg-gradient-to-r from-transparent to-primary/60" />
@@ -1938,6 +1978,46 @@ export default function Course200Hour({
         </section>
 
 
+        {/* ===== PACKAGE TABLE (ENGLISH ONLY, PLAIN HTML) ===== */}
+        {locale === "en" && (
+          <section className="pb-16 bg-background">
+            <div className="container mx-auto px-4 max-w-4xl">
+              <h3 className="font-heading text-[20px] md:text-[22px] font-semibold text-foreground mb-2">Packages and prices at a glance</h3>
+              <p className="text-muted-foreground text-base md:text-[17px] leading-[1.65] mb-4">
+                All prices are in USD for the full 24-day course{saleLive ? ", at the early-bird price" : ""}.
+              </p>
+              <div className="overflow-x-auto rounded-xl border border-border">
+                <table className="w-full text-left text-base md:text-[17px] leading-[1.5]">
+                  <thead className="bg-secondary/40 text-foreground">
+                    <tr>
+                      <th scope="col" className="p-3 font-semibold">Room type</th>
+                      <th scope="col" className="p-3 font-semibold">Price</th>
+                      <th scope="col" className="p-3 font-semibold">What is included</th>
+                    </tr>
+                  </thead>
+                  <tbody className="text-foreground">
+                    {[
+                      { name: "Tuition only (no room)", p: tuitionPricing, inc: "Full 200-hour training and certificate. Room, meals and airport pickup are not included." },
+                      { name: "Triple sharing", p: triplePricing, inc: "Training + 23 nights in a room shared by 3 + 3 vegetarian meals a day + airport pickup from DPS" },
+                      { name: "Double sharing", p: doublePricing, inc: "Training + 23 nights in a room shared by 2 + 3 vegetarian meals a day + airport pickup from DPS" },
+                      { name: "Private room", p: privatePricing, inc: "Training + 23 nights in your own room + 3 vegetarian meals a day + airport pickup from DPS" },
+                    ].map((row) => (
+                      <tr key={row.name} className="border-t border-border align-top">
+                        <th scope="row" className="p-3 font-medium">{row.name}</th>
+                        <td className="p-3 whitespace-nowrap">
+                          {enPrice(row.p)}
+                          {saleLive && (<span className="block text-sm text-muted-foreground line-through">${row.p.original.toLocaleString("en-US")}</span>)}
+                        </td>
+                        <td className="p-3">{row.inc}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* ===== INCLUSIONS / EXCLUSIONS ===== */}
         < section className="py-20 bg-secondary/30" >
           <div className="container mx-auto px-4">
@@ -1967,9 +2047,14 @@ export default function Course200Hour({
             <div className="max-w-5xl mx-auto">
               {activeInclusionTab === 'inclusions' ? (
                 <div className="animate-fade-in">
-                  <h2 className="font-heading text-3xl md:text-4xl font-bold text-center text-primary mb-10">
+                  <h2 className={`font-heading text-3xl md:text-4xl font-bold text-center text-primary ${locale === "en" ? "mb-4" : "mb-10"}`}>
                     {t("inclusions.heading")}
                   </h2>
+                  {locale === "en" && (
+                    <p className="text-center text-muted-foreground text-base md:text-[17px] leading-[1.65] max-w-2xl mx-auto mb-10">
+                      Here is what your course fee covers.
+                    </p>
+                  )}
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                     {((t.raw("inclusionsList") as string[]) || inclusions).map((item, index) => (
                       <div
