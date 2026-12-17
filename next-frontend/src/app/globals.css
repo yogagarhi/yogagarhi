@@ -640,6 +640,18 @@ html {
   border-bottom: none;
 }
 
+/* Sources list (salary guide and other data-led posts) */
+.blog-html-content ul.sources {
+  font-size: 0.9375rem;
+  border-top: 1px solid hsl(var(--border));
+  padding-top: 1rem;
+}
+
+.blog-html-content ul.sources li {
+  color: hsl(var(--foreground) / 0.75);
+  margin-bottom: 0.5rem;
+}
+
 .blog-html-content td p,
 .blog-html-content th p {
   margin-bottom: 0;

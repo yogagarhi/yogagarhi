@@ -92,6 +92,9 @@ export default function TwoHundredVsThreeHundredContent() {
       <p>
         The biggest shift is this: a 200 hour training teaches you <em>what</em> to teach. A 300 hour training teaches you <em>why</em>, and how to adapt it to the person in front of you.
       </p>
+      <p>
+        Wondering whether further training pays off? Our guide to <Link href="/blogs/how-much-do-yoga-teachers-make">how much yoga teachers make</Link> shows how teachers are paid and the ways experienced teachers earn more.
+      </p>
 
       <h2 id="differences">The 6 real differences between 200 and 300 hour training</h2>
       <h3>1. Who is in the room</h3>

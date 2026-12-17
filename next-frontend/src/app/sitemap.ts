@@ -63,9 +63,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs',
-            lastModified: new Date('2026-12-07'),
+            lastModified: new Date('2026-12-17'),
             changeFrequency: 'weekly',
             priority: 0.7,
+        },
+        {
+            url: 'https://www.yogagarhi.com/blogs/how-much-do-yoga-teachers-make',
+            lastModified: new Date('2026-12-17'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-cover.jpg']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/couples-retreat-bali',
@@ -111,7 +118,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/200-vs-300-hour-yoga-teacher-training',
-            lastModified: new Date('2026-12-05'),
+            lastModified: new Date('2026-12-17'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/200-vs-300-hour-yoga-teacher-training-banner.jpg']
@@ -160,7 +167,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/what-is-ryt-200',
-            lastModified: new Date('2026-12-07'),
+            lastModified: new Date('2026-12-17'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/what-is-ryt-200-poster.png']
@@ -174,7 +181,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/how-to-become-a-yoga-instructor',
-            lastModified: new Date('2026-12-06'),
+            lastModified: new Date('2026-12-17'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/how-to-become-a-yoga-instructor-poster.jpg']
@@ -188,7 +195,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/benefits-yttc-bali',
-            lastModified: new Date('2026-12-06'),
+            lastModified: new Date('2026-12-17'),
             changeFrequency: 'monthly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/benefits-yttc-bali-banner.jpg']

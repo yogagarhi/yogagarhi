@@ -12,6 +12,88 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "How Much Do Yoga Teachers Make? Salary Guide (2027)",
+    h1Title: "How Much Do Yoga Teachers Make? Salary Guide by Country (2027)",
+    breadcrumbTitle: "How Much Do Yoga Teachers Make?",
+    excerpt: "How much do yoga teachers make? Real pay data for the US, UK, Australia and India, how teachers are paid per class, and 7 ways to earn more. 2027 guide.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 17, 2026",
+    datePublished: "2026-12-17",
+    dateModified: "2026-12-17",
+    image: "/images/blogs/how-much-do-yoga-teachers-make-cover.jpg",
+    // 1200x630 cover, also the OG image. TEMPORARY library photo until the graduate-teaching photo arrives.
+    schemaImage: "https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-cover.jpg",
+    imageAlt: "Yoga teacher gently adjusting a student's cobra pose in a sunlit yoga hall",
+    slug: "how-much-do-yoga-teachers-make",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "How much do yoga teachers make per class?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It varies by city and employer. Recent US job postings on Indeed showed roughly $45 to $100 per class. In the UK, typical rates are about £16 to £60 for a one-hour session."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much do yoga teachers make per hour?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In the US, about $35.52 an hour on average in Indeed job postings and $28.30 an hour in Payscale's self-reported data. In Australia, city medians are about A$40 (Melbourne) to A$59 (Sydney) an hour."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the average yoga teacher salary per year?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most teachers are not on a yearly salary. As a guide, the US median for fitness trainers and instructors, including yoga teachers, was $46,180 in May 2024, and the UK average base salary for a yoga instructor is about £24,000."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you make a living as a yoga teacher?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, but most full-time teachers combine group classes with private sessions, workshops, corporate classes, retreats or online teaching. Many start part-time alongside another job."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a certificate to teach yoga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no single legal licence in most countries, but most studios and gyms ask for a 200-hour certificate, and many prefer teachers registered with Yoga Alliance as an RYT 200."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do yoga teachers earn more with a 300-hour certificate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Often, yes, because it deepens your skills and can open doors to workshops, private clients and teacher-training roles. The certificate alone does not guarantee higher pay; experience and reputation matter most."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much do yoga teachers make in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AmbitionBox data puts most yoga instructor salaries in India between ₹0.4 lakh and ₹8.4 lakh a year, depending on experience, city and employer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where do yoga teachers earn the most?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In absolute terms, large cities in the US and Australia pay the highest rates, such as New York, Miami, Los Angeles and Sydney. Higher pay usually comes with a higher cost of living."
+        }
+      }
+    ]
+  },
+  {
     title: "Couples Retreat in Bali: A Yoga Retreat for Two (2027)",
     h1Title: "Couples Retreat in Bali: A Yoga Retreat for Two (2027 Guide)",
     breadcrumbTitle: "Couples Retreat in Bali",
@@ -1379,7 +1461,7 @@ const blogPosts = [
 </figure>
 <h2 id="limits">What the credential does—and does not—establish</h2>
 <p>RYT 200 documents a foundational training and registration pathway; it should not be presented as proof of competence in every yoga specialty. Yoga Alliance requires teachers to work within their education, experience, and abilities. Its Scope of Practice also prohibits using its credentials to imply expertise outside that scope. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.org/policies-priorities-progress/scope-of-practice/">yogaalliance.org</a>)</p>
-<p>For your first teaching opportunities, focus on what you can responsibly deliver rather than collecting ambitious class descriptions. Ask prospective workplaces about their own onboarding and teaching expectations. Describe your training accurately, and avoid promising outcomes you cannot substantiate. Many teachers later deepen their skills with a <a href="https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-bali">300-hour advanced training</a> after gaining some teaching experience; the next step after RYT 200 can also be our <a href="https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-rishikesh">advanced 300 hour course in Rishikesh</a>, which together with your 200 hours leads to RYT 500. Our guide to <a href="https://www.yogagarhi.com/blogs/200-vs-300-hour-yoga-teacher-training">the difference between 200 and 300 hour training</a> explains what changes at the next level.</p>
+<p>For your first teaching opportunities, focus on what you can responsibly deliver rather than collecting ambitious class descriptions. Ask prospective workplaces about their own onboarding and teaching expectations. Describe your training accurately, and avoid promising outcomes you cannot substantiate. For realistic pay expectations, see our guide to <a href="https://www.yogagarhi.com/blogs/how-much-do-yoga-teachers-make">how much yoga teachers make</a>. Many teachers later deepen their skills with a <a href="https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-bali">300-hour advanced training</a> after gaining some teaching experience; the next step after RYT 200 can also be our <a href="https://www.yogagarhi.com/300-hour-yoga-teacher-training-in-rishikesh">advanced 300 hour course in Rishikesh</a>, which together with your 200 hours leads to RYT 500. Our guide to <a href="https://www.yogagarhi.com/blogs/200-vs-300-hour-yoga-teacher-training">the difference between 200 and 300 hour training</a> explains what changes at the next level.</p>
 <p>Professional boundaries matter in everyday instruction. Yoga Alliance requires explicit, informed consent for physical adjustments and prohibits members from offering services for which they lack appropriate credentials. A foundational yoga qualification should not be represented as authorization to diagnose or treat health conditions. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.my.site.com/s/article/What-is-the-Scope-of-Practice-and-how-do-I-apply-it-to-my-work">yogaalliance.my.site.com</a>)</p>
 <h2 id="cost">Budget for training and registration separately</h2>
 <p>Your course purchase and Yoga Alliance application are separate transactions. The published teacher registration process includes an application fee and first-year membership dues, so do not assume these are covered by tuition. Confirm any claimed inclusion directly with the school. (<a target="_blank" rel="noopener noreferrer nofollow" href="https://yogaalliance.org/wp-content/uploads/2025/05/Guide-to-RYT-Application-Process_NB22my-.pdf">yogaalliance.org</a>)</p>
@@ -1704,7 +1786,7 @@ A 200-hour training usually costs between **$1,500 and $4,000**. Price depends o
 
 ## Is it worth becoming a yoga teacher?
 
-For most people, yes, but be realistic. Many teachers start part-time and build up slowly. Even if you never teach full-time, a good training deepens your own practice, your understanding of the body, and your knowledge of yoga philosophy. Read what past students say on our [testimonials page](https://www.yogagarhi.com/testimonials).
+For most people, yes, but be realistic. Many teachers start part-time and build up slowly. Even if you never teach full-time, a good training deepens your own practice, your understanding of the body, and your knowledge of yoga philosophy. Read what past students say on our [testimonials page](https://www.yogagarhi.com/testimonials). Curious about pay? See our guide to [how much yoga teachers make](/blogs/how-much-do-yoga-teachers-make).
 
 ![Diverse community of yoga teacher training students and teachers celebrating completion together in the studio](/images/blogs/yoga-teacher-training-graduates-community.jpg)
 
@@ -2513,7 +2595,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "couples-retreat-bali") {
+    if (post.slug === "how-much-do-yoga-teachers-make") {
+      CustomPostComponent = (await import("@/components/blog/HowMuchDoYogaTeachersMakeContent")).default;
+    } else if (post.slug === "couples-retreat-bali") {
       CustomPostComponent = (await import("@/components/blog/CouplesRetreatBaliContent")).default;
     } else if (post.slug === "benefits-yttc-bali") {
       CustomPostComponent = (await import("@/components/blog/BenefitsYttcBaliContent")).default;
@@ -2761,7 +2845,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "how-much-do-yoga-teachers-make" && post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2782,7 +2866,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "how-much-do-yoga-teachers-make" && post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

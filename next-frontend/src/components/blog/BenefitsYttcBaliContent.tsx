@@ -144,7 +144,7 @@ export default function BenefitsYttcBaliContent() {
       <ul>
         <li><strong>It is intensive.</strong> Early starts, two practices a day and long study sessions are tiring, especially in the first week.</li>
         <li><strong>200 hours is a foundation.</strong> You will be ready to teach simple, safe classes, but good teachers keep learning for years.</li>
-        <li><strong>A certificate is not a job.</strong> Teaching income depends on where you live, how much you teach and how you build your classes. Most new teachers start part time.</li>
+        <li><strong>A certificate is not a job.</strong> Teaching income depends on where you live, how much you teach and how you build your classes. Most new teachers start part time. Our guide to <Link href="/blogs/how-much-do-yoga-teachers-make">how much yoga teachers make</Link> has real pay figures by country.</li>
         <li><strong>The weather matters.</strong> Bali is warm and humid all year, and the wetter months bring heavy afternoon showers. See <Link href="/blogs/bali-weather-by-month">Bali weather by month</Link> before you choose dates.</li>
         <li><strong>You need time off.</strong> Plan for about a month away, plus travel days.</li>
       </ul>
