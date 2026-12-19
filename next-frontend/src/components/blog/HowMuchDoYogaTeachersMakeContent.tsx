@@ -64,6 +64,21 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       </ul>
       <p>One thing new teachers often forget: a 60-minute class takes more than 60 minutes. You also plan the sequence, travel, arrive early and stay to answer questions. If you plan to work on your own, you will also spend time on marketing and admin, which the UK National Careers Service lists as part of the job for self-employed teachers. So your real hourly rate is lower than the class fee suggests.</p>
 
+      <figure>
+        <div className="img-wrapper">
+          <Image
+            src="/images/blogs/how-much-do-yoga-teachers-make-group-rishikesh.jpg"
+            alt="YogaGarhi yoga students in namaste pose on the banks of the Ganga in Rishikesh"
+            width={910}
+            height={682}
+            sizes="(max-width: 768px) 100vw, 672px"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </div>
+        <figcaption>Students on the banks of the Ganga in Rishikesh. Most new teachers start by teaching group classes.</figcaption>
+      </figure>
+
       <h2 id="real-income">What a realistic income looks like</h2>
       <p>Because pay is per class, the clearest way to estimate your income is classes per week × fee per class × weeks worked. Here is a simple <strong>example</strong> using an illustrative fee of US$40 per class and 48 working weeks a year. These are not quotes; swap in the rates where you live.</p>
       <div className="table-wrapper table-readable">
@@ -100,6 +115,21 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       <li><strong>Teaching teachers.</strong> After years of teaching, some teachers go on to help lead teacher trainings. This usually needs substantial teaching experience and further qualifications.</li>
       </ol>
 
+      <figure className="is-portrait">
+        <div className="img-wrapper">
+          <Image
+            src="/images/blogs/how-much-do-yoga-teachers-make-anatomy-class.jpg"
+            alt="Yoga teacher explaining the pelvic girdle from a projected anatomy slide to yoga teacher training students"
+            width={720}
+            height={960}
+            sizes="(max-width: 768px) 100vw, 416px"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </div>
+        <figcaption>An anatomy class during teacher training. Specialist knowledge like this is what lets teachers run workshops and charge higher rates.</figcaption>
+      </figure>
+
       <h2 id="living">Can you make a living teaching yoga?</h2>
       <p>Yes, but it rarely happens by accident. A useful reality check: in ZipRecruiter&apos;s data on US yoga instructor job openings, about two-thirds (67%) were part-time and about a quarter (26%) were full-time.</p>
       <p>Teachers who make yoga their main income usually:</p>
@@ -121,6 +151,21 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       </ul>
       <p>If you are still choosing where to train, our <Link href="/blogs/bali-vs-rishikesh-yoga-teacher-training">Bali vs Rishikesh comparison</Link> and our <Link href="/blogs/yoga-teacher-training-in-india">guide to yoga teacher training in India</Link> compare the two most popular destinations.</p>
 
+      <figure className="is-portrait">
+        <div className="img-wrapper">
+          <Image
+            src="/images/blogs/how-much-do-yoga-teachers-make-savasana-bali.jpg"
+            alt="Students resting in savasana in a large yoga hall with floor-to-ceiling windows and palm trees in Bali"
+            width={960}
+            height={1280}
+            sizes="(max-width: 768px) 100vw, 416px"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </div>
+        <figcaption>Savasana at the end of class in our yoga hall in Bali.</figcaption>
+      </figure>
+
       <h2 id="start">How to get started</h2>
       <p>The first step is a 200-hour yoga teacher training at a Yoga Alliance registered school. It teaches you to plan and lead safe classes, and it lets you register as an RYT 200, which many studios ask for.</p>
       <ul>
@@ -130,20 +175,19 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       </ul>
       <p>When you are ready, our <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link> runs for 24 days from the 1st of every month in small groups of 8 to 10 students, and our <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour yoga teacher training in Rishikesh</Link> lets you study by the Ganges, where much of this tradition began. You can also <Link href="/teachers">meet our teachers</Link> before you decide.</p>
 
-      {/* TEMPORARY photo from our own library until the graduate-teaching photo arrives.
-          Spec alt for that photo: "YogaGarhi graduate teaching her first yoga class". */}
       <figure className="is-portrait">
         <div className="img-wrapper">
           <Image
-            src="/images/blogs/how-much-do-yoga-teachers-make-teaching.jpg"
-            alt="Yoga teacher gently adjusting a student's cobra pose in a sunlit yoga hall"
-            width={900}
-            height={1198}
+            src="/images/blogs/how-much-do-yoga-teachers-make-graduation-bali.jpg"
+            alt="Two YogaGarhi graduates in flower garlands holding their yoga teacher training certificates with Balinese staff in Bali"
+            width={660}
+            height={880}
             sizes="(max-width: 768px) 100vw, 416px"
             loading="lazy"
             className="w-full h-auto"
           />
         </div>
+        <figcaption>Graduation day in Bali: our new teachers receive their certificates.</figcaption>
       </figure>
 
       <h2 id="faq">Frequently asked questions</h2>
