@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "how-much-do-yoga-teachers-make": {
             title: "How Much Do Yoga Teachers Make? Salary Guide (2027)",
             description: "How much do yoga teachers make? Real pay data for the US, UK, Australia and India, how teachers are paid per class, and 7 ways to earn more. 2027 guide.",
-            image: "https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-cover.jpg",
+            image: "https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-banner.jpg",
             imageAlt: "Yoga teacher gently adjusting a student's cobra pose in a sunlit yoga hall",
         },
         "couples-retreat-bali": {

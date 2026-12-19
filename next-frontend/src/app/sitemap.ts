@@ -72,7 +72,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
             lastModified: new Date('2026-12-17'),
             changeFrequency: 'weekly',
             priority: 0.8,
-            images: ['https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-cover.jpg']
+            images: ['https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-banner.jpg']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/couples-retreat-bali',

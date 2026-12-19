@@ -20,9 +20,9 @@ const blogPosts = [
     date: "December 17, 2026",
     datePublished: "2026-12-17",
     dateModified: "2026-12-17",
-    image: "/images/blogs/how-much-do-yoga-teachers-make-cover.jpg",
-    // 1200x630 cover, also the OG image. TEMPORARY library photo until the graduate-teaching photo arrives.
-    schemaImage: "https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-cover.jpg",
+    image: "/images/blogs/how-much-do-yoga-teachers-make-banner.webp",
+    // 1200x630 house-style banner; the .jpg is also the OG and BlogPosting schema image.
+    schemaImage: "https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-banner.jpg",
     imageAlt: "Yoga teacher gently adjusting a student's cobra pose in a sunlit yoga hall",
     slug: "how-much-do-yoga-teachers-make",
     customComponent: true,
