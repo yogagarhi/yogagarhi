@@ -89,6 +89,10 @@ export default function MainLayout({ children, footerSlot }: { children: React.R
         "/yogic-energy"
     ].includes(normalizedPathname);
 
+    // Teacher-training course pages (e.g. /200-hour-yoga-teacher-training-in-rishikesh):
+    // globals.css raises their small body text on phones.
+    const isCoursePage = /^\/\d+-hour-[a-z-]*yoga-teacher-training-in-[a-z]+$/.test(normalizedPathname || "");
+
     const mainPadding = !hideHeader
         ? ' pt-[140px] min-[375px]:pt-[134px] min-[1200px]:pt-[112px]'
         : '';
@@ -96,7 +100,12 @@ export default function MainLayout({ children, footerSlot }: { children: React.R
     return (
         <div className="min-h-screen flex flex-col">
             {!hideHeader && <Header />}
-            <main className={`flex-grow${mainPadding}`}>{children}</main>
+            <main
+                className={`flex-grow${mainPadding}`}
+                data-course-page={isCoursePage ? "" : undefined}
+            >
+                {children}
+            </main>
             {!hideFooter && (
                 <>
                     {footerSlot}

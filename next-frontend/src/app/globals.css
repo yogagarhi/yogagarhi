@@ -586,6 +586,52 @@ html {
   text-decoration-color: hsl(var(--primary));
 }
 
+/* Mobile tap targets: table-of-contents and breadcrumb links at least 24px tall. */
+nav.toc a,
+nav[aria-label="Breadcrumb"] a {
+  display: inline-block;
+  min-height: 1.5rem;
+  padding-block: 0.2rem;
+}
+
+/* Phones: floating WhatsApp button, chat bubble and its greeting step aside while the visitor
+   scrolls down to read (WhatsAppButton sets body[data-yg-reading]). Opacity + visibility only:
+   a transform on the widget host would break its position:fixed children. */
+@media (max-width: 767px) {
+  .yg-float,
+  [data-chat-widget],
+  #yg-chat-greeting {
+    transition: opacity 0.25s ease, visibility 0s linear 0s;
+  }
+  body[data-yg-reading] .yg-float,
+  body[data-yg-reading] [data-chat-widget],
+  body[data-yg-reading] #yg-chat-greeting {
+    /* !important: the greeting card sets opacity/visibility inline */
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+  }
+}
+
+/* Phones, course pages only (MainLayout marks <main data-course-page>): small body copy
+   was 12-14px. Prose set in text-sm goes to 16px; short text-xs captions to 14px.
+   Uppercase labels and other sizes are left as they are. CSS only: no content changes. */
+@media (max-width: 767px) {
+  main[data-course-page] p.text-sm:not(.uppercase),
+  main[data-course-page] li.text-sm:not(.uppercase),
+  main[data-course-page] .text-sm > p:not([class*="text-"]),
+  main[data-course-page] ul.text-sm > li:not([class*="text-"]),
+  main[data-course-page] ol.text-sm > li:not([class*="text-"]) {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  main[data-course-page] p.text-xs:not(.uppercase) {
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+}
+
 /* Responsive Tables */
 .blog-html-content .table-wrapper {
   width: 100%;

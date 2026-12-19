@@ -149,7 +149,7 @@ export default function SaleBanner() {
                       {unit.value}
                     </span>
                   </div>
-                  <span className="text-[9px] font-semibold text-white/75 uppercase tracking-wider leading-none mt-0.5">
+                  <span className="text-[11px] font-semibold text-white/85 uppercase tracking-wide leading-none mt-0.5">
                     {tx("layout", unit.label)}
                   </span>
                 </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { MessageCircle } from "lucide-react";
 import Image from "next/image";
@@ -16,6 +17,38 @@ export default function WhatsAppButton() {
         "/yogic-energy"
     ].includes(normalizedPathname);
 
+    // Phones: the floating WhatsApp button and chat bubble sit over the text column. While the
+    // visitor scrolls down to read, mark <body data-yg-reading>; globals.css hides both. They come
+    // back on scroll-up, near the top, near the end of the page, and never hide with the chat open.
+    useEffect(() => {
+        let lastY = window.scrollY;
+        let frame = 0;
+        const update = () => {
+            frame = 0;
+            const y = window.scrollY;
+            const phone = window.innerWidth < 768;
+            const nearEnd = y + window.innerHeight > document.documentElement.scrollHeight - 300;
+            const chatOpen = !!document
+                .querySelector("[data-chat-widget]")
+                ?.shadowRoot?.querySelector('.bubble[aria-label="Close chat"]');
+            let reading = document.body.hasAttribute("data-yg-reading");
+            if (!phone || y < 200 || nearEnd || chatOpen) reading = false;
+            else if (y > lastY + 4) reading = true;
+            else if (y < lastY - 4) reading = false;
+            if (Math.abs(y - lastY) > 4) lastY = y;
+            document.body.toggleAttribute("data-yg-reading", reading);
+        };
+        const onScroll = () => {
+            if (!frame) frame = requestAnimationFrame(update);
+        };
+        window.addEventListener("scroll", onScroll, { passive: true });
+        return () => {
+            window.removeEventListener("scroll", onScroll);
+            if (frame) cancelAnimationFrame(frame);
+            document.body.removeAttribute("data-yg-reading");
+        };
+    }, []);
+
     if (isLandingPage) return null;
 
     const phoneNumber = "917895350563"; // Format: CountryCode + Number without '+'
@@ -29,7 +62,7 @@ export default function WhatsAppButton() {
             href={link}
             target="_blank"
             rel="noopener noreferrer"
-            className="fixed bottom-6 left-6 z-50 flex items-center justify-center p-3 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 animate-pulse-slow group"
+            className="yg-float fixed bottom-6 left-6 z-50 flex items-center justify-center p-3 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 animate-pulse-slow group"
             aria-label={t("chatWhatsApp")}
         >
             {/* WhatsApp Icon */}
