@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
-// Brands the third-party chat widget (loaded once in the locale root layout via next/script).
+// Brands the third-party chat widget (loaded once by the locale root layout on first scroll/tap).
 // The widget mounts <div data-chat-widget> on <body> with an OPEN shadow root: launcher is
 // button.bubble (aria-label "Open chat" / "Close chat"), window is div.panel, header div.head.
 // Its position comes from the CSS vars --b (all screens) and --mb (<=640px) on the host.
@@ -346,8 +346,13 @@ export default function ChatBranding() {
     const onLoad = () => {
       loaded = true;
       loadedAt = performance.now();
-      if (observer && !giveUp) giveUp = setTimeout(stopWatching, 15000);
       scheduleGreeting();
+    };
+
+    // The widget is only fetched on the visitor's first scroll/tap (see the loader in
+    // app/[locale]/layout.tsx), so the 15s give-up timer starts when that fetch starts.
+    const startGiveUp = () => {
+      if (observer && !giveUp) giveUp = setTimeout(stopWatching, 15000);
     };
 
     if (!tryFind()) {
@@ -356,8 +361,8 @@ export default function ChatBranding() {
           if (tryFind()) stopWatching();
         });
         observer.observe(document.body, { childList: true });
-        // The widget loads lazily (after window load), so count the 15s from load.
-        if (loaded) giveUp = setTimeout(stopWatching, 15000);
+        if ((window as unknown as { __ygChatLoading?: boolean }).__ygChatLoading) startGiveUp();
+        else window.addEventListener("yg:chat-loading", startGiveUp, { once: true });
       } catch {
         stopWatching();
       }
@@ -367,6 +372,7 @@ export default function ChatBranding() {
     return () => {
       stopWatching();
       window.removeEventListener("load", onLoad);
+      window.removeEventListener("yg:chat-loading", startGiveUp);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       if (greetTimer) clearTimeout(greetTimer);

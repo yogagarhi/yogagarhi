@@ -46,8 +46,21 @@ export default function SaleBanner() {
     setMounted(true);
     update();
 
-    const timer = setInterval(update, 1000);
-    return () => clearInterval(timer);
+    // Show the current value once, but only start the once-a-second re-render on the
+    // visitor's first scroll/tap/key press, so it costs nothing during page load.
+    let timer: ReturnType<typeof setInterval> | null = null;
+    const events = ["scroll", "touchstart", "pointerdown", "keydown", "wheel"] as const;
+    const start = (e: Event) => {
+      if (timer || !e.isTrusted) return;
+      events.forEach((ev) => window.removeEventListener(ev, start));
+      update();
+      timer = setInterval(update, 1000);
+    };
+    events.forEach((ev) => window.addEventListener(ev, start, { passive: true }));
+    return () => {
+      events.forEach((ev) => window.removeEventListener(ev, start));
+      if (timer) clearInterval(timer);
+    };
   }, []);
 
   const units = [

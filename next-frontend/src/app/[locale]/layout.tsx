@@ -10,7 +10,6 @@ import UtmTracker from "@/components/UtmTracker";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import SvgSprite from "@/components/SvgSprite";
 import ChatBranding from "@/components/ChatBranding";
-import Script from "next/script";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -418,14 +417,33 @@ export default async function LocaleLayout({
             <WhatsAppButton />
           </Providers>
         </NextIntlClientProvider>
-        {/* Website chat assistant (site-wide, loaded once, after page load) */}
-        <Script
-          id="yg-chat-widget"
-          src="https://api.20-207-206-183.sslip.io/widget.js"
-          data-bot="b_VlkGju8QPD6XMlos"
-          data-bottom="90"
-          data-mobile-bottom="20"
-          strategy="lazyOnload"
+        {/* Website chat assistant (site-wide, loaded once). It costs main-thread time on phones,
+            so it is only fetched on the visitor's first scroll, tap, click or key press.
+            ChatBranding listens for "yg:chat-loading" to start styling it. */}
+        <script
+          id="yg-chat-widget-loader"
+          dangerouslySetInnerHTML={{
+            __html: `(function(){
+  var events = ['scroll','touchstart','pointerdown','keydown','wheel'];
+  var done = false;
+  function load(e){
+    if (done || (e && !e.isTrusted)) return;
+    done = true;
+    events.forEach(function(ev){ window.removeEventListener(ev, load, { passive: true }); });
+    var s = document.createElement('script');
+    s.id = 'yg-chat-widget';
+    s.src = 'https://api.20-207-206-183.sslip.io/widget.js';
+    s.async = true;
+    s.setAttribute('data-bot', 'b_VlkGju8QPD6XMlos');
+    s.setAttribute('data-bottom', '90');
+    s.setAttribute('data-mobile-bottom', '20');
+    window.__ygChatLoading = true;
+    document.body.appendChild(s);
+    try { window.dispatchEvent(new Event('yg:chat-loading')); } catch (err) {}
+  }
+  events.forEach(function(ev){ window.addEventListener(ev, load, { passive: true }); });
+})();`
+          }}
         />
         <ChatBranding />
       </body>
