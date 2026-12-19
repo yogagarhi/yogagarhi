@@ -24,7 +24,7 @@ export async function generateMetadata({
   if (locale === "en") {
     const title = "Yoga Teacher Training in Bali, Rishikesh & Varkala | YogaGarhi";
     const description =
-      "Yoga Alliance registered 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship.";
+      "Yoga Alliance Registered School · 100, 200 & 300 Hour Yoga Certification in Bali, Rishikesh & Varkala. Himalayan lineage, small batches of 8–10, 1-year mentorship.";
     return {
       metadataBase: new URL("https://www.yogagarhi.com"),
       title: {
@@ -63,7 +63,7 @@ export async function generateMetadata({
   const title = messages.home?.metaTitle || "Yoga Teacher Training in Bali, Rishikesh & Varkala | YogaGarhi";
   const description =
     messages.home?.metaDesc ||
-    "Yoga Alliance registered 100, 200 & 300 Hour Yoga Teacher Training in Bali, Rishikesh & Varkala. Authentic Himalayan lineage, small batches 8–10, 1-year mentorship.";
+    "Yoga Alliance Registered School · 100, 200 & 300 Hour Yoga Certification in Bali, Rishikesh & Varkala. Himalayan lineage, small batches of 8–10, 1-year mentorship.";
 
   return applyQualityGate({
     metadataBase: new URL("https://www.yogagarhi.com"),
