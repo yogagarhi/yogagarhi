@@ -230,6 +230,8 @@ export default function Header() {
   const [mobileOpenDropdown, setMobileOpenDropdown] = useState<string | null>(null);
   const [mobileOpenSubDropdown, setMobileOpenSubDropdown] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
+  const [bannerShift, setBannerShift] = useState(0);
+  const bannerRef = useRef<HTMLDivElement>(null);
   const [useDesktopHamburger, setUseDesktopHamburger] = useState(false);
   const [isCompactNav, setIsCompactNav] = useState(false);
   const [isDesktopClient, setIsDesktopClient] = useState(false);
@@ -264,10 +266,20 @@ export default function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
+      const y = window.scrollY;
+      setScrolled(y > 20);
+      // Phones: the sale bar takes ~100px of an ~800px screen, so once the visitor scrolls
+      // it slides up out of view (transform only: no layout shift) and comes back at the top.
+      const phone = window.innerWidth < 768;
+      setBannerShift(phone && y > 40 ? bannerRef.current?.offsetHeight ?? 0 : 0);
     };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleScroll);
+    };
   }, []);
 
   // Adaptive nav fit check: Dynamic DOM measurements for CTAs, Switcher, and Nav widths
@@ -363,8 +375,13 @@ export default function Header() {
   const isSundayActive = pathname === "/sunday-schedule";
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-[70] w-full max-w-full">
-      <SaleBanner />
+    <div
+      className="fixed top-0 left-0 right-0 z-[70] w-full max-w-full transition-transform duration-300 ease-out motion-reduce:transition-none"
+      style={bannerShift ? { transform: `translateY(-${bannerShift}px)` } : undefined}
+    >
+      <div ref={bannerRef}>
+        <SaleBanner />
+      </div>
 
       <header
         className={`py-2.5 sm:py-3 transition-colors duration-300 ${scrolled

@@ -176,7 +176,8 @@ export default async function RetreatLocationPage({ params }: Props) {
     <Layout>
       {/* Top Banner for Bali (Bali Yoga School Style) */}
       {isBali && (
-        <aside aria-label={limitedOfferAriaLabel} className="bg-[#460e40] text-white py-2.5 px-4 text-center text-xs md:text-sm font-medium tracking-wide">
+        // Hidden on phones, where the site-wide sale bar already fills the top of the screen.
+        <aside aria-label={limitedOfferAriaLabel} className="hidden md:block bg-[#460e40] text-white py-2.5 px-4 text-center text-xs md:text-sm font-medium tracking-wide">
           <div className="container mx-auto flex items-center justify-center gap-3 flex-wrap">
             <span className="bg-amber-400 text-stone-900 text-[11px] font-bold px-2 py-0.5 rounded-full uppercase">
               {isEn ? "Limited Time Special Offer" : t("limitedOfferBadge")}
