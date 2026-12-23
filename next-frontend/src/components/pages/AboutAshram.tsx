@@ -1,7 +1,7 @@
 "use client";
 import { useRef, useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { Shield, Heart, Users, BookOpen, Sparkles, Mountain, ArrowRight, Leaf, Star, Flame, Brain, Zap, Layers, RefreshCw } from "lucide-react";
 import { useEnrollment } from "@/components/EnrollmentDialog";

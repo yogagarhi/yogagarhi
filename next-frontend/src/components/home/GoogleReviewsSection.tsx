@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import { googleReviews } from "@/constants/googleReviews";
 import { GoogleReviewCard } from "./GoogleReviewCard";
 import { useTranslations } from "next-intl";

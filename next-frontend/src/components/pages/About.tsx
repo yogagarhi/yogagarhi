@@ -1,6 +1,6 @@
 "use client";
 import { Button } from "@/components/ui/button";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { ArrowRight, MapPin, Users, Quote, Star, Clock, Award, Heart, Sparkles } from "lucide-react";
 import { useEnrollment } from "@/components/EnrollmentDialog";

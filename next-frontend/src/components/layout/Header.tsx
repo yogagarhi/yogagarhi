@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect, useMemo, useRef } from "react";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/routing";
 import NextLink from "next/link";
 import { Menu, X, ChevronDown, Sparkles, Globe, Mountain, ArrowRight, Palmtree, Waves } from "lucide-react";
@@ -69,28 +69,6 @@ const TestimonialsIcon = () => (
   <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
     <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
     <path d="M8 10h.01M12 10h.01M16 10h.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="text-primary" />
-  </svg>
-);
-
-const SunIcon1 = () => (
-  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
-    <circle cx="12" cy="12" r="5" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
-    <path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
-  </svg>
-);
-
-const SunIcon2 = () => (
-  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
-    <circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
-    <path d="M12 3v2M12 19v2M3 12h2M19 12h2" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
-    <path d="M20 4l-2 2M6 18l-2 2M4 4l2 2M18 18l2 2" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
-  </svg>
-);
-
-const SunIcon3 = () => (
-  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
-    <circle cx="12" cy="12" r="6" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
-    <path d="M12 8v8M8 12h8" stroke="currentColor" strokeWidth="1.5" className="text-primary" />
   </svg>
 );
 
@@ -168,6 +146,7 @@ const getRetreats = (t: any): NavDropdownItem[] => [
     href: "/retreat/bali/7-days",
     icon: Palmtree,
     subItems: [
+      { id: "yogaRetreatBali", name: t("yogaRetreatBali"), href: "/retreat/bali" },
       { id: "retreat3Days", name: t("retreat3Days"), href: "/retreat/bali/3-days" },
       { id: "retreat7Days", name: t("retreat7Days"), href: "/retreat/bali/7-days" },
       { id: "retreat14Days", name: t("retreat14Days"), href: "/retreat/bali/14-days" },
@@ -203,12 +182,6 @@ const getAboutItems = (t: any): NavDropdownItem[] => [
   { id: "testimonials", name: t("testimonials"), href: "/testimonials", icon: TestimonialsIcon },
 ];
 
-const getSundayItems = (t: any): NavDropdownItem[] => [
-  { id: "sunday1", name: t("sunday1"), href: "/sunday-schedule#sunday-1", icon: SunIcon1 },
-  { id: "sunday2", name: t("sunday2"), href: "/sunday-schedule#sunday-2", icon: SunIcon2 },
-  { id: "sunday3", name: t("sunday3"), href: "/sunday-schedule#sunday-3", icon: SunIcon3 },
-];
-
 const getOnlineCourses = (t: any): NavDropdownItem[] => [
   { id: "anatomyMasterclass", name: t("anatomyMasterclass"), href: "/yoga-anatomy-masterclass", icon: Sparkles },
 ];
@@ -216,6 +189,7 @@ const getOnlineCourses = (t: any): NavDropdownItem[] => [
 export default function Header() {
   const tNav = useTranslations("nav");
   const tDrop = useTranslations("navDropdown");
+  const locale = useLocale();
 
   const [isOpen, setIsOpen] = useState(false);
   // The slide-down menu's links are only mounted once it has been opened, so a
@@ -257,12 +231,13 @@ export default function Header() {
     { id: "about", name: tNav("about"), href: "#", dropdown: getAboutItems(tDrop) },
     { id: "courses", name: tNav("courses"), href: "#", dropdown: getCourses(tDrop) },
     { id: "retreat", name: tNav("retreat"), href: "#", dropdown: getRetreats(tDrop) },
-    { id: "onlineCourses", name: tNav("onlineCourses"), href: "#", dropdown: getOnlineCourses(tDrop) },
+    // The masterclass exists in English only, so other languages do not link to it.
+    ...(locale === "en" ? [{ id: "onlineCourses", name: tNav("onlineCourses"), href: "#", dropdown: getOnlineCourses(tDrop) }] : []),
     { id: "gallery", name: tNav("gallery"), href: "/gallery" },
-    { id: "sundaySchedule", name: tNav("sundaySchedule"), href: "/sunday-schedule", dropdown: getSundayItems(tDrop) },
+    { id: "sundaySchedule", name: tNav("sundaySchedule"), href: "/sunday-schedule" },
     { id: "blogs", name: tNav("blogs"), href: "/blogs" },
     { id: "contact", name: tNav("contact"), href: "/contact-us" },
-  ], [tNav, tDrop]);
+  ], [tNav, tDrop, locale]);
 
   useEffect(() => {
     const handleScroll = () => {

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import NextLink from "next/link";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Instagram, Facebook, Youtube, Phone, Mail, MapPin, Sparkles } from "lucide-react";
 import { getCloudinaryImage } from "@/utils/cloudinary";
 import { SOUND_HEALING_RISHIKESH_READY, KUNDALINI_RISHIKESH_READY, PRENATAL_RISHIKESH_READY } from "@/config/specialtyCoursesConfig";
@@ -18,7 +18,8 @@ const LotusIcon = ({ className }: { className?: string }) => (
 );
 
 export default async function Footer() {
-  const [tFooter, tNav, tNavDropdown, tCommon] = await Promise.all([
+  const [locale, tFooter, tNav, tNavDropdown, tCommon] = await Promise.all([
+    getLocale(),
     getTranslations("footer"),
     getTranslations("nav"),
     getTranslations("navDropdown"),
@@ -52,10 +53,14 @@ export default async function Footer() {
   ];
 
   const explore = [
+    { name: safeDrop("yogaRetreatBali", "Yoga Retreat in Bali"), href: "/retreat/bali" },
     { name: tNav("about") || "About School", href: "/about-school" },
     { name: tNav("teachers"), href: "/teachers" },
     { name: tNav("testimonials"), href: "/testimonials" },
     { name: tNav("gallery") || "Gallery", href: "/gallery" },
+    { name: tNav("sundaySchedule"), href: "/sunday-schedule" },
+    // The masterclass exists in English only, so other languages do not link to it.
+    ...(locale === "en" ? [{ name: safeDrop("anatomyMasterclass", "Anatomy Masterclass"), href: "/yoga-anatomy-masterclass" }] : []),
     { name: tNav("blogs") || "Blogs", href: "/blogs" },
     { name: tNav("contact") || "Contact", href: "/contact-us" },
     { name: tCommon("applyNow") || "Apply Now", href: "/apply-now" },

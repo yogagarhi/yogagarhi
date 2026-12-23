@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import { ChevronDown, MessageCircle, HelpCircle, Plane, Calendar, Clock, MapPin, Home } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getFaqTestimonialUI } from "@/constants/homeUiTranslations";

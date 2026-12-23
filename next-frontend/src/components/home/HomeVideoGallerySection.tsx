@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Play } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import { useTranslations } from "next-intl";
 
 const videoIds = ["ipnGYnma1mI", "dIuGniJZpFs", "6JllDeF3WzY", "0-uWiqJgw7Y"];

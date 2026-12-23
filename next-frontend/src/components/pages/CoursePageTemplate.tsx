@@ -10,7 +10,7 @@ import DynamicBatchDate from "@/components/DynamicBatchDate";
 import { useState, useEffect, useRef, useMemo } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter } from "next/navigation";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { COURSE_200_HOUR_PRICING } from "@/constants/pricing";
 import Header from "@/components/layout/Header";
