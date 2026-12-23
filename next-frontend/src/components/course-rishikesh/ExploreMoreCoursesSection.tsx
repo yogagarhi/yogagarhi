@@ -119,6 +119,15 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
                 compares the two.
               </p>
             )}
+            {isEn && currentCourse === "200-rishikesh" && (
+              <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto mt-3">
+                This training is also available in Bali: see our{" "}
+                <Link href="/200-hour-yoga-teacher-training-in-bali" className="text-primary font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+                  200-hour yoga teacher training in Bali
+                </Link>
+                , with a new group every month.
+              </p>
+            )}
             <div className="w-20 h-1 bg-primary mx-auto rounded-full mt-4" />
           </div>
 
@@ -179,7 +188,7 @@ export default function ExploreMoreCoursesSection({ currentCourse = "200-rishike
                     href={getHref(course.href)}
                     className="w-full py-3 px-4 rounded-xl bg-secondary text-foreground text-xs font-bold flex items-center justify-center gap-2 group-hover:bg-primary group-hover:text-primary-foreground transition-all duration-300"
                   >
-                    <span>{ui.exploreCourse}</span>
+                    <span>{isEn ? course.title.replace("Yoga Teacher Training", "Training") : ui.exploreCourse}</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>

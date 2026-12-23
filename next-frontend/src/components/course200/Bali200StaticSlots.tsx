@@ -209,7 +209,11 @@ export async function BaliWhyTrainSlot({ locale = "en" }: { locale?: string }) {
                   <Link href="/blogs/yoga-in-ubud" className="text-primary underline underline-offset-2 font-medium">
                     yoga in Ubud
                   </Link>{" "}
-                  covers its studios, cafés and quiet corners.
+                  covers its studios, cafés and quiet corners. Only have a few days? Look at our{" "}
+                  <Link href="/retreat/bali" className="text-primary underline underline-offset-2 font-medium">
+                    yoga retreats near Ubud, Bali
+                  </Link>{" "}
+                  instead.
                 </p>
               </div>
             </div>

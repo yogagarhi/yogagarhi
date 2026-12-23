@@ -1286,7 +1286,7 @@ export default function Course100Hour({ initialBatches, syllabusSlot }: { initia
                   >
                     <p className="pt-6">
                       Become a part of this transformative once in a lifetime experience in the
-                      mesmerizing beauty of Bali. Students receive the YogaGarhi Foundation Certificate, and many later return to complete their full <Link href="/200-hour-yoga-teacher-training-in-bali" className="text-primary font-semibold underline hover:text-primary/80">200 hour yoga teacher training in Bali</Link>.
+                      mesmerizing beauty of Bali. Students receive the YogaGarhi Foundation Certificate, and many later return to complete their full <Link href="/200-hour-yoga-teacher-training-in-bali" className="text-primary font-semibold underline hover:text-primary/80">200 hour yoga teacher training in Bali</Link>. Prefer a shorter stay without the study? See our <Link href="/retreat/bali" className="text-primary font-semibold underline hover:text-primary/80">Bali yoga retreats</Link>.
                     </p>
                   </div>
 

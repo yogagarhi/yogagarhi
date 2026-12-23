@@ -128,7 +128,7 @@ export default function AlsoAvailableInRishikeshSection({ locale, showBaliVsRish
                       href={href}
                       className="w-full py-3 px-4 rounded-xl bg-secondary hover:bg-primary hover:text-primary-foreground text-foreground text-sm font-bold flex items-center justify-center gap-2 transition-all"
                     >
-                      <span>{data.exploreBtn}</span>
+                      <span>{isEn ? course.title.replace("Yoga Teacher Training", "Training") : data.exploreBtn}</span>
                       <ArrowRight className="w-4 h-4" />
                     </Link>
                   </div>

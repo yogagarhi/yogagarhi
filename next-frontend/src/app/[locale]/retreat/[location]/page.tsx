@@ -254,7 +254,22 @@ export default async function RetreatLocationPage({ params }: Props) {
               <Link href="/blogs/yoga-in-ubud" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">
                 yoga in Ubud
               </Link>
-              .
+              . Want to go deeper and learn to teach? Look at our{" "}
+              <Link href="/200-hour-yoga-teacher-training-in-bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">200 hour teacher training in Bali</Link>.
+            </p>
+          )}
+          {isEn && loc.key === "rishikesh" && (
+            <p className="text-sm md:text-base text-stone-700 max-w-3xl leading-relaxed mb-6">
+              Want to study yoga in depth? See our{" "}
+              <Link href="/200-hour-yoga-teacher-training-in-rishikesh" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">200 hour yoga teacher training in Rishikesh</Link>. Prefer rice fields to mountains? We also run{" "}
+              <Link href="/retreat/bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">yoga retreats in Bali</Link>.
+            </p>
+          )}
+          {isEn && loc.key === "varkala" && (
+            <p className="text-sm md:text-base text-stone-700 max-w-3xl leading-relaxed mb-6">
+              Want to learn to teach by the sea? See our{" "}
+              <Link href="/200-hour-yoga-teacher-training-in-varkala" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">200 hour yoga teacher training in Varkala</Link>. Looking at other places too? Compare our{" "}
+              <Link href="/retreat/bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali yoga retreats</Link>.
             </p>
           )}
 

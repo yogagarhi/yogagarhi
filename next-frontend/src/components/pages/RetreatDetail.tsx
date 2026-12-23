@@ -489,6 +489,33 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                   covers studios, prices and where to stay.
                 </p>
               )}
+              {isEn && retreatKey === "bali-3-days" && (
+                <p>
+                  This is the shortest of our{" "}
+                  <Link href="/retreat/bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">
+                    yoga retreats in Bali
+                  </Link>{" "}
+                  and is easy to add to a holiday.
+                </p>
+              )}
+              {isEn && retreatKey === "bali-7-days" && (
+                <p>
+                  Not sure a week is right for you? Compare the 3, 7 and 14-day stays on our{" "}
+                  <Link href="/retreat/bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">
+                    Bali yoga retreat
+                  </Link>{" "}
+                  page.
+                </p>
+              )}
+              {isEn && retreatKey === "bali-14-days" && (
+                <p>
+                  Would a shorter stay suit you better? See all our{" "}
+                  <Link href="/retreat/bali" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">
+                    Bali retreat packages
+                  </Link>{" "}
+                  side by side.
+                </p>
+              )}
             </div>
           </section>
 
