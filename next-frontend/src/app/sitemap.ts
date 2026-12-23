@@ -68,6 +68,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         },
         {
+            url: 'https://www.yogagarhi.com/blogs/bali-vs-thailand-yoga',
+            lastModified: new Date('2026-12-23'),
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            images: ['https://www.yogagarhi.com/images/blogs/bali-vs-thailand-yoga-balinese-temple-steps.jpg']
+        },
+        {
             url: 'https://www.yogagarhi.com/blogs/how-much-do-yoga-teachers-make',
             lastModified: new Date('2026-12-17'),
             changeFrequency: 'weekly',
@@ -111,7 +118,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/bali-vs-rishikesh-yoga-teacher-training',
-            lastModified: new Date('2026-12-06'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/bali-vs-rishikesh-yoga-teacher-training-banner.jpg']
@@ -146,49 +153,49 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/bali-weather-by-month',
-            lastModified: new Date('2026-12-05'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/bali-weather-by-month-banner.jpg']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-retreat-abroad',
-            lastModified: new Date('2026-12-04'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://res.cloudinary.com/dngsqdwbb/image/upload/f_auto,q_auto,c_limit,w_1200/yogagarhi/assets/hero-yoga-bali-new.jpg']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-schedule',
-            lastModified: new Date('2026-12-07'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/yoga-teacher-training-schedule-poster.png']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/what-is-ryt-200',
-            lastModified: new Date('2026-12-17'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/what-is-ryt-200-poster.png']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-cost-bali',
-            lastModified: new Date('2026-12-07'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/yoga-teacher-training-cost-bali-poster.png']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/how-to-become-a-yoga-instructor',
-            lastModified: new Date('2026-12-17'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/how-to-become-a-yoga-instructor-poster.jpg']
         },
         {
             url: 'https://www.yogagarhi.com/blogs/yoga-instructor-certification-bali',
-            lastModified: new Date('2026-12-06'),
+            lastModified: new Date('2026-12-23'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/yoga-instructor-certification-bali-poster.jpg']

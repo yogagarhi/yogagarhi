@@ -12,6 +12,86 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Bali vs Thailand for Yoga: Teacher Training & Retreats",
+    h1Title: "Bali vs Thailand for Yoga: Teacher Training & Retreats (2027 Guide)",
+    breadcrumbTitle: "Bali vs Thailand for Yoga",
+    excerpt: "Bali or Thailand for yoga teacher training or a retreat? Compare the yoga scene, seasons, visas, costs and vibe, plus an honest verdict on which suits you.",
+    author: "Rahul Singh Kotiyal",
+    date: "December 23, 2026",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    image: "/images/blogs/bali-vs-thailand-yoga-balinese-temple-steps.jpg",
+    imageAlt: "Students practising yoga in an open-air shala in the green hills near Ubud, Bali",
+    slug: "bali-vs-thailand-yoga",
+    customComponent: true,
+    faqSchema: [
+      {
+        "@type": "Question",
+        "name": "Is Bali or Thailand better for yoga teacher training?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Neither is better overall. Bali suits people who want a quiet, green, residential month and can travel roughly April to October. Thailand, especially Koh Phangan, suits people who want an island scene with many schools and can travel roughly December to April. The quality of the school matters more than the country."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is yoga teacher training cheaper in Thailand or Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both countries have budget, mid-range and luxury options, so you can find similar prices in either. Compare what is included, such as accommodation, meals, transfers and Yoga Alliance registration, rather than the headline price."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I do a 200-hour yoga teacher training on a tourist visa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Bali, a 24-day course fits inside Indonesia's 30-day visa on arrival, which can be extended once. In Thailand, a 30-day visa-free stay covers most month-long courses if your passport qualifies; travellers who receive only 15 days need to arrange a visa first. Tourist entry does not allow paid work in either country."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best month for yoga in Bali?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The drier months, roughly April to October, are the most popular. The wet season is greener and quieter, with mostly short afternoon showers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best month for yoga on Koh Phangan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "December to April usually has the best weather. October and November are typically the wettest months."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Chiang Mai good for a yoga retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, from about November to early February, when it is cool and dry. Avoid the smoky season, roughly February to April, when air quality is often poor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Did Thailand change its visa-free rules?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. From 15 September 2026, Thailand replaced its 60-day visa exemption with 30-day and 15-day categories depending on nationality. Always check the latest rules before booking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Bali or Thailand better for a first yoga retreat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both work well. Bali's Ubud area is especially calm and beginner-friendly, while Thailand lets you combine a retreat with beaches or northern culture."
+        }
+      }
+    ]
+  },
+  {
     title: "How Much Do Yoga Teachers Make? Salary Guide (2027)",
     h1Title: "How Much Do Yoga Teachers Make? Salary Guide by Country (2027)",
     breadcrumbTitle: "How Much Do Yoga Teachers Make?",
@@ -511,7 +591,7 @@ const blogPosts = [
     author: "Rahul Singh Kotiyal",
     date: "December 5, 2026",
     datePublished: "2026-12-05",
-    dateModified: "2026-12-05",
+    dateModified: "2026-12-23",
     image: "/images/blogs/bali-vs-rishikesh-yoga-teacher-training-banner.webp",
     // Full-size 1200x630 cover for the BlogPosting schema (the hero webp is 832px wide).
     schemaImage: "https://www.yogagarhi.com/images/blogs/bali-vs-rishikesh-yoga-teacher-training-banner.jpg",
@@ -928,7 +1008,7 @@ const blogPosts = [
     author: "Rahul Singh Kotiyal",
     date: "December 4, 2026",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-04",
+    dateModified: "2026-12-23",
     image: "/images/blogs/bali-weather-by-month-banner.webp",
     imageAlt: "Kecak fire dance at a clifftop temple in Bali",
     slug: "bali-weather-by-month",
@@ -1017,7 +1097,7 @@ const blogPosts = [
     author: "Rahul Singh Kotiyal",
     date: "December 1, 2026",
     datePublished: "2026-12-01",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-23",
     image: "/images/blogs/yoga-teacher-training-retreat-abroad-poster.jpg",
     imageAlt: "Yoga teacher training retreat abroad guide comparing Bali vs India by Yogagarhi",
     slug: "yoga-teacher-training-retreat-abroad",
@@ -1111,9 +1191,9 @@ const blogPosts = [
     h1Title: "Yoga Teacher Training Schedule: What a 200-Hour Day, Week and Month Look Like",
     breadcrumbTitle: "Yoga Teacher Training Schedule",
     excerpt: "What does a 200-hour yoga teacher training schedule look like? See a sample day, week and month for intensive, weekend and online formats.",
-    date: "March 20, 2027",
-    datePublished: "2027-03-20",
-    dateModified: "2027-03-20T00:00:00+00:00",
+    date: "November 30, 2026",
+    datePublished: "2026-11-30",
+    dateModified: "2026-12-23",
     image: "/images/blogs/yoga-teacher-training-schedule-poster.png",
     imageAlt: "Yoga teacher training schedule: a 200-hour day, week and month at Yogagarhi",
     slug: "yoga-teacher-training-schedule",
@@ -1315,9 +1395,9 @@ const blogPosts = [
     h1Title: "What Is RYT 200? Yoga Alliance 200-Hour Certification Explained (2027)",
     breadcrumbTitle: "What Is RYT 200?",
     excerpt: "What does RYT 200 mean, how is it different from your school certificate, and how do you register with Yoga Alliance? A clear guide, updated for 2027.",
-    date: "March 18, 2027",
-    datePublished: "2027-03-18",
-    dateModified: "2027-03-18T00:00:00+00:00",
+    date: "November 30, 2026",
+    datePublished: "2026-11-30",
+    dateModified: "2026-12-23",
     image: "/images/blogs/what-is-ryt-200-poster.png",
     imageAlt: "What Is RYT 200? Yoga Alliance Certification Explained by Yogagarhi",
     slug: "what-is-ryt-200",
@@ -1491,9 +1571,9 @@ const blogPosts = [
     h1Title: "Yoga Teacher Training Cost in Bali (2027): Real Prices and a Full Budget",
     breadcrumbTitle: "Yoga Teacher Training Cost in Bali",
     excerpt: "What does yoga teacher training in Bali cost in 2027? Real prices, what's included, a full trip budget and how to compare schools before you pay.",
-    date: "March 15, 2027",
-    datePublished: "2027-03-15",
-    dateModified: "2027-03-15T00:00:00+00:00",
+    date: "November 29, 2026",
+    datePublished: "2026-11-29",
+    dateModified: "2026-12-23",
     image: "/images/blogs/yoga-teacher-training-cost-bali-poster.png",
     imageAlt: "Yoga teacher training cost in Bali 2027 price guide by Yogagarhi, with a teacher training group in Bali",
     slug: "yoga-teacher-training-cost-bali",
@@ -1565,7 +1645,9 @@ const blogPosts = [
     title: "Become a Yoga Instructor: 2027 Step-by-Step Guide",
     h1Title: "How to Become a Yoga Instructor: Step-by-Step Guide (2027)",
     excerpt: "Learn how to become a yoga instructor with this step-by-step guide for 2027: training, skills, Yoga Alliance credential updates and your first class.",
-    date: "March 1, 2027",
+    date: "November 28, 2026",
+    datePublished: "2026-11-28",
+    dateModified: "2026-12-23",
     image: "/images/blogs/how-to-become-a-yoga-instructor-poster.png",
     imageAlt: "How to become a yoga instructor — step-by-step guide 2027 by Yogagarhi",
     slug: "how-to-become-a-yoga-instructor",
@@ -1822,7 +1904,9 @@ If you want to train in Bali or Rishikesh in 2027, [apply now](https://www.yogag
     title: "Yoga Instructor Certification in Bali: 2027 Guide",
     h1Title: "Yoga Instructor Certification in Bali: The Complete 2027 Guide",
     excerpt: "How to get a yoga instructor certification in Bali: RYT 200 rules, real costs, visas, where to train and how to choose a school. Updated for 2027.",
-    date: "January 25, 2027",
+    date: "November 28, 2026",
+    datePublished: "2026-11-28",
+    dateModified: "2026-12-23",
     image: "/images/blogs/yoga-instructor-certification-bali-poster.png",
     imageAlt: "Students practising yoga in an open-air shala in Bali during a yoga instructor certification course",
     slug: "yoga-instructor-certification-bali",
@@ -2552,6 +2636,12 @@ Ready to begin your journey? Check our [Course Dates and Fees](/apply-now) or re
   },
 ];
 
+/** Real publish / last-change dates of a post, for the article:published_time / modified_time meta tags. */
+export function getBlogDates(slug: string): { published?: string; modified?: string } {
+  const post = blogPosts.find((p) => p.slug === slug) as any;
+  return { published: post?.datePublished, modified: post?.dateModified };
+}
+
 export default async function BlogPost({ slug }: { slug?: string }) {
   const post = blogPosts.find((p) => p.slug === slug);
 
@@ -2595,7 +2685,9 @@ export default async function BlogPost({ slug }: { slug?: string }) {
   let ReactMarkdownComp: typeof import("react-markdown").default | null = null;
   let remarkGfmPlugin: any = null;
   if ((post as any).customComponent) {
-    if (post.slug === "how-much-do-yoga-teachers-make") {
+    if (post.slug === "bali-vs-thailand-yoga") {
+      CustomPostComponent = (await import("@/components/blog/BaliVsThailandContent")).default;
+    } else if (post.slug === "how-much-do-yoga-teachers-make") {
       CustomPostComponent = (await import("@/components/blog/HowMuchDoYogaTeachersMakeContent")).default;
     } else if (post.slug === "couples-retreat-bali") {
       CustomPostComponent = (await import("@/components/blog/CouplesRetreatBaliContent")).default;
@@ -2845,7 +2937,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           </div>
 
           {/* AI GEO Key Takeaways Box */}
-          {post.slug !== "how-much-do-yoga-teachers-make" && post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
+          {post.slug !== "bali-vs-thailand-yoga" && post.slug !== "how-much-do-yoga-teachers-make" && post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-primary/5 border border-primary/20 shadow-soft">
               <div className="flex items-center gap-2 mb-3">
                 <span className="p-1.5 rounded-lg bg-primary/10 text-primary">
@@ -2866,7 +2958,7 @@ export default async function BlogPost({ slug }: { slug?: string }) {
           )}
 
           {/* Table of Contents (for long posts) */}
-          {post.slug !== "how-much-do-yoga-teachers-make" && post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
+          {post.slug !== "bali-vs-thailand-yoga" && post.slug !== "how-much-do-yoga-teachers-make" && post.slug !== "couples-retreat-bali" && post.slug !== "benefits-yttc-bali" && post.slug !== "womens-retreat-bali" && post.slug !== "best-time-to-visit-rishikesh" && post.slug !== "meditation-retreat-bali" && post.slug !== "bali-yoga-retreat-cost" && post.slug !== "bali-vs-rishikesh-yoga-teacher-training" && post.slug !== "200-vs-300-hour-yoga-teacher-training" && post.slug !== "yoga-in-ubud" && post.slug !== "yoga-retreats-for-beginners" && post.slug !== "yoga-teacher-training-in-india" && post.slug !== "bali-weather-by-month" && post.slug !== "yoga-teacher-training-cost-bali" && post.slug !== "what-is-ryt-200" && post.slug !== "yoga-teacher-training-schedule" && post.slug !== "yoga-teacher-training-retreat-abroad" && headings.length > 2 && (
             <div className="mb-10 p-6 md:p-8 rounded-3xl bg-card border border-border/70 shadow-soft">
               <div className="flex items-center gap-2 mb-4">
                 <span className="text-xs uppercase font-bold tracking-widest text-primary">Quick Navigation</span>

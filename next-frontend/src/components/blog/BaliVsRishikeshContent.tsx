@@ -244,7 +244,8 @@ export default function BaliVsRishikeshContent() {
         <Link href="/200-hour-yoga-teacher-training-in-varkala">200 hour teacher training in Varkala</Link>.
       </p>
       <p>
-        If you would like help deciding, <Link href="/contact-us">ask us</Link>. We teach in both places, so we will tell you honestly which one we think suits you.
+        If you would like help deciding, <Link href="/contact-us">ask us</Link>. We teach in both places, so we will tell you honestly which one we think suits you. If you&apos;re also considering Thailand, read our{" "}
+        <Link href="/blogs/bali-vs-thailand-yoga">Bali vs Thailand for yoga comparison</Link>.
       </p>
 
       <h2 id="faq">Frequently asked questions</h2>

@@ -1,8 +1,9 @@
 import { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
-import BlogPost from "@/components/pages/BlogPost";
+import BlogPost, { getBlogDates } from "@/components/pages/BlogPost";
 
 const BLOG_SLUGS = [
+    "bali-vs-thailand-yoga",
     "how-much-do-yoga-teachers-make",
     "couples-retreat-bali",
     "womens-retreat-bali",
@@ -37,7 +38,15 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const slug = (await params).slug;
 
-    const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string }> = {
+    const postMetadata: Record<string, { title: string; description: string; image?: string; imageAlt?: string; imageWidth?: number; imageHeight?: number }> = {
+        "bali-vs-thailand-yoga": {
+            title: "Bali vs Thailand for Yoga: Teacher Training & Retreats",
+            description: "Bali or Thailand for yoga teacher training or a retreat? Compare the yoga scene, seasons, visas, costs and vibe, plus an honest verdict on which suits you.",
+            image: "https://www.yogagarhi.com/images/blogs/bali-vs-thailand-yoga-balinese-temple-steps.jpg",
+            imageAlt: "Students practising yoga in an open-air shala in the green hills near Ubud, Bali",
+            imageWidth: 1024,
+            imageHeight: 682,
+        },
         "how-much-do-yoga-teachers-make": {
             title: "How Much Do Yoga Teachers Make? Salary Guide (2027)",
             description: "How much do yoga teachers make? Real pay data for the US, UK, Australia and India, how teachers are paid per class, and 7 ways to earn more. 2027 guide.",
@@ -167,7 +176,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: "Discover authentic yogic wisdom, teacher training insights, and Himalayan lineage practices at YogaGarhi.",
     };
 
-    const finalTitle = (slug === "how-much-do-yoga-teachers-make" || slug === "couples-retreat-bali" || slug === "benefits-yttc-bali" || slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
+    const finalTitle = (slug === "bali-vs-thailand-yoga" || slug === "how-much-do-yoga-teachers-make" || slug === "couples-retreat-bali" || slug === "benefits-yttc-bali" || slug === "womens-retreat-bali" || slug === "best-time-to-visit-rishikesh" || slug === "meditation-retreat-bali" || slug === "bali-yoga-retreat-cost" || slug === "bali-vs-rishikesh-yoga-teacher-training" || slug === "200-vs-300-hour-yoga-teacher-training" || slug === "yoga-in-ubud" || slug === "yoga-retreats-for-beginners" || slug === "yoga-teacher-training-in-india" || slug === "bali-weather-by-month" || slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
         ? meta.title
         : (meta.title.includes("YogaGarhi") ? meta.title : `${meta.title} | YogaGarhi`);
 
@@ -181,6 +190,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         : (slug === "yoga-teacher-training-cost-bali" || slug === "what-is-ryt-200" || slug === "yoga-teacher-training-schedule" || slug === "yoga-teacher-training-retreat-abroad")
             ? 537
             : 630;
+
+    const { published, modified } = getBlogDates(slug);
 
     return {
         metadataBase: new URL("https://www.yogagarhi.com"),
@@ -202,11 +213,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             siteName: "YogaGarhi",
             locale: "en_US",
             type: "article",
+            publishedTime: published,
+            modifiedTime: modified,
             images: [
                 {
                     url: meta.image || "https://www.yogagarhi.com/og-image.jpg",
-                    width: ogWidth,
-                    height: ogHeight,
+                    width: meta.imageWidth || ogWidth,
+                    height: meta.imageHeight || ogHeight,
                     alt: meta.imageAlt || meta.title,
                 },
             ],

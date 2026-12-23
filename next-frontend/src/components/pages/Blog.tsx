@@ -9,6 +9,14 @@ const heroImage = getCloudinaryImage("hero-yoga-bali.jpg");
 
 const blogPosts = [
   {
+    title: "Bali vs Thailand for Yoga: Teacher Training & Retreats",
+    excerpt: "Bali or Thailand for yoga teacher training or a retreat? Compare the yoga scene, seasons, visas, costs and vibe, plus an honest verdict on which suits you.",
+    date: "December 23, 2026",
+    image: "/images/blogs/bali-vs-thailand-yoga-balinese-temple-steps.jpg",
+    slug: "bali-vs-thailand-yoga",
+    imageAlt: "Students practising yoga in an open-air shala in the green hills near Ubud, Bali"
+  },
+  {
     title: "How Much Do Yoga Teachers Make? Salary Guide (2027)",
     excerpt: "How much do yoga teachers make? Real pay data for the US, UK, Australia and India, how teachers are paid per class, and 7 ways to earn more. 2027 guide.",
     date: "December 17, 2026",
@@ -123,7 +131,7 @@ const blogPosts = [
   {
     title: "Yoga Teacher Training Schedule: 200-Hour Day, Week & Month",
     excerpt: "What does a 200-hour yoga teacher training schedule look like? See a sample day, week and month for intensive, weekend and online formats.",
-    date: "March 20, 2027",
+    date: "November 30, 2026",
     image: "/images/blogs/yoga-teacher-training-schedule-poster.png",
     slug: "yoga-teacher-training-schedule",
     imageAlt: "Yoga teacher training schedule: a 200-hour day, week and month at Yogagarhi"
@@ -131,7 +139,7 @@ const blogPosts = [
   {
     title: "What Is RYT 200? Yoga Alliance Certification Explained",
     excerpt: "What does RYT 200 mean, how is it different from your school certificate, and how do you register with Yoga Alliance? A clear guide, updated for 2027.",
-    date: "March 18, 2027",
+    date: "November 30, 2026",
     image: "/images/blogs/what-is-ryt-200-poster.png",
     slug: "what-is-ryt-200",
     imageAlt: "What Is RYT 200? Yoga Alliance Certification Explained by Yogagarhi"
@@ -139,7 +147,7 @@ const blogPosts = [
   {
     title: "Yoga Teacher Training Cost in Bali (2027): Full Price Guide",
     excerpt: "What does yoga teacher training in Bali cost in 2027? Real prices, what's included, a full trip budget and how to compare schools before you pay.",
-    date: "March 15, 2027",
+    date: "November 29, 2026",
     image: "/images/blogs/yoga-teacher-training-cost-bali-poster.png",
     slug: "yoga-teacher-training-cost-bali",
     imageAlt: "Yoga teacher training cost in Bali 2027 price guide by Yogagarhi, with a teacher training group in Bali"
@@ -147,7 +155,7 @@ const blogPosts = [
   {
     title: "How to Become a Yoga Instructor: Step-by-Step Guide (2027)",
     excerpt: "Learn how to become a yoga instructor with this step-by-step guide for 2027: training, skills, Yoga Alliance credential updates and your first class.",
-    date: "March 1, 2027",
+    date: "November 28, 2026",
     image: "/images/blogs/how-to-become-a-yoga-instructor-poster.png",
     slug: "how-to-become-a-yoga-instructor",
     imageAlt: "How to become a yoga instructor — step-by-step guide 2027 by Yogagarhi"
@@ -155,7 +163,7 @@ const blogPosts = [
   {
     title: "Yoga Instructor Certification in Bali: The Complete 2027 Guide",
     excerpt: "How to get a yoga instructor certification in Bali: RYT 200 rules, real costs, visas, where to train and how to choose a school. Updated for 2027.",
-    date: "January 25, 2027",
+    date: "November 28, 2026",
     image: "/images/blogs/yoga-instructor-certification-bali-poster.png",
     slug: "yoga-instructor-certification-bali",
     imageAlt: "Students practising yoga in an open-air shala in Bali during a yoga instructor certification course"
@@ -177,6 +185,9 @@ const blogPosts = [
     imageAlt: "Himalayan yoga traditions in Bali"
   }
 ];
+
+// Newest first by publish date; posts from the same day keep the order above.
+const sortedPosts = [...blogPosts].sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
 
 interface BlogProps {
   locale?: string;
@@ -227,7 +238,7 @@ export default async function Blog({ locale: propLocale }: BlogProps) {
       <section className="py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {blogPosts.map((post) => (
+            {sortedPosts.map((post) => (
               <article
                 key={post.slug}
                 className="group bg-card rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-500 hover:-translate-y-2"

@@ -271,7 +271,8 @@ export default function YogaTeacherTrainingRetreatAbroadContent() {
 
       <h3>So which is better?</h3>
       <p>
-        Neither, in the abstract. A great school in either country will teach you more than an average school in the &ldquo;right&rdquo; one. Pick the teachers and the program first, then the place. If you are torn, ask yourself which setting would help you focus for four weeks, because focus is what you are really paying for.
+        Neither, in the abstract. A great school in either country will teach you more than an average school in the &ldquo;right&rdquo; one. Pick the teachers and the program first, then the place. If you are torn, ask yourself which setting would help you focus for four weeks, because focus is what you are really paying for. Comparing Bali with Thailand instead? See{" "}
+        <Link href="/blogs/bali-vs-thailand-yoga">Bali vs Thailand for yoga</Link>.
       </p>
       <figure>
         <div className="img-wrapper">

@@ -253,7 +253,7 @@ export default function BaliWeatherByMonthContent() {
           </tbody>
         </table>
       </div>
-      <p>If we had to pick one month for a first visit, it would be <strong>May or September</strong>: dry, sunny and calmer than the peak summer weeks.</p>
+      <p>If we had to pick one month for a first visit, it would be <strong>May or September</strong>: dry, sunny and calmer than the peak summer weeks. Planning around the weather in Thailand too? Compare <Link href="/blogs/bali-vs-thailand-yoga">Bali vs Thailand for yoga by season</Link>.</p>
 
       <h3>Best time for a yoga retreat in Bali</h3>
       <p>A yoga retreat is shorter and gentler than a teacher training, so the weather matters less. In the dry season you can pair practice with treks and waterfalls; in the wet season, the rain, green fields and quiet roads make it easier to slow down. We run retreats at our Gianyar ashram all year, in three lengths:</p>
