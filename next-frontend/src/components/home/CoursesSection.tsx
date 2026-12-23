@@ -186,7 +186,7 @@ export default async function CoursesSection() {
                       asChild
                     >
                       <Link href={course.href} prefetch={false} className="flex items-center justify-center gap-2">
-                        {t("exploreCourse")}
+                        {currentLocale === "en" ? `Explore ${course.hours}-Hour Training in Bali` : t("exploreCourse")}
                         <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
                       </Link>
                     </Button>
@@ -199,6 +199,27 @@ export default async function CoursesSection() {
 
         {currentLocale === "en" && (
           <p className="text-center text-sm text-muted-foreground mt-10 max-w-2xl mx-auto">
+            Our{" "}
+            <Link
+              href="/200-hour-yoga-teacher-training-in-bali"
+              prefetch={false}
+              className="text-primary font-medium underline underline-offset-2 hover:text-primary/80"
+            >
+              yoga teacher training in Bali
+            </Link>{" "}
+            starts on the 1st of every month. Only have a few days? Our{" "}
+            <Link
+              href="/retreat/bali"
+              prefetch={false}
+              className="text-primary font-medium underline underline-offset-2 hover:text-primary/80"
+            >
+              yoga retreats in Bali
+            </Link>{" "}
+            run for 3, 7 or 14 days.
+          </p>
+        )}
+        {currentLocale === "en" && (
+          <p className="text-center text-sm text-muted-foreground mt-4 max-w-2xl mx-auto">
             Already a certified teacher? Take the next step with our{" "}
             <Link
               href="/300-hour-yoga-teacher-training-in-bali"
