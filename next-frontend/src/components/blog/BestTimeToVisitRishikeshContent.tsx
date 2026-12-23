@@ -5,7 +5,7 @@ export default function BestTimeToVisitRishikeshContent() {
   return (
     <>
       <p>Rishikesh sits where the Ganges leaves the Himalayas, and its weather changes a lot through the year: cold winter mornings, warm spring days, intense summer heat and a heavy monsoon. Choosing the right month makes a big difference to how comfortable your yoga practice, retreat or teacher training will be.</p>
-      <p>This guide explains the <strong>best time to visit Rishikesh</strong> month by month, with temperature, rain and crowd levels, the festivals worth planning around, and what to pack. We teach yoga in Rishikesh, so we have also added what each season actually feels like on the mat.</p>
+      <p>This guide explains the <strong>best time to visit Rishikesh</strong> month by month, with temperature, rain and crowd levels, the festivals worth planning around, and what to pack. We teach yoga in Rishikesh, so we have also added what each season actually feels like on the mat. Planning to study here? See our <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour teacher training in Rishikesh</Link>.</p>
 
       <div className="quick-answer"><h2>Quick answer</h2><ul>
       <li><strong>Best months overall:</strong> roughly February to April and October to November. Pleasant days, little rain, clear skies.</li>

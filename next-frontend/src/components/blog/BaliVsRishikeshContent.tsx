@@ -20,7 +20,9 @@ export default function BaliVsRishikeshContent() {
         Bali and Rishikesh are two of the most popular places in the world to do a yoga teacher training, and they could hardly be more different. One is a green, gentle island in Indonesia with a large international wellness scene. The other is a holy town on the Ganges in the Himalayan foothills, where yoga has been taught for generations.
       </p>
       <p>
-        We run 200 hour teacher trainings in both places, so we are not trying to sell you one over the other. This guide compares <strong>Bali vs Rishikesh yoga teacher training</strong> on the things that actually shape your month: style of teaching, weather, cost, food, daily life, travel and the kind of person each place suits.
+        We run a{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour training in Bali</Link> and a{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour training in Rishikesh</Link>, so we are not trying to sell you one over the other. This guide compares <strong>Bali vs Rishikesh yoga teacher training</strong> on the things that actually shape your month: style of teaching, weather, cost, food, daily life, travel and the kind of person each place suits.
       </p>
 
       <div className="quick-answer">
@@ -237,7 +239,9 @@ export default function BaliVsRishikeshContent() {
       <p>
         Not ready for a full training? Try a short retreat first: a{" "}
         <Link href="/retreat/bali/7-days">7 day yoga retreat in Bali</Link> or a{" "}
-        <Link href="/retreat/rishikesh/7-days">7 day retreat in Rishikesh</Link>.
+        <Link href="/retreat/rishikesh/7-days">7 day retreat in Rishikesh</Link>, or browse all our{" "}
+        <Link href="/retreat/bali">Bali yoga retreats</Link>. Drawn to India but want the sea instead of mountains? Look at our{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-varkala">200 hour teacher training in Varkala</Link>.
       </p>
       <p>
         If you would like help deciding, <Link href="/contact-us">ask us</Link>. We teach in both places, so we will tell you honestly which one we think suits you.

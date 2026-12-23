@@ -11,7 +11,8 @@ export default function YogaRetreatsForBeginnersContent() {
         Your first yoga retreat can feel like a big step. Will everyone be more flexible than you? What if you cannot keep up? What do people actually do all day? The good news is that most yoga retreats are built with beginners in mind, and many guests arrive having taken only a handful of classes.
       </p>
       <p>
-        This guide covers everything first-timers ask us: what a retreat is, how to tell if one is beginner-friendly, how long to go for, what it costs, what a day looks like, and what to pack. We run retreats in Bali, Rishikesh and Varkala, so you will also find honest advice on choosing a location.
+        This guide covers everything first-timers ask us: what a retreat is, how to tell if one is beginner-friendly, how long to go for, what it costs, what a day looks like, and what to pack. We run{" "}
+        <Link href="/retreat/bali">yoga retreats in Bali</Link>, Rishikesh and Varkala, so you will also find honest advice on choosing a location.
       </p>
 
       <div className="quick-answer">
@@ -302,7 +303,8 @@ export default function YogaRetreatsForBeginnersContent() {
         <Link href="/blogs/yoga-teacher-training-schedule">what a teacher training day looks like</Link>, or explore our{" "}
         <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>{" "}
         and our{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour training in Rishikesh</Link>. Both welcome committed beginners.
+        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour training in Rishikesh</Link>. In South India, we also run a{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-varkala">200 hour course in Varkala, Kerala</Link>. All of them welcome committed beginners.
       </p>
       <p>
         Ready for your first retreat? Pick a place and a length above, or{" "}

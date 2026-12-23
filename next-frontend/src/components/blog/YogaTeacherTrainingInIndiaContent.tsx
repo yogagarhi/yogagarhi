@@ -11,7 +11,9 @@ export default function YogaTeacherTrainingInIndiaContent() {
         India is where yoga began, and every year thousands of people travel here to complete a <strong>yoga teacher training in India</strong>. The country offers something no studio course at home can copy: learning the practice in its own culture, often from teachers whose families have taught yoga for generations, and usually at a fraction of Western prices.
       </p>
       <p>
-        It also comes with real questions. Where should you go: Rishikesh, Kerala or Goa? How much does it really cost? Which month? Is the certificate recognised back home? We run trainings in Rishikesh and Varkala (Kerala), as well as in Bali, so this guide answers those questions from the inside, including the parts schools usually leave out.
+        It also comes with real questions. Where should you go: Rishikesh, Kerala or Goa? How much does it really cost? Which month? Is the certificate recognised back home? We run{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">teacher trainings in Rishikesh</Link> and{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-varkala">Varkala (Kerala)</Link>, as well as in Bali, so this guide answers those questions from the inside, including the parts schools usually leave out.
       </p>
 
       <div className="quick-answer">

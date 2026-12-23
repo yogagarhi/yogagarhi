@@ -156,7 +156,7 @@ export default function BenefitsYttcBaliContent() {
       <p>If you are new to yoga and want a gentler start, our free <Link href="/pre-yttc-prep">Pre-YTTC preparation</Link> helps you arrive ready, or you can begin with the <Link href="/100-hour-yoga-teacher-training-in-bali">100 hour course in Bali</Link>.</p>
 
       <h2 id="yogagarhi">What our 200 hour course in Bali includes</h2>
-      <p>Our <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link> runs at {course.location}. Here is a summary:</p>
+      <p>Our <Link href="/200-hour-yoga-teacher-training-in-bali">200-hour course near Ubud</Link> runs at {course.location}. Here is a summary:</p>
       <div className="table-wrapper table-readable">
       <table>
        <thead><tr><th>Detail</th><th>What you get</th></tr></thead>

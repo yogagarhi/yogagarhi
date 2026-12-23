@@ -11,7 +11,9 @@ export default function BaliWeatherByMonthContent() {
         Bali is warm all year, so the real question is not &ldquo;will it be hot?&rdquo; but &ldquo;how much will it rain, and how busy will it be?&rdquo; This guide breaks down <strong>Bali weather by month</strong>, explains the dry and wet seasons, shows how Ubud differs from the beaches, and ends with honest advice on which month suits a yoga retreat or a 200 hour teacher training.
       </p>
       <p>
-        We run a yoga ashram in Gianyar, near Ubud, and our students arrive every month of the year. So alongside the climate numbers, you will find what the weather actually feels like on the mat.
+        We run a yoga ashram in Gianyar, near Ubud, and our students arrive every month of the year. So alongside the climate numbers, you will find what the weather actually feels like on the mat. You can join us for one of our{" "}
+        <Link href="/retreat/bali">yoga retreats in Bali</Link> or the monthly{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour training near Ubud</Link>.
       </p>
 
       <div className="quick-answer">
@@ -315,7 +317,8 @@ export default function BaliWeatherByMonthContent() {
       <p>
         If you are comparing Bali with India, remember that the seasons are different. Rishikesh is most comfortable in spring and autumn, with a hot summer and a monsoon. Our{" "}
         <Link href="/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh 200 hour training</Link>{" "}
-        page has more on timing there.
+        page has more on timing there. On the Kerala coast, December to February is warm and sunny, which suits our{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-varkala">200 hour training in Varkala</Link>.
       </p>
 
       <h2 id="packing">What to pack for Bali by season</h2>

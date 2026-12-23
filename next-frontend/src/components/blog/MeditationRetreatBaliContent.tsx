@@ -6,7 +6,7 @@ export default function MeditationRetreatBaliContent() {
     <>
       <p>Bali is one of the easiest places in the world to slow down. Temples, incense, rice fields and the soft rhythm of daily ceremonies make the island feel built for stillness. It is no surprise that so many people come here for a <strong>meditation retreat in Bali</strong>.</p>
       <p>But &quot;meditation retreat&quot; can mean very different things: ten days of complete silence, a gentle week of yoga and guided meditation, or a healing program with Balinese ceremonies. Choosing the wrong type is the most common reason people come home disappointed. This guide explains the main types, what a day looks like, what it costs, and how to pick the one that fits you.</p>
-      <p>We run yoga and meditation retreats at our ashram in Gianyar, near Ubud. We will be clear about which type ours is, and which types we do not offer.</p>
+      <p>We run <Link href="/retreat/bali">yoga and meditation retreats at our ashram</Link> in Gianyar, near Ubud. We will be clear about which type ours is, and which types we do not offer.</p>
 
       <div className="quick-answer"><h2>Quick answer</h2><ul>
       <li><strong>Main types:</strong> silent retreats, Vipassana courses, yoga and meditation retreats, and healing or spiritual retreats.</li>
@@ -76,7 +76,7 @@ export default function MeditationRetreatBaliContent() {
       <li><strong>You meditate regularly and want to go much deeper:</strong> a silent retreat or Vipassana course will challenge you in a valuable way.</li>
       <li><strong>You are going through grief, burnout or a big change:</strong> a gentle healing or yoga and meditation retreat with personal support is usually kinder than full silence.</li>
       <li><strong>You want to rest and recover physically:</strong> a wellness retreat may suit you better, with meditation as a smaller part.</li>
-      <li><strong>You want to understand meditation properly and perhaps teach one day:</strong> consider a teacher training, which covers meditation, pranayama and philosophy in depth. See our <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>.</li>
+      <li><strong>You want to understand meditation properly and perhaps teach one day:</strong> consider a teacher training, which covers meditation, pranayama and philosophy in depth. See our <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>, or our <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour training in Rishikesh</Link> by the Ganges.</li>
       </ul>
       <p>If you have a history of trauma or mental health conditions, talk to your doctor or therapist before an intensive silent retreat, and tell the retreat organisers in advance. Long periods of silence can bring up difficult feelings.</p>
 

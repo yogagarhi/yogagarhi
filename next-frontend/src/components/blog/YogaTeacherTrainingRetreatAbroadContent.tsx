@@ -11,7 +11,9 @@ export default function YogaTeacherTrainingRetreatAbroadContent() {
         A <strong>yoga teacher training retreat</strong> is a residential course where you live, eat and train in one place for a few weeks, usually completing a 200-hour program in a single block. Doing it abroad gives you a new setting and full immersion, but it also brings travel, visa and budget questions that a local studio course never raises.
       </p>
       <p>
-        We run teacher trainings in both Bali and Rishikesh, so we get asked the same questions every week: Which country? Which month? How do I know a school is any good? This guide answers them honestly, including the cases where a retreat abroad is <em>not</em> the right choice. For the upside, see our guide to the{" "}
+        We run a{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-bali">200-hour training in Bali</Link> and another in{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh</Link>, so we get asked the same questions every week: Which country? Which month? How do I know a school is any good? This guide answers them honestly, including the cases where a retreat abroad is <em>not</em> the right choice. For the upside, see our guide to the{" "}
         <Link href="/blogs/benefits-yttc-bali">benefits of yoga teacher training in Bali</Link>.
       </p>
 
@@ -533,7 +535,8 @@ export default function YogaTeacherTrainingRetreatAbroadContent() {
         <Link href="/200-hour-yoga-teacher-training-in-bali">Bali 200-hour program</Link>{" "}
         and our{" "}
         <Link href="/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh 200-hour program</Link>, then{" "}
-        <Link href="/apply-now">apply for your preferred dates</Link>. Or just email us the ten questions above. We would rather you compare carefully than rush.
+        <Link href="/apply-now">apply for your preferred dates</Link>. Or just email us the ten questions above. We would rather you compare carefully than rush. Only want a short break, not a certificate? See our{" "}
+        <Link href="/retreat/bali">Bali yoga retreats</Link>.
       </p>
 
       <h2 id="faq">Frequently asked questions</h2>

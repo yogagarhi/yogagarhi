@@ -23,7 +23,7 @@ export default function BaliYogaRetreatCostContent() {
         Bali yoga retreats are advertised everywhere, from under US$300 a week to over US$4,000. That huge range makes it hard to know what a fair price is, or what you are actually paying for. This guide breaks down the real <strong>cost of a yoga retreat in Bali</strong> for 3, 7 and 14 days, what should be included, what usually costs extra, and the full trip budget, including flights from Australia.
       </p>
       <p>
-        We run yoga retreats at our ashram in Gianyar, near Ubud, so we will also show you our own prices next to the market, so you can compare.
+        We run <Link href="/retreat/bali">yoga retreats at our ashram in Gianyar, near Ubud</Link>, so we will also show you our own prices next to the market, so you can compare.
       </p>
 
       <div className="quick-answer">

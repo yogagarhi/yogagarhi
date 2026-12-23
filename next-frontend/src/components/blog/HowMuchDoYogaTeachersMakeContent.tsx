@@ -10,7 +10,7 @@ export default function HowMuchDoYogaTeachersMakeContent() {
     <>
       <p><strong>Most yoga teachers are paid per class or per hour, not a fixed salary.</strong> In the United States, job postings average about <strong>$35 an hour</strong>, and the official median for fitness trainers and instructors (the group that includes yoga teachers) is about <strong>$46,000 a year</strong>. In Australia, city averages run from roughly <strong>A$40 to A$59 an hour</strong>. In the UK the average base salary is about <strong>£24,000</strong>, and in India most yoga teachers earn between <strong>₹0.4 lakh and ₹8.4 lakh a year</strong>. What you actually take home depends far more on how many classes you teach, and what else you offer, than on the hourly rate.</p>
 
-      <p>We train yoga teachers every month, and &quot;can I make a living from this?&quot; is one of the first questions students ask us. This guide gives you honest numbers from published salary data, explains how yoga teachers are really paid, and shows the ways experienced teachers build a full income. Every figure is linked to its source at the end of the article.</p>
+      <p>We <Link href="/200-hour-yoga-teacher-training-in-bali">train yoga teachers in Bali</Link> every month, and &quot;can I make a living from this?&quot; is one of the first questions students ask us. This guide gives you honest numbers from published salary data, explains how yoga teachers are really paid, and shows the ways experienced teachers build a full income. Every figure is linked to its source at the end of the article.</p>
 
       <div className="quick-answer"><h2>Quick answer</h2><ul>
       <li><strong>United States:</strong> about $28 to $36 an hour on average; most job postings are part-time.</li>

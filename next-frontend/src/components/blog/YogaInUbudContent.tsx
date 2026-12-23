@@ -16,7 +16,9 @@ export default function YogaInUbudContent() {
         Ubud is the heart of yoga in Bali. In a small town surrounded by rice fields and jungle, you can take a drop-in class before breakfast, join a week-long retreat, or spend a month becoming a certified teacher. The choice is wonderful, and for a first-time visitor it can also be overwhelming.
       </p>
       <p>
-        We run a yoga ashram in Gianyar, a short drive from central Ubud, so we know the area well. This guide explains how <strong>yoga in Ubud</strong> works: the well-known studios, what classes cost, how a retreat differs from a drop-in class, and how to choose what fits you. We have tried to be fair, including about places that are not ours.
+        We run a yoga ashram in Gianyar, a short drive from central Ubud, with{" "}
+        <Link href="/retreat/bali">short yoga retreats</Link> and a monthly{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour teacher training</Link>, so we know the area well. This guide explains how <strong>yoga in Ubud</strong> works: the well-known studios, what classes cost, how a retreat differs from a drop-in class, and how to choose what fits you. We have tried to be fair, including about places that are not ours.
       </p>
 
       <div className="quick-answer">
