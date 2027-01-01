@@ -184,7 +184,7 @@ export default function TwoHundredVsThreeHundredContent() {
           <thead><tr><th><span className="sr-only">Factor</span></th><th>200 hour in Bali</th><th>300 hour in Bali</th></tr></thead>
           <tbody>
             <tr><td>Length</td><td>24 days</td><td>28 days</td></tr>
-            <tr><td>Dates</td><td>1st to 24th of every month</td><td>1st to 28th of every month</td></tr>
+            <tr><td>Dates</td><td>1st to 24th of every month from May 2027</td><td>1st to 28th of every month</td></tr>
             <tr><td>Price</td><td>Tuition from $999; residential from $1,750</td><td>Residential from $2,499</td></tr>
             <tr><td>Group size</td><td colSpan={2}>Small batches of 8 to 10 students</td></tr>
           </tbody>

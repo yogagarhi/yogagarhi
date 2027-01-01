@@ -5,7 +5,7 @@ export const bali200 = {
   sale: {
     active: true,
     label: "Early Bird Sale",
-    headline: "Flat $300 OFF on March to December 2027 batches",
+    headline: "Flat $300 OFF on 2027 batches",
     discount: 300,
     get endsAt() {
       return getOfferCycleEnd().toISOString();
@@ -18,8 +18,6 @@ export const bali200 = {
     { name: "Private Room",   original: 2799, sale: 2499 },
   ],
   batches: [
-    { start: "2027-03-01", end: "2027-03-24", seatsLeft: 10 },
-    { start: "2027-04-01", end: "2027-04-24", seatsLeft: 10 },
     { start: "2027-05-01", end: "2027-05-24", seatsLeft: 10 },
     { start: "2027-06-01", end: "2027-06-24", seatsLeft: 10 },
     { start: "2027-07-01", end: "2027-07-24", seatsLeft: 10 },

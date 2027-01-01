@@ -178,7 +178,7 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       <li>Thinking about the investment? Our guide to <Link href="/blogs/yoga-teacher-training-cost-bali">yoga teacher training cost in Bali</Link> breaks down every cost, and <Link href="/blogs/benefits-yttc-bali">the benefits of yoga teacher training in Bali</Link> covers what you gain beyond the certificate.</li>
       <li>Want a shorter first step? Try the <Link href="/100-hour-yoga-teacher-training-in-bali">100 hour yoga course in Bali</Link>.</li>
       </ul>
-      <p>When you are ready, our <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link> runs for 24 days from the 1st of every month in small groups of 8 to 10 students, and our <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour yoga teacher training in Rishikesh</Link> lets you study by the Ganges, where much of this tradition began. You can also <Link href="/teachers">meet our teachers</Link> before you decide.</p>
+      <p>When you are ready, our <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link> runs for 24 days, starting on the 1st of every month from May 2027, in small groups of 8 to 10 students, and our <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour yoga teacher training in Rishikesh</Link> lets you study by the Ganges, where much of this tradition began. You can also <Link href="/teachers">meet our teachers</Link> before you decide.</p>
 
       <figure className="is-portrait">
         <div className="img-wrapper">
