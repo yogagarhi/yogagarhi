@@ -19,7 +19,7 @@ const blogPosts = [
     author: "Rahul Singh Kotiyal",
     date: "December 17, 2026",
     datePublished: "2026-12-17",
-    dateModified: "2027-01-01",
+    dateModified: "2027-01-02",
     image: "/images/blogs/how-much-do-yoga-teachers-make-banner.webp",
     // 1200x630 house-style banner; the .jpg is also the OG and BlogPosting schema image.
     schemaImage: "https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-banner.jpg",
@@ -847,7 +847,7 @@ const blogPosts = [
     author: "Rahul Singh Kotiyal",
     date: "December 4, 2026",
     datePublished: "2026-12-04",
-    dateModified: "2027-01-01",
+    dateModified: "2027-01-02",
     image: "/images/blogs/yoga-teacher-training-in-india-banner.webp",
     imageAlt: "Yoga teacher giving an adjustment by the Ganges in Rishikesh",
     slug: "yoga-teacher-training-in-india",
