@@ -8,56 +8,88 @@ export default function YogaTeacherTrainingInIndiaContent() {
   return (
     <>
       <p>
-        India is where yoga began, and every year thousands of people travel here to complete a <strong>yoga teacher training in India</strong>. The country offers something no studio course at home can copy: learning the practice in its own culture, often from teachers whose families have taught yoga for generations, and usually at a fraction of Western prices.
+        India is where yoga began, and every year thousands of people travel here to complete a <strong>yoga teacher training in India</strong>. Philosophy, pranayama, mantra and meditation are part of daily life here, so you learn yoga as a whole system, not just a fitness class. Our own approach draws on the{" "}
+        <Link href="/blogs/himalayan-roots-yoga">Himalayan roots of yoga</Link>. India can also be loud and confronting at first, so it helps to arrive with an open mind and patience.
       </p>
       <p>
-        It also comes with real questions. Where should you go: Rishikesh, Kerala or Goa? How much does it really cost? Which month? Is the certificate recognised back home? We run{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">teacher trainings in Rishikesh</Link> and{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-varkala">Varkala (Kerala)</Link>, as well as in Bali, so this guide answers those questions from the inside, including the parts schools usually leave out.
+        It also comes with real questions. Where should you go: Rishikesh, Kerala or Goa? How much does it really cost? Which month? Is the certificate recognised back home? We teach in Bali and have a new{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200-hour course in Rishikesh</Link>{" "}
+        for 2027, so this guide answers those questions from a school&apos;s side, including the parts schools usually leave out.
       </p>
 
       <div className="quick-answer">
         <h2>Quick answer</h2>
-        <ul>
-          <li><strong>Where:</strong> Rishikesh for tradition and the Himalayas, Kerala (Varkala) for a calm beach setting and Ayurveda, Goa for a relaxed, social beach vibe.</li>
-          <li><strong>How long:</strong> a 200 hour training usually takes about 3 to 4 weeks of full-time study.</li>
-          <li><strong>Cost:</strong> often lower than in the US, Europe or Bali; many residential 200 hour courses start around $1,000 to $2,000 with food and lodging. Check exactly what is included.</li>
-          <li><strong>When:</strong> Rishikesh is most comfortable in spring and autumn; Kerala and Goa are best from about November to March.</li>
-          <li><strong>Certificate:</strong> choose a Yoga Alliance Registered Yoga School if you want to register as an RYT 200 and teach in the US.</li>
-        </ul>
+        <p>A 200-hour yoga teacher training in India takes about three to four weeks. In January 2027, we found residential 200-hour courses in Rishikesh advertised from about $450 to $1,475. Room type, group size and location explain most of the difference. Rishikesh suits students who want tradition, Kerala suits a slower pace by the sea, and Goa has the most social feel.</p>
+        <p>Our Rishikesh courses start in March 2027 and Varkala in July 2027, so we have a view. This guide also tells you when another place would suit you better.</p>
       </div>
 
       <nav className="toc">
         <p><strong>In this guide</strong></p>
         <ol>
-          <li><a href="#why-india">Why train in India</a></li>
+          <li><a href="#which-course">Which course: 100, 200 or 300 hours</a></li>
+          <li><a href="#become-a-teacher">How to become a yoga teacher in India</a></li>
+          <li><a href="#cost">Cost and start dates</a></li>
           <li><a href="#where">Where to train: Rishikesh vs Kerala vs Goa</a></li>
           <li><a href="#rishikesh">Rishikesh</a></li>
           <li><a href="#kerala">Kerala and Varkala</a></li>
           <li><a href="#goa">Goa</a></li>
-          <li><a href="#when">Best time to go</a></li>
-          <li><a href="#cost">How much it costs</a></li>
           <li><a href="#certification">Certification: what is recognised</a></li>
-          <li><a href="#choose">How to choose a school in India</a></li>
           <li><a href="#day">A typical day</a></li>
+          <li><a href="#choose">How to choose a school in India</a></li>
+          <li><a href="#when">Best time to go</a></li>
           <li><a href="#practical">Visas, health and safety</a></li>
           <li><a href="#india-vs-bali">India vs Bali</a></li>
           <li><a href="#faq">FAQs</a></li>
         </ol>
       </nav>
 
-      <h2 id="why-india">Why do yoga teacher training in India?</h2>
-      <ul>
-        <li><strong>The roots of the practice.</strong> Philosophy, pranayama, mantra and meditation are not &ldquo;extras&rdquo; here. They are woven into daily life, so you learn yoga as a whole system, not just a fitness class.</li>
-        <li>
-          <strong>Experienced teachers.</strong> Many teachers in India have studied in traditional lineages for decades. Our own approach draws on the{" "}
-          <Link href="/blogs/himalayan-roots-yoga">Himalayan roots of yoga</Link>.
-        </li>
-        <li><strong>Value for money.</strong> Course fees, food and accommodation usually cost less than in Western countries, even after flights.</li>
-        <li><strong>Total immersion.</strong> Living, eating and practising in one place for a month changes how deeply the teaching lands.</li>
-        <li><strong>Culture beyond the mat.</strong> Temples, river ceremonies, Ayurveda and Indian food become part of your education.</li>
-      </ul>
-      <p>It is not for everyone. India can be loud, chaotic and confronting at first, especially if it is your first trip to Asia. A good school cushions that, but it helps to arrive with an open mind and patience.</p>
+      <h2 id="which-course">Which course do you need: 100, 200 or 300 hours?</h2>
+      <div className="table-wrapper table-readable">
+        <table>
+          <thead>
+            <tr><th>Course</th><th>Good for</th><th>After it</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><Link href="/100-hour-yoga-teacher-training-in-rishikesh">100-hour</Link></td><td>A first step, or a shorter stay</td><td>You do not qualify for RYT 200 yet</td></tr>
+            <tr><td><Link href="/200-hour-yoga-teacher-training-in-rishikesh">200-hour</Link></td><td>Anyone who wants to teach yoga</td><td>You can register as RYT 200 if the school is an RYS 200</td></tr>
+            <tr><td><Link href="/300-hour-yoga-teacher-training-in-rishikesh">300-hour</Link></td><td>Teachers who already hold a 200-hour certificate</td><td>With your 200 hours and 100 hours of teaching, you can apply for RYT 500</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="become-a-teacher">How to become a yoga teacher in India</h2>
+      <ol>
+        <li>Build a regular practice. A few months of steady classes makes the long training days easier.</li>
+        <li>Choose a 200-hour course at a Registered Yoga School (RYS 200).</li>
+        <li>Complete the full course, including practice teaching and assessment.</li>
+        <li>Receive your certificate from the school.</li>
+        <li>Register with Yoga Alliance if you want the title Registered Yoga Teacher (RYT 200). This is a separate step with its own fee.</li>
+        <li>Start to teach yoga: assist a teacher, offer small classes, then apply to studios or retreats.</li>
+      </ol>
+      <p>
+        For each step in more detail, read our guide on{" "}
+        <Link href="/blogs/how-to-become-a-yoga-instructor">how to become a yoga instructor</Link>.
+      </p>
+
+      <h2 id="cost">How much does it cost, and when are the start dates?</h2>
+      <div className="table-wrapper table-readable">
+        <table>
+          <thead>
+            <tr><th>Where</th><th>Our 2027 price</th><th>Start dates</th><th>Includes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Rishikesh, 200-hour, 22 days</td><td>€1,550 shared, €2,000 private</td><td>1st of each month, March to December 2027</td><td>Course, room and meals</td></tr>
+            <tr><td>Varkala, 200-hour</td><td>$1,299 to $1,799 with a room, $999 tuition only</td><td>July 2027</td><td>Room prices include three meals a day</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><em>Prices checked: January 2027.</em></p>
+      <p>You will find cheaper courses in Rishikesh, and some are good. A low price often means a larger group or a dormitory, so ask how many students share one teacher. We limit our groups to 8 to 10 students. Also plan for flights, a visa, travel insurance, personal spending and the Yoga Alliance fee if you register.</p>
+      <p>
+        Our{" "}
+        <Link href="/blogs/yoga-teacher-training-cost-bali">yoga teacher training cost guide</Link>{" "}
+        explains what drives prices up or down, and the same logic applies in India.
+      </p>
 
       <h2 id="where">Where to train: Rishikesh vs Kerala vs Goa</h2>
       <p>Most international students choose one of three places. Each has a very different character.</p>
@@ -87,17 +119,17 @@ export default function YogaTeacherTrainingInIndiaContent() {
       <p>
         Rishikesh suits you if you want a traditional training with real depth in philosophy, pranayama and meditation. The trade-off is that it gets busy, especially around festivals, and the summer is hot. Our{" "}
         <Link href="/200-hour-yoga-teacher-training-in-rishikesh">200 hour yoga teacher training in Rishikesh</Link>{" "}
-        runs in a small group, and we also offer a{" "}
+        starts in March 2027 with small groups, and we also offer a{" "}
         <Link href="/100-hour-yoga-teacher-training-in-rishikesh">100 hour course</Link>{" "}
         for those with less time and a{" "}
         <Link href="/300-hour-yoga-teacher-training-in-rishikesh">300 hour advanced training</Link>{" "}
-        for certified teachers.
+        for teachers who already hold a 200-hour certificate.
       </p>
       <figure>
         <div className="img-wrapper">
           <Image
             src={rishikeshStudentsImage}
-            alt="Yoga teacher training students meditating by the Ganges in Rishikesh"
+            alt="Yoga students sitting together in meditation in an indoor practice room"
             width={1024}
             height={768}
             sizes="(max-width: 768px) 100vw, 672px"
@@ -111,14 +143,69 @@ export default function YogaTeacherTrainingInIndiaContent() {
       <h3 id="kerala">Yoga teacher training in Kerala (Varkala)</h3>
       <p>Kerala, in the far south, is known for backwaters, coconut palms and Ayurveda, India&apos;s traditional system of medicine. Varkala is a small town on red cliffs above the Arabian Sea, quieter than Goa and greener than Rishikesh.</p>
       <p>
-        A yoga teacher training in Kerala suits you if you want a gentler pace, a beach on your day off, and the chance to learn about Ayurveda alongside yoga. See our{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-varkala">200 hour yoga teacher training in Varkala</Link>, or the shorter{" "}
+        A yoga teacher training in Kerala suits you if you want a gentler pace, a beach on your day off, and the chance to learn about Ayurveda alongside yoga. Our{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-varkala">200 hour yoga teacher training in Varkala</Link>{" "}
+        starts in July 2027, and there is a shorter{" "}
         <Link href="/100-hour-yoga-teacher-training-in-varkala">100 hour Varkala course</Link>.
       </p>
 
       <h3 id="goa">Yoga teacher training in Goa</h3>
       <p>Goa is India&apos;s best-known beach state, with a long history of welcoming travellers. Yoga schools cluster around the quieter northern and southern beaches. The atmosphere is relaxed and international, and it feels more like a holiday than Rishikesh does.</p>
       <p>Goa can suit you if you want warm sea, sunsets and a social scene alongside your training. It is less traditional, so check carefully how much philosophy, pranayama and teaching practice a Goa course really includes. We do not run trainings in Goa ourselves, so compare schools there using the checklist later in this guide.</p>
+
+      <h2 id="certification">Is a yoga certification from India recognised internationally?</h2>
+      <p>
+        A yoga school in India gives you a certificate of completion. Yoga Alliance registration is a separate step that you take yourself after the course. Yoga is not a licensed profession in most countries, but many studios ask for a 200-hour training from a registered school. Each studio decides for itself. Before you pay, search for the school in the Yoga Alliance directory and check that the listing matches its name and location. Our explainer covers what{" "}
+        <Link href="/blogs/what-is-ryt-200">RYT 200</Link>{" "}
+        means, step by step.
+      </p>
+      <p>India also has its own system. The Yoga Certification Board, set up in 2018 under the government&apos;s Ministry of Ayush, certifies yoga professionals at several levels. It is separate from Yoga Alliance, and a school&apos;s 200-hour certificate is not a Yoga Certification Board certificate.</p>
+
+      <h2 id="day">What a typical day looks like</h2>
+      <p>Most residential trainings in India follow a disciplined rhythm. Times vary by school, but a day often looks like this:</p>
+      <div className="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Time (approx.)</th>
+              <th>Session</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Early morning</td><td>Shatkarma (cleansing practices), pranayama and meditation</td></tr>
+            <tr><td>Morning</td><td>Hatha or ashtanga asana practice</td></tr>
+            <tr><td>Late morning</td><td>Breakfast, then alignment and adjustment class</td></tr>
+            <tr><td>Midday</td><td>Philosophy or anatomy lecture, lunch and rest</td></tr>
+            <tr><td>Afternoon</td><td>Teaching methodology and practice teaching</td></tr>
+            <tr><td>Evening</td><td>Second asana or yin practice, mantra, dinner and early night</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        In Rishikesh, many schools also take students to the evening Ganga aarti or on a Sunday trip to a nearby temple or waterfall. See our{" "}
+        <Link href="/blogs/yoga-teacher-training-schedule">yoga teacher training schedule guide</Link>{" "}
+        for how the hours fit across a week and a month.
+      </p>
+
+      <h2 id="choose">How to choose the best yoga teacher training in India</h2>
+      <p>Every school in India calls itself &ldquo;authentic&rdquo; and &ldquo;the best&rdquo;. These questions help you see past the marketing:</p>
+      <ol>
+        <li><strong>Can you send the full daily timetable in writing?</strong> Look for rest time and at least one day off a week.</li>
+        <li><strong>How many students per batch?</strong> Smaller groups mean more feedback. Large groups of 30 or more are common in India.</li>
+        <li><strong>Who teaches, and in what language?</strong> Ask for the lead teachers&apos; backgrounds, and make sure you will understand them comfortably in English.</li>
+        <li><strong>How much practice teaching will I do?</strong> You should teach real classes with feedback, not just watch.</li>
+        <li><strong>What exactly is included?</strong> Room type, meals, books, excursions, airport pickup.</li>
+        <li><strong>Is it Yoga Alliance registered?</strong> Then verify it on the official directory.</li>
+        <li><strong>What is the refund policy?</strong> Read it before paying a deposit.</li>
+        <li><strong>Is the accommodation on site?</strong> Living where you study saves time and energy.</li>
+        <li><strong>What support do I get after graduating?</strong> Mentoring and alumni communities make a real difference.</li>
+        <li><strong>Can I talk to a recent graduate?</strong> Good schools are happy to connect you.</li>
+      </ol>
+      <p>
+        Our full guide to{" "}
+        <Link href="/blogs/yoga-teacher-training-retreat-abroad">choosing a teacher training retreat abroad</Link>{" "}
+        adds a scorecard and a list of red flags.
+      </p>
 
       <h2 id="when">Best time for yoga teacher training in India</h2>
       <p>India is huge, and the best months depend on where you go.</p>
@@ -147,106 +234,14 @@ export default function YogaTeacherTrainingInIndiaContent() {
         shows how Bali&apos;s seasons line up against India&apos;s.
       </p>
 
-      <h2 id="cost">How much does yoga teacher training in India cost?</h2>
-      <p>India is one of the most affordable places in the world to train, but prices range widely. A useful way to compare is to split the cost into parts.</p>
-      <div className="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Cost item</th>
-              <th>What to expect</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>200 hour course with shared room and meals</td><td>Often roughly $1,000 to $2,000, depending on school, location and room</td></tr>
-            <tr><td>Private room upgrade</td><td>Usually a few hundred dollars more</td></tr>
-            <tr><td>Flights from the US</td><td>Varies widely by season and city</td></tr>
-            <tr><td>Indian visa</td><td>Depends on nationality and visa type; check the official site</td></tr>
-            <tr><td>Travel insurance</td><td>Strongly recommended</td></tr>
-            <tr><td>Personal spending</td><td>Usually low; Ayurvedic treatments and excursions are the main extras</td></tr>
-            <tr><td>Yoga Alliance registration (optional)</td><td>Paid to Yoga Alliance after you graduate</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>
-        Our own{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh 200 hour training</Link>{" "}
-        starts from €1,550 for 22 Days / 21 Nights, and our Varkala training starts from $999.
-      </p>
-      <p>
-        Be careful with very cheap offers. A price far below others usually means very large groups, little personal feedback, or basic food and rooms. Our{" "}
-        <Link href="/blogs/yoga-teacher-training-cost-bali">yoga teacher training cost guide</Link>{" "}
-        explains what drives prices up or down, and the same logic applies in India.
-      </p>
-
-      <h2 id="certification">Yoga certification in India: what is recognised?</h2>
-      <p>This is the most misunderstood part of training abroad, so it is worth getting right.</p>
-      <ul>
-        <li><strong>Your school&apos;s certificate</strong> proves you completed that school&apos;s course.</li>
-        <li><strong>Yoga Alliance</strong> is a US-based registry. If your school is a Registered Yoga School (RYS 200), you can apply to register as an RYT 200 after graduating. Many US studios look for this. It is a separate step with its own fee.</li>
-        <li><strong>India&apos;s own system.</strong> The Indian government&apos;s Ministry of AYUSH runs a Yoga Certification Board with its own exams and levels. It is respected in India but less known to US studios.</li>
-      </ul>
-      <p>
-        If you plan to teach in the US, the simplest path is a Yoga Alliance Registered Yoga School, and then checking the school yourself on the Yoga Alliance directory. Our explainer on{" "}
-        <Link href="/blogs/what-is-ryt-200">what RYT 200 means</Link>{" "}
-        covers the process step by step.
-        {/* TODO: Confirm whether Yogagarhi's Rishikesh and Varkala programs are Yoga Alliance registered (RYS 200), and if true add: "Yogagarhi's Rishikesh and Varkala programs are Yoga Alliance registered (RYS 200)." */}
-      </p>
-
-      <h2 id="choose">How to choose the best yoga teacher training in India</h2>
-      <p>Every school in India calls itself &ldquo;authentic&rdquo; and &ldquo;the best&rdquo;. These questions help you see past the marketing:</p>
-      <ol>
-        <li><strong>Can you send the full daily timetable in writing?</strong> Look for rest time and at least one day off a week.</li>
-        <li><strong>How many students per batch?</strong> Smaller groups mean more feedback. Large groups of 30 or more are common in India.</li>
-        <li><strong>Who teaches, and in what language?</strong> Ask for the lead teachers&apos; backgrounds, and make sure you will understand them comfortably in English.</li>
-        <li><strong>How much practice teaching will I do?</strong> You should teach real classes with feedback, not just watch.</li>
-        <li><strong>What exactly is included?</strong> Room type, meals, books, excursions, airport pickup.</li>
-        <li><strong>Is it Yoga Alliance registered?</strong> Then verify it on the official directory.</li>
-        <li><strong>What is the refund policy?</strong> Read it before paying a deposit.</li>
-        <li><strong>Is the accommodation on site?</strong> Living where you study saves time and energy.</li>
-        <li><strong>What support do I get after graduating?</strong> Mentoring and alumni communities make a real difference.</li>
-        <li><strong>Can I talk to a recent graduate?</strong> Good schools are happy to connect you.</li>
-      </ol>
-      <p>
-        Our full guide to{" "}
-        <Link href="/blogs/yoga-teacher-training-retreat-abroad">choosing a teacher training retreat abroad</Link>{" "}
-        adds a scorecard and a list of red flags.
-      </p>
-
-      <h2 id="day">What a typical day looks like</h2>
-      <p>Most residential trainings in India follow a disciplined rhythm. Times vary by school, but a day often looks like this:</p>
-      <div className="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Time (approx.)</th>
-              <th>Session</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Early morning</td><td>Shatkarma (cleansing practices), pranayama and meditation</td></tr>
-            <tr><td>Morning</td><td>Hatha or ashtanga asana practice</td></tr>
-            <tr><td>Late morning</td><td>Breakfast, then alignment and adjustment class</td></tr>
-            <tr><td>Midday</td><td>Philosophy or anatomy lecture, lunch and rest</td></tr>
-            <tr><td>Afternoon</td><td>Teaching methodology and practice teaching</td></tr>
-            <tr><td>Evening</td><td>Second asana or yin practice, mantra, dinner and early night</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>
-        In Rishikesh, many schools also take students to the evening Ganga aarti or on a Sunday trip to a nearby temple or waterfall. See our{" "}
-        <Link href="/blogs/yoga-teacher-training-schedule">yoga teacher training schedule guide</Link>{" "}
-        for how the hours fit across a week and a month.
-      </p>
-
       <h2 id="practical">Visas, health and safety</h2>
       <h3>Visa</h3>
       <p>
-        Most visitors need a visa for India, and many nationalities, including US citizens, can apply for an e-Visa online. Rules and visa types change, so always apply through the official government portal,{" "}
+        Most visitors need a visa. India&apos;s e-Tourist visa lists a &ldquo;short term yoga programme&rdquo; as a permitted activity, but the published conditions exclude formal courses that award a qualifying certificate or diploma. Rules change, so check the official portal (
         <a href="https://indianvisaonline.gov.in/" rel="noopener" target="_blank">
           indianvisaonline.gov.in
         </a>
-        , and ask your school which visa type suits a yoga course. Make sure the permitted stay covers your course plus travel days.
+        ) or ask the Indian embassy about your own course before you book flights.
       </p>
       <h3>Health</h3>
       <ul>
@@ -269,72 +264,48 @@ export default function YogaTeacherTrainingInIndiaContent() {
       </ul>
 
       <h2 id="india-vs-bali">India vs Bali: which is right for you?</h2>
-      <p>Many students weigh India against Bali. Both are excellent; they simply offer different experiences.</p>
-      <div className="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th><span className="sr-only">Factor</span></th>
-              <th>India</th>
-              <th>Bali</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Strength</td><td>Tradition, philosophy, the source of yoga</td><td>Comfort, nature, international wellness scene</td></tr>
-            <tr><td>Cost</td><td>Usually lower</td><td>Usually higher</td></tr>
-            <tr><td>Culture</td><td>Intense, colourful, sometimes chaotic</td><td>Gentle, spiritual Balinese Hindu culture</td></tr>
-            <tr><td>First trip to Asia?</td><td>Can be a bigger adjustment</td><td>Often easier</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <p>Many students weigh India against Bali. India usually costs less and puts more weight on tradition and philosophy. Daily life can be intense, colourful and sometimes chaotic, so it can be a bigger adjustment on a first trip to Asia. Bali usually costs more, but it is often easier to settle into, with more comfort, lush nature, gentle Balinese Hindu culture and an international wellness scene.</p>
       <p>
-        If the roots of yoga matter most to you, India is hard to beat. If you want a softer landing with lush nature, look at our{" "}
+        If the roots of yoga matter most to you, India is hard to beat. If you want a softer landing, look at our{" "}
         <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>, which teaches the same Himalayan lineage in a quiet ashram near Ubud. Either way, the teacher and the program matter more than the country. For a side-by-side look at weather, cost, food and daily life, read{" "}
         <Link href="/blogs/bali-vs-rishikesh-yoga-teacher-training">our full Bali vs Rishikesh comparison</Link>.
       </p>
-
-      <h2>Ready to start?</h2>
       <p>
-        If you are ready to train in India, compare our{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh</Link>{" "}
-        and{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-varkala">Varkala</Link>{" "}
-        programs, then{" "}
-        <Link href="/apply-now">apply for your preferred dates</Link>. Not ready for a full training? A{" "}
-        <Link href="/retreat/rishikesh/7-days">7-day yoga retreat in Rishikesh</Link>{" "}
-        is a gentle first taste of India. And if you are still deciding whether to teach at all, start with our guide on{" "}
-        <Link href="/blogs/how-to-become-a-yoga-instructor">how to become a yoga instructor</Link>.
+        Ready to train in India? <Link href="/apply-now">Apply for your preferred dates</Link>.
+        <br />
+        Not ready for a full training? Look at our{" "}
+        <Link href="/retreat/rishikesh/7-days">7-day yoga retreat in Rishikesh</Link>.
       </p>
 
       <h2 id="faq">Frequently asked questions</h2>
 
-      <h3>Which is the best place for yoga teacher training in India?</h3>
+      <h3>Which place is best for training?</h3>
       <p>It depends on what you want. Rishikesh is best for tradition and depth, Kerala (Varkala) for a calm beach setting and Ayurveda, and Goa for a relaxed, social beach experience.</p>
 
-      <h3>How long is a yoga teacher training in India?</h3>
+      <h3>How long does a 200-hour course take?</h3>
       <p>A 200 hour training usually takes about three to four weeks of full-time study. 100 hour courses take about two weeks, and 300 hour advanced trainings about four weeks or more.</p>
 
-      <h3>How much does a 200 hour yoga teacher training in India cost?</h3>
-      <p>Many residential 200 hour courses with shared rooms and meals cost roughly $1,000 to $2,000, plus flights, visa and insurance. Always check what the price includes.</p>
+      <h3>How much does it cost?</h3>
+      <p>In January 2027, we found residential 200-hour courses in Rishikesh advertised from about $450 to $1,475. Room type, group size and location explain most of the difference. Flights, a visa and insurance are extra, so always check what the price includes.</p>
 
-      <h3>Is a yoga certificate from India valid in the US?</h3>
+      <h3>Can I finish 200 hours in 14 days?</h3>
+      <p>A residential 200-hour course normally needs three to four weeks. If you have only two weeks, a 100-hour course is a better fit.</p>
+
+      <h3>Is a certificate from India valid in the US?</h3>
       <p>Your school certificate shows you completed the course. If the school is a Yoga Alliance Registered Yoga School, you can register as an RYT 200, which many US studios look for.</p>
 
-      <h3>What is the best time to visit Rishikesh for yoga?</h3>
-      <p>Spring (about February to April) and autumn (about September to November) are usually the most comfortable. Summer is hot, July and August bring the monsoon, and winter mornings are cold.</p>
-
-      <h3>Can beginners do yoga teacher training in India?</h3>
+      <h3>Can beginners join?</h3>
       <p>Yes. Most schools welcome committed beginners with a regular practice. You do not need advanced poses, but you do need the stamina for full days of study.</p>
 
-      <h3>Is it safe to do yoga teacher training in India as a woman travelling alone?</h3>
+      <h3>Is it safe for a woman travelling alone?</h3>
       <p>Many women travel alone to train in Rishikesh and Kerala every year. Choose a school with on-site accommodation, book airport pickup, dress modestly, and use normal travel common sense.</p>
 
-      <h3>Do I need a visa for yoga teacher training in India?</h3>
-      <p>Most visitors do. Many nationalities can apply for an e-Visa online. Check the official portal and ask your school which visa type suits a yoga course.</p>
+      <h3>Do I need a visa?</h3>
+      <p>Most visitors do. The e-Tourist visa permits a short term yoga programme, but the published conditions exclude formal courses that award a qualifying certificate or diploma. Check the official portal or ask the Indian embassy about your own course before you book flights.</p>
 
       <p>
         <em>
-          Written by Rahul Singh Kotiyal, co-founder of Yogagarhi, which runs yoga teacher trainings in Rishikesh, Varkala and Bali.
+          Written by Rahul Singh Kotiyal, co-founder of Yogagarhi, a yoga school in Bali with courses starting in Rishikesh in March 2027 and Varkala in July 2027.
         </em>
       </p>
     </>
