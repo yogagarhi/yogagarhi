@@ -2503,10 +2503,10 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                     <Calendar className="w-8 h-8 text-primary" />
                   </div>
                   <h3 className="font-heading text-lg font-bold text-foreground mb-2">
-                    Training: 1st – 24th of each month
+                    Training: 1-24 July 2027
                   </h3>
                   <p className="text-sm text-muted-foreground">
-                    Immersive 24-day program every month IN RISHIKESH
+                    Immersive 24-day program in Varkala, 1-24 July 2027
                   </p>
                 </div>
 

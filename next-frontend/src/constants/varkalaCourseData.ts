@@ -89,7 +89,7 @@ export const VARKALA_FAQS_100_HOUR: FAQItem[] = [
   },
   {
     question: "How long does the 100-Hour training take in Varkala?",
-    answer: "The 100-Hour training runs over 12 days and 11 nights, starting on the 1st of every month. The program delivers an intensive, rejuvenating daily routine covering Classical Hatha, Ashtanga foundations, pranayama, meditation, applied anatomy, and Kerala Ayurveda."
+    answer: "The 100-Hour training runs over 12 days and 11 nights, starting on 1 July 2027. The program delivers an intensive, rejuvenating daily routine covering Classical Hatha, Ashtanga foundations, pranayama, meditation, applied anatomy, and Kerala Ayurveda."
   },
   {
     question: "Is Varkala safe for solo travelers?",

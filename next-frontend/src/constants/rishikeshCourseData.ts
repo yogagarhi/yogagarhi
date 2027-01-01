@@ -77,7 +77,7 @@ export const RISHIKESH_FAQS_100_HOUR: FAQItem[] = [
   },
   {
     question: "Is the 100-Hour course suitable for beginners?",
-    answer: "Yes, the 100-Hour course is specifically crafted for beginner yogis, busy professionals, and dedicated practitioners who wish to experience authentic ashram life and deepen their personal practice without committing to the full 28-day schedule. No prior certifications or intense flexibility are required."
+    answer: "Yes, the 100-Hour course is specifically crafted for beginner yogis, busy professionals, and dedicated practitioners who wish to experience authentic ashram life and deepen their personal practice without committing to the full 22-day schedule. No prior certifications or intense flexibility are required."
   },
   {
     question: "Can I convert my 100-Hour training into a 200-Hour RYT later?",

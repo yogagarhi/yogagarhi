@@ -68,7 +68,7 @@ export default function ExploreMoreVarkalaCoursesSection({ currentCourse = "200-
       id: "200-bali",
       title: "200 Hour Yoga Teacher Training in Bali",
       location: "Gianyar, Bali, Indonesia",
-      duration: "28 Days (27 Nights)",
+      duration: "24 Days (23 Nights)",
       price: "$1,299",
       certification: "Yoga Alliance RYT 200",
       image: heroBali,

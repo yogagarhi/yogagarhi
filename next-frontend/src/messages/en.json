@@ -3035,7 +3035,7 @@
       },
       {
         "question": "Is the 100-Hour course suitable for beginners?",
-        "answer": "Yes, the 100-Hour course is specifically crafted for beginner yogis, busy professionals, and dedicated practitioners who wish to experience authentic ashram life and deepen their personal practice without committing to the full 28-day schedule. No prior certifications or intense flexibility are required."
+        "answer": "Yes, the 100-Hour course is specifically crafted for beginner yogis, busy professionals, and dedicated practitioners who wish to experience authentic ashram life and deepen their personal practice without committing to the full 22-day schedule. No prior certifications or intense flexibility are required."
       },
       {
         "question": "Can I convert my 100-Hour training into a 200-Hour RYT later?",
@@ -6124,8 +6124,8 @@
       "levelVal": "Beginner",
       "certification": "Certification",
       "certificationVal": "Yoga Alliance Certificate",
-      "startingFrom": "$1,149 USD",
-      "startingFromVal": "$999 USD",
+      "startingFrom": "$599 USD",
+      "startingFromVal": "$599 USD",
       "save": "Save",
       "earlyBirdDiscount": "Early Bird: Save $200"
     },
@@ -6162,8 +6162,8 @@
       "p4Desc": "Return to future YogaGarhi teacher trainings anytime tuition-free to refresh your knowledge and assist as an apprentice.",
       "pkgBadge": "Residential Packages (24 Days / 23 Nights) & Tuition-Only Option",
       "saveEarlyBird": "Save $300 Early-Bird",
-      "tuitionFrom": "Tuition from $999 USD | Residential from $1,750 USD",
-      "breakdown": "Tuition Only: $999 • Triple Sharing: $1,750 • Double Sharing: $1,899 • Private Room: $2,499",
+      "tuitionFrom": "Tuition from $599 USD | Residential from $799 USD",
+      "breakdown": "Tuition Only: $599 • Triple Sharing: $799 • Double Sharing: $999 • Private Room: $1,199",
       "checkAvailability": "Check Availability",
       "bookFreeCall": "Book Free Video Call"
     },
@@ -6265,9 +6265,9 @@
       "save300": "Save $300 USD",
       "earlyBirdPrice": "Early Bird Price",
       "tuitionFees": "Tuition & Packages (100-Hour Varkala)",
-      "tripleSharing": "Triple Sharing ($1,149)",
-      "doubleSharing": "Double Sharing ($1,349)",
-      "privateRoom": "Private Room ($1,649)",
+      "tripleSharing": "Triple Sharing ($799)",
+      "doubleSharing": "Double Sharing ($999)",
+      "privateRoom": "Private Room ($1,199)",
       "choosePackage": "Choose Your Package",
       "reserveSpot": "Reserve Your Spot",
       "saveUSD": "Save $300 USD",
@@ -6305,7 +6305,7 @@
       },
       {
         "question": "How long is the 100-Hour training?",
-        "answer": "The 100-Hour course runs over 12 days and 11 nights, starting on the 1st of every month. The program provides an intensive, transformative experience covering traditional Hatha, Ashtanga, pranayama, meditation, philosophy, and basic anatomy."
+        "answer": "The 100-Hour course runs over 12 days and 11 nights, starting on 1 July 2027. The program provides an intensive, transformative experience covering traditional Hatha, Ashtanga, pranayama, meditation, philosophy, and basic anatomy."
       },
       {
         "question": "Is Varkala good for yoga teacher training?",
@@ -6535,8 +6535,8 @@
     "timeline": {
       "prepTitle": "Preparation begins on signup",
       "prepDesc": "Start your journey with pre-course materials and guidance",
-      "datesTitle": "Training: 1st – 24th of each month",
-      "datesDesc": "Immersive 24-day program every month in Bali",
+      "datesTitle": "Training: 1-12 July 2027",
+      "datesDesc": "Immersive 12-day program in Varkala, 1-12 July 2027",
       "supportTitle": "Lifetime Yogagarhi community support",
       "supportDesc": "Forever connected to our global yoga family"
     },
@@ -6881,8 +6881,8 @@
       "p4Desc": "Return to future YogaGarhi teacher trainings anytime tuition-free to refresh your knowledge and assist as an apprentice.",
       "pkgBadge": "Residential Packages (24 Days / 23 Nights) & Tuition-Only Option",
       "saveEarlyBird": "Save $300 Early-Bird",
-      "tuitionFrom": "Tuition from $999 USD | Residential from $1,750 USD",
-      "breakdown": "Tuition Only: $999 • Triple Sharing: $1,750 • Double Sharing: $1,899 • Private Room: $2,499",
+      "tuitionFrom": "Tuition from $999 USD | Residential from $1,299 USD",
+      "breakdown": "Tuition Only: $999 • Triple Sharing: $1,299 • Double Sharing: $1,499 • Private Room: $1,799",
       "checkAvailability": "Check Availability",
       "bookFreeCall": "Book Free Video Call"
     },
@@ -7030,9 +7030,9 @@
       "save300": "Save $300 USD",
       "earlyBirdPrice": "Early Bird Price",
       "tuitionFees": "Tuition & Packages (200-Hour Varkala)",
-      "tripleSharing": "Triple Sharing ($1,750)",
-      "doubleSharing": "Double Sharing ($1,899)",
-      "privateRoom": "Private Room ($2,499)",
+      "tripleSharing": "Triple Sharing ($1,299)",
+      "doubleSharing": "Double Sharing ($1,499)",
+      "privateRoom": "Private Room ($1,799)",
       "choosePackage": "Choose Your Package",
       "reserveSpot": "Reserve Your Spot",
       "saveUSD": "Save $300 USD",
@@ -7317,8 +7317,8 @@
     "timeline": {
       "prepTitle": "Preparation begins on signup",
       "prepDesc": "Start your journey with pre-course materials and guidance",
-      "datesTitle": "Training: 1st – 24th of each month",
-      "datesDesc": "Immersive 24-day program every month in Bali",
+      "datesTitle": "Training: 1-24 July 2027",
+      "datesDesc": "Immersive 24-day program in Varkala, 1-24 July 2027",
       "supportTitle": "Lifetime Yogagarhi community support",
       "supportDesc": "Forever connected to our global yoga family"
     },
@@ -7613,7 +7613,7 @@
     "metaTitle": "300 Hour Yoga Teacher Training in Varkala | YogaGarhi",
     "metaDesc": "Advance your teaching with Yoga Alliance registered 300 hour yoga teacher training in Varkala, Kerala. 28-day beachside intensive, small group 8-10, Ayurveda & advanced alignment.",
     "heroTitle": "300 Hour Yoga Teacher Training in Varkala, India",
-    "heroSub": "Advance your teaching with an intensive 28-day residential 300-hour training in Varkala Cliff, Kerala. Study advanced alignment, pranayama, and Ayurveda by the Arabian Sea from $1,499 USD.",
+    "heroSub": "Advance your teaching with an intensive 28-day residential 300-hour training in Varkala Cliff, Kerala. Study advanced alignment, pranayama, and Ayurveda by the Arabian Sea from $1,099 USD.",
     "quickInfo": {
       "course": "Course",
       "courseVal": "300-Hour Advanced YTTC Varkala",
@@ -7754,7 +7754,7 @@
     "pricing": {
       "heading": "Accommodation & Pricing Packages",
       "sub": "Transparent, all-inclusive pricing with zero hidden charges.",
-      "tuitionOnly": "Tuition Only ($999)",
+      "tuitionOnly": "Tuition Only ($1,099)",
       "tuitionOnlyDesc": "Complete 200-hour training curriculum, course manual, and Yoga Alliance RYT 200 certificate (without room and meals).",
       "triple": "Triple Sharing Room",
       "tripleDesc": "Shared room with 3 single beds, attached bathroom, hot water, Wi-Fi, and 3 daily Ayurvedic meals.",
@@ -7766,9 +7766,9 @@
       "save300": "Save $300 USD",
       "earlyBirdPrice": "Early Bird Price",
       "tuitionFees": "Tuition & Packages (200-Hour Varkala)",
-      "tripleSharing": "Triple Sharing ($1,750)",
-      "doubleSharing": "Double Sharing ($1,899)",
-      "privateRoom": "Private Room ($2,499)",
+      "tripleSharing": "Triple Sharing ($1,399)",
+      "doubleSharing": "Double Sharing ($1,699)",
+      "privateRoom": "Private Room ($1,999)",
       "choosePackage": "Choose Your Package",
       "reserveSpot": "Reserve Your Spot",
       "saveUSD": "Save $300 USD",
@@ -8059,8 +8059,8 @@
     "timeline": {
       "prepTitle": "Preparation begins on signup",
       "prepDesc": "Start your journey with pre-course materials and guidance",
-      "datesTitle": "Training: 1st – 24th of each month",
-      "datesDesc": "Immersive 28-day program starting 1st of every month in Varkala",
+      "datesTitle": "Training: 1-28 July 2027",
+      "datesDesc": "Immersive 28-day program in Varkala, 1-28 July 2027",
       "supportTitle": "Lifetime Yogagarhi community support",
       "supportDesc": "Forever connected to our global yoga family"
     },

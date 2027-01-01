@@ -3048,7 +3048,7 @@
       },
       {
         "question": "Ist der 100-Stunden-Kurs für Anfänger geeignet?",
-        "answer": "Ja, der 100-Stunden-Kurs wurde speziell für Yoga-Anfänger, vielbeschäftigte Berufstätige und engagierte Praktizierende entwickelt, die authentisches Ashram-Leben erleben und ihre persönliche Praxis vertiefen möchten, ohne sich auf das volle 28-tägige Programm festzulegen. Vorherige Zertifizierungen oder besondere Beweglichkeit sind nicht erforderlich."
+        "answer": "Ja, der 100-Stunden-Kurs wurde speziell für Yoga-Anfänger, vielbeschäftigte Berufstätige und engagierte Praktizierende entwickelt, die authentisches Ashram-Leben erleben und ihre persönliche Praxis vertiefen möchten, ohne sich auf das volle 22-tägige Programm festzulegen. Vorherige Zertifizierungen oder besondere Beweglichkeit sind nicht erforderlich."
       },
       {
         "question": "Kann ich meine 100-Stunden-Ausbildung später in ein 200-Stunden-RYT umwandeln?",
@@ -7885,8 +7885,8 @@
       "levelVal": "Anfänger bis Fortgeschrittene",
       "certification": "Zertifizierung",
       "certificationVal": "Yoga Alliance Zertifikat",
-      "startingFrom": "$1,149 USD",
-      "startingFromVal": "$999 USD",
+      "startingFrom": "$599 USD",
+      "startingFromVal": "$599 USD",
       "save": "Sparen",
       "earlyBirdDiscount": "Spare $200 Frühbucherrabatt"
     },
@@ -7923,8 +7923,8 @@
       "p4Desc": "Nimm jederzeit gebührenfrei an zukünftigen YogaGarhi-Ausbildungen teil, um dein Wissen aufzufrischen oder zu assistieren.",
       "pkgBadge": "Wohnpakete (24 Tage / 23 Nächte) & Option ohne Unterkunft",
       "saveEarlyBird": "Spare $300 Frühbucherrabatt",
-      "tuitionFrom": "Unterricht ab $999 USD | Wohnpakete ab $1,750 USD",
-      "breakdown": "Nur Unterricht: $999 • Dreibettzimmer: $1,750 • Doppelzimmer: $1,899 • Einzelzimmer: $2,499",
+      "tuitionFrom": "Unterricht ab $599 USD | Wohnpakete ab $799 USD",
+      "breakdown": "Nur Unterricht: $599 • Dreibettzimmer: $799 • Doppelzimmer: $999 • Einzelzimmer: $1,199",
       "checkAvailability": "Verfügbarkeit prüfen",
       "bookFreeCall": "Kostenloses Videogespräch buchen"
     },
@@ -8026,9 +8026,9 @@
       "save300": "Spare $300 USD",
       "earlyBirdPrice": "Frühbucherpreis",
       "tuitionFees": "Preise & Zimmer (100 Stunden Varkala)",
-      "tripleSharing": "Dreibettzimmer ($1.149)",
-      "doubleSharing": "Doppelzimmer ($1.349)",
-      "privateRoom": "Einzelzimmer ($1.649)",
+      "tripleSharing": "Dreibettzimmer ($799)",
+      "doubleSharing": "Doppelzimmer ($999)",
+      "privateRoom": "Einzelzimmer ($1.199)",
       "choosePackage": "Wähle dein Paket",
       "reserveSpot": "Sichere dir deinen Platz",
       "saveUSD": "Spare $300 USD",
@@ -8066,7 +8066,7 @@
       },
       {
         "question": "Wie lange dauert die 100-Stunden-Ausbildung?",
-        "answer": "Der 100-Stunden-Kurs dauert 12 Tage und 11 Nächte und beginnt am 1. jedes Monats. Das Programm bietet eine intensive, transformierende Erfahrung mit traditionellem Hatha, Ashtanga, Pranayama, Meditation, Philosophie und Grundlagen der Anatomie."
+        "answer": "Der 100-Stunden-Kurs dauert 12 Tage und 11 Nächte und beginnt am 1. Juli 2027. Das Programm bietet eine intensive, transformierende Erfahrung mit traditionellem Hatha, Ashtanga, Pranayama, Meditation, Philosophie und Grundlagen der Anatomie."
       },
       {
         "question": "Is Varkala safe for solo travelers?",
@@ -8296,8 +8296,8 @@
     "timeline": {
       "prepTitle": "Vorbereitung beginnt mit der Anmeldung",
       "prepDesc": "Starte deine Reise mit Vorbereitungsmaterialien und persönlicher Begleitung.",
-      "datesTitle": "Ausbildung: 1. – 24. jedes Monats",
-      "datesDesc": "Intensives 24-tägiges Programm jeden Monat auf Bali.",
+      "datesTitle": "Ausbildung: 1.–12. Juli 2027",
+      "datesDesc": "Intensives 12-tägiges Programm in Varkala, 1.–12. Juli 2027.",
       "supportTitle": "Lebenslange YogaGarhi-Gemeinschaft",
       "supportDesc": "Für immer verbunden mit unserer weltweiten Yoga-Familie."
     },
@@ -8642,8 +8642,8 @@
       "p4Desc": "Nimm jederzeit gebührenfrei an zukünftigen YogaGarhi-Ausbildungen teil, um dein Wissen aufzufrischen oder zu assistieren.",
       "pkgBadge": "Wohnpakete (24 Tage / 23 Nächte) & Option ohne Unterkunft",
       "saveEarlyBird": "Spare $300 Frühbucherrabatt",
-      "tuitionFrom": "Unterricht ab $999 USD | Wohnpakete ab $1,750 USD",
-      "breakdown": "Nur Unterricht: $999 • Dreibettzimmer: $1,750 • Doppelzimmer: $1,899 • Einzelzimmer: $2,499",
+      "tuitionFrom": "Unterricht ab $999 USD | Wohnpakete ab $1,299 USD",
+      "breakdown": "Nur Unterricht: $999 • Dreibettzimmer: $1,299 • Doppelzimmer: $1,499 • Einzelzimmer: $1,799",
       "checkAvailability": "Verfügbarkeit prüfen",
       "bookFreeCall": "Kostenloses Videogespräch buchen"
     },
@@ -8791,9 +8791,9 @@
       "save300": "Spare $300 USD",
       "earlyBirdPrice": "Frühbucherpreis",
       "tuitionFees": "Preise & Zimmer (200 Stunden Varkala)",
-      "tripleSharing": "Dreibettzimmer ($1.750)",
-      "doubleSharing": "Doppelzimmer ($1.899)",
-      "privateRoom": "Einzelzimmer ($2.499)",
+      "tripleSharing": "Dreibettzimmer ($1.299)",
+      "doubleSharing": "Doppelzimmer ($1.499)",
+      "privateRoom": "Einzelzimmer ($1.799)",
       "choosePackage": "Wähle dein Paket",
       "reserveSpot": "Sichere dir deinen Platz",
       "saveUSD": "Spare $300 USD",
@@ -9078,8 +9078,8 @@
     "timeline": {
       "prepTitle": "Vorbereitung beginnt mit der Anmeldung",
       "prepDesc": "Starte deine Reise mit Vorbereitungsmaterialien und persönlicher Begleitung.",
-      "datesTitle": "Ausbildung: 1. – 24. jedes Monats",
-      "datesDesc": "Intensives 24-tägiges Programm jeden Monat auf Bali.",
+      "datesTitle": "Ausbildung: 1.–24. Juli 2027",
+      "datesDesc": "Intensives 24-tägiges Programm in Varkala, 1.–24. Juli 2027.",
       "supportTitle": "Lebenslange YogaGarhi-Gemeinschaft",
       "supportDesc": "Für immer verbunden mit unserer weltweiten Yoga-Familie."
     },
@@ -9386,8 +9386,8 @@
       "levelVal": "Fortgeschritten (Voraussetzung: 200-Std YTT)",
       "certification": "Zertifizierung",
       "certificationVal": "RYT 500 Weg (200 Std + 300 Std)",
-      "startingFrom": "$999 USD",
-      "startingFromVal": "$999 USD",
+      "startingFrom": "$1,099 USD",
+      "startingFromVal": "$1,099 USD",
       "save": "Sparen",
       "earlyBirdDiscount": "Spare $300 Frühbucherrabatt"
     },
@@ -9424,8 +9424,8 @@
       "p4Desc": "Nimm jederzeit gebührenfrei an zukünftigen YogaGarhi-Ausbildungen teil, um dein Wissen aufzufrischen oder zu assistieren.",
       "pkgBadge": "Wohnpakete (24 Tage / 23 Nächte) & Option ohne Unterkunft",
       "saveEarlyBird": "Spare $300 Frühbucherrabatt",
-      "tuitionFrom": "Unterricht ab $999 USD | Wohnpakete ab $1,750 USD",
-      "breakdown": "Nur Unterricht: $999 • Dreibettzimmer: $1,750 • Doppelzimmer: $1,899 • Einzelzimmer: $2,499",
+      "tuitionFrom": "Unterricht ab $1,099 USD | Wohnpakete ab $1,399 USD",
+      "breakdown": "Nur Unterricht: $1,099 • Dreibettzimmer: $1,399 • Doppelzimmer: $1,699 • Einzelzimmer: $1,999",
       "checkAvailability": "Verfügbarkeit prüfen",
       "bookFreeCall": "Kostenloses Videogespräch buchen"
     },
@@ -9561,7 +9561,7 @@
     "pricing": {
       "heading": "Zimmerkategorien & Preise",
       "sub": "Transparente Komplettpreise ohne versteckte Kosten.",
-      "tuitionOnly": "Nur Kursgebühr ($999)",
+      "tuitionOnly": "Nur Kursgebühr ($1,099)",
       "tuitionOnlyDesc": "Kursunterricht, alle Mahlzeiten, Studienmaterialien und Zertifizierung. Externe Unterkunft.",
       "triple": "Dreibettzimmer",
       "tripleDesc": "Geräumiges, klimatisiertes Zimmer geteilt mit zwei Mitreisenden, eigenes Bad, Balkon.",
@@ -9573,9 +9573,9 @@
       "save300": "Spare $300 USD",
       "earlyBirdPrice": "Frühbucherpreis",
       "tuitionFees": "Preise & Zimmer (200 Stunden Varkala)",
-      "tripleSharing": "Dreibettzimmer ($1.750)",
-      "doubleSharing": "Doppelzimmer ($1.899)",
-      "privateRoom": "Einzelzimmer ($2.499)",
+      "tripleSharing": "Dreibettzimmer ($1.399)",
+      "doubleSharing": "Doppelzimmer ($1.699)",
+      "privateRoom": "Einzelzimmer ($1.999)",
       "choosePackage": "Wähle dein Paket",
       "reserveSpot": "Sichere dir deinen Platz",
       "saveUSD": "Spare $300 USD",
@@ -9869,8 +9869,8 @@
     "timeline": {
       "prepTitle": "Vorbereitung beginnt mit der Anmeldung",
       "prepDesc": "Starte deine Reise mit Vorbereitungsmaterialien und persönlicher Begleitung.",
-      "datesTitle": "Ausbildung: 1. – 24. jedes Monats",
-      "datesDesc": "Intensives 24-tägiges Programm jeden Monat auf Bali.",
+      "datesTitle": "Ausbildung: 1.–28. Juli 2027",
+      "datesDesc": "Intensives 28-tägiges Programm in Varkala, 1.–28. Juli 2027.",
       "supportTitle": "Lebenslange YogaGarhi-Gemeinschaft",
       "supportDesc": "Für immer verbunden mit unserer weltweiten Yoga-Familie."
     },
@@ -11167,7 +11167,7 @@
       "the100HourCourse12_y9q2f": "Der 100-Stunden-Kurs (12 Tage) ist eine einführende Immersion für Anfänger oder Yogis mit wenig Zeit, die ihre Praxis vertiefen möchten, ohne sofort eine Lehrzertifizierung anzustreben. Der 200-Stunden-Kurs (24 Tage) ist der grundlegende internationale Standard, der dich weltweit zum Unterrichten als RYT 200 qualifiziert. Der 300-Stunden-Kurs (28 Tage) ist eine fortgeschrittene Meisterausbildung für 200-Stunden-Absolventen, die die renommierte RYT-500-Qualifikation anstreben.",
       "the100HourCourseGives_14glw": "Der 100-Stunden-Kurs gibt dir eine solide Basis und grundlegende Unterrichtsfähigkeiten, ist für sich allein aber keine vollständige Lehrqualifikation. Viele Teilnehmende nutzen ihn als ersten Schritt und absolvieren später weitere 100 Stunden (oder ein vollständiges 200-Stunden-YTTC), um voll zertifizierte Lehrer zu werden.",
       "the100HourCourseRuns_1budo": "Der 100-Stunden-Kurs dauert 12 Tage und 11 Nächte und beginnt am 1. jedes Monats. Das Programm bietet eine intensive, transformierende Erfahrung mit traditionellem Hatha, Ashtanga, Pranayama, Meditation, Philosophie und Grundlagen der Anatomie.",
-      "the100HourTrainingRuns_alz68": "Die 100-Stunden-Ausbildung dauert 12 Tage und 11 Nächte und beginnt am 1. jedes Monats. Das Programm bietet einen intensiven, verjüngenden Tagesablauf mit klassischem Hatha, Ashtanga-Grundlagen, Pranayama, Meditation, angewandter Anatomie und Kerala-Ayurveda.",
+      "the100HourTrainingRuns_cd5dz": "Die 100-Stunden-Ausbildung dauert 12 Tage und 11 Nächte und beginnt am 1. Juli 2027. Das Programm bietet einen intensiven, verjüngenden Tagesablauf mit klassischem Hatha, Ashtanga-Grundlagen, Pranayama, Meditation, angewandter Anatomie und Kerala-Ayurveda.",
       "the100HourYogaTeacher_1cxr6": "Die 100-Stunden Yogalehrer-Ausbildung in Varkala kostet ab $599 nur für den Unterricht, $799 im geteilten Vierbettzimmer, $999 im Doppelzimmer und $1,199 im Einzelzimmer mit eigenem Bad. Alle Pakete mit Unterkunft beinhalten 11 Übernachtungen, drei sattvische Kerala-Mahlzeiten täglich, Kursmaterialien, eine traditionelle ayurvedische Abhyanga-Massage, Besuche heiliger Tempel und Unterstützung beim Flughafentransfer ab Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Die 100-Stunden Yogalehrer-Ausbildung in Rishikesh kostet €900. Alle Pakete mit Unterkunft beinhalten dein Ashram-Zimmer in Tapovan, drei sattvische Mahlzeiten täglich, Studienmaterialien, Ausflüge zur heiligen Ganga Aarti und Unterstützung beim Flughafentransfer.",
       "the200HourCourseGives_efp7g": "Der 200-Stunden-Kurs gibt dir eine solide Grundlage und grundlegende Unterrichtsfähigkeiten. Der 300-Stunden-Kurs geht tiefer in fortgeschrittene Asanas, Pranayama, Meditation, Philosophie, Sequenzierung, Hilfestellungen und Spezialthemen. Der Schwerpunkt liegt stärker auf Unterrichtserfahrung, Verfeinerung und persönlicher Transformation.",
@@ -11318,7 +11318,7 @@
       "yesOurYogaBusinessLeadership_b4dt3": "Ja, unser Modul Yoga-Business & Leadership behandelt die praktische Wirtschaftlichkeit profitabler internationaler Retreats, die Vermarktung mehrtägiger Workshops, die Erstellung digitaler Kurse und den Aufbau einer treuen weltweiten Schüler-Community.",
       "yesResidential300HourStudents_eode7": "Ja, Teilnehmende der 300-Stunden-Ausbildung mit Unterkunft erhalten zwei spezielle traditionelle ayurvedische Kerala-Therapien – darunter eine Abhyanga-Ganzkörperölmassage und eine authentische Shirodhara-Behandlung mit warmem Öl für tiefe geistige Klarheit und die Regeneration des Nervensystems.",
       "yesRishikeshIsRecognizedAs_1bt38": "Ja, Rishikesh gilt als eine der sichersten Pilgerstädte Indiens. Unser Ashram verfügt über Sicherheitspersonal rund um die Uhr und eine unterstützende Gemeinschaft, damit sich alle internationalen Praktizierenden absolut sicher, respektiert und zu Hause fühlen.",
-      "yesThe100HourCourse_16zpl": "Ja, der 100-Stunden-Kurs wurde speziell für Yoga-Anfänger, vielbeschäftigte Berufstätige und engagierte Praktizierende entwickelt, die authentisches Ashram-Leben erleben und ihre persönliche Praxis vertiefen möchten, ohne sich auf das volle 28-tägige Programm festzulegen. Vorherige Zertifizierungen oder besondere Beweglichkeit sind nicht erforderlich.",
+      "yesThe100HourCourse_bc8o2": "Ja, der 100-Stunden-Kurs wurde speziell für Yoga-Anfänger, vielbeschäftigte Berufstätige und engagierte Praktizierende entwickelt, die authentisches Ashram-Leben erleben und ihre persönliche Praxis vertiefen möchten, ohne sich auf das volle 22-tägige Programm festzulegen. Vorherige Zertifizierungen oder besondere Beweglichkeit sind nicht erforderlich.",
       "yesThe100HourCourse_wkl6m": "Ja! Der 100-Stunden-Kurs deckt die komplette erste Hälfte unseres bei der Yoga Alliance registrierten 200-Stunden-Lehrplans ab. Du kannst innerhalb von 24 Monaten an unserem Campus in Varkala, Rishikesh oder Bali zurückkehren, um deine zweiten 100 Stunden abzuschließen und dein vollständiges Yoga Alliance RYT 200 Zertifikat zu erhalten, ohne die Grundlagenmodule wiederholen zu müssen.",
       "yesThe100HourCurriculum_3daht": "Ja! Der 100-Stunden-Lehrplan deckt die komplette erste Hälfte (Teil 1) unseres 200-Stunden-Lehrplans ab. Du kannst deine zweiten 100 Stunden innerhalb von 12 bis 24 Monaten in unserem Ashram in Rishikesh oder Bali absolvieren und erhältst deine vollständige Yoga Alliance RYT 200 Zertifizierung, ohne Module wiederholen zu müssen.",
       "yesThe100HourYttc_1soj3": "Ja, das 100-Stunden-YTTC eignet sich für Anfänger mit etwas regelmäßiger Praxis und für Teilnehmende der Mittelstufe. Du musst weder sehr beweglich noch fortgeschritten sein – du brauchst nur einen offenen Geist, einen bereitwilligen Körper und Lust zu lernen.",
