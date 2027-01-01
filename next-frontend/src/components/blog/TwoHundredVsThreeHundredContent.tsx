@@ -57,7 +57,7 @@ export default function TwoHundredVsThreeHundredContent() {
             <tr><td>Typical length (intensive)</td><td>About 3 to 4 weeks</td><td>About 4 weeks</td></tr>
             <tr><td>Focus</td><td>Learning the basics of teaching a safe, clear class</td><td>Refining your teaching and developing depth and a specialism</td></tr>
             <tr><td>Practice teaching</td><td>Short sequences and one or two full classes</td><td>Full classes, workshops, detailed feedback</td></tr>
-            <tr><td>Yoga Alliance credential</td><td>RYT 200 (after registering)</td><td>RYT 500, combined with your 200 hours</td></tr>
+            <tr><td>Yoga Alliance credential</td><td>RYT 200 (after registering)</td><td>RYT 500, combined with your 200 hours and 100 hours of teaching</td></tr>
             <tr><td>What you can do after</td><td>Start teaching general classes</td><td>Teach with more skill; work with varied students; mentor newer teachers</td></tr>
           </tbody>
         </table>
@@ -277,10 +277,10 @@ export default function TwoHundredVsThreeHundredContent() {
       <p>RYT 500 is a Yoga Alliance credential for teachers who have completed 500 hours of training at registered schools, met Yoga Alliance&apos;s teaching-hours requirement, and registered.</p>
 
       <h3>Is there an RYT 300?</h3>
-      <p>No. Completing a 300 hour course after your 200 hours makes you eligible to work towards RYT 500. There is no separate RYT 300 credential.</p>
+      <p>No. After your 200 hours, a 300 hour course and 100 hours of teaching after your training let you apply for RYT 500. There is no separate RYT 300 credential.</p>
 
       <h3>Can I do my 200 and 300 hour trainings at different schools?</h3>
-      <p>Yes. Most schools accept a 200 hour certificate from another registered school. For RYT 500, both schools need to be registered with Yoga Alliance at the right level.</p>
+      <p>Yes. Most schools accept a 200 hour certificate from another registered school. For RYT 500, both schools need to be registered with Yoga Alliance at the right level, and you need 100 hours of teaching after your training.</p>
 
       <h3>Is a 300 hour training harder than a 200 hour?</h3>
       <p>It is more demanding intellectually and in teaching practice, but you arrive with experience, so most teachers find it more rewarding than overwhelming.</p>

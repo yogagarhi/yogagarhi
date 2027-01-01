@@ -8,7 +8,7 @@ import Course300HourVarkala from "@/components/pages/Course300HourVarkala";
 import CourseSyllabusDetails from "@/components/course200/CourseSyllabusDetails";
 import { courseData } from "@/constants/courses";
 import { BATCHES_300_HOUR_VARKALA, filterUpcomingBatches } from "@/constants/courseDates";
-import { VARKALA_FAQS_300_HOUR } from "@/constants/varkalaCourseData";
+import { VARKALA_FAQS_300_HOUR, VARKALA_FAQS_300_HOUR_EN } from "@/constants/varkalaCourseData";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 
@@ -233,7 +233,7 @@ export default async function Page({
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": VARKALA_FAQS_300_HOUR.map((faq) => ({
+        "mainEntity": (isEn ? VARKALA_FAQS_300_HOUR_EN : VARKALA_FAQS_300_HOUR).map((faq) => ({
             "@type": "Question",
             "name": tx("jsonld", faq.question),
             "acceptedAnswer": {

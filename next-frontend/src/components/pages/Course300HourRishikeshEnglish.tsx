@@ -376,7 +376,7 @@ const whatYouWillReceive = [
   },
   {
     title: "Yoga Alliance Registered School (RYS 200 & RYS 300)",
-    description: "Receive a Yoga Alliance recognised 300-hour certificate. Combined with your 200-hour training, register as an RYT 500.",
+    description: "Receive a Yoga Alliance recognised 300-hour certificate. Together with your 200-hour training and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance.",
     icon: Award,
     image: apartYogaAllianceGraduates
   },
@@ -2864,8 +2864,8 @@ export default function Course300HourRishikeshEnglish({ initialBatches, syllabus
               <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
                 Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course,
                 you will receive an internationally recognized 300-hour certificate. Together with your 200-hour
-                certificate, it allows you to register as a
-                <span className="text-white font-medium"> Registered Yoga Teacher (RYT 500)</span>.
+                training and 100 hours of teaching after your training, you can apply for
+                <span className="text-white font-medium"> RYT 500 with Yoga Alliance</span>.
                 This certification opens doors for you to teach yoga anywhere in the world.
               </p>
 

@@ -18,7 +18,7 @@ const FACTS: Record<Hours, { label: string; value: React.ReactNode }[]> = {
     {
       label: "Yoga Alliance",
       value:
-        "YogaGarhi is a Yoga Alliance Registered Yoga School (RYS 200 & RYS 300). Together with your 200 hour certificate, this course lets you register as an RYT 500.",
+        "YogaGarhi is a Yoga Alliance Registered Yoga School (RYS 200 & RYS 300). Together with your 200-hour training and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance.",
     },
     { label: "Location", value: "YogaGarhi ashram, Tapovan, Rishikesh, Uttarakhand, India" },
     { label: "Group size", value: "8–10 students per batch" },
@@ -107,8 +107,8 @@ export function RishikeshWhoFor({ hours }: { hours: Hours }) {
             </p>
             <p>
               <strong className="text-foreground">Prerequisite:</strong> a completed 200 hour yoga teacher training from a
-              recognised school. You will be asked for a copy of your certificate when you enrol. Combined with your 200
-              hour certificate, our 300 hour course lets you register with Yoga Alliance as an RYT 500 – see{" "}
+              recognised school. You will be asked for a copy of your certificate when you enrol. Together with your
+              200-hour training and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance – see{" "}
               <Link href="/blogs/200-vs-300-hour-yoga-teacher-training" className={linkCls}>
                 how the 200 and 300 hour levels compare
               </Link>
@@ -152,7 +152,8 @@ export function RishikeshWhoFor({ hours }: { hours: Hours }) {
             <Link href="/300-hour-yoga-teacher-training-in-rishikesh" className={linkCls}>
               300 hour yoga teacher training in Rishikesh
             </Link>
-            , which together with this course leads to RYT 500.
+            . Together with this course and 100 hours of teaching after your training, you can then apply for RYT 500 with
+            Yoga Alliance.
           </p>
         </div>
       </div>

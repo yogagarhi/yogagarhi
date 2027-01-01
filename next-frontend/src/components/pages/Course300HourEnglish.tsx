@@ -1417,7 +1417,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                 {[
                   {
                     title: "Global Certification",
-                    desc: "Eligible to register with Yoga Alliance as an RYT 500 (after completing both 200-hour and 300-hour trainings).",
+                    desc: "Together with your 200-hour training and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance.",
                     icon: Award
                   },
                   {
@@ -1571,8 +1571,8 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
                 Our school, YogaGarhi, is registered with Yoga Alliance USA at both the 200-hour and 300-hour levels.
                 Upon completing this course, you will receive a 300-hour certificate from YogaGarhi, a Yoga Alliance
                 Registered Yoga School (RYS 300), recognizing advanced mastery in asana, pranayama, and philosophy.
-                You are then <span className="text-white font-medium">eligible to register with Yoga Alliance as an RYT 500</span> (after
-                completing both 200-hour and 300-hour trainings). New to these terms? Read{" "}
+                Together with your 200-hour training and 100 hours of teaching after your training, you can{" "}
+                <span className="text-white font-medium">apply for RYT 500 with Yoga Alliance</span>. New to these terms? Read{" "}
                 <Link href="/blogs/what-is-ryt-200" className="text-amber-400 font-medium underline underline-offset-2 hover:text-amber-300">what RYT 200 means</Link>.
               </p>
 
