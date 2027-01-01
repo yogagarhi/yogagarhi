@@ -46,7 +46,7 @@ export default function ExploreMoreVarkalaCoursesSection({ currentCourse = "200-
       id: "200-varkala",
       title: "200 Hour Yoga Teacher Training in Varkala",
       location: "North Cliff, Varkala, Kerala",
-      duration: "28 Days (27 Nights)",
+      duration: "24 Days (23 Nights)",
       price: "$999",
       certification: "Yoga Alliance RYT 200",
       image: varkalaBeachYoga,

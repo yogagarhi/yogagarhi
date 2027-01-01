@@ -6,7 +6,7 @@ export interface FAQItem {
 export const VARKALA_FAQS_200_HOUR: FAQItem[] = [
   {
     question: "What is the cost of 200-Hour Yoga Teacher Training in Varkala?",
-    answer: "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include 27 nights accommodation overlooking the Arabian Sea, three daily organic Kerala Sattvic meals, study manuals, your YogaGarhi certificate, two authentic Ayurvedic body therapies, sacred temple excursions, and complimentary airport pickup from Trivandrum (TRV)."
+    answer: "The 200-Hour Yoga Teacher Training in Varkala starts from $999 for tuition-only, $1,299 for a shared quad room, $1,499 for a twin-sharing double room, and $1,799 for a private room with attached bathroom. All residential packages include 23 nights accommodation overlooking the Arabian Sea, three daily organic Kerala Sattvic meals, study manuals, your YogaGarhi certificate, two authentic Ayurvedic body therapies, sacred temple excursions, and complimentary airport pickup from Trivandrum (TRV)."
   },
   {
     question: "Is Varkala, Kerala good for yoga teacher training?",
@@ -38,7 +38,7 @@ export const VARKALA_FAQS_200_HOUR: FAQItem[] = [
   },
   {
     question: "What is the difference between 100-Hour, 200-Hour, and 300-Hour YTT in Varkala?",
-    answer: "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained yogis seeking personal deepening without immediate teaching certification. The 200-Hour course (28 days) is the foundational international standard that qualifies you to teach worldwide as an RYT 200. The 300-Hour course (28 days) is an advanced master training for existing 200-Hour graduates aiming for the prestigious RYT 500 qualification."
+    answer: "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained yogis seeking personal deepening without immediate teaching certification. The 200-Hour course (24 days) is the foundational international standard that qualifies you to teach worldwide as an RYT 200. The 300-Hour course (28 days) is an advanced master training for existing 200-Hour graduates aiming for the prestigious RYT 500 qualification."
   },
   {
     question: "What styles of yoga are taught during the 200-Hour training in Varkala?",
@@ -291,7 +291,7 @@ export const COMPARE_VARKALA_COURSES_DATA = [
   {
     feature: "Duration",
     c100: "12 Days (11 Nights)",
-    c200: "28 Days (27 Nights)",
+    c200: "24 Days (23 Nights)",
     c300: "28 Days (27 Nights)"
   },
   {

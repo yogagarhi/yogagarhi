@@ -185,7 +185,7 @@ export default function CompareVarkalaCoursesTable({ locale }: CompareVarkalaCou
               <ul className="space-y-2 text-sm text-foreground/90 mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_duration}: {tx("course", rows[0]?.c200 || "28 Days (27 Nights)")}</span>
+                  <span>{ui.f_duration}: {tx("course", rows[0]?.c200 || "24 Days (23 Nights)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
@@ -219,7 +219,7 @@ export default function CompareVarkalaCoursesTable({ locale }: CompareVarkalaCou
               <ul className="space-y-2 text-sm text-muted-foreground mb-6">
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />
-                  <span>{ui.f_duration}: {tx("course", rows[0]?.c200 || "28 Days (27 Nights)")}</span>
+                  <span>{ui.f_duration}: {tx("course", rows[0]?.c300 || "28 Days (27 Nights)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-primary shrink-0" />

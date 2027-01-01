@@ -79,7 +79,7 @@ export default function YogaTeacherTrainingInIndiaContent() {
           </thead>
           <tbody>
             <tr><td>Rishikesh, 200-hour, 22 days</td><td>€1,550 shared, €2,000 private</td><td>1st of each month, March to December 2027</td><td>Course, room and meals</td></tr>
-            <tr><td>Varkala, 200-hour</td><td>$1,299 to $1,799 with a room, $999 tuition only</td><td>July 2027</td><td>Room prices include three meals a day</td></tr>
+            <tr><td>Varkala, 200-hour, 24 days</td><td>$1,299 to $1,799 with a room, $999 tuition only</td><td>July 2027</td><td>Room prices include three meals a day</td></tr>
           </tbody>
         </table>
       </div>

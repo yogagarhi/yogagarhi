@@ -8058,7 +8058,7 @@
       },
       {
         "question": "100小时课程适合初学者吗？",
-        "answer": "是的，100小时课程专为初学者、忙碌的职场人士以及希望体验纯正静修院生活、深化个人练习却无法投入完整28天日程的专注修习者设计。无需任何先前认证或高度柔韧性。"
+        "answer": "是的，100小时课程专为初学者、忙碌的职场人士以及希望体验纯正静修院生活、深化个人练习却无法投入完整24天日程的专注修习者设计。无需任何先前认证或高度柔韧性。"
       },
       {
         "question": "我以后可以将100小时培训转为200小时 RYT 吗？",
@@ -8601,7 +8601,7 @@
       "course": "培训课程",
       "courseVal": "瓦尔卡拉200小时全科班",
       "duration": "集训时长",
-      "durationVal": "28天",
+      "durationVal": "24天",
       "style": "修习流派",
       "styleVal": "多流派融合瑜伽",
       "level": "适合级别",
@@ -8801,7 +8801,7 @@
       "choosePackage": "选择此套餐",
       "reserveSpot": "锁定我的席位",
       "saveUSD": "立省 $300 USD",
-      "residentialDuration": "印度瓦尔卡拉 28天 封闭式瑜伽导师班"
+      "residentialDuration": "印度瓦尔卡拉 24天 封闭式瑜伽导师班"
     },
     "ethics": {
       "codeOfConduct": "学员行为规范守则",
@@ -8851,7 +8851,7 @@
       },
       {
         "question": "100小时、200小时与300小时 YTT 有何区别？",
-        "answer": "100小时课程（12天）是一项入门沉浸课程，专为希望深度自我蜕变、暂不需要完整教学资质的初学者或时间有限的修习者设计。200小时课程（28天）是国际通行的基础标准，可让您获得 RYT 200 教学资格。300小时课程（28天）是面向现有200小时毕业生的大师级高阶培训，助您获得顶尖的 RYT 500 资质。"
+        "answer": "100小时课程（12天）是一项入门沉浸课程，专为希望深度自我蜕变、暂不需要完整教学资质的初学者或时间有限的修习者设计。200小时课程（24天）是国际通行的基础标准，可让您获得 RYT 200 教学资格。300小时课程（28天）是面向现有200小时毕业生的大师级高阶培训，助您获得顶尖的 RYT 500 资质。"
       },
       {
         "question": "200小时培训教授哪些瑜伽流派？",
@@ -9633,7 +9633,7 @@
       },
       {
         "question": "What is the difference between 100-Hour, 200-Hour, and 300-Hour YTT?",
-        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (28 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
+        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (24 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
       },
       {
         "question": "What styles of yoga are taught during the 200-Hour training?",
@@ -10403,6 +10403,7 @@
       "200HourYtt_4uk89": "200小时 YTT",
       "22Days21Nights_re20f": "22天（21晚）",
       "28Days27Nights_1dfih": "28天（27晚）",
+      "24Days23Nights_b265f": "24天（23晚）",
       "300HourCertificate_1b55e": "300小时证书",
       "300HourCertificate_v11sw": "：300小时证书",
       "300HourYogaTeacherTraining_16j74": "瓦尔卡拉300小时瑜伽教师培训",
@@ -10554,7 +10555,7 @@
       "teachingSkillsAnatomy_njeby": "教学技能与解剖学",
       "the100HourYogaTeacher_1cxr6": "瓦尔卡拉100小时瑜伽教师培训起价：仅学费 $599，四人合住 $799，双人间 $999，带独立浴室的单人间 $1,199。所有住宿套餐均包含11晚住宿、每日三餐喀拉拉悦性膳食、课程学习资料、一次传统阿育吠陀 Abhyanga 按摩、神圣寺庙参访，以及特里凡得琅（TRV）机场接送协助。",
       "the100HourYogaTeacher_1ssxm": "瑞诗凯诗100小时瑜伽教师培训费用为 €900。所有住宿套餐均包含塔波万静修院客房、每日三餐悦性膳食、学习资料、神圣恒河夜祭之旅及机场接送协助。",
-      "the200HourYogaTeacher_1ju2x": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含27晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、您的 YogaGarhi 证书、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
+      "the200HourYogaTeacher_1g7wa": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含23晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、您的 YogaGarhi 证书、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
       "the200HourYogaTeacher_139q4": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、您的 YogaGarhi 证书、神圣恒河之旅及免费机场接机协助。",
       "the300HourAdvancedYoga_1wjbr": "瑞诗凯诗300小时高阶瑜伽教师培训价格：合住房 €1,800，带独立私人浴室的单人间 €2,800。所有套餐均包含塔波万静修院28天住宿、每日三餐有机悦性膳食、高阶手册、Yoga Alliance RYT 500 进阶认证及游览活动。",
       "the300HourYogaTeacher_1jpd0": "瓦尔卡拉300小时瑜伽教师培训起价：仅学费 $1,099，四人合住 $1,399，双人合住 $1,699，带独立私人浴室的单人间 $1,999。所有住宿套餐均包含27晚住宿、每日三餐有机喀拉拉悦性膳食、大师培训手册、两次专项阿育吠陀理疗、回水区游船之旅，以及特里凡得琅（TRV）免费机场接机。",
@@ -10631,7 +10632,9 @@
       "yogagarhiAshramVarkalaCliffKerala_1etg8": "YogaGarhi 静修院，喀拉拉邦瓦尔卡拉悬崖",
       "yogagarhiAshramVarkalaKeralaGoogle_ir8ds": "YogaGarhi 喀拉拉邦瓦尔卡拉静修院 Google 地图",
       "yogagarhiLocationGianyarBali_1hta5": "Yogagarhi 位置 - 巴厘岛吉安雅",
-      "yogicDiet_1b3vy": "瑜伽饮食"
+      "yogicDiet_1b3vy": "瑜伽饮食",
+      "whenYouCombineYourExisting_1n114": "将您现有的200小时认证与我们 Yoga Alliance 注册的300小时培训以及至少100小时实际教学积累相结合，您即可在美国 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）——这是专业瑜伽教学资质的最高国际标准。",
+      "yesWhenYouCombineYour_5sn9u": "是的。将您现有的200小时证书与我们 Yoga Alliance 注册的300小时培训以及至少100小时实际教学积累相结合，您即可在 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500），这是专业瑜伽教育中公认的最高标准。"
     },
     "forms": {
       "otherFlexibleDates_1d9ch": "其他 / 日期灵活",
@@ -11222,14 +11225,14 @@
       "teacherAshtangaFlowYogicScience_frk6x": "导师 - 阿斯汤加流与瑜伽科学",
       "teachingMethodology_19on7": "教学方法",
       "the100HourCourse12_1yn8b": "100小时课程（12天）是一项入门沉浸课程，专为希望深度自我蜕变、暂不需要完整教学资质的初学者或时间有限的修习者设计。200小时课程（22天 / 21晚）是国际通行的基础标准，可让您获得 RYT 200 教学资格。300小时课程（28天）是面向现有200小时毕业生的大师级高阶培训，助您获得顶尖的 RYT 500 资质。",
-      "the100HourCourse12_x8wwu": "100小时课程（12天）是一项入门沉浸课程，专为希望深化个人练习、暂不需要教学认证的初学者或时间有限的瑜伽修习者设计。200小时课程（28天）是国际通行的基础标准，可让您以 RYT 200 身份在全球执教。300小时课程（28天）是面向现有200小时毕业生的大师级高阶培训，助您获得享有盛誉的 RYT 500 资质。",
+      "the100HourCourse12_y9q2f": "100小时课程（12天）是一项入门沉浸课程，专为希望深化个人练习、暂不需要教学认证的初学者或时间有限的瑜伽修习者设计。200小时课程（24天）是国际通行的基础标准，可让您以 RYT 200 身份在全球执教。300小时课程（28天）是面向现有200小时毕业生的大师级高阶培训，助您获得享有盛誉的 RYT 500 资质。",
       "the100HourCourseGives_14glw": "100小时课程为您打下扎实的基础并提供基本教学技能，但其本身并非完整的教学资质。许多学员将其作为第一步，之后再完成另外100小时（或完整的200小时 YTTC），成为完全认证的教师。",
       "the100HourCourseRuns_1budo": "100小时课程为期12天11晚，每月1日开班。课程提供高强度、富有蜕变力的体验，涵盖传统哈他、阿斯汤加、调息法、冥想、哲学与基础解剖学。",
       "the100HourTrainingRuns_alz68": "100小时培训为期12天11晚，每月1日开班。课程提供高强度、焕活身心的每日作息，涵盖古典哈他、阿斯汤加基础、调息法、冥想、应用解剖学与喀拉拉阿育吠陀。",
       "the100HourYogaTeacher_1cxr6": "瓦尔卡拉100小时瑜伽教师培训起价：仅学费 $599，四人合住 $799，双人间 $999，带独立浴室的单人间 $1,199。所有住宿套餐均包含11晚住宿、每日三餐喀拉拉悦性膳食、课程学习资料、一次传统阿育吠陀 Abhyanga 按摩、神圣寺庙参访，以及特里凡得琅（TRV）机场接送协助。",
       "the100HourYogaTeacher_1ssxm": "瑞诗凯诗100小时瑜伽教师培训费用为 €900。所有住宿套餐均包含塔波万静修院客房、每日三餐悦性膳食、学习资料、神圣恒河夜祭之旅及机场接送协助。",
       "the200HourCourseGives_efp7g": "200小时课程为您打下扎实的基础并提供基本教学技能。300小时课程则深入高阶体式、调息法、冥想、哲学、序列编排、辅助调整及专项主题，更加注重教学经验、精进提升与个人蜕变。",
-      "the200HourYogaTeacher_1ju2x": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含27晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、您的 YogaGarhi 证书、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
+      "the200HourYogaTeacher_1g7wa": "瓦尔卡拉200小时瑜伽教师培训起价：仅学费 $999，四人合住 $1,299，双人合住 $1,499，带独立浴室的单人间 $1,799。所有住宿套餐均包含23晚可俯瞰阿拉伯海的住宿、每日三餐有机喀拉拉悦性膳食、学习手册、您的 YogaGarhi 证书、两次正宗阿育吠陀身体理疗、神圣寺庙之旅，以及特里凡得琅（TRV）免费机场接机。",
       "the200HourYogaTeacher_139q4": "瑞诗凯诗200小时瑜伽教师培训费用：双人 / 合住 €1,550，带独立浴室的单人间 €2,000。所有住宿套餐均包含塔波万客房、每日三餐悦性阿育吠陀膳食、学习手册、您的 YogaGarhi 证书、神圣恒河之旅及免费机场接机协助。",
       "the300HourAdvancedYoga_1wjbr": "瑞诗凯诗300小时高阶瑜伽教师培训价格：合住房 €1,800，带独立私人浴室的单人间 €2,800。所有套餐均包含塔波万静修院28天住宿、每日三餐有机悦性膳食、高阶手册、Yoga Alliance RYT 500 进阶认证及游览活动。",
       "the300HourCurriculumDelves_1fy0p": "300小时课程深入讲授阿斯汤加中级序列、复杂的手臂平衡与倒立、生物力学筋膜链、针对慢性肌肉骨骼疾病的理疗瑜伽、高阶屏息（Kumbhaka）调息法、昆达里尼净化功法、奥义书与不二吠檀多哲学、大师级序列编排以及临床喀拉拉阿育吠陀。",
@@ -11348,7 +11351,7 @@
       "whatWillILearnDuring_1h0w5": "在巴厘岛100小时瑜伽教师培训课程中我会学到什么？",
       "whatWillILearnIn_9wyp6": "在巴厘岛300小时 YTTC 中我会学到什么？",
       "whatYogaStylesAreTaught_1fvn8": "教师培训期间教授哪些瑜伽流派？",
-      "whenYouCombineYourExisting_1n114": "将您现有的200小时认证与我们 Yoga Alliance 注册的300小时培训相结合（200 + 300 = 500小时），您即可在美国 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）——这是专业瑜伽教学资质的最高国际标准。",
+      "whenYouCombineYourExisting_1n114": "将您现有的200小时认证与我们 Yoga Alliance 注册的300小时培训以及至少100小时实际教学积累相结合，您即可在美国 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）——这是专业瑜伽教学资质的最高国际标准。",
       "whereAreYogagarhiAshramsLocated_rynax": "YogaGarhi 静修院位于哪里？",
       "whereIsYogaGarhiLocated_gtfb9": "Yoga Garhi 在巴厘岛的什么位置？",
       "whoCanJoinThe300_1mlg8": "谁可以参加300小时 YTTC？",
@@ -11381,7 +11384,7 @@
       "yesThe100HourCurriculum_3daht": "是的！100小时课程涵盖我们完整200小时课程大纲的前半部分（第一部分）。您可在12至24个月内于瑞诗凯诗或巴厘岛静修院完成后续100小时，无需重修任何模块即可获得完整的 Yoga Alliance RYT 200 认证。",
       "yesThe100HourYttc_1soj3": "是的，100小时 YTTC 适合有一定规律练习的初学者及中级学员。您不需要非常柔软或达到高阶水平，只需保持开放的心态、愿意投入的身体以及学习的准备。",
       "yesThereWillBePractical_1o5uw": "会有。课程设有实践教学考核以及简单的笔试或口试，用于检验您的理解与技能，并帮助您成长。老师们会全程支持您，并给予建设性反馈。",
-      "yesWhenYouCombineYour_5sn9u": "是的。将您现有的200小时证书与我们 Yoga Alliance 注册的300小时培训相结合，您即满足在 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500）的全部学术要求，这是专业瑜伽教育中公认的最高标准。",
+      "yesWhenYouCombineYour_5sn9u": "是的。将您现有的200小时证书与我们 Yoga Alliance 注册的300小时培训以及至少100小时实际教学积累相结合，您即可在 Yoga Alliance 注册为500小时注册瑜伽教师（RYT 500），这是专业瑜伽教育中公认的最高标准。",
       "yesYogagarhiIsARegistered_4mlf2": "是的，YogaGarhi 是 Yoga Alliance 注册瑜伽学校（RYS 200）。成功完成课程后，您将获得国际认可的证书，可注册成为 RYT。",
       "yesYogagarhiIsARegistered_1uozy": "是的，YogaGarhi 是 Yoga Alliance 注册学校（RYS 200、RYS 300、RYS 500）。成功完成瑞诗凯诗200小时培训后，您将获得国际认可证书，可注册成为注册瑜伽教师（RYT 200），并在全球任何国家合法执教。",
       "yesYogagarhiIsAYoga_1a57v": "是的，YogaGarhi 是 Yoga Alliance 注册瑜伽学校（RYS 200、RYS 300、RYS 500）。成功完成瓦尔卡拉200小时课程后，您将获得国际认可证书，可注册成为注册瑜伽教师（RYT 200），并在全球各地合法执教。",
