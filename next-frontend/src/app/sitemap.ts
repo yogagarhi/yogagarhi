@@ -69,7 +69,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/how-much-do-yoga-teachers-make',
-            lastModified: new Date('2026-12-17'),
+            lastModified: new Date('2027-01-01'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-banner.jpg']
