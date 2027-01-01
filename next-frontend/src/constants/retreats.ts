@@ -122,6 +122,10 @@ export const RETREAT_LOCATIONS: Record<'bali' | 'rishikesh' | 'varkala', Locatio
   },
 };
 
+/** Shown on every retreat page that has no policy text of its own. */
+export const DEFAULT_RESCHEDULE_POLICY =
+  "Your deposit of 20% of the total fee is non-refundable. If you cancel due to an emergency, your deposit can be moved to a future date within 12 months. If you cancel 30 or more days before the start date, we refund the full balance you paid; bank fees are deducted. If you cancel less than 30 days before the start date, your balance becomes credit valid for 12 months. No refunds are given after the retreat begins. If YogaGarhi cancels a retreat, you will receive a full refund of all payments or a free date transfer.";
+
 export const RETREATS_DATA: Record<string, RetreatPackage> = {
   // ==================== BALI ====================
   'bali-3-days': {

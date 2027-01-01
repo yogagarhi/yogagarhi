@@ -28,7 +28,8 @@ import {
   Compass
 } from "lucide-react";
 import Layout from "@/components/layout/Layout";
-import { RetreatPackage, RETREAT_LOCATIONS } from "@/constants/retreats";
+import { RetreatPackage, RETREAT_LOCATIONS, DEFAULT_RESCHEDULE_POLICY } from "@/constants/retreats";
+import { RISHIKESH_14_EN, isRishikesh14En, withRishikesh14En } from "@/constants/retreatRishikesh14En";
 import RetreatActionButton from "@/components/retreat/RetreatActionButton";
 import RetreatScheduleTabs from "@/components/retreat/RetreatScheduleTabs";
 import RetreatFAQAccordion from "@/components/retreat/RetreatFAQAccordion";
@@ -128,9 +129,12 @@ const CAMPUS_GALLERY = [
   }
 ];
 
-export default function RetreatDetail({ retreat, locale = "en", messages = {} }: RetreatDetailProps) {
+export default function RetreatDetail({ retreat: baseRetreat, locale = "en", messages = {} }: RetreatDetailProps) {
   const currentLocale = locale || "en";
   const isEn = currentLocale === "en";
+  // The English Rishikesh 14-day page has its own text; null on every other retreat page.
+  const r14 = isRishikesh14En(baseRetreat, currentLocale) ? RISHIKESH_14_EN : null;
+  const retreat = withRishikesh14En(baseRetreat, currentLocale);
   // Locale-specific retreat texts: used when the locale's messages have them, English otherwise.
   const isId = !isEn;
   const displayName = getLocalizedLocName(retreat.locationKey, retreat.locationName, currentLocale);
@@ -189,7 +193,15 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           "url": "https://www.yogagarhi.com",
           "logo": "https://www.yogagarhi.com/yogagarhi-logo-hd-preview.png"
         },
-        "offers": {
+        "offers": r14 ? [["Shared room", retreat.priceShared], ["Private room", retreat.pricePrivate]].map(([name, price]) => ({
+          "@type": "Offer",
+          "name": name,
+          "price": price.replace("$", "").replace(",", ""),
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-01-01",
+          "url": `https://www.yogagarhi.com/retreat/${retreat.locationKey}/${retreat.slug}`
+        })) : {
           "@type": "Offer",
           "price": retreat.priceShared.replace("$", "").replace(",", ""),
           "priceCurrency": "USD",
@@ -328,7 +340,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               ✦ {isBali
                   ? (isId && messages?.heroBadgeBali ? messages.heroBadgeBali : "AUTHENTIC YOGIC JOURNEY NEAR UBUD, BALI")
                   : (retreat.locationKey === "rishikesh"
-                      ? (isId && messages?.heroBadgeRishikesh ? messages.heroBadgeRishikesh : "First Batch: March 2027")
+                      ? (isId && messages?.heroBadgeRishikesh ? messages.heroBadgeRishikesh : (r14 ? r14.datesBadge : "First Batch: March 2027"))
                       : (retreat.locationKey === "varkala"
                           ? (isId && messages?.heroBadgeVarkala ? messages.heroBadgeVarkala : "First Batch: July 2027")
                           : displayBadge))}
@@ -350,7 +362,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
 
           {/* Zen Zone Statement / Tagline */}
           <p className="text-base sm:text-lg md:text-xl text-stone-700 leading-relaxed max-w-3xl mb-8 font-serif italic">
-            "{displayTagline}"
+            {r14 ? displayTagline : <>"{displayTagline}"</>}
           </p>
 
           {/* Quick Metrics Bar */}
@@ -428,7 +440,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                 {displayLocationFullName}
               </span>
               <span className="bg-amber-500 text-stone-950 font-bold px-3 py-1.5 rounded-lg text-xs uppercase tracking-wider shadow-sm">
-                {isId && messages?.yearRoundAvailability ? messages.yearRoundAvailability : "Year-Round Availability • Start Any Date"}
+                {isId && messages?.yearRoundAvailability ? messages.yearRoundAvailability : (r14 ? r14.startDates : "Year-Round Availability • Start Any Date")}
               </span>
             </div>
           </div>
@@ -453,7 +465,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               </span>
               <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mt-1">
                 {isEn
-                  ? `${retreat.durationDays} Days & ${retreat.durationNights} Nights Yoga Retreat in ${retreat.locationName}`
+                  ? (r14 ? r14.overviewHeading : `${retreat.durationDays} Days & ${retreat.durationNights} Nights Yoga Retreat in ${retreat.locationName}`)
                   : (currentLocale === 'nl'
                       ? `${retreat.durationDays} Dagen & ${retreat.durationNights} Nachten Yoga Retraite in ${displayName}`
                       : currentLocale === 'de'
@@ -520,6 +532,38 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
             </div>
           </section>
 
+          {r14 && (
+            <>
+              <section id="who-is-it-for" className="max-w-4xl">
+                <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mb-6">
+                  {r14.audience.heading}
+                </h2>
+                <ul className="space-y-3.5 text-stone-700 text-base md:text-lg">
+                  {r14.audience.items.map((item) => (
+                    <li key={item} className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+
+              <section id="how-it-works" className="max-w-4xl">
+                <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mb-6">
+                  {r14.rhythm.heading}
+                </h2>
+                <div className="space-y-6">
+                  {r14.rhythm.parts.map((part) => (
+                    <div key={part.title}>
+                      <h3 className="font-heading font-bold text-lg text-amber-950 mb-1.5">{part.title}</h3>
+                      <p className="text-stone-700 text-base md:text-lg leading-[1.85]">{part.text}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            </>
+          )}
+
           {/* ========================================================
               SECTION 2: YOGAGARHI OFFERS (Bali Yoga School 6-Card Grid)
           ======================================================== */}
@@ -549,10 +593,10 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                     {card.icon}
                   </div>
                   <h3 className="font-heading font-bold text-lg text-amber-950 mb-2 uppercase">
-                    {card.title}
+                    {r14?.offerCards[idx]?.title || card.title}
                   </h3>
                   <p className="text-stone-600 text-sm leading-relaxed">
-                    {card.desc}
+                    {r14?.offerCards[idx]?.desc || card.desc}
                   </p>
                 </div>
               ))}
@@ -587,11 +631,11 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                 <Calendar className="w-5 h-5 text-amber-800 flex-shrink-0 mt-0.5" />
                 <div>
                   <h3 className="font-bold text-amber-950 text-sm sm:text-base">
-                    {isEn ? "Retreat Dates – Year-Round Availability" : retreatUI.datesTitle}
+                    {isEn ? (r14 ? "Retreat Dates" : "Retreat Dates – Year-Round Availability") : retreatUI.datesTitle}
                   </h3>
                   <p className="text-stone-700 text-xs sm:text-sm">
                     {isEn
-                      ? (<>We offer yoga retreats year-round. You can start on any day of the week based on your travel schedule.{isBali && <>{" "}Planning your dates? Read our{" "}<Link href="/blogs/bali-weather-by-month" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali weather by month</Link>{" "}guide.</>}</>)
+                      ? r14 ? r14.startDates : (<>We offer yoga retreats year-round. You can start on any day of the week based on your travel schedule.{isBali && <>{" "}Planning your dates? Read our{" "}<Link href="/blogs/bali-weather-by-month" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali weather by month</Link>{" "}guide.</>}</>)
                       : retreatUI.datesSub}
                   </p>
                 </div>
@@ -718,10 +762,10 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                 </div>
                 <div className="p-7 rounded-3xl bg-white border border-amber-800 shadow-md flex flex-col justify-between">
                   <div>
-                    <span className="text-xs uppercase font-bold text-amber-800">{isId && messages?.fallbackPrivateVilla ? messages.fallbackPrivateVilla : "Private Villa"}</span>
+                    <span className="text-xs uppercase font-bold text-amber-800">{isId && messages?.fallbackPrivateVilla ? messages.fallbackPrivateVilla : (r14 ? r14.privateRoom.label : "Private Villa")}</span>
                     <h3 className="font-heading text-xl font-bold text-amber-950 mb-2">{isId && messages?.fallbackPrivateRoom ? messages.fallbackPrivateRoom : "Private Room"}</h3>
                     <div className="text-2xl font-bold text-amber-900 mb-4">{retreat.pricePrivate} {displayCurrency}</div>
-                    <p className="text-sm text-stone-600">{isId && messages?.fallbackPrivateDesc ? messages.fallbackPrivateDesc : "Complete privacy with king bed and private terrace."}</p>
+                    <p className="text-sm text-stone-600">{isId && messages?.fallbackPrivateDesc ? messages.fallbackPrivateDesc : (r14 ? r14.privateRoom.desc : "Complete privacy with king bed and private terrace.")}</p>
                   </div>
                   <RetreatActionButton action="enroll" className="mt-6 bg-amber-800 text-white">
                     {isEn ? "Book Private" : (isId && messages?.fallbackBookPrivate ? messages.fallbackBookPrivate : (messages?.reserveMat || "Book Private"))}
@@ -730,6 +774,41 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               </div>
             )}
           </section>
+
+          {r14 && (
+            <section id="compare" className="max-w-4xl">
+              <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mb-4">
+                {r14.compare.heading}
+              </h2>
+              <p className="text-stone-700 text-base md:text-lg leading-[1.85] mb-6">{r14.compare.intro}</p>
+              <div className="overflow-x-auto rounded-2xl border border-stone-200 shadow-sm">
+                <table className="w-full text-left text-xs sm:text-base border-collapse bg-white">
+                  <thead>
+                    <tr className="bg-[#FAF6F0] text-amber-950">
+                      <th scope="col" className="p-2.5 sm:p-4 font-bold align-top">Length</th>
+                      {r14.compare.columns.map((col) => (
+                        <th key={col.key} scope="col" className="p-2.5 sm:p-4 font-bold align-top">
+                          {col.href ? (
+                            <Link href={col.href} prefetch={false} className="text-amber-900 underline underline-offset-2 hover:text-amber-700">{col.length}</Link>
+                          ) : col.length}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {r14.compare.rows.map((row, rowIdx) => (
+                      <tr key={row} className="border-t border-stone-200 text-stone-700">
+                        <th scope="row" className="p-2.5 sm:p-4 font-semibold text-stone-900 align-top">{row}</th>
+                        {r14.compare.columns.map((col) => (
+                          <td key={col.key} className="p-2.5 sm:p-4 align-top">{col.values[rowIdx]}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          )}
 
           {/* ========================================================
               SECTION 4: WHAT IS INCLUDED / NOT INCLUDED
@@ -912,7 +991,23 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               </h2>
             </div>
 
-            {!isBali ? (
+            {r14 ? (
+              <>
+                <p className="text-stone-700 text-base sm:text-lg leading-relaxed mb-6">{r14.stay.text}</p>
+                <div className="grid sm:grid-cols-2 gap-6 mb-6">
+                  {r14.stay.rooms.map((room) => (
+                    <div key={room.title} className="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm">
+                      <h3 className="font-heading font-bold text-lg text-amber-950 mb-2">{room.title}</h3>
+                      <p className="text-sm sm:text-base text-stone-600">{room.text}</p>
+                    </div>
+                  ))}
+                </div>
+                <p className="flex items-start gap-2 text-sm sm:text-base text-stone-700">
+                  <MapPin className="w-4 h-4 text-amber-700 flex-shrink-0 mt-1" />
+                  <span>{r14.stay.address}</span>
+                </p>
+              </>
+            ) : !isBali ? (
               <div className="p-8 rounded-2xl bg-[#FAF6F0] border border-amber-900/10 text-center">
                 <p className="font-heading text-lg sm:text-xl text-stone-700 leading-relaxed">
                   {isEn ? "Accommodation and venue details will be shared soon." : (retreatUI.venueDetailsSoon || "Accommodation and venue details will be shared soon.")}
@@ -1063,6 +1158,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
           {/* ========================================================
               SECTION 9: CAMPUS PHOTO GALLERY
           ======================================================== */}
+          {!r14 && (
           <section id="gallery" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="text-center max-w-3xl mx-auto mb-10">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
@@ -1106,6 +1202,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               })}
             </div>
           </section>
+          )}
 
           {/* ========================================================
               SECTION 10: COURSE RESCHEDULE POLICY & ARRIVAL GUIDE
@@ -1121,10 +1218,10 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
               </div>
               <p className="text-stone-700 text-sm sm:text-base leading-relaxed mb-4">
                 {isEn
-                  ? (retreat.policy?.reschedule || "Your deposit of 20% of the total fee is non-refundable. If you cancel due to an emergency, your deposit can be moved to a future date within 12 months. If you cancel 30 or more days before the start date, we refund the full balance you paid; bank fees are deducted. If you cancel less than 30 days before the start date, your balance becomes credit valid for 12 months. No refunds are given after the retreat begins. If YogaGarhi cancels a retreat, you will receive a full refund of all payments or a free date transfer.")
+                  ? (retreat.policy?.reschedule || DEFAULT_RESCHEDULE_POLICY)
                   : (currentLocale === 'nl'
                       ? "Elke deelnemer heeft recht op één kosteloze herboeking van de cursusdata bij melding tot 15 dagen voor aanvang."
-                      : (messages?.reschedulePolicyText || retreat.policy?.reschedule || "Your deposit of 20% of the total fee is non-refundable. If you cancel due to an emergency, your deposit can be moved to a future date within 12 months. If you cancel 30 or more days before the start date, we refund the full balance you paid; bank fees are deducted. If you cancel less than 30 days before the start date, your balance becomes credit valid for 12 months. No refunds are given after the retreat begins. If YogaGarhi cancels a retreat, you will receive a full refund of all payments or a free date transfer."))}
+                      : (messages?.reschedulePolicyText || retreat.policy?.reschedule || DEFAULT_RESCHEDULE_POLICY))}
               </p>
               <div className="text-xs text-stone-600 bg-white p-4 rounded-xl border border-stone-200">
                 🔒 <strong>{isEn ? "Emergency Deposit Protection:" : retreatUI.studentGuaranteeTitle}</strong> {isEn ? "If you must cancel due to a flight or medical emergency, your deposit (20% of the total fee) can be moved to any future retreat date within 12 months." : retreatUI.studentGuaranteeText}
@@ -1175,7 +1272,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                 .
               </p>
             )}
-            <RetreatFAQAccordion displayFaqs={displayFaqs} />
+            <RetreatFAQAccordion displayFaqs={displayFaqs} keepClosedInHtml={!!r14} />
           </section>
 
           {/* ========================================================

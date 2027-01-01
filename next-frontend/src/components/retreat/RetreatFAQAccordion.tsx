@@ -1,14 +1,37 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 
 interface FaqItem {
   question: string;
   answer: string;
+  link?: { text: string; href: string };
 }
 
-export default function RetreatFAQAccordion({ displayFaqs }: { displayFaqs: FaqItem[] }) {
+function Answer({ answer, link }: FaqItem) {
+  const at = link ? answer.indexOf(link.text) : -1;
+  if (!link || at < 0) return <>{answer}</>;
+  return (
+    <>
+      {answer.slice(0, at)}
+      <Link href={link.href} prefetch={false} className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">
+        {link.text}
+      </Link>
+      {answer.slice(at + link.text.length)}
+    </>
+  );
+}
+
+export default function RetreatFAQAccordion({
+  displayFaqs,
+  keepClosedInHtml = false,
+}: {
+  displayFaqs: FaqItem[];
+  /** Keep closed answers in the page HTML, hidden, instead of leaving them out. */
+  keepClosedInHtml?: boolean;
+}) {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (
@@ -33,9 +56,9 @@ export default function RetreatFAQAccordion({ displayFaqs }: { displayFaqs: FaqI
                 }`}
               />
             </button>
-            {isOpen && (
-              <div className="p-5 pt-0 text-stone-700 text-sm sm:text-base leading-relaxed border-t border-stone-100 bg-[#FAF6F0]/30">
-                {faq.answer}
+            {(isOpen || keepClosedInHtml) && (
+              <div hidden={!isOpen} className="p-5 pt-0 text-stone-700 text-sm sm:text-base leading-relaxed border-t border-stone-100 bg-[#FAF6F0]/30">
+                <Answer {...faq} />
               </div>
             )}
           </div>

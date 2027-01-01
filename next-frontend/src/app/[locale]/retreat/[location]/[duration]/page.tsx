@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getRetreat, RETREATS_DATA } from "@/constants/retreats";
 import { RETREAT_DETAIL_METADATA } from "@/constants/retreatMetadataTranslations";
+import { withRishikesh14En } from "@/constants/retreatRishikesh14En";
 import RetreatDetail from "@/components/pages/RetreatDetail";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import { setRequestLocale } from "next-intl/server";
@@ -30,15 +31,16 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, location, duration } = await params;
-  const retreat = getRetreat(location, duration);
+  const baseRetreat = getRetreat(location, duration);
 
-  if (!retreat) {
+  if (!baseRetreat) {
     return {
       title: "Retreat Not Found | YogaGarhi",
       description: "Discover transformative yoga retreats in Bali, Rishikesh, and Varkala with YogaGarhi.",
     };
   }
 
+  const retreat = withRishikesh14En(baseRetreat, locale);
   const isEn = !locale || locale === "en";
   const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
   const metaItem = (isEn || !RETREAT_DETAIL_METADATA[locale || "en"]?.[retreatKey])
