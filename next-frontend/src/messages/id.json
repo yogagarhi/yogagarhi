@@ -8058,7 +8058,7 @@
       },
       {
         "question": "Apakah kursus 100 Jam cocok untuk pemula?",
-        "answer": "Ya, kursus 100 Jam dirancang khusus bagi yogi pemula, profesional yang sibuk, dan praktisi berdedikasi yang ingin merasakan kehidupan ashram yang autentik dan memperdalam latihan pribadi tanpa harus mengikuti jadwal penuh 28 hari. Tidak diperlukan sertifikasi sebelumnya atau kelenturan yang tinggi."
+        "answer": "Ya, kursus 100 Jam dirancang khusus bagi yogi pemula, profesional yang sibuk, dan praktisi berdedikasi yang ingin merasakan kehidupan ashram yang autentik dan memperdalam latihan pribadi tanpa harus mengikuti jadwal penuh 24 hari. Tidak diperlukan sertifikasi sebelumnya atau kelenturan yang tinggi."
       },
       {
         "question": "Bisakah pelatihan 100 Jam saya dikonversi menjadi RYT 200 Jam nanti?",
@@ -8601,7 +8601,7 @@
       "course": "Kursus",
       "courseVal": "YTTC 200 Jam Varkala",
       "duration": "Durasi",
-      "durationVal": "28 Hari",
+      "durationVal": "24 Hari",
       "style": "Gaya",
       "styleVal": "Yoga Multi-Style",
       "level": "Tingkat",
@@ -8801,7 +8801,7 @@
       "choosePackage": "Pilih Paket Anda",
       "reserveSpot": "Amankan Tempat Anda",
       "saveUSD": "Hemat $300 USD",
-      "residentialDuration": "Pelatihan yoga residensial 28 hari di Varkala, India"
+      "residentialDuration": "Pelatihan yoga residensial 24 hari di Varkala, India"
     },
     "ethics": {
       "codeOfConduct": "Kode Etik",
@@ -8851,7 +8851,7 @@
       },
       {
         "question": "Apa perbedaan YTT 100 Jam, 200 Jam, dan 300 Jam?",
-        "answer": "Kursus 100 Jam (12 hari) adalah imersi pengantar yang dirancang bagi pemula atau praktisi dengan waktu terbatas yang mencari transformasi pribadi mendalam tanpa kredensial mengajar penuh. Kursus 200 Jam (28 hari) adalah standar dasar internasional yang memenuhi syarat Anda untuk mengajar sebagai RYT 200. Kursus 300 Jam (28 hari) adalah pelatihan tingkat master lanjutan bagi lulusan 200 Jam yang ingin meraih kredensial elite RYT 500."
+        "answer": "Kursus 100 Jam (12 hari) adalah imersi pengantar yang dirancang bagi pemula atau praktisi dengan waktu terbatas yang mencari transformasi pribadi mendalam tanpa kredensial mengajar penuh. Kursus 200 Jam (24 hari) adalah standar dasar internasional yang memenuhi syarat Anda untuk mengajar sebagai RYT 200. Kursus 300 Jam (28 hari) adalah pelatihan tingkat master lanjutan bagi lulusan 200 Jam yang ingin meraih kredensial elite RYT 500."
       },
       {
         "question": "Gaya yoga apa saja yang diajarkan selama pelatihan 200 Jam?",
@@ -9633,7 +9633,7 @@
       },
       {
         "question": "What is the difference between 100-Hour, 200-Hour, and 300-Hour YTT?",
-        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (28 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
+        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (24 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
       },
       {
         "question": "What styles of yoga are taught during the 200-Hour training?",
@@ -10405,6 +10405,7 @@
       "22Days21Nights_re20f": "22 Hari (21 Malam)",
       "250Km56Jam_1oe3r": "250 km (~5–6 jam perjalanan atau penerbangan lanjutan)",
       "28Days27Nights_1dfih": "28 Hari (27 Malam)",
+      "24Days23Nights_b265f": "24 Hari (23 Malam)",
       "300HourCertificate_1b55e": "Sertifikat 300 Jam",
       "300HourCertificate_v11sw": ": Sertifikat 300 Jam",
       "300HourYogaTeacherTraining_16j74": "Pelatihan Guru Yoga 300 Jam di Varkala",
@@ -10609,7 +10610,7 @@
       "teachingSkillsAnatomy_njeby": "Keterampilan Mengajar & Anatomi",
       "the100HourYogaTeacher_1cxr6": "Pelatihan Guru Yoga 100 Jam di Varkala mulai dari $599 untuk kursus saja, $799 untuk kamar berbagi berempat, $999 untuk kamar berdua, dan $1,199 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 11 malam, tiga kali makan Sattvic khas Kerala setiap hari, materi belajar kursus, pijat Abhyanga Ayurveda tradisional, kunjungan ke kuil suci, dan bantuan transfer bandara dari Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Pelatihan Guru Yoga 100 Jam di Rishikesh seharga €900. Semua paket residensial sudah termasuk kamar ashram Anda di Tapovan, tiga kali makan Sattvic setiap hari, materi belajar, ekskursi suci Ganga Aarti, dan bantuan transfer bandara.",
-      "the200HourYogaTeacher_1ju2x": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
+      "the200HourYogaTeacher_1g7wa": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 23 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
       "the200HourYogaTeacher_139q4": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis.",
       "the300HourAdvancedYoga_1wjbr": "Pelatihan Guru Yoga Lanjutan 300 Jam di Rishikesh seharga €1,800 untuk kamar berbagi dan €2,800 untuk kamar pribadi dengan kamar mandi dalam. Semua paket sudah termasuk menginap 28 hari di ashram Tapovan, 3 kali makan Sattvic organik setiap hari, buku panduan lanjutan, sertifikasi jalur Yoga Alliance RYT 500, dan ekskursi.",
       "the300HourYogaTeacher_1jpd0": "Pelatihan Guru Yoga 300 Jam di Varkala mulai dari $1,099 untuk kursus saja, $1,399 untuk kamar berbagi berempat, $1,699 untuk kamar berdua (twin sharing), dan $1,999 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan pelatihan master, dua terapi Ayurveda khusus, ekskursi perahu di backwater, dan penjemputan bandara gratis dari Trivandrum (TRV).",
@@ -10689,7 +10690,9 @@
       "yogagarhiAshramVarkalaCliffKerala_1etg8": "Ashram YogaGarhi, Varkala Cliff, Kerala",
       "yogagarhiAshramVarkalaKeralaGoogle_ir8ds": "Google Map Ashram YogaGarhi Varkala Kerala",
       "yogagarhiLocationGianyarBali_1hta5": "Lokasi Yogagarhi - Gianyar, Bali",
-      "yogicDiet_1b3vy": "Diet Yoga"
+      "yogicDiet_1b3vy": "Diet Yoga",
+      "whenYouCombineYourExisting_1n114": "Ketika Anda menggabungkan sertifikasi 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance dan pengalaman mengajar minimal 100 jam, Anda dapat mendaftar di Yoga Alliance USA sebagai Registered Yoga Teacher 500 (RYT 500)—standar internasional tertinggi untuk kredensial pengajar yoga profesional.",
+      "yesWhenYouCombineYour_5sn9u": "Ya. Ketika Anda menggabungkan sertifikat 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance dan pengalaman mengajar minimal 100 jam, Anda dapat mendaftar sebagai Registered Yoga Teacher 500 Jam (RYT 500) di Yoga Alliance, tolok ukur tertinggi yang diakui dalam pendidikan yoga profesional."
     },
     "forms": {
       "otherFlexibleDates_1d9ch": "Tanggal lain / fleksibel",
@@ -11277,14 +11280,14 @@
       "teacherAshtangaFlowYogicScience_frk6x": "Guru - Ashtanga Flow & Ilmu Yoga",
       "teachingMethodology_19on7": "Metodologi Mengajar",
       "the100HourCourse12_1yn8b": "Kursus 100 Jam (12 hari) adalah imersi pengantar yang dirancang bagi pemula atau praktisi dengan waktu terbatas yang mencari transformasi pribadi mendalam tanpa kredensial mengajar penuh. Kursus 200 Jam (22 Hari / 21 Malam) adalah standar dasar internasional yang memenuhi syarat Anda untuk mengajar sebagai RYT 200. Kursus 300 Jam (28 hari) adalah pelatihan tingkat master lanjutan bagi lulusan 200 Jam yang ingin meraih kredensial elite RYT 500.",
-      "the100HourCourse12_x8wwu": "Kursus 100 Jam (12 hari) adalah imersi pengantar yang dirancang bagi pemula atau yogi dengan waktu terbatas yang ingin memperdalam diri tanpa langsung mengejar sertifikasi mengajar. Kursus 200 Jam (28 hari) adalah standar dasar internasional yang memenuhi syarat Anda untuk mengajar di seluruh dunia sebagai RYT 200. Kursus 300 Jam (28 hari) adalah pelatihan master lanjutan bagi lulusan 200 Jam yang ingin meraih kualifikasi bergengsi RYT 500.",
+      "the100HourCourse12_y9q2f": "Kursus 100 Jam (12 hari) adalah imersi pengantar yang dirancang bagi pemula atau yogi dengan waktu terbatas yang ingin memperdalam diri tanpa langsung mengejar sertifikasi mengajar. Kursus 200 Jam (24 hari) adalah standar dasar internasional yang memenuhi syarat Anda untuk mengajar di seluruh dunia sebagai RYT 200. Kursus 300 Jam (28 hari) adalah pelatihan master lanjutan bagi lulusan 200 Jam yang ingin meraih kualifikasi bergengsi RYT 500.",
       "the100HourCourseGives_14glw": "Kursus 100 jam memberi Anda fondasi yang kuat dan keterampilan mengajar dasar, tetapi belum merupakan kualifikasi mengajar penuh. Banyak siswa menjadikannya langkah pertama, lalu menyelesaikan 100 jam berikutnya (atau YTTC 200 jam penuh) untuk menjadi guru bersertifikat penuh.",
       "the100HourCourseRuns_1budo": "Kursus 100 Jam berlangsung selama 12 hari 11 malam, dimulai setiap tanggal 1 setiap bulan. Program ini memberikan pengalaman intensif dan transformatif yang mencakup Hatha tradisional, Ashtanga, pranayama, meditasi, filosofi, dan anatomi dasar.",
       "the100HourTrainingRuns_alz68": "Pelatihan 100 Jam berlangsung selama 12 hari 11 malam, dimulai setiap tanggal 1 setiap bulan. Program ini menghadirkan rutinitas harian yang intensif dan menyegarkan, mencakup Hatha Klasik, dasar-dasar Ashtanga, pranayama, meditasi, anatomi terapan, dan Ayurveda Kerala.",
       "the100HourYogaTeacher_1cxr6": "Pelatihan Guru Yoga 100 Jam di Varkala mulai dari $599 untuk kursus saja, $799 untuk kamar berbagi berempat, $999 untuk kamar berdua, dan $1,199 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 11 malam, tiga kali makan Sattvic khas Kerala setiap hari, materi belajar kursus, pijat Abhyanga Ayurveda tradisional, kunjungan ke kuil suci, dan bantuan transfer bandara dari Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Pelatihan Guru Yoga 100 Jam di Rishikesh seharga €900. Semua paket residensial sudah termasuk kamar ashram Anda di Tapovan, tiga kali makan Sattvic setiap hari, materi belajar, ekskursi suci Ganga Aarti, dan bantuan transfer bandara.",
       "the200HourCourseGives_efp7g": "Kursus 200 jam memberi Anda fondasi yang kuat dan keterampilan mengajar dasar. Kursus 300 jam menggali lebih dalam asana lanjutan, pranayama, meditasi, filosofi, sekuens, penyesuaian, dan topik-topik khusus. Kursus ini lebih berfokus pada pengalaman mengajar, penyempurnaan, dan transformasi pribadi.",
-      "the200HourYogaTeacher_1ju2x": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 27 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
+      "the200HourYogaTeacher_1g7wa": "Pelatihan Guru Yoga 200 Jam di Varkala mulai dari $999 untuk kursus saja, $1,299 untuk kamar berbagi berempat, $1,499 untuk kamar berdua (twin sharing), dan $1,799 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 23 malam menghadap Laut Arab, tiga kali makan Sattvic organik khas Kerala setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, dua terapi tubuh Ayurveda autentik, ekskursi ke kuil suci, dan penjemputan bandara gratis dari Trivandrum (TRV).",
       "the200HourYogaTeacher_139q4": "Pelatihan Guru Yoga 200 Jam di Rishikesh seharga €1,550 untuk kamar berdua / berbagi dan €2,000 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk kamar Anda di Tapovan, tiga kali makan Sattvic Ayurveda setiap hari, buku panduan belajar, sertifikat YogaGarhi Anda, ekskursi suci ke Gangga, dan bantuan penjemputan bandara gratis.",
       "the300HourAdvancedYoga_1wjbr": "Pelatihan Guru Yoga Lanjutan 300 Jam di Rishikesh seharga €1,800 untuk kamar berbagi dan €2,800 untuk kamar pribadi dengan kamar mandi dalam. Semua paket sudah termasuk menginap 28 hari di ashram Tapovan, 3 kali makan Sattvic organik setiap hari, buku panduan lanjutan, sertifikasi jalur Yoga Alliance RYT 500, dan ekskursi.",
       "the300HourCurriculumDelves_1fy0p": "Kurikulum 300 Jam menggali secara mendalam Seri Menengah Ashtanga tingkat lanjut, keseimbangan lengan dan inversi yang rumit, jalur fasia biomekanis, yoga terapeutik untuk gangguan muskuloskeletal kronis, pranayama Kumbhaka lanjutan, kriya Kundalini, Upanishad dan filosofi Vedanta non-dual, sekuens tingkat master, serta Ayurveda klinis Kerala.",
@@ -11403,7 +11406,7 @@
       "whatWillILearnDuring_1h0w5": "Apa yang akan saya pelajari selama kursus pelatihan guru yoga 100 jam di Bali?",
       "whatWillILearnIn_9wyp6": "Apa yang akan saya pelajari dalam YTTC 300 jam di Bali?",
       "whatYogaStylesAreTaught_1fvn8": "Gaya yoga apa saja yang diajarkan selama pelatihan guru?",
-      "whenYouCombineYourExisting_1n114": "Ketika Anda menggabungkan sertifikasi 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance (200 + 300 = 500 Jam), Anda memenuhi syarat untuk terdaftar di Yoga Alliance USA sebagai Registered Yoga Teacher 500 (RYT 500)—standar internasional tertinggi untuk kredensial pengajar yoga profesional.",
+      "whenYouCombineYourExisting_1n114": "Ketika Anda menggabungkan sertifikasi 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance dan pengalaman mengajar minimal 100 jam, Anda dapat mendaftar di Yoga Alliance USA sebagai Registered Yoga Teacher 500 (RYT 500)—standar internasional tertinggi untuk kredensial pengajar yoga profesional.",
       "whereAreYogagarhiAshramsLocated_rynax": "Di mana lokasi ashram YogaGarhi?",
       "whereIsYogaGarhiLocated_gtfb9": "Di mana lokasi Yoga Garhi di Bali?",
       "whoCanJoinThe300_1mlg8": "Siapa saja yang dapat mengikuti YTTC 300 jam?",
@@ -11436,7 +11439,7 @@
       "yesThe100HourCurriculum_3daht": "Ya! Kurikulum 100 Jam mencakup seluruh paruh pertama (Bagian 1) dari silabus 200 Jam penuh kami. Anda dapat menyelesaikan 100 jam kedua dalam 12 hingga 24 bulan di ashram Rishikesh atau Bali kami untuk menerima sertifikasi Yoga Alliance RYT 200 penuh tanpa mengulang modul apa pun.",
       "yesThe100HourYttc_1soj3": "Ya, YTTC 100 jam cocok untuk pemula yang sudah berlatih secara rutin dan untuk siswa tingkat menengah. Anda tidak perlu sangat lentur atau mahir; Anda hanya membutuhkan pikiran terbuka, tubuh yang mau berlatih, dan kesiapan untuk belajar.",
       "yesThereWillBePractical_1o5uw": "Ya. Akan ada penilaian praktik mengajar serta evaluasi tertulis atau lisan sederhana. Penilaian ini digunakan untuk memeriksa pemahaman dan keterampilan Anda, serta membantu Anda berkembang. Guru-guru kami mendukung Anda sepanjang proses dan memberikan umpan balik yang membangun.",
-      "yesWhenYouCombineYour_5sn9u": "Ya. Ketika Anda menggabungkan sertifikat 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance, Anda memenuhi seluruh persyaratan akademik untuk terdaftar sebagai Registered Yoga Teacher 500 Jam (RYT 500) di Yoga Alliance, tolok ukur tertinggi yang diakui dalam pendidikan yoga profesional.",
+      "yesWhenYouCombineYour_5sn9u": "Ya. Ketika Anda menggabungkan sertifikat 200 Jam yang sudah dimiliki dengan pelatihan 300 Jam kami yang terdaftar di Yoga Alliance dan pengalaman mengajar minimal 100 jam, Anda dapat mendaftar sebagai Registered Yoga Teacher 500 Jam (RYT 500) di Yoga Alliance, tolok ukur tertinggi yang diakui dalam pendidikan yoga profesional.",
       "yesYogagarhiIsARegistered_4mlf2": "Ya, YogaGarhi adalah Registered Yoga School (RYS 200) di Yoga Alliance. Setelah berhasil menyelesaikan kursus kami, Anda menerima sertifikat yang diakui secara internasional untuk mendaftar sebagai RYT.",
       "yesYogagarhiIsARegistered_1uozy": "Ya, YogaGarhi adalah sekolah terdaftar Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan pelatihan 200 Jam kami di Rishikesh, Anda akan menerima sertifikat yang diakui secara internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di negara mana pun di dunia.",
       "yesYogagarhiIsAYoga_1a57v": "Ya, YogaGarhi adalah Registered Yoga School Yoga Alliance (RYS 200, RYS 300, RYS 500). Setelah berhasil menyelesaikan kursus 200 Jam Anda di Varkala, Anda akan menerima sertifikat yang diakui secara internasional yang memenuhi syarat Anda untuk terdaftar sebagai Registered Yoga Teacher (RYT 200) dan mengajar secara resmi di mana pun di seluruh dunia.",

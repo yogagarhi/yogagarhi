@@ -416,7 +416,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "200 Hour Yoga Teacher Training in Varkala",
-        "duration": "28 Days (27 Nights)",
+        "duration": "24 Days (23 Nights)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Flagship 200-hour Yoga Alliance training on Kerala's sacred coast. Beach shala, Ayurveda immersion, and lifetime free re-attendance."
@@ -450,7 +450,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "200-Stunden Yogalehrerausbildung in Varkala",
-        "duration": "28 Tage (27 Nächte)",
+        "duration": "24 Tage (23 Nächte)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Unsere renommierte 200-Stunden-Ausbildung an Keralas Küste. Strand-Shala, Ayurveda-Einführung und lebenslange kostenlose Wiederholung."
@@ -484,7 +484,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "Formation de Professeur de Yoga 200 Heures à Varkala",
-        "duration": "28 Jours (27 Nuits)",
+        "duration": "24 Jours (23 Nuits)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Formation phare de 200 heures sur la côte sacrée du Kerala. Shala en bord de mer, Ayurveda et répétition gratuite à vie."
@@ -518,7 +518,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "Formación de Profesores de Yoga 200 Horas en Varkala",
-        "duration": "28 Días (27 Noches)",
+        "duration": "24 Días (23 Noches)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Curso insignia de 200 horas en la costa sagrada de Kerala. Shala con vistas al mar, Ayurveda y repetición gratuita de por vida."
@@ -552,7 +552,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "200時間ヨガ指導者養成コース（ヴァルカラ）",
-        "duration": "28日間（27泊）",
+        "duration": "24日間（23泊）",
         "price": "$999",
         "certification": "全米ヨガアライアンス RYT 200",
         "description": "ケーララの聖なる海岸で取得する本格的な200時間認定コース。海風を感じるシャラ、アーユルヴェーダ、生涯無料再受講特典付き。"
@@ -586,7 +586,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "바르칼라 200시간 요가 지도자 과정",
-        "duration": "28일 (27박)",
+        "duration": "24일 (23박)",
         "price": "$999",
         "certification": "요가 얼라이언스 RYT 200",
         "description": "케랄라의 신성한 해안에서 진행되는 대표 200시간 공인 과정. 오션 샬라, 아유르베다 체험 및 평생 무료 재수강 제공."
@@ -620,7 +620,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "瓦尔卡拉200小时瑜伽导师培训",
-        "duration": "28天（27晚）",
+        "duration": "24天（23晚）",
         "price": "$999",
         "certification": "全美瑜伽联盟 RYT 200",
         "description": "在喀拉拉圣洁海岸举行的200小时认证课程。海滨练功房、阿育吠陀疗愈及终身免费重修资格。"
@@ -654,7 +654,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "200-часовой курс инструкторов йоги в Варкале",
-        "duration": "28 дней (27 ночей)",
+        "duration": "24 дня (23 ночи)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Флагманский 200-часовой курс на священном побережье Кералы. Шала у океана, Аюрведа и пожизненное бесплатное повторение."
@@ -688,7 +688,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "Corso Insegnanti Yoga 200 Ore a Varkala",
-        "duration": "28 Giorni (27 Notti)",
+        "duration": "24 Giorni (23 Notti)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Corso di punta di 200 ore sulla costa sacra del Kerala. Shala sull'oceano, Ayurveda e frequenza gratuita a vita."
@@ -722,7 +722,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "200-Uurs Yogadocentenopleiding in Varkala",
-        "duration": "28 Dagen (27 Nachten)",
+        "duration": "24 Dagen (23 Nachten)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Toonaangevende 200-uurs Yoga Alliance opleiding aan de heilige kust van Kerala. Strandshala, Ayurveda en levenslang gratis herkansen."
@@ -756,7 +756,7 @@ export const ALSO_AVAILABLE_VARKALA: Record<string, SisterCampusData> = {
       {
         "id": "200-varkala",
         "title": "Pelatihan Guru Yoga 200 Jam di Varkala",
-        "duration": "28 Hari (27 Malam)",
+        "duration": "24 Hari (23 Malam)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Pelatihan unggulan 200 jam di pantai suci Kerala. Shala tepi laut, Ayurveda, dan gratis mengulang seumur hidup."

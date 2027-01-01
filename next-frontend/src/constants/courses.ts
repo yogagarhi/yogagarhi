@@ -1165,7 +1165,7 @@ export const courseData = {
     "200-hour-varkala": {
         title: "200 HOUR YOGA",
         subtitle: "TEACHER TRAINING COURSE IN VARKALA",
-        duration: "28 Days",
+        duration: "24 Days",
         location: "YogaGarhi Ashram in Varkala, Kerala, India",
         level: "Beginner to Intermediate",
         originalPrice: "$1,199",
@@ -1174,7 +1174,7 @@ export const courseData = {
         meals: "Delicious and Nutritious Kerala Sattvic & Ayurvedic Dishes",
         bonus: "Get a bonus 1 month access of live class, an ancient yoga textbook, and a non-slip yoga mat to elevate your practice.",
         welcomeTitle: "Welcome to YogaGarhi Varkala",
-        welcomeText: "Our flagship 200-Hour Yoga Teacher Training in Varkala, Kerala is a Yoga Alliance registered, life-changing 28-day residential program. Set atop the scenic red cliffs overlooking the Arabian Sea, this comprehensive training integrates Classical Hatha, dynamic Ashtanga Vinyasa, modern Vinyasa Flow, and authentic Kerala Ayurveda.",
+        welcomeText: "Our flagship 200-Hour Yoga Teacher Training in Varkala, Kerala is a Yoga Alliance registered, life-changing 24-day residential program. Set atop the scenic red cliffs overlooking the Arabian Sea, this comprehensive training integrates Classical Hatha, dynamic Ashtanga Vinyasa, modern Vinyasa Flow, and authentic Kerala Ayurveda.",
         welcomeText2: "With strictly 8–10 students per batch, you will receive unprecedented personal mentorship from our Himalayan lineage masters. Graduate as a certified Yoga Alliance RYT 200 teacher with the knowledge, alignment expertise, and teaching presence to lead inspiring classes worldwide.",
         features: [
             { title: "Multi-Style Yoga Mastery", description: "Comprehensive training in Classical Hatha, Ashtanga Vinyasa, Vinyasa Flow, and Yin Yoga." },
@@ -1345,7 +1345,7 @@ export const courseData = {
             { title: "Comprehensive Holistic Living", description: "Fresh organic Sattvic Kerala cuisine, comfortable ensuite rooms, and memorable cultural excursions." },
         ],
         includes: [
-            "27 nights accommodation in coastal ashram resort",
+            "23 nights accommodation in coastal ashram resort",
             "3 organic vegetarian and vegan Kerala Sattvic meals daily",
             "200-Hour Certificate from a Yoga Alliance Registered Yoga School",
             "Comprehensive 200-Hour Course Manual & Textbook",

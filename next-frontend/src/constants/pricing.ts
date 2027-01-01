@@ -103,7 +103,7 @@ export const PRICING_100_HOUR_VARKALA_TIERS = {
   private: COURSE_100_HOUR_VARKALA_PRICING.vip,
 };
 
-// 200 Hour Yoga Teacher Training Varkala Pricing (28 days)
+// 200 Hour Yoga Teacher Training Varkala Pricing (24 days)
 export const COURSE_200_HOUR_VARKALA_PRICING = {
   shared: {
     originalPrice: "$1,199",

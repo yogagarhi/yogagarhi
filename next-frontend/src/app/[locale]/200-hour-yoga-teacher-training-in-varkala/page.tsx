@@ -184,7 +184,7 @@ export default async function Page({
         "courseMode": "onsite",
         "startDate": batch.startDate,
         "endDate": batch.endDate,
-        "duration": "P28D",
+        "duration": "P24D",
         "location": {
             "@type": "Place",
             "name": "YogaGarhi Ashram",

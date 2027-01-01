@@ -1272,7 +1272,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
                       <div className="p-5 rounded-2xl bg-card border-2 border-primary shadow-md flex flex-col justify-between relative">
                         <span className="absolute -top-2.5 right-4 px-2 py-0.5 rounded-full bg-primary text-primary-foreground text-[10px] font-bold">{isEn ? "Most Popular" : cl.mostPopular}</span>
                         <div>
-                          <span className="text-xs font-bold text-primary">{isEn ? "28 Days" : cl.days28}</span>
+                          <span className="text-xs font-bold text-primary">{isEn ? "24 Days" : cl.days24}</span>
                           <h4 className="font-heading font-bold text-base text-foreground mt-1 mb-2">{v200}</h4>
                           <p className="text-xs text-muted-foreground mb-4">{isEn ? "Yoga Alliance RYT 200 certification with Ayurvedic immersion." : cl.desc200Varkala}</p>
                         </div>

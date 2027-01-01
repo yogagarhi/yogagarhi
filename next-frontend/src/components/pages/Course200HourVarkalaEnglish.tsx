@@ -1161,7 +1161,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                   {/* Course Length */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Duration</p>
-                    <p data-course-duration className="font-heading font-semibold text-foreground">28 Days</p>
+                    <p data-course-duration className="font-heading font-semibold text-foreground">24 Days</p>
                   </div>
 
                   {/* Yoga Style */}
@@ -2177,7 +2177,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                     {/* Content */}
                     <div className="p-6 space-y-5">
                       <p className="text-center text-foreground font-medium border-b border-border pb-4">
-                        Course Duration: 27 Nights / 28 Days
+                        Course Duration: 23 Nights / 24 Days
                       </p>
 
                       {/* Tuition Fees */}

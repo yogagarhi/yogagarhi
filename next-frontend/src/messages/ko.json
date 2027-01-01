@@ -8057,7 +8057,7 @@
       },
       {
         "question": "100시간 과정은 초보자에게 적합한가요?",
-        "answer": "네, 100시간 과정은 28일 전체 일정에 참여하지 않고도 정통 아쉬람 생활을 경험하고 개인 수련을 깊게 하고 싶은 초보 요기, 바쁜 직장인, 열정적인 수련자를 위해 특별히 설계되었습니다. 기존 자격증이나 뛰어난 유연성은 필요하지 않습니다."
+        "answer": "네, 100시간 과정은 24일 전체 일정에 참여하지 않고도 정통 아쉬람 생활을 경험하고 개인 수련을 깊게 하고 싶은 초보 요기, 바쁜 직장인, 열정적인 수련자를 위해 특별히 설계되었습니다. 기존 자격증이나 뛰어난 유연성은 필요하지 않습니다."
       },
       {
         "question": "100시간 과정을 나중에 200시간 RYT로 전환할 수 있나요?",
@@ -8600,7 +8600,7 @@
       "course": "과정명",
       "courseVal": "바르칼라 200시간 요가 TTC",
       "duration": "교육 기간",
-      "durationVal": "28일",
+      "durationVal": "24일",
       "style": "수련 스타일",
       "styleVal": "멀티스타일 요가",
       "level": "대상 레벨",
@@ -8800,7 +8800,7 @@
       "choosePackage": "패키지 선택하기",
       "reserveSpot": "자리 확정하기",
       "saveUSD": "$300 USD 할인",
-      "residentialDuration": "인도 바르칼라 28일 합숙 요가 TTC"
+      "residentialDuration": "인도 바르칼라 24일 합숙 요가 TTC"
     },
     "ethics": {
       "codeOfConduct": "수강생 행동 규범",
@@ -8850,7 +8850,7 @@
       },
       {
         "question": "100시간, 200시간, 300시간 YTT는 어떻게 다른가요?",
-        "answer": "100시간 과정(12일)은 정식 지도자 자격 없이 깊은 개인적 변화를 원하는 초보자나 시간이 부족한 수련자를 위한 입문 몰입 과정입니다. 200시간 과정(28일)은 RYT 200으로 가르칠 자격을 주는 국제 기준의 기초 과정입니다. 300시간 과정(28일)은 엘리트 RYT 500 자격을 목표로 하는 200시간 수료생을 위한 마스터 레벨 심화 과정입니다."
+        "answer": "100시간 과정(12일)은 정식 지도자 자격 없이 깊은 개인적 변화를 원하는 초보자나 시간이 부족한 수련자를 위한 입문 몰입 과정입니다. 200시간 과정(24일)은 RYT 200으로 가르칠 자격을 주는 국제 기준의 기초 과정입니다. 300시간 과정(28일)은 엘리트 RYT 500 자격을 목표로 하는 200시간 수료생을 위한 마스터 레벨 심화 과정입니다."
       },
       {
         "question": "200시간 과정에서는 어떤 요가 스타일을 가르치나요?",
@@ -9632,7 +9632,7 @@
       },
       {
         "question": "What is the difference between 100-Hour, 200-Hour, and 300-Hour YTT?",
-        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (28 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
+        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (24 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
       },
       {
         "question": "What styles of yoga are taught during the 200-Hour training?",
@@ -10402,6 +10402,7 @@
       "200HourYtt_4uk89": "200시간 YTT",
       "22Days21Nights_re20f": "22일(21박)",
       "28Days27Nights_1dfih": "28일(27박)",
+      "24Days23Nights_b265f": "24일(23박)",
       "300HourCertificate_1b55e": "300시간 수료증",
       "300HourCertificate_v11sw": ": 300시간 수료증",
       "300HourYogaTeacherTraining_16j74": "바르칼라 300시간 요가 지도자 과정",
@@ -10553,7 +10554,7 @@
       "teachingSkillsAnatomy_njeby": "티칭 스킬 & 해부학",
       "the100HourYogaTeacher_1cxr6": "바르칼라 100시간 요가 지도자 과정은 수업료 전용 $599, 4인 1실 $799, 2인 1실 $999, 전용 욕실이 딸린 1인실 $1,199부터 시작합니다. 모든 숙박 패키지에는 11박 숙박, 매일 케랄라 사트빅 식사 3식, 과정 학습 자료, 전통 아유르베다 아비양가 마사지, 신성한 사원 방문, 트리반드룸(TRV) 공항 이동 지원이 포함됩니다.",
       "the100HourYogaTeacher_1ssxm": "리시케시 100시간 요가 지도자 과정은 €900입니다. 모든 숙박 패키지에는 타포반 아쉬람 객실, 매일 사트빅 식사 3식, 학습 자료, 신성한 강가 아르띠 나들이, 공항 이동 지원이 포함됩니다.",
-      "the200HourYogaTeacher_1ju2x": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
+      "the200HourYogaTeacher_1g7wa": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 23박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
       "the200HourYogaTeacher_139q4": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다.",
       "the300HourAdvancedYoga_1wjbr": "리시케시 300시간 심화 요가 지도자 과정은 다인실 €1,800, 전용 욕실이 딸린 1인실 €2,800입니다. 모든 패키지에는 타포반 아쉬람 28일 숙박, 매일 유기농 사트빅 식사 3식, 심화 매뉴얼, Yoga Alliance RYT 500 과정 연계 수료증, 나들이가 포함됩니다.",
       "the300HourYogaTeacher_1jpd0": "바르칼라 300시간 요가 지도자 과정은 수업료 전용 $1,099, 4인 1실 $1,399, 2인 1실(트윈) $1,699, 전용 욕실이 딸린 1인실 $1,999부터 시작합니다. 모든 숙박 패키지에는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 마스터 트레이닝 매뉴얼, 전문 아유르베다 테라피 2회, 백워터 보트 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
@@ -10628,7 +10629,9 @@
       "yogagarhiAshramVarkalaCliffKerala_1etg8": "YogaGarhi 아쉬람, 바르칼라 클리프, 케랄라",
       "yogagarhiAshramVarkalaKeralaGoogle_ir8ds": "YogaGarhi 아쉬람 바르칼라 케랄라 구글 지도",
       "yogagarhiLocationGianyarBali_1hta5": "YogaGarhi 위치 - 발리 기안야르",
-      "yogicDiet_1b3vy": "요가 식단"
+      "yogicDiet_1b3vy": "요가 식단",
+      "whenYouCombineYourExisting_1n114": "기존 200시간 자격증과 Yoga Alliance 등록 300시간 과정, 그리고 100시간 이상의 지도 경력을 결합하면, 미국 Yoga Alliance에 전문 요가 지도자 자격 중 국제 최고 기준인 RYT 500(Registered Yoga Teacher 500)으로 등록할 수 있습니다.",
+      "yesWhenYouCombineYour_5sn9u": "네. 기존 200시간 수료증과 Yoga Alliance 등록 300시간 과정, 그리고 100시간 이상의 지도 경력을 결합하면, 전문 요가 교육에서 가장 높이 인정받는 기준인 Yoga Alliance 500시간 등록 요가 지도자(RYT 500)로 등록할 수 있습니다."
     },
     "forms": {
       "otherFlexibleDates_1d9ch": "기타 / 날짜 유연",
@@ -11219,14 +11222,14 @@
       "teacherAshtangaFlowYogicScience_frk6x": "지도자 - 아쉬탕가 플로우 & 요가 과학",
       "teachingMethodology_19on7": "티칭 방법론",
       "the100HourCourse12_1yn8b": "100시간 과정(12일)은 정식 지도자 자격 없이 깊은 개인적 변화를 원하는 초보자나 시간이 부족한 수련자를 위한 입문 몰입 과정입니다. 200시간 과정(22일 / 21박)은 RYT 200으로 가르칠 자격을 주는 국제 기준의 기초 과정입니다. 300시간 과정(28일)은 엘리트 RYT 500 자격을 목표로 하는 200시간 수료생을 위한 마스터 레벨 심화 과정입니다.",
-      "the100HourCourse12_x8wwu": "100시간 과정(12일)은 즉각적인 지도자 자격 없이 개인적인 수련 심화를 원하는 초보자나 시간이 부족한 요기를 위한 입문 몰입 과정입니다. 200시간 과정(28일)은 RYT 200으로 전 세계에서 가르칠 자격을 주는 국제 표준의 기초 과정입니다. 300시간 과정(28일)은 권위 있는 RYT 500 자격을 목표로 하는 200시간 수료생을 위한 마스터 심화 과정입니다.",
+      "the100HourCourse12_y9q2f": "100시간 과정(12일)은 즉각적인 지도자 자격 없이 개인적인 수련 심화를 원하는 초보자나 시간이 부족한 요기를 위한 입문 몰입 과정입니다. 200시간 과정(24일)은 RYT 200으로 전 세계에서 가르칠 자격을 주는 국제 표준의 기초 과정입니다. 300시간 과정(28일)은 권위 있는 RYT 500 자격을 목표로 하는 200시간 수료생을 위한 마스터 심화 과정입니다.",
       "the100HourCourseGives_14glw": "100시간 과정은 탄탄한 기초와 기본 티칭 스킬을 제공하지만, 그 자체로 완전한 지도자 자격은 아닙니다. 많은 수강생이 이를 첫걸음으로 삼고, 이후 100시간을 추가로 이수하거나(또는 200시간 YTTC 전체를 수료하여) 정식 자격을 갖춘 지도자가 됩니다.",
       "the100HourCourseRuns_1budo": "100시간 과정은 매월 1일에 시작하여 12일 11박 동안 진행됩니다. 전통 하타, 아쉬탕가, 프라나야마, 명상, 철학, 기초 해부학을 다루는 집중적이고 변화를 이끄는 프로그램입니다.",
       "the100HourTrainingRuns_alz68": "100시간 과정은 매월 1일에 시작하여 12일 11박 동안 진행됩니다. 클래식 하타, 아쉬탕가 기초, 프라나야마, 명상, 응용 해부학, 케랄라 아유르베다를 다루는 집중적이고 활력을 주는 일일 루틴으로 구성됩니다.",
       "the100HourYogaTeacher_1cxr6": "바르칼라 100시간 요가 지도자 과정은 수업료 전용 $599, 4인 1실 $799, 2인 1실 $999, 전용 욕실이 딸린 1인실 $1,199부터 시작합니다. 모든 숙박 패키지에는 11박 숙박, 매일 케랄라 사트빅 식사 3식, 과정 학습 자료, 전통 아유르베다 아비양가 마사지, 신성한 사원 방문, 트리반드룸(TRV) 공항 이동 지원이 포함됩니다.",
       "the100HourYogaTeacher_1ssxm": "리시케시 100시간 요가 지도자 과정은 €900입니다. 모든 숙박 패키지에는 타포반 아쉬람 객실, 매일 사트빅 식사 3식, 학습 자료, 신성한 강가 아르띠 나들이, 공항 이동 지원이 포함됩니다.",
       "the200HourCourseGives_efp7g": "200시간 과정은 탄탄한 기초와 기본 티칭 스킬을 제공합니다. 300시간 과정은 심화 아사나, 프라나야마, 명상, 철학, 시퀀싱, 핸즈온 교정, 전문 주제를 더 깊이 다루며, 티칭 경험, 정교함, 개인적 변화에 더 중점을 둡니다.",
-      "the200HourYogaTeacher_1ju2x": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 27박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
+      "the200HourYogaTeacher_1g7wa": "바르칼라 200시간 요가 지도자 과정은 수업료 전용 $999, 4인 1실 $1,299, 2인 1실(트윈) $1,499, 전용 욕실이 딸린 1인실 $1,799부터 시작합니다. 모든 숙박 패키지에는 아라비아해가 내려다보이는 23박 숙박, 매일 유기농 케랄라 사트빅 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 정통 아유르베다 바디 테라피 2회, 신성한 사원 나들이, 트리반드룸(TRV) 무료 공항 픽업이 포함됩니다.",
       "the200HourYogaTeacher_139q4": "리시케시 200시간 요가 지도자 과정은 2인 / 공용 객실 €1,550, 전용 욕실이 딸린 1인실 €2,000입니다. 모든 숙박 패키지에는 타포반 객실, 매일 사트빅 아유르베다 식사 3식, 학습 매뉴얼, YogaGarhi 수료증, 신성한 강가 나들이, 무료 공항 픽업 지원이 포함됩니다.",
       "the300HourAdvancedYoga_1wjbr": "리시케시 300시간 심화 요가 지도자 과정은 다인실 €1,800, 전용 욕실이 딸린 1인실 €2,800입니다. 모든 패키지에는 타포반 아쉬람 28일 숙박, 매일 유기농 사트빅 식사 3식, 심화 매뉴얼, Yoga Alliance RYT 500 과정 연계 수료증, 나들이가 포함됩니다.",
       "the300HourCurriculumDelves_1fy0p": "300시간 커리큘럼은 아쉬탕가 인터미디엇 시리즈 심화, 정교한 암 밸런스와 인버전, 생체역학적 근막 경선, 만성 근골격계 질환을 위한 치유 요가, 심화 쿰바카 프라나야마, 쿤달리니 크리야, 우파니샤드와 불이일원론 베단타 철학, 마스터 시퀀싱, 임상 케랄라 아유르베다를 깊이 있게 다룹니다.",
@@ -11345,7 +11348,7 @@
       "whatWillILearnDuring_1h0w5": "발리 100시간 요가 지도자 과정에서는 무엇을 배우나요?",
       "whatWillILearnIn_9wyp6": "발리 300시간 YTTC에서는 무엇을 배우나요?",
       "whatYogaStylesAreTaught_1fvn8": "지도자 과정에서는 어떤 요가 스타일을 가르치나요?",
-      "whenYouCombineYourExisting_1n114": "기존 200시간 자격증과 Yoga Alliance 등록 300시간 과정을 합산하면(200 + 300 = 500시간), 미국 Yoga Alliance에 전문 요가 지도자 자격 중 국제 최고 기준인 RYT 500(Registered Yoga Teacher 500)으로 등록할 수 있습니다.",
+      "whenYouCombineYourExisting_1n114": "기존 200시간 자격증과 Yoga Alliance 등록 300시간 과정, 그리고 100시간 이상의 지도 경력을 결합하면, 미국 Yoga Alliance에 전문 요가 지도자 자격 중 국제 최고 기준인 RYT 500(Registered Yoga Teacher 500)으로 등록할 수 있습니다.",
       "whereAreYogagarhiAshramsLocated_rynax": "YogaGarhi 아쉬람은 어디에 있나요?",
       "whereIsYogaGarhiLocated_gtfb9": "발리의 YogaGarhi는 어디에 있나요?",
       "whoCanJoinThe300_1mlg8": "300시간 YTTC에는 누가 참여할 수 있나요?",
@@ -11378,7 +11381,7 @@
       "yesThe100HourCurriculum_3daht": "네! 100시간 커리큘럼은 200시간 전체 커리큘럼의 전반부(파트 1) 전체를 다룹니다. 12~24개월 이내에 리시케시 또는 발리 아쉬람에서 나머지 100시간을 이수하시면 어떤 모듈도 반복하지 않고 정식 Yoga Alliance RYT 200 자격증을 받을 수 있습니다.",
       "yesThe100HourYttc_1soj3": "네, 100시간 YTTC는 어느 정도 꾸준히 수련해 온 초보자와 중급 수강생에게 적합합니다. 아주 유연하거나 수준이 높을 필요는 없으며, 열린 마음, 기꺼이 움직이려는 몸, 배울 준비만 있으면 됩니다.",
       "yesThereWillBePractical_1o5uw": "네. 실전 티칭 평가와 간단한 필기 또는 구술 평가가 있습니다. 이는 이해도와 실력을 확인하고 성장을 돕기 위한 것입니다. 지도자들이 과정 내내 지원하며 건설적인 피드백을 드립니다.",
-      "yesWhenYouCombineYour_5sn9u": "네. 기존 200시간 수료증과 Yoga Alliance 등록 300시간 과정을 합산하면, 전문 요가 교육에서 가장 높이 인정받는 기준인 Yoga Alliance 500시간 등록 요가 지도자(RYT 500)로 등록하기 위한 모든 학업 요건을 충족하게 됩니다.",
+      "yesWhenYouCombineYour_5sn9u": "네. 기존 200시간 수료증과 Yoga Alliance 등록 300시간 과정, 그리고 100시간 이상의 지도 경력을 결합하면, 전문 요가 교육에서 가장 높이 인정받는 기준인 Yoga Alliance 500시간 등록 요가 지도자(RYT 500)로 등록할 수 있습니다.",
       "yesYogagarhiIsARegistered_4mlf2": "네, YogaGarhi는 Yoga Alliance에 등록된 요가 학교(RYS 200)입니다. 과정을 성공적으로 수료하면 RYT로 등록할 수 있는 국제적으로 인정되는 수료증을 받게 됩니다.",
       "yesYogagarhiIsARegistered_1uozy": "네, YogaGarhi는 Yoga Alliance 등록 학교(RYS 200, RYS 300, RYS 500)입니다. 리시케시 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어느 나라에서든 합법적으로 가르칠 수 있는 국제적으로 인정받는 수료증을 받게 됩니다.",
       "yesYogagarhiIsAYoga_1a57v": "네, YogaGarhi는 Yoga Alliance 등록 요가 학교(RYS 200, RYS 300, RYS 500)입니다. 바르칼라 200시간 과정을 성공적으로 수료하면 등록 요가 지도자(RYT 200)로 등록하여 전 세계 어디서든 합법적으로 가르칠 수 있는 국제적으로 인정받는 수료증을 받게 됩니다.",

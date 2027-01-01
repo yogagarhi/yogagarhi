@@ -8057,7 +8057,7 @@
       },
       {
         "question": "¿Es el curso de 100 horas adecuado para principiantes?",
-        "answer": "Sí, el curso de 100 horas está diseñado específicamente para yoguis principiantes, profesionales ocupados y practicantes comprometidos que desean vivir la auténtica vida del ashram y profundizar en su práctica personal sin comprometerse con el programa completo de 28 días. No se requieren certificaciones previas ni una gran flexibilidad."
+        "answer": "Sí, el curso de 100 horas está diseñado específicamente para yoguis principiantes, profesionales ocupados y practicantes comprometidos que desean vivir la auténtica vida del ashram y profundizar en su práctica personal sin comprometerse con el programa completo de 24 días. No se requieren certificaciones previas ni una gran flexibilidad."
       },
       {
         "question": "¿Puedo convertir mi formación de 100 horas en un RYT de 200 horas más adelante?",
@@ -8600,7 +8600,7 @@
       "course": "Curso",
       "courseVal": "YTTC 200 Horas Varkala",
       "duration": "Duración",
-      "durationVal": "28 Días",
+      "durationVal": "24 Días",
       "style": "Estilo",
       "styleVal": "Yoga Multi-Style",
       "level": "Nivel",
@@ -8800,7 +8800,7 @@
       "choosePackage": "Elige tu paquete",
       "reserveSpot": "Reserva tu plaza",
       "saveUSD": "Ahorra $300 USD",
-      "residentialDuration": "28 días de formación residencial en Varkala, India"
+      "residentialDuration": "24 días de formación residencial en Varkala, India"
     },
     "ethics": {
       "codeOfConduct": "Código de conducta",
@@ -8850,7 +8850,7 @@
       },
       {
         "question": "¿Qué diferencia hay entre el YTT de 100, 200 y 300 horas?",
-        "answer": "El curso de 100 horas (12 días) es una inmersión introductoria pensada para principiantes o practicantes con poco tiempo que buscan una profunda transformación personal sin una titulación docente completa. El curso de 200 horas (28 días) es el estándar internacional básico que te habilita para enseñar como RYT 200. El curso de 300 horas (28 días) es una formación avanzada de nivel maestro para graduados de 200 horas que aspiran a la prestigiosa acreditación RYT 500."
+        "answer": "El curso de 100 horas (12 días) es una inmersión introductoria pensada para principiantes o practicantes con poco tiempo que buscan una profunda transformación personal sin una titulación docente completa. El curso de 200 horas (24 días) es el estándar internacional básico que te habilita para enseñar como RYT 200. El curso de 300 horas (28 días) es una formación avanzada de nivel maestro para graduados de 200 horas que aspiran a la prestigiosa acreditación RYT 500."
       },
       {
         "question": "¿Qué estilos de yoga se enseñan en la formación de 200 horas?",
@@ -9632,7 +9632,7 @@
       },
       {
         "question": "What is the difference between 100-Hour, 200-Hour, and 300-Hour YTT?",
-        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (28 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
+        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (24 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
       },
       {
         "question": "What styles of yoga are taught during the 200-Hour training?",
@@ -10402,6 +10402,7 @@
       "200HourYtt_4uk89": "YTT de 200 horas",
       "22Days21Nights_re20f": "22 días (21 noches)",
       "28Days27Nights_1dfih": "28 días (27 noches)",
+      "24Days23Nights_b265f": "24 días (23 noches)",
       "300HourCertificate_1b55e": "Certificado de 300 horas",
       "300HourCertificate_v11sw": ": Certificado de 300 horas",
       "300HourYogaTeacherTraining_16j74": "Formación de Profesores de Yoga de 300 horas en Varkala",
@@ -10552,7 +10553,7 @@
       "teachingSkillsAnatomy_njeby": "Habilidades docentes y anatomía",
       "the100HourYogaTeacher_1cxr6": "La Formación de Profesores de Yoga de 100 horas en Varkala cuesta desde $599 solo matrícula, $799 en habitación cuádruple compartida, $999 en habitación doble y $1,199 en habitación privada con baño privado. Todos los paquetes residenciales incluyen 11 noches de alojamiento, tres comidas sáttvicas de Kerala al día, materiales de estudio del curso, un masaje ayurvédico tradicional Abhyanga, visitas a templos sagrados y ayuda con el traslado desde el aeropuerto de Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "La Formación de Profesores de Yoga de 100 horas en Rishikesh cuesta €900. Todos los paquetes residenciales incluyen tu habitación en el ashram de Tapovan, tres comidas sáttvicas diarias, materiales de estudio, excursiones al sagrado Ganga Aarti y ayuda con el traslado desde el aeropuerto.",
-      "the200HourYogaTeacher_1ju2x": "La Formación de Profesores de Yoga de 200 horas en Varkala cuesta desde $999 solo matrícula, $1,299 en habitación cuádruple compartida, $1,499 en habitación doble con dos camas y $1,799 en habitación privada con baño. Todos los paquetes residenciales incluyen 27 noches de alojamiento con vistas al mar Arábigo, tres comidas sáttvicas orgánicas de Kerala al día, manuales de estudio, tu certificado de YogaGarhi, dos auténticas terapias corporales ayurvédicas, excursiones a templos sagrados y recogida gratuita en el aeropuerto de Trivandrum (TRV).",
+      "the200HourYogaTeacher_1g7wa": "La Formación de Profesores de Yoga de 200 horas en Varkala cuesta desde $999 solo matrícula, $1,299 en habitación cuádruple compartida, $1,499 en habitación doble con dos camas y $1,799 en habitación privada con baño. Todos los paquetes residenciales incluyen 23 noches de alojamiento con vistas al mar Arábigo, tres comidas sáttvicas orgánicas de Kerala al día, manuales de estudio, tu certificado de YogaGarhi, dos auténticas terapias corporales ayurvédicas, excursiones a templos sagrados y recogida gratuita en el aeropuerto de Trivandrum (TRV).",
       "the200HourYogaTeacher_139q4": "La Formación de Profesores de Yoga de 200 horas en Rishikesh cuesta €1,550 en ocupación doble / compartida y €2,000 en habitación privada con baño. Todos los paquetes residenciales incluyen tu habitación en Tapovan, tres comidas sáttvicas ayurvédicas al día, manuales de estudio, tu certificado de YogaGarhi, excursiones sagradas al Ganga y ayuda gratuita con la recogida en el aeropuerto.",
       "the300HourAdvancedYoga_1wjbr": "La Formación Avanzada de Profesores de Yoga de 300 horas en Rishikesh cuesta €1,800 en habitación compartida y €2,800 en habitación privada con baño privado. Todos los paquetes incluyen tu estancia de 28 días en el ashram de Tapovan, 3 comidas sáttvicas orgánicas al día, manuales avanzados, certificación con vía hacia el RYT 500 de Yoga Alliance y excursiones.",
       "the300HourYogaTeacher_1jpd0": "La Formación de Profesores de Yoga de 300 horas en Varkala cuesta desde $1,099 solo matrícula, $1,399 en habitación cuádruple compartida, $1,699 en habitación doble con dos camas y $1,999 en habitación privada con baño privado. Todos los paquetes residenciales incluyen 27 noches de alojamiento, tres comidas sáttvicas orgánicas de Kerala al día, manual de formación de nivel maestro, dos terapias ayurvédicas especializadas, excursión en barco por los backwaters y recogida gratuita en el aeropuerto de Trivandrum (TRV).",
@@ -10629,7 +10630,9 @@
       "yogagarhiAshramVarkalaCliffKerala_1etg8": "Ashram YogaGarhi, Varkala Cliff, Kerala",
       "yogagarhiAshramVarkalaKeralaGoogle_ir8ds": "Mapa de Google del Ashram YogaGarhi en Varkala, Kerala",
       "yogagarhiLocationGianyarBali_1hta5": "Ubicación de Yogagarhi - Gianyar, Bali",
-      "yogicDiet_1b3vy": "Dieta yóguica"
+      "yogicDiet_1b3vy": "Dieta yóguica",
+      "whenYouCombineYourExisting_1n114": "Al combinar tu certificación de 200 horas con nuestra formación de 300 horas registrada en Yoga Alliance y al menos 100 horas de experiencia docente, puedes registrarte en Yoga Alliance USA como Registered Yoga Teacher 500 (RYT 500), el estándar internacional más alto de acreditación profesional para la enseñanza del yoga.",
+      "yesWhenYouCombineYour_5sn9u": "Sí. Al combinar tu certificado de 200 horas con nuestra formación de 300 horas registrada en Yoga Alliance y al menos 100 horas de experiencia docente, puedes registrarte como Registered Yoga Teacher de 500 horas (RYT 500) en Yoga Alliance, el máximo referente reconocido en la formación profesional de yoga."
     },
     "forms": {
       "otherFlexibleDates_1d9ch": "Otras fechas / flexibles",
@@ -11196,14 +11199,14 @@
       "teacherAshtangaFlowYogicScience_frk6x": "Profesor - Ashtanga Flow y Ciencia Yóguica",
       "teachingMethodology_19on7": "Metodología de enseñanza",
       "the100HourCourse12_1yn8b": "El curso de 100 horas (12 días) es una inmersión introductoria pensada para principiantes o practicantes con poco tiempo que buscan una profunda transformación personal sin una titulación docente completa. El curso de 200 horas (22 días / 21 noches) es el estándar internacional básico que te habilita para enseñar como RYT 200. El curso de 300 horas (28 días) es una formación avanzada de nivel maestro para graduados de 200 horas que aspiran a la prestigiosa acreditación RYT 500.",
-      "the100HourCourse12_x8wwu": "El curso de 100 horas (12 días) es una inmersión introductoria pensada para principiantes o yoguis con poco tiempo que buscan profundizar personalmente sin una certificación docente inmediata. El curso de 200 horas (28 días) es el estándar internacional básico que te habilita para enseñar en todo el mundo como RYT 200. El curso de 300 horas (28 días) es una formación avanzada de nivel maestro para graduados de 200 horas que aspiran a la prestigiosa titulación RYT 500.",
+      "the100HourCourse12_y9q2f": "El curso de 100 horas (12 días) es una inmersión introductoria pensada para principiantes o yoguis con poco tiempo que buscan profundizar personalmente sin una certificación docente inmediata. El curso de 200 horas (24 días) es el estándar internacional básico que te habilita para enseñar en todo el mundo como RYT 200. El curso de 300 horas (28 días) es una formación avanzada de nivel maestro para graduados de 200 horas que aspiran a la prestigiosa titulación RYT 500.",
       "the100HourCourseGives_14glw": "El curso de 100 horas te da una base sólida y habilidades docentes básicas, pero por sí solo no es una titulación docente completa. Muchos alumnos lo usan como primer paso y después completan otras 100 horas (o un YTTC completo de 200 horas) para convertirse en profesores plenamente certificados.",
       "the100HourCourseRuns_1budo": "El curso de 100 horas dura 12 días y 11 noches y comienza el día 1 de cada mes. El programa ofrece una experiencia intensa y transformadora que abarca Hatha tradicional, Ashtanga, pranayama, meditación, filosofía y anatomía básica.",
       "the100HourTrainingRuns_alz68": "La formación de 100 horas dura 12 días y 11 noches y comienza el día 1 de cada mes. El programa ofrece una rutina diaria intensa y rejuvenecedora que abarca Hatha clásico, fundamentos de Ashtanga, pranayama, meditación, anatomía aplicada y Ayurveda de Kerala.",
       "the100HourYogaTeacher_1cxr6": "La Formación de Profesores de Yoga de 100 horas en Varkala cuesta desde $599 solo matrícula, $799 en habitación cuádruple compartida, $999 en habitación doble y $1,199 en habitación privada con baño privado. Todos los paquetes residenciales incluyen 11 noches de alojamiento, tres comidas sáttvicas de Kerala al día, materiales de estudio del curso, un masaje ayurvédico tradicional Abhyanga, visitas a templos sagrados y ayuda con el traslado desde el aeropuerto de Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "La Formación de Profesores de Yoga de 100 horas en Rishikesh cuesta €900. Todos los paquetes residenciales incluyen tu habitación en el ashram de Tapovan, tres comidas sáttvicas diarias, materiales de estudio, excursiones al sagrado Ganga Aarti y ayuda con el traslado desde el aeropuerto.",
       "the200HourCourseGives_efp7g": "El curso de 200 horas te da una base sólida y habilidades docentes básicas. El curso de 300 horas profundiza en asanas avanzadas, pranayama, meditación, filosofía, secuenciación, ajustes y temas especializados. Se centra más en la experiencia docente, el perfeccionamiento y la transformación personal.",
-      "the200HourYogaTeacher_1ju2x": "La Formación de Profesores de Yoga de 200 horas en Varkala cuesta desde $999 solo matrícula, $1,299 en habitación cuádruple compartida, $1,499 en habitación doble con dos camas y $1,799 en habitación privada con baño. Todos los paquetes residenciales incluyen 27 noches de alojamiento con vistas al mar Arábigo, tres comidas sáttvicas orgánicas de Kerala al día, manuales de estudio, tu certificado de YogaGarhi, dos auténticas terapias corporales ayurvédicas, excursiones a templos sagrados y recogida gratuita en el aeropuerto de Trivandrum (TRV).",
+      "the200HourYogaTeacher_1g7wa": "La Formación de Profesores de Yoga de 200 horas en Varkala cuesta desde $999 solo matrícula, $1,299 en habitación cuádruple compartida, $1,499 en habitación doble con dos camas y $1,799 en habitación privada con baño. Todos los paquetes residenciales incluyen 23 noches de alojamiento con vistas al mar Arábigo, tres comidas sáttvicas orgánicas de Kerala al día, manuales de estudio, tu certificado de YogaGarhi, dos auténticas terapias corporales ayurvédicas, excursiones a templos sagrados y recogida gratuita en el aeropuerto de Trivandrum (TRV).",
       "the200HourYogaTeacher_139q4": "La Formación de Profesores de Yoga de 200 horas en Rishikesh cuesta €1,550 en ocupación doble / compartida y €2,000 en habitación privada con baño. Todos los paquetes residenciales incluyen tu habitación en Tapovan, tres comidas sáttvicas ayurvédicas al día, manuales de estudio, tu certificado de YogaGarhi, excursiones sagradas al Ganga y ayuda gratuita con la recogida en el aeropuerto.",
       "the300HourAdvancedYoga_1wjbr": "La Formación Avanzada de Profesores de Yoga de 300 horas en Rishikesh cuesta €1,800 en habitación compartida y €2,800 en habitación privada con baño privado. Todos los paquetes incluyen tu estancia de 28 días en el ashram de Tapovan, 3 comidas sáttvicas orgánicas al día, manuales avanzados, certificación con vía hacia el RYT 500 de Yoga Alliance y excursiones.",
       "the300HourCurriculumDelves_1fy0p": "El currículo de 300 horas profundiza en la serie intermedia avanzada de Ashtanga, equilibrios sobre brazos e inversiones complejos, cadenas fasciales biomecánicas, yoga terapéutico para trastornos musculoesqueléticos crónicos, pranayama avanzado de Kumbhaka, kriyas de Kundalini, los Upanishads y la filosofía del Vedanta no dual, secuenciación de nivel maestro y Ayurveda clínico de Kerala.",
@@ -11322,7 +11325,7 @@
       "whatWillILearnDuring_1h0w5": "¿Qué aprenderé en la formación de profesores de yoga de 100 horas en Bali?",
       "whatWillILearnIn_9wyp6": "¿Qué aprenderé en el YTTC de 300 horas en Bali?",
       "whatYogaStylesAreTaught_1fvn8": "¿Qué estilos de yoga se enseñan durante la formación de profesores?",
-      "whenYouCombineYourExisting_1n114": "Al combinar tu certificación de 200 horas con nuestra formación de 300 horas registrada en Yoga Alliance (200 + 300 = 500 horas), cumples los requisitos para registrarte en Yoga Alliance USA como Registered Yoga Teacher 500 (RYT 500), el estándar internacional más alto de acreditación profesional para la enseñanza del yoga.",
+      "whenYouCombineYourExisting_1n114": "Al combinar tu certificación de 200 horas con nuestra formación de 300 horas registrada en Yoga Alliance y al menos 100 horas de experiencia docente, puedes registrarte en Yoga Alliance USA como Registered Yoga Teacher 500 (RYT 500), el estándar internacional más alto de acreditación profesional para la enseñanza del yoga.",
       "whereAreYogagarhiAshramsLocated_rynax": "¿Dónde se encuentran los ashrams de YogaGarhi?",
       "whereIsYogaGarhiLocated_gtfb9": "¿Dónde se encuentra Yoga Garhi en Bali?",
       "whoCanJoinThe300_1mlg8": "¿Quién puede unirse al YTTC de 300 horas?",
@@ -11355,7 +11358,7 @@
       "yesThe100HourCurriculum_3daht": "¡Sí! El currículo de 100 horas cubre toda la primera mitad (Parte 1) de nuestro temario completo de 200 horas. Puedes completar tus segundas 100 horas en un plazo de 12 a 24 meses en nuestro ashram de Rishikesh o de Bali y recibir tu certificación completa RYT 200 de Yoga Alliance sin repetir ningún módulo.",
       "yesThe100HourYttc_1soj3": "Sí, el YTTC de 100 horas es adecuado para principiantes con cierta práctica regular y para alumnos de nivel intermedio. No necesitas ser muy flexible ni avanzado; solo necesitas una mente abierta, un cuerpo dispuesto y ganas de aprender.",
       "yesThereWillBePractical_1o5uw": "Sí. Habrá evaluaciones prácticas de enseñanza y sencillas evaluaciones escritas u orales. Sirven para comprobar tu comprensión y tus habilidades, y para ayudarte a crecer. Nuestros profesores te acompañan en todo momento y te dan retroalimentación constructiva.",
-      "yesWhenYouCombineYour_5sn9u": "Sí. Al combinar tu certificado de 200 horas con nuestra formación de 300 horas registrada en Yoga Alliance, cumples todos los requisitos académicos para registrarte como Registered Yoga Teacher de 500 horas (RYT 500) en Yoga Alliance, el máximo referente reconocido en la formación profesional de yoga.",
+      "yesWhenYouCombineYour_5sn9u": "Sí. Al combinar tu certificado de 200 horas con nuestra formación de 300 horas registrada en Yoga Alliance y al menos 100 horas de experiencia docente, puedes registrarte como Registered Yoga Teacher de 500 horas (RYT 500) en Yoga Alliance, el máximo referente reconocido en la formación profesional de yoga.",
       "yesYogagarhiIsARegistered_4mlf2": "Sí, YogaGarhi es una Escuela de Yoga Registrada (RYS 200) en Yoga Alliance. Al completar con éxito nuestros cursos, recibes un certificado reconocido internacionalmente para registrarte como RYT.",
       "yesYogagarhiIsARegistered_1uozy": "Sí, YogaGarhi es una escuela registrada en Yoga Alliance (RYS 200, RYS 300, RYS 500). Al completar con éxito nuestra formación de 200 horas en Rishikesh, recibirás un certificado reconocido internacionalmente que te permite registrarte como Registered Yoga Teacher (RYT 200) y enseñar legalmente en cualquier país del mundo.",
       "yesYogagarhiIsAYoga_1a57v": "Sí, YogaGarhi es una Escuela de Yoga Registrada en Yoga Alliance (RYS 200, RYS 300, RYS 500). Al completar con éxito tu curso de 200 horas en Varkala, recibirás un certificado reconocido internacionalmente que te permite registrarte como Registered Yoga Teacher (RYT 200) y enseñar legalmente en cualquier parte del mundo.",

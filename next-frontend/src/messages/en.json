@@ -6292,7 +6292,7 @@
       },
       {
         "question": "Is the 100-Hour course suitable for beginners?",
-        "answer": "Yes, the 100-Hour course is specifically crafted for beginner yogis, busy professionals, and dedicated practitioners who wish to experience authentic ashram life and deepen their personal practice without committing to the full 28-day schedule. No prior certifications or intense flexibility are required."
+        "answer": "Yes, the 100-Hour course is specifically crafted for beginner yogis, busy professionals, and dedicated practitioners who wish to experience authentic ashram life and deepen their personal practice without committing to the full 24-day schedule. No prior certifications or intense flexibility are required."
       },
       {
         "question": "Can I convert my 100-Hour training into a 200-Hour RYT later?",
@@ -6835,7 +6835,7 @@
       "course": "Course",
       "courseVal": "200-Hour Varkala YTTC",
       "duration": "Duration",
-      "durationVal": "28 Days",
+      "durationVal": "24 Days",
       "style": "Style",
       "styleVal": "Multi-Style Yoga",
       "level": "Level",
@@ -7035,7 +7035,7 @@
       "choosePackage": "Choose Your Package",
       "reserveSpot": "Reserve Your Spot",
       "saveUSD": "Save $300 USD",
-      "residentialDuration": "28 Days Residential YTTC in Varkala, India"
+      "residentialDuration": "24 Days Residential YTTC in Varkala, India"
     },
     "ethics": {
       "codeOfConduct": "Code of Conduct",
@@ -7085,7 +7085,7 @@
       },
       {
         "question": "What is the difference between 100-Hour, 200-Hour, and 300-Hour YTT?",
-        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (28 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
+        "answer": "The 100-Hour course (12 days) is an introductory immersion designed for beginners or time-constrained practitioners seeking deep personal transformation without full teaching credentials. The 200-Hour course (24 days) is the foundational international benchmark that qualifies you to teach as an RYT 200. The 300-Hour course (28 days) is an advanced master-level training for existing 200-Hour graduates aiming for the elite RYT 500 credential."
       },
       {
         "question": "What styles of yoga are taught during the 200-Hour training?",
