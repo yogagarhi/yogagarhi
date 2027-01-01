@@ -5,7 +5,8 @@ import {
   FAQItem,
   VARKALA_FAQS_200_HOUR,
   VARKALA_FAQS_100_HOUR,
-  VARKALA_FAQS_300_HOUR
+  VARKALA_FAQS_300_HOUR,
+  VARKALA_FAQS_300_HOUR_EN
 } from "@/constants/varkalaCourseData";
 import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
@@ -34,7 +35,7 @@ export default function VarkalaFAQSection({ courseHours = "200", locale }: Varka
     courseHours === "100"
       ? VARKALA_FAQS_100_HOUR
       : courseHours === "300"
-      ? VARKALA_FAQS_300_HOUR
+      ? (isEn ? VARKALA_FAQS_300_HOUR_EN : VARKALA_FAQS_300_HOUR)
       : VARKALA_FAQS_200_HOUR;
 
   const toggleFAQ = (index: number) => {

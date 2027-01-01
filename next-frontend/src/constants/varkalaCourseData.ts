@@ -204,6 +204,17 @@ export const VARKALA_FAQS_300_HOUR: FAQItem[] = [
   }
 ];
 
+/** English 300-hour FAQ: states the 100 teaching hours RYT 500 needs. Translated pages still use the list above. */
+export const VARKALA_FAQS_300_HOUR_EN: FAQItem[] = VARKALA_FAQS_300_HOUR.map((faq) =>
+  faq.question === "Does the 300-Hour course lead to Yoga Alliance RYT 500 status?"
+    ? {
+        ...faq,
+        answer:
+          "Yes. When you combine your existing 200-Hour certificate with our Yoga Alliance registered 300-Hour training and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance, the highest recognized benchmark in professional yoga education."
+      }
+    : faq
+);
+
 export const VARKALA_HOW_TO_REACH_INFO = {
   air: [
     {

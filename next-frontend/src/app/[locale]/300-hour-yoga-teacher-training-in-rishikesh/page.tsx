@@ -251,7 +251,7 @@ export default async function Page({
                   "url": pageUrl
               },
         "educationalCredentialAwarded": isEn
-            ? "300-Hour Yoga Teacher Training Certificate (Yoga Alliance RYS 300); with a 200-hour certificate, eligible for RYT 500"
+            ? "300-Hour Yoga Teacher Training Certificate (Yoga Alliance RYS 300); with a 200-hour training and 100 hours of teaching, eligible to apply for RYT 500"
             : tx("jsonld", "300-Hour Certificate of Completion from YogaGarhi")
     };
 

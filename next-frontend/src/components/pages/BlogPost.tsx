@@ -660,7 +660,7 @@ const blogPosts = [
         "name": "Can I do my 200 hour in Bali and my 300 hour in Rishikesh?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Many teachers take their two trainings in different places. If both schools are registered with Yoga Alliance at the right level, the hours add up towards RYT 500."
+          "text": "Yes. Many teachers take their two trainings in different places. If both schools are registered with Yoga Alliance at the right level, the hours add up towards RYT 500. You also need 100 hours of teaching after your training."
         }
       }
     ]
@@ -734,7 +734,7 @@ const blogPosts = [
         "name": "Is there an RYT 300?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Completing a 300 hour course after your 200 hours makes you eligible to work towards RYT 500. There is no separate RYT 300 credential."
+          "text": "No. After your 200 hours, a 300 hour course and 100 hours of teaching after your training let you apply for RYT 500. There is no separate RYT 300 credential."
         }
       },
       {
@@ -742,7 +742,7 @@ const blogPosts = [
         "name": "Can I do my 200 and 300 hour trainings at different schools?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Most schools accept a 200 hour certificate from another registered school. For RYT 500, both schools need to be registered with Yoga Alliance at the right level."
+          "text": "Yes. Most schools accept a 200 hour certificate from another registered school. For RYT 500, both schools need to be registered with Yoga Alliance at the right level, and you need 100 hours of teaching after your training."
         }
       },
       {

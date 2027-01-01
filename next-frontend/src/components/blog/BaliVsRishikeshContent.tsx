@@ -272,7 +272,7 @@ export default function BaliVsRishikeshContent() {
       <p>Many women train in Rishikesh every year. Choose a school with on-site accommodation, book airport pickup, dress modestly and use normal travel common sense.</p>
 
       <h3>Can I do my 200 hour in Bali and my 300 hour in Rishikesh?</h3>
-      <p>Yes. Many teachers take their two trainings in different places. If both schools are registered with Yoga Alliance at the right level, the hours add up towards RYT 500.</p>
+      <p>Yes. Many teachers take their two trainings in different places. If both schools are registered with Yoga Alliance at the right level, the hours add up towards RYT 500. You also need 100 hours of teaching after your training.</p>
 
       <p>
         <em>Written by Rahul Singh Kotiyal, co-founder of YogaGarhi, which runs yoga teacher trainings in Bali, Rishikesh and Varkala.</em>

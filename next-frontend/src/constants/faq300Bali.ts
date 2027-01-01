@@ -44,7 +44,7 @@ export const FAQ_300_BALI: CourseFaq[] = [
   {
     question: "What will I receive after completing the course?",
     answer:
-      "You receive a 300-hour certificate from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 300). If you already hold a 200-hour certificate from a registered school, you can then apply to Yoga Alliance to register as an RYT 500. Registration is a separate step with Yoga Alliance's own fee.",
+      "You receive a 300-hour certificate from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 300). Together with your 200-hour training from a registered school and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance. Registration is a separate step with Yoga Alliance's own fee.",
   },
   {
     question: "Is the 300 hour yoga teacher training in Bali Yoga Alliance registered?",
