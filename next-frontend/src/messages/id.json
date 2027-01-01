@@ -3050,7 +3050,7 @@
       },
       {
         "question": "Apakah kursus 100 Jam cocok untuk pemula?",
-        "answer": "Ya, kursus 100 Jam dirancang khusus bagi yogi pemula, profesional yang sibuk, dan praktisi berdedikasi yang ingin merasakan kehidupan ashram yang autentik dan memperdalam latihan pribadi tanpa harus mengikuti jadwal penuh 28 hari. Tidak diperlukan sertifikasi sebelumnya atau kelenturan yang tinggi."
+        "answer": "Ya, kursus 100 Jam dirancang khusus bagi yogi pemula, profesional yang sibuk, dan praktisi berdedikasi yang ingin merasakan kehidupan ashram yang autentik dan memperdalam latihan pribadi tanpa harus mengikuti jadwal penuh 22 hari. Tidak diperlukan sertifikasi sebelumnya atau kelenturan yang tinggi."
       },
       {
         "question": "Bisakah pelatihan 100 Jam saya dikonversi menjadi RYT 200 Jam nanti?",
@@ -7889,8 +7889,8 @@
       "levelVal": "Pemula hingga Menengah",
       "certification": "Sertifikasi",
       "certificationVal": "Sertifikat Yoga Alliance",
-      "startingFrom": "$1,149 USD",
-      "startingFromVal": "$999 USD",
+      "startingFrom": "$599 USD",
+      "startingFromVal": "$599 USD",
       "save": "Hemat",
       "earlyBirdDiscount": "Hemat $200 Diskon Early Bird"
     },
@@ -7927,8 +7927,8 @@
       "p4Desc": "Kembalilah ke pelatihan guru YogaGarhi mendatang kapan saja tanpa biaya kursus untuk menyegarkan ilmu atau menjadi asisten.",
       "pkgBadge": "Paket Residensial (24 Hari / 23 Malam) & Opsi Hanya Biaya Kursus",
       "saveEarlyBird": "Hemat $300 Diskon Early Bird",
-      "tuitionFrom": "Hanya biaya kursus mulai $999 USD | Residensial mulai $1,750 USD",
-      "breakdown": "Hanya kursus: $999 • Kamar bertiga: $1,750 • Kamar berdua: $1,899 • Kamar pribadi: $2,499",
+      "tuitionFrom": "Hanya biaya kursus mulai $599 USD | Residensial mulai $799 USD",
+      "breakdown": "Hanya kursus: $599 • Kamar bertiga: $799 • Kamar berdua: $999 • Kamar pribadi: $1,199",
       "checkAvailability": "Cek Ketersediaan",
       "bookFreeCall": "Pesan Panggilan Video Gratis"
     },
@@ -8030,9 +8030,9 @@
       "save300": "Hemat $300 USD",
       "earlyBirdPrice": "Harga Early Bird",
       "tuitionFees": "Pilihan Kamar & Biaya (100 Jam Varkala)",
-      "tripleSharing": "Kamar Berbagi Bertiga ($1.149)",
-      "doubleSharing": "Kamar Berbagi Berdua ($1.349)",
-      "privateRoom": "Kamar Privat ($1.649)",
+      "tripleSharing": "Kamar Berbagi Bertiga ($799)",
+      "doubleSharing": "Kamar Berbagi Berdua ($999)",
+      "privateRoom": "Kamar Privat ($1.199)",
       "choosePackage": "Pilih Paket Anda",
       "reserveSpot": "Amankan Tempat Anda",
       "saveUSD": "Hemat $300 USD",
@@ -8070,7 +8070,7 @@
       },
       {
         "question": "Berapa lama pelatihan 100 Jam?",
-        "answer": "Kursus 100 Jam berlangsung selama 12 hari 11 malam, dimulai setiap tanggal 1 setiap bulan. Program ini memberikan pengalaman intensif dan transformatif yang mencakup Hatha tradisional, Ashtanga, pranayama, meditasi, filosofi, dan anatomi dasar."
+        "answer": "Kursus 100 Jam berlangsung selama 12 hari 11 malam, dimulai pada 1 Juli 2027. Program ini memberikan pengalaman intensif dan transformatif yang mencakup Hatha tradisional, Ashtanga, pranayama, meditasi, filosofi, dan anatomi dasar."
       },
       {
         "question": "Apakah Varkala tempat yang bagus untuk pelatihan guru yoga?",
@@ -8300,8 +8300,8 @@
     "timeline": {
       "prepTitle": "Persiapan dimulai sejak pendaftaran",
       "prepDesc": "Mulailah perjalanan Anda dengan modul persiapan dan bimbingan guru secara daring.",
-      "datesTitle": "Pelatihan: Tanggal 1 – 24 setiap bulan",
-      "datesDesc": "Program imersif 24 hari yang diselenggarakan setiap bulan di Bali.",
+      "datesTitle": "Pelatihan: 1–12 Juli 2027",
+      "datesDesc": "Program imersif 12 hari di Varkala, 1–12 Juli 2027.",
       "supportTitle": "Dukungan komunitas seumur hidup di YogaGarhi",
       "supportDesc": "Selalu terhubung dengan keluarga besar yoga dunia kami."
     },
@@ -8646,8 +8646,8 @@
       "p4Desc": "Kembalilah ke pelatihan guru YogaGarhi mendatang kapan saja tanpa biaya kursus untuk menyegarkan ilmu atau menjadi asisten.",
       "pkgBadge": "Paket Residensial (24 Hari / 23 Malam) & Opsi Hanya Biaya Kursus",
       "saveEarlyBird": "Hemat $300 Diskon Early Bird",
-      "tuitionFrom": "Hanya biaya kursus mulai $999 USD | Residensial mulai $1,750 USD",
-      "breakdown": "Hanya kursus: $999 • Kamar bertiga: $1,750 • Kamar berdua: $1,899 • Kamar pribadi: $2,499",
+      "tuitionFrom": "Hanya biaya kursus mulai $999 USD | Residensial mulai $1,299 USD",
+      "breakdown": "Hanya kursus: $999 • Kamar bertiga: $1,299 • Kamar berdua: $1,499 • Kamar pribadi: $1,799",
       "checkAvailability": "Cek Ketersediaan",
       "bookFreeCall": "Pesan Panggilan Video Gratis"
     },
@@ -8795,9 +8795,9 @@
       "save300": "Hemat $300 USD",
       "earlyBirdPrice": "Harga Early Bird",
       "tuitionFees": "Pilihan Kamar & Biaya (200 Jam Varkala)",
-      "tripleSharing": "Kamar Berbagi Bertiga ($1.750)",
-      "doubleSharing": "Kamar Berbagi Berdua ($1.899)",
-      "privateRoom": "Kamar Privat ($2.499)",
+      "tripleSharing": "Kamar Berbagi Bertiga ($1.299)",
+      "doubleSharing": "Kamar Berbagi Berdua ($1.499)",
+      "privateRoom": "Kamar Privat ($1.799)",
       "choosePackage": "Pilih Paket Anda",
       "reserveSpot": "Amankan Tempat Anda",
       "saveUSD": "Hemat $300 USD",
@@ -9082,8 +9082,8 @@
     "timeline": {
       "prepTitle": "Persiapan dimulai sejak pendaftaran",
       "prepDesc": "Mulailah perjalanan Anda dengan modul persiapan dan bimbingan guru secara daring.",
-      "datesTitle": "Pelatihan: Tanggal 1 – 24 setiap bulan",
-      "datesDesc": "Program imersif 24 hari yang diselenggarakan setiap bulan di Bali.",
+      "datesTitle": "Pelatihan: 1–24 Juli 2027",
+      "datesDesc": "Program imersif 24 hari di Varkala, 1–24 Juli 2027.",
       "supportTitle": "Dukungan komunitas seumur hidup di YogaGarhi",
       "supportDesc": "Selalu terhubung dengan keluarga besar yoga dunia kami."
     },
@@ -9378,7 +9378,7 @@
     "metaTitle": "Pelatihan Guru Yoga 300 Jam di Varkala | Jalur Lanjutan RYT 500 India",
     "metaDesc": "Tingkatkan pengajaran Anda dengan pelatihan guru yoga 300 jam terdaftar Yoga Alliance di Varkala Cliff, Kerala. Intensif 28 hari di tepi Laut Arab dengan integrasi Ayurveda.",
     "heroTitle": "Pelatihan Guru Yoga 300 Jam di Varkala, India",
-    "heroSub": "Pelatihan residensial 28 hari terdaftar Yoga Alliance 300 jam di Varkala Cliff, Kerala. Jalur menuju RYT 500 bersama guru-guru master mulai $1.499 USD.",
+    "heroSub": "Pelatihan residensial 28 hari terdaftar Yoga Alliance 300 jam di Varkala Cliff, Kerala. Jalur menuju RYT 500 bersama guru-guru master mulai $1.099 USD.",
     "quickInfo": {
       "course": "Kursus",
       "courseVal": "YTTC 300 Jam Lanjutan Varkala",
@@ -9390,8 +9390,8 @@
       "levelVal": "Lanjutan (Prasyarat: YTT 200 Jam)",
       "certification": "Sertifikasi",
       "certificationVal": "Jalur RYT 500 (200 Jam + 300 Jam)",
-      "startingFrom": "$999 USD",
-      "startingFromVal": "$999 USD",
+      "startingFrom": "$1,099 USD",
+      "startingFromVal": "$1,099 USD",
       "save": "Hemat",
       "earlyBirdDiscount": "Hemat $300 Diskon Early Bird"
     },
@@ -9428,8 +9428,8 @@
       "p4Desc": "Kembalilah ke pelatihan guru YogaGarhi mendatang kapan saja tanpa biaya kursus untuk menyegarkan ilmu atau menjadi asisten.",
       "pkgBadge": "Paket Residensial (24 Hari / 23 Malam) & Opsi Hanya Biaya Kursus",
       "saveEarlyBird": "Hemat $300 Diskon Early Bird",
-      "tuitionFrom": "Hanya biaya kursus mulai $999 USD | Residensial mulai $1,750 USD",
-      "breakdown": "Hanya kursus: $999 • Kamar bertiga: $1,750 • Kamar berdua: $1,899 • Kamar pribadi: $2,499",
+      "tuitionFrom": "Hanya biaya kursus mulai $1,099 USD | Residensial mulai $1,399 USD",
+      "breakdown": "Hanya kursus: $1,099 • Kamar bertiga: $1,399 • Kamar berdua: $1,699 • Kamar pribadi: $1,999",
       "checkAvailability": "Cek Ketersediaan",
       "bookFreeCall": "Pesan Panggilan Video Gratis"
     },
@@ -9565,7 +9565,7 @@
     "pricing": {
       "heading": "Paket Akomodasi & Harga",
       "sub": "Harga transparan dan all-inclusive tanpa ada biaya tersembunyi.",
-      "tuitionOnly": "Hanya Kursus ($999)",
+      "tuitionOnly": "Hanya Kursus ($1,099)",
       "tuitionOnlyDesc": "Biaya kursus, semua makanan, materi belajar, dan sertifikat. Tinggal di luar ashram.",
       "triple": "Kamar Bertiga (Triple)",
       "tripleDesc": "Kamar ber-AC luas dibagi bersama dua rekan siswa, kamar mandi dalam, balkon pribadi.",
@@ -9577,9 +9577,9 @@
       "save300": "Hemat $300 USD",
       "earlyBirdPrice": "Harga Early Bird",
       "tuitionFees": "Pilihan Kamar & Biaya (200 Jam Varkala)",
-      "tripleSharing": "Kamar Berbagi Bertiga ($1.750)",
-      "doubleSharing": "Kamar Berbagi Berdua ($1.899)",
-      "privateRoom": "Kamar Privat ($2.499)",
+      "tripleSharing": "Kamar Berbagi Bertiga ($1.399)",
+      "doubleSharing": "Kamar Berbagi Berdua ($1.699)",
+      "privateRoom": "Kamar Privat ($1.999)",
       "choosePackage": "Pilih Paket Anda",
       "reserveSpot": "Amankan Tempat Anda",
       "saveUSD": "Hemat $300 USD",
@@ -9873,8 +9873,8 @@
     "timeline": {
       "prepTitle": "Persiapan dimulai sejak pendaftaran",
       "prepDesc": "Mulailah perjalanan Anda dengan modul persiapan dan bimbingan guru secara daring.",
-      "datesTitle": "Pelatihan: Tanggal 1 – 24 setiap bulan",
-      "datesDesc": "Program imersif 24 hari yang diselenggarakan setiap bulan di Bali.",
+      "datesTitle": "Pelatihan: 1–28 Juli 2027",
+      "datesDesc": "Program imersif 28 hari di Varkala, 1–28 Juli 2027.",
       "supportTitle": "Dukungan komunitas seumur hidup di YogaGarhi",
       "supportDesc": "Selalu terhubung dengan keluarga besar yoga dunia kami."
     },
@@ -11283,7 +11283,7 @@
       "the100HourCourse12_y9q2f": "Kursus 100 Jam (12 hari) adalah imersi pengantar yang dirancang bagi pemula atau yogi dengan waktu terbatas yang ingin memperdalam diri tanpa langsung mengejar sertifikasi mengajar. Kursus 200 Jam (24 hari) adalah standar dasar internasional yang memenuhi syarat Anda untuk mengajar di seluruh dunia sebagai RYT 200. Kursus 300 Jam (28 hari) adalah pelatihan master lanjutan bagi lulusan 200 Jam yang ingin meraih kualifikasi bergengsi RYT 500.",
       "the100HourCourseGives_14glw": "Kursus 100 jam memberi Anda fondasi yang kuat dan keterampilan mengajar dasar, tetapi belum merupakan kualifikasi mengajar penuh. Banyak siswa menjadikannya langkah pertama, lalu menyelesaikan 100 jam berikutnya (atau YTTC 200 jam penuh) untuk menjadi guru bersertifikat penuh.",
       "the100HourCourseRuns_1budo": "Kursus 100 Jam berlangsung selama 12 hari 11 malam, dimulai setiap tanggal 1 setiap bulan. Program ini memberikan pengalaman intensif dan transformatif yang mencakup Hatha tradisional, Ashtanga, pranayama, meditasi, filosofi, dan anatomi dasar.",
-      "the100HourTrainingRuns_alz68": "Pelatihan 100 Jam berlangsung selama 12 hari 11 malam, dimulai setiap tanggal 1 setiap bulan. Program ini menghadirkan rutinitas harian yang intensif dan menyegarkan, mencakup Hatha Klasik, dasar-dasar Ashtanga, pranayama, meditasi, anatomi terapan, dan Ayurveda Kerala.",
+      "the100HourTrainingRuns_cd5dz": "Pelatihan 100 Jam berlangsung selama 12 hari 11 malam, dimulai pada 1 Juli 2027. Program ini menghadirkan rutinitas harian yang intensif dan menyegarkan, mencakup Hatha Klasik, dasar-dasar Ashtanga, pranayama, meditasi, anatomi terapan, dan Ayurveda Kerala.",
       "the100HourYogaTeacher_1cxr6": "Pelatihan Guru Yoga 100 Jam di Varkala mulai dari $599 untuk kursus saja, $799 untuk kamar berbagi berempat, $999 untuk kamar berdua, dan $1,199 untuk kamar pribadi dengan kamar mandi dalam. Semua paket residensial sudah termasuk akomodasi 11 malam, tiga kali makan Sattvic khas Kerala setiap hari, materi belajar kursus, pijat Abhyanga Ayurveda tradisional, kunjungan ke kuil suci, dan bantuan transfer bandara dari Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "Pelatihan Guru Yoga 100 Jam di Rishikesh seharga €900. Semua paket residensial sudah termasuk kamar ashram Anda di Tapovan, tiga kali makan Sattvic setiap hari, materi belajar, ekskursi suci Ganga Aarti, dan bantuan transfer bandara.",
       "the200HourCourseGives_efp7g": "Kursus 200 jam memberi Anda fondasi yang kuat dan keterampilan mengajar dasar. Kursus 300 jam menggali lebih dalam asana lanjutan, pranayama, meditasi, filosofi, sekuens, penyesuaian, dan topik-topik khusus. Kursus ini lebih berfokus pada pengalaman mengajar, penyempurnaan, dan transformasi pribadi.",
@@ -11434,7 +11434,7 @@
       "yesOurYogaBusinessLeadership_b4dt3": "Ya, modul Bisnis & Kepemimpinan Yoga kami membahas aspek ekonomi praktis dalam meluncurkan retret internasional yang menguntungkan, memasarkan lokakarya beberapa hari, membuat kursus digital, dan membangun komunitas siswa global yang loyal.",
       "yesResidential300HourStudents_eode7": "Ya, siswa residensial 300 Jam menerima dua terapi Ayurveda tradisional khas Kerala—termasuk pijat minyak Abhyanga seluruh tubuh dan sesi Shirodhara minyak hangat autentik yang dirancang untuk kejernihan pikiran yang mendalam dan peremajaan sistem saraf.",
       "yesRishikeshIsRecognizedAs_1bt38": "Ya, Rishikesh diakui sebagai salah satu kota ziarah paling aman di India. Ashram kami memiliki keamanan di dalam kampus 24/7 dan komunitas yang suportif untuk memastikan setiap praktisi internasional merasa benar-benar aman, dihormati, dan seperti di rumah sendiri.",
-      "yesThe100HourCourse_16zpl": "Ya, kursus 100 Jam dirancang khusus bagi yogi pemula, profesional yang sibuk, dan praktisi berdedikasi yang ingin merasakan kehidupan ashram yang autentik dan memperdalam latihan pribadi tanpa harus mengikuti jadwal penuh 28 hari. Tidak diperlukan sertifikasi sebelumnya atau kelenturan yang tinggi.",
+      "yesThe100HourCourse_bc8o2": "Ya, kursus 100 Jam dirancang khusus bagi yogi pemula, profesional yang sibuk, dan praktisi berdedikasi yang ingin merasakan kehidupan ashram yang autentik dan memperdalam latihan pribadi tanpa harus mengikuti jadwal penuh 22 hari. Tidak diperlukan sertifikasi sebelumnya atau kelenturan yang tinggi.",
       "yesThe100HourCourse_wkl6m": "Ya! Kursus 100 Jam mencakup seluruh paruh pertama silabus 200 Jam kami yang terdaftar di Yoga Alliance. Anda dapat kembali dalam waktu 24 bulan untuk menyelesaikan 100 jam kedua di kampus Varkala, Rishikesh, atau Bali kami untuk menerima sertifikat Yoga Alliance RYT 200 penuh tanpa mengulang modul dasar.",
       "yesThe100HourCurriculum_3daht": "Ya! Kurikulum 100 Jam mencakup seluruh paruh pertama (Bagian 1) dari silabus 200 Jam penuh kami. Anda dapat menyelesaikan 100 jam kedua dalam 12 hingga 24 bulan di ashram Rishikesh atau Bali kami untuk menerima sertifikasi Yoga Alliance RYT 200 penuh tanpa mengulang modul apa pun.",
       "yesThe100HourYttc_1soj3": "Ya, YTTC 100 jam cocok untuk pemula yang sudah berlatih secara rutin dan untuk siswa tingkat menengah. Anda tidak perlu sangat lentur atau mahir; Anda hanya membutuhkan pikiran terbuka, tubuh yang mau berlatih, dan kesiapan untuk belajar.",

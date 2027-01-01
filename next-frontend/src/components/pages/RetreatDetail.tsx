@@ -1310,7 +1310,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
 
                       <div className="p-5 rounded-2xl bg-card border-2 border-primary shadow-md flex flex-col justify-between">
                         <div>
-                          <span className="text-xs font-bold text-primary">{isEn ? "28 Days" : cl.days28}</span>
+                          <span className="text-xs font-bold text-primary">{retreat.locationKey === 'bali' ? (isEn ? "24 Days" : cl.days24) : (isEn ? "22 Days" : cl.days22)}</span>
                           <h4 className="font-heading font-bold text-base text-foreground mt-1 mb-2">{d200}</h4>
                           <p className="text-xs text-muted-foreground mb-4">{isEn ? "Our flagship Yoga Alliance registered teacher training." : cl.desc200}</p>
                         </div>

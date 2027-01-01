@@ -50,6 +50,7 @@ export interface RetreatUIData {
   gallery: Array<{ title: string; desc: string }>;
   crossLinks: {
     days12: string;
+    days22: string;
     days24: string;
     days28: string;
     mostPopular: string;
@@ -262,6 +263,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "12 Days",
+      "days22": "22 Days",
       "days24": "24 Days",
       "days28": "28 Days",
       "mostPopular": "Most Popular",
@@ -508,6 +510,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "12 Hari",
+      "days22": "22 Hari",
       "days24": "24 Hari",
       "days28": "28 Hari",
       "mostPopular": "Paling Populer",
@@ -754,6 +757,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "12 Tage",
+      "days22": "22 Tage",
       "days24": "24 Tage",
       "days28": "28 Tage",
       "mostPopular": "Sehr Beliebt",
@@ -1007,6 +1011,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "12 Dagen Opleiding",
+      "days22": "22 Dagen Opleiding",
       "days24": "24 Dagen Opleiding",
       "days28": "28 Dagen Opleiding",
       "mostPopular": "Meest Populair",
@@ -1265,6 +1270,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "Formation 12 Jours",
+      "days22": "Formation 22 Jours",
       "days24": "Formation 24 Jours",
       "days28": "Formation 28 Jours",
       "mostPopular": "Le Plus Populaire",
@@ -1523,6 +1529,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "Curso de 12 Días",
+      "days22": "Curso de 22 Días",
       "days24": "Curso de 24 Días",
       "days28": "Curso de 28 Días",
       "mostPopular": "Más Popular",
@@ -1781,6 +1788,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "Corso di 12 Giorni",
+      "days22": "Corso di 22 Giorni",
       "days24": "Corso di 24 Giorni",
       "days28": "Corso di 28 Giorni",
       "mostPopular": "Il Più Richiesto",
@@ -2039,6 +2047,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "Курс 12 Дней",
+      "days22": "Курс 22 Дня",
       "days24": "Курс 24 Дня",
       "days28": "Курс 28 Дней",
       "mostPopular": "Популярный Выбор",
@@ -2297,6 +2306,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "12日間トレーニング",
+      "days22": "22日間トレーニング",
       "days24": "24日間トレーニング",
       "days28": "28日間トレーニング",
       "mostPopular": "一番人気",
@@ -2555,6 +2565,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "12일 과정",
+      "days22": "22일 과정",
       "days24": "24일 과정",
       "days28": "28일 과정",
       "mostPopular": "인기 코스",
@@ -2813,6 +2824,7 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     ],
     "crossLinks": {
       "days12": "12天认证培训",
+      "days22": "22天认证培训",
       "days24": "24天认证培训",
       "days28": "28天认证培训",
       "mostPopular": "最受欢迎",

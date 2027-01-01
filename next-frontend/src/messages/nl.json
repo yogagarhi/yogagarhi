@@ -3047,7 +3047,7 @@
       },
       {
         "question": "Is de 100-uurs cursus geschikt voor beginners?",
-        "answer": "Ja, de 100 uur opleiding is speciaal ontworpen voor beginnende yogi's, drukbezette professionals en toegewijde beoefenaars die het authentieke ashramleven willen ervaren en hun persoonlijke beoefening willen verdiepen zonder zich vast te leggen op het volledige programma van 28 dagen. Eerdere certificeringen of grote flexibiliteit zijn niet vereist."
+        "answer": "Ja, de 100 uur opleiding is speciaal ontworpen voor beginnende yogi's, drukbezette professionals en toegewijde beoefenaars die het authentieke ashramleven willen ervaren en hun persoonlijke beoefening willen verdiepen zonder zich vast te leggen op het volledige programma van 22 dagen. Eerdere certificeringen of grote flexibiliteit zijn niet vereist."
       },
       {
         "question": "Kan ik mijn 100 uur opleiding later omzetten naar een 200 uur RYT?",
@@ -7877,8 +7877,8 @@
       "levelVal": "Beginners tot Gevorderden",
       "certification": "Certificering",
       "certificationVal": "Yoga Alliance Certificaat",
-      "startingFrom": "$1,149 USD",
-      "startingFromVal": "$999 USD",
+      "startingFrom": "$599 USD",
+      "startingFromVal": "$599 USD",
       "save": "Bespaar",
       "earlyBirdDiscount": "Bespaar $200 met vroegboekkorting"
     },
@@ -7915,8 +7915,8 @@
       "p4Desc": "Sluit je in de toekomst kosteloos aan bij YogaGarhi-opleidingen om je kennis op te frissen of te assisteren.",
       "pkgBadge": "Verblijfspakketten (24 dagen / 23 nachten) & optie alleen lesgeld",
       "saveEarlyBird": "Bespaar $300 met vroegboekkorting",
-      "tuitionFrom": "Alleen lesgeld vanaf $999 USD | Met verblijf vanaf $1,750 USD",
-      "breakdown": "Alleen lesgeld: $999 • Drie personen: $1,750 • Twee personen: $1,899 • Privékamer: $2,499",
+      "tuitionFrom": "Alleen lesgeld vanaf $599 USD | Met verblijf vanaf $799 USD",
+      "breakdown": "Alleen lesgeld: $599 • Drie personen: $799 • Twee personen: $999 • Privékamer: $1,199",
       "checkAvailability": "Beschikbaarheid controleren",
       "bookFreeCall": "Gratis video-adviesgesprek plannen"
     },
@@ -8018,9 +8018,9 @@
       "save300": "Bespaar $300 USD",
       "earlyBirdPrice": "Vroegboekprijs",
       "tuitionFees": "Tarieven & Kamers (100 Uur Varkala)",
-      "tripleSharing": "Driepersoonskamer ($1.149)",
-      "doubleSharing": "Tweepersoonskamer ($1.349)",
-      "privateRoom": "Privékamer ($1.649)",
+      "tripleSharing": "Driepersoonskamer ($799)",
+      "doubleSharing": "Tweepersoonskamer ($999)",
+      "privateRoom": "Privékamer ($1.199)",
       "choosePackage": "Kies je pakket",
       "reserveSpot": "Reserveer je plek",
       "saveUSD": "Bespaar $300 USD",
@@ -8058,7 +8058,7 @@
       },
       {
         "question": "Hoe lang duurt de 100 uur opleiding?",
-        "answer": "De 100 uur opleiding duurt 12 dagen en 11 nachten en begint op de 1e van elke maand. Het programma biedt een intensieve, transformerende ervaring met traditionele Hatha, Ashtanga, pranayama, meditatie, filosofie en basisanatomie."
+        "answer": "De 100 uur opleiding duurt 12 dagen en 11 nachten en begint op 1 juli 2027. Het programma biedt een intensieve, transformerende ervaring met traditionele Hatha, Ashtanga, pranayama, meditatie, filosofie en basisanatomie."
       },
       {
         "question": "Is Varkala safe for solo travelers?",
@@ -8288,8 +8288,8 @@
     "timeline": {
       "prepTitle": "Voorbereiding begint bij inschrijving",
       "prepDesc": "Begin je reis met voorbereidende lesstof en persoonlijke begeleiding.",
-      "datesTitle": "Opleiding: 1e t/m 24e van elke maand",
-      "datesDesc": "Intensief 24-daags programma iedere maand op Bali.",
+      "datesTitle": "Opleiding: 1 t/m 12 juli 2027",
+      "datesDesc": "Intensief 12-daags programma in Varkala, 1 t/m 12 juli 2027.",
       "supportTitle": "Levenslange YogaGarhi-gemeenschap",
       "supportDesc": "Voor altijd verbonden met onze wereldwijde yogafamilie."
     },
@@ -8634,8 +8634,8 @@
       "p4Desc": "Sluit je in de toekomst kosteloos aan bij YogaGarhi-opleidingen om je kennis op te frissen of te assisteren.",
       "pkgBadge": "Verblijfspakketten (24 dagen / 23 nachten) & optie alleen lesgeld",
       "saveEarlyBird": "Bespaar $300 met vroegboekkorting",
-      "tuitionFrom": "Alleen lesgeld vanaf $999 USD | Met verblijf vanaf $1,750 USD",
-      "breakdown": "Alleen lesgeld: $999 • Drie personen: $1,750 • Twee personen: $1,899 • Privékamer: $2,499",
+      "tuitionFrom": "Alleen lesgeld vanaf $999 USD | Met verblijf vanaf $1,299 USD",
+      "breakdown": "Alleen lesgeld: $999 • Drie personen: $1,299 • Twee personen: $1,499 • Privékamer: $1,799",
       "checkAvailability": "Beschikbaarheid controleren",
       "bookFreeCall": "Gratis video-adviesgesprek plannen"
     },
@@ -8783,9 +8783,9 @@
       "save300": "Bespaar $300 USD",
       "earlyBirdPrice": "Vroegboekprijs",
       "tuitionFees": "Tarieven & Kamers (200 Uur Varkala)",
-      "tripleSharing": "Driepersoonskamer ($1.750)",
-      "doubleSharing": "Tweepersoonskamer ($1.899)",
-      "privateRoom": "Privékamer ($2.499)",
+      "tripleSharing": "Driepersoonskamer ($1.299)",
+      "doubleSharing": "Tweepersoonskamer ($1.499)",
+      "privateRoom": "Privékamer ($1.799)",
       "choosePackage": "Kies je pakket",
       "reserveSpot": "Reserveer je plek",
       "saveUSD": "Bespaar $300 USD",
@@ -9070,8 +9070,8 @@
     "timeline": {
       "prepTitle": "Voorbereiding begint bij inschrijving",
       "prepDesc": "Begin je reis met voorbereidende lesstof en persoonlijke begeleiding.",
-      "datesTitle": "Opleiding: 1e t/m 24e van elke maand",
-      "datesDesc": "Intensief 24-daags programma iedere maand op Bali.",
+      "datesTitle": "Opleiding: 1 t/m 24 juli 2027",
+      "datesDesc": "Intensief 24-daags programma in Varkala, 1 t/m 24 juli 2027.",
       "supportTitle": "Levenslange YogaGarhi-gemeenschap",
       "supportDesc": "Voor altijd verbonden met onze wereldwijde yogafamilie."
     },
@@ -9366,7 +9366,7 @@
     "metaTitle": "300-Uurs Yoga Docentenopleiding in Varkala | RYT 500 India",
     "metaDesc": "Verdiep uw lesgeven met de Yoga Alliance geregistreerde 300-uurs yoga docentenopleiding in Varkala Cliff, Kerala. 28-daagse residentiële intensieve training aan de Arabische Zee met Ayurveda.",
     "heroTitle": "300-Uurs Yoga Docentenopleiding in Varkala, India",
-    "heroSub": "28-daagse residentiële 300-uurs opleiding in Varkala Cliff, Kerala. Weg naar RYT 500 vanaf $1.499 USD.",
+    "heroSub": "28-daagse residentiële 300-uurs opleiding in Varkala Cliff, Kerala. Weg naar RYT 500 vanaf $1.099 USD.",
     "quickInfo": {
       "course": "Opleiding",
       "courseVal": "300-Uurs Gevorderde YTTC Varkala",
@@ -9378,8 +9378,8 @@
       "levelVal": "Gevorderd (Vereiste: 200-uurs YTT)",
       "certification": "Certificering",
       "certificationVal": "RYT 500 Traject (200u + 300u)",
-      "startingFrom": "$999 USD",
-      "startingFromVal": "$999 USD",
+      "startingFrom": "$1,099 USD",
+      "startingFromVal": "$1,099 USD",
       "save": "Bespaar",
       "earlyBirdDiscount": "Bespaar $300 met vroegboekkorting"
     },
@@ -9416,8 +9416,8 @@
       "p4Desc": "Sluit je in de toekomst kosteloos aan bij YogaGarhi-opleidingen om je kennis op te frissen of te assisteren.",
       "pkgBadge": "Verblijfspakketten (24 dagen / 23 nachten) & optie alleen lesgeld",
       "saveEarlyBird": "Bespaar $300 met vroegboekkorting",
-      "tuitionFrom": "Alleen lesgeld vanaf $999 USD | Met verblijf vanaf $1,750 USD",
-      "breakdown": "Alleen lesgeld: $999 • Drie personen: $1,750 • Twee personen: $1,899 • Privékamer: $2,499",
+      "tuitionFrom": "Alleen lesgeld vanaf $1,099 USD | Met verblijf vanaf $1,399 USD",
+      "breakdown": "Alleen lesgeld: $1,099 • Drie personen: $1,399 • Twee personen: $1,699 • Privékamer: $1,999",
       "checkAvailability": "Beschikbaarheid controleren",
       "bookFreeCall": "Gratis video-adviesgesprek plannen"
     },
@@ -9553,7 +9553,7 @@
     "pricing": {
       "heading": "Kamers & Prijzen",
       "sub": "Volledig transparante all-in tarieven zonder verborgen kosten.",
-      "tuitionOnly": "Alleen cursus ($999)",
+      "tuitionOnly": "Alleen cursus ($1,099)",
       "tuitionOnlyDesc": "Lessen, alle maaltijden, lesmateriaal en certificaat. Verblijf buiten de ashram.",
       "triple": "Gedeelde driepersoonskamer",
       "tripleDesc": "Ruime kamer met airco gedeeld met twee medestudenten, eigen badkamer en balkon.",
@@ -9565,9 +9565,9 @@
       "save300": "Bespaar $300 USD",
       "earlyBirdPrice": "Vroegboekprijs",
       "tuitionFees": "Tarieven & Kamers (200 Uur Varkala)",
-      "tripleSharing": "Driepersoonskamer ($1.750)",
-      "doubleSharing": "Tweepersoonskamer ($1.899)",
-      "privateRoom": "Privékamer ($2.499)",
+      "tripleSharing": "Driepersoonskamer ($1.399)",
+      "doubleSharing": "Tweepersoonskamer ($1.699)",
+      "privateRoom": "Privékamer ($1.999)",
       "choosePackage": "Kies je pakket",
       "reserveSpot": "Reserveer je plek",
       "saveUSD": "Bespaar $300 USD",
@@ -9861,8 +9861,8 @@
     "timeline": {
       "prepTitle": "Voorbereiding begint bij inschrijving",
       "prepDesc": "Begin je reis met voorbereidende lesstof en persoonlijke begeleiding.",
-      "datesTitle": "Opleiding: 1e t/m 24e van elke maand",
-      "datesDesc": "Intensief 24-daags programma iedere maand op Bali.",
+      "datesTitle": "Opleiding: 1 t/m 28 juli 2027",
+      "datesDesc": "Intensief 28-daags programma in Varkala, 1 t/m 28 juli 2027.",
       "supportTitle": "Levenslange YogaGarhi-gemeenschap",
       "supportDesc": "Voor altijd verbonden met onze wereldwijde yogafamilie."
     },
@@ -11163,7 +11163,7 @@
       "the100HourCourse12_y9q2f": "De 100 uur opleiding (12 dagen) is een inleidende onderdompeling voor beginners of yogi's met weinig tijd die persoonlijke verdieping zoeken zonder direct een lescertificaat. De 200 uur opleiding (24 dagen) is de internationale basisstandaard waarmee je wereldwijd les mag geven als RYT 200. De 300 uur opleiding (28 dagen) is een gevorderde meesteropleiding voor afgestudeerden van een 200 uur opleiding die streven naar de prestigieuze RYT 500-kwalificatie.",
       "the100HourCourseGives_14glw": "De 100 uur opleiding geeft je een sterke basis en eenvoudige lesvaardigheden, maar is op zichzelf geen volledige lesbevoegdheid. Veel studenten gebruiken haar als eerste stap en volgen later nog eens 100 uur (of een volledige 200 uur YTTC) om volledig gecertificeerd docent te worden.",
       "the100HourCourseRuns_1budo": "De 100 uur opleiding duurt 12 dagen en 11 nachten en begint op de 1e van elke maand. Het programma biedt een intensieve, transformerende ervaring met traditionele Hatha, Ashtanga, pranayama, meditatie, filosofie en basisanatomie.",
-      "the100HourTrainingRuns_alz68": "De 100 uur opleiding duurt 12 dagen en 11 nachten en begint op de 1e van elke maand. Het programma biedt een intensieve, verjongende dagelijkse routine met klassieke Hatha, de basis van Ashtanga, pranayama, meditatie, toegepaste anatomie en Kerala-Ayurveda.",
+      "the100HourTrainingRuns_cd5dz": "De 100 uur opleiding duurt 12 dagen en 11 nachten en begint op 1 juli 2027. Het programma biedt een intensieve, verjongende dagelijkse routine met klassieke Hatha, de basis van Ashtanga, pranayama, meditatie, toegepaste anatomie en Kerala-Ayurveda.",
       "the100HourYogaTeacher_1cxr6": "De 100 Uur Yogadocentenopleiding in Varkala begint vanaf $599 voor alleen lesgeld, $799 voor een gedeelde vierpersoonskamer, $999 voor een tweepersoonskamer en $1,199 voor een privékamer met eigen badkamer. Alle residentiële pakketten omvatten 11 nachten verblijf, dagelijks drie sattvische maaltijden uit Kerala, studiemateriaal, een traditionele Ayurvedische Abhyanga-massage, bezoeken aan heilige tempels en ondersteuning bij luchthaventransfers vanaf Trivandrum (TRV).",
       "the100HourYogaTeacher_1ssxm": "De 100 Uur Yogadocentenopleiding in Rishikesh kost €900. Alle residentiële pakketten omvatten je ashramkamer in Tapovan, dagelijks drie sattvische maaltijden, studiemateriaal, excursies naar de heilige Ganga Aarti en ondersteuning bij luchthaventransfers.",
       "the200HourCourseGives_efp7g": "De 200 uur opleiding geeft je een sterke basis en eenvoudige lesvaardigheden. De 300 uur opleiding gaat dieper in op gevorderde asana's, pranayama, meditatie, filosofie, sequencing, correcties en gespecialiseerde onderwerpen. De nadruk ligt meer op leservaring, verfijning en persoonlijke transformatie.",
@@ -11314,7 +11314,7 @@
       "yesOurYogaBusinessLeadership_b4dt3": "Ja, onze module Yoga als onderneming & leiderschap behandelt de praktische economie van het opzetten van winstgevende internationale retraites, het promoten van meerdaagse workshops, het ontwikkelen van digitale cursussen en het opbouwen van een trouwe wereldwijde studentengemeenschap.",
       "yesResidential300HourStudents_eode7": "Ja, residentiële studenten van de 300 uur opleiding ontvangen twee gespecialiseerde traditionele Ayurvedische therapieën uit Kerala — waaronder een full-body Abhyanga-oliemassage en een authentieke Shirodhara-sessie met warme olie voor diepe mentale helderheid en verjonging van het zenuwstelsel.",
       "yesRishikeshIsRecognizedAs_1bt38": "Ja, Rishikesh staat bekend als een van de veiligste pelgrimssteden van India. Onze ashram heeft 24/7 beveiliging op de campus en een ondersteunende gemeenschap, zodat elke internationale beoefenaar zich volledig veilig, gerespecteerd en thuis voelt.",
-      "yesThe100HourCourse_16zpl": "Ja, de 100 uur opleiding is speciaal ontworpen voor beginnende yogi's, drukbezette professionals en toegewijde beoefenaars die het authentieke ashramleven willen ervaren en hun persoonlijke beoefening willen verdiepen zonder zich vast te leggen op het volledige programma van 28 dagen. Eerdere certificeringen of grote flexibiliteit zijn niet vereist.",
+      "yesThe100HourCourse_bc8o2": "Ja, de 100 uur opleiding is speciaal ontworpen voor beginnende yogi's, drukbezette professionals en toegewijde beoefenaars die het authentieke ashramleven willen ervaren en hun persoonlijke beoefening willen verdiepen zonder zich vast te leggen op het volledige programma van 22 dagen. Eerdere certificeringen of grote flexibiliteit zijn niet vereist.",
       "yesThe100HourCourse_wkl6m": "Ja! De 100 uur opleiding omvat de volledige eerste helft van ons bij Yoga Alliance geregistreerde 200 uur lesprogramma. Je kunt binnen 24 maanden terugkeren om je tweede 100 uur te voltooien op onze campus in Varkala, Rishikesh of Bali en zo je volledige Yoga Alliance RYT 200-certificaat te behalen zonder basismodules te herhalen.",
       "yesThe100HourCurriculum_3daht": "Ja! Het 100 uur curriculum omvat de volledige eerste helft (deel 1) van ons volledige 200 uur lesprogramma. Je kunt je tweede 100 uur binnen 12 tot 24 maanden voltooien in onze ashram in Rishikesh of Bali en zo je volledige Yoga Alliance RYT 200-certificering behalen zonder modules te herhalen.",
       "yesThe100HourYttc_1soj3": "Ja, de 100 uur YTTC is geschikt voor beginners met enige regelmatige beoefening en voor studenten op gemiddeld niveau. Je hoeft niet heel flexibel of gevorderd te zijn; je hebt alleen een open geest, een bereidwillig lichaam en de bereidheid om te leren nodig.",

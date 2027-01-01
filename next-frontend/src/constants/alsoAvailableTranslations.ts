@@ -39,7 +39,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "200 Hour Yoga Teacher Training in Rishikesh",
-        "duration": "28 Days (27 Nights)",
+        "duration": "22 Days (21 Nights)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Flagship 200-hour Yoga Alliance training in the Yoga Capital of the World. Pre-YTTC online prep & lifetime re-attendance."
@@ -73,7 +73,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "200-Stunden Yogalehrerausbildung in Rishikesh",
-        "duration": "28 Tage (27 Nächte)",
+        "duration": "22 Tage (21 Nächte)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Unsere renommierte 200-Stunden-Ausbildung in der Yoga-Hauptstadt der Welt. Inklusive Online-Vorbereitung & lebenslanger Wiederholung."
@@ -107,7 +107,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "Formation de Professeur de Yoga 200 Heures à Rishikesh",
-        "duration": "28 Jours (27 Nuits)",
+        "duration": "22 Jours (21 Nuits)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Formation phare certifiée dans la capitale mondiale du yoga. Préparation en ligne et répétition gratuite à vie."
@@ -141,7 +141,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "Formación de Profesores de Yoga 200 Horas en Rishikesh",
-        "duration": "28 Días (27 Noches)",
+        "duration": "22 Días (21 Noches)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Programa estrella de 200 horas en la capital mundial del yoga. Preparación previa online y repetición gratuita de por vida."
@@ -175,7 +175,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "200時間ヨガ指導者養成コース（リシケシ）",
-        "duration": "28日間（27泊）",
+        "duration": "22日間（21泊）",
         "price": "$999",
         "certification": "全米ヨガアライアンス RYT 200",
         "description": "世界のヨガの聖地で取得する本格的な200時間認定コース。渡航前オンライン講座＆生涯無料再受講特典付き。"
@@ -209,7 +209,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "리시케시 200시간 요가 지도자 과정",
-        "duration": "28일 (27박)",
+        "duration": "22일 (21박)",
         "price": "$999",
         "certification": "요가 얼라이언스 RYT 200",
         "description": "세계 요가의 수도에서 진행되는 대표 200시간 공인 과정. 사전 온라인 교육 및 평생 무료 재수강 제공."
@@ -243,7 +243,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "瑞诗凯诗200小时瑜伽导师培训",
-        "duration": "28天（27晚）",
+        "duration": "22天（21晚）",
         "price": "$999",
         "certification": "全美瑜伽联盟 RYT 200",
         "description": "世界瑜伽之都的旗舰200小时认证课程。赠送行前线上预备课及终身免费重修资格。"
@@ -277,7 +277,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "200-часовой курс инструкторов йоги в Ришикеше",
-        "duration": "28 дней (27 ночей)",
+        "duration": "22 дня (21 ночь)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Флагманский сертифицированный курс в столице йоги. Онлайн-подготовка и бесплатное повторное посещение на всю жизнь."
@@ -311,7 +311,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "Corso Insegnanti Yoga 200 Ore a Rishikesh",
-        "duration": "28 Giorni (27 Notti)",
+        "duration": "22 Giorni (21 Notti)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Corso principale certificato nella capitale mondiale dello yoga. Preparazione a distanza e frequenza gratuita a vita."
@@ -345,7 +345,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "200-Uurs Yogadocentenopleiding in Rishikesh",
-        "duration": "28 Dagen (27 Nachten)",
+        "duration": "22 Dagen (21 Nachten)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Toonaangevende 200-uurs Yoga Alliance opleiding in de Yoga Hoofdstad van de Wereld. Inclusief online voorbereiding en levenslang gratis herkansen."
@@ -379,7 +379,7 @@ export const ALSO_AVAILABLE_RISHIKESH: Record<string, SisterCampusData> = {
       {
         "id": "200-rishikesh",
         "title": "Pelatihan Guru Yoga 200 Jam di Rishikesh",
-        "duration": "28 Hari (27 Malam)",
+        "duration": "22 Hari (21 Malam)",
         "price": "$999",
         "certification": "Yoga Alliance RYT 200",
         "description": "Pelatihan unggulan 200 jam di Ibu Kota Yoga Dunia. Dilengkapi persiapan online dan gratis mengulang seumur hidup."

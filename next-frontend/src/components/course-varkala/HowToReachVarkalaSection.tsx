@@ -251,7 +251,7 @@ export default function HowToReachVarkalaSection({ locale }: HowToReachVarkalaSe
                 </p>
                 <p className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                  <span><strong>{tx("course", ui.visaB4Title || "Check-in Timing:")}</strong> {tx("course", ui.visaB4Text || "Official check-in begins at 12:00 PM on the 1st of every month, followed by an evening welcome circle and coastal sunset meditation.")}</span>
+                  <span><strong>{tx("course", ui.visaB4Title || "Check-in Timing:")}</strong> {tx("course", ui.visaB4Text || "Official check-in begins at 12:00 PM on 1 July 2027, followed by an evening welcome circle and coastal sunset meditation.")}</span>
                 </p>
               </div>
             </div>
