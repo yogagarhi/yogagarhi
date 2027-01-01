@@ -161,7 +161,7 @@ export default function BenefitsYttcBaliContent() {
       <table>
        <thead><tr><th>Detail</th><th>What you get</th></tr></thead>
        <tbody>
-        <tr><td>Duration</td><td>24 days (23 nights), from the 1st to the 24th of every month</td></tr>
+        <tr><td>Duration</td><td>24 days (23 nights), from the 1st to the 24th of every month from May 2027</td></tr>
         <tr><td>Group size</td><td>8 to 10 students per batch</td></tr>
         <tr><td>Level</td><td>{course.level}</td></tr>
         <tr><td>Styles</td><td>Hatha, Vinyasa, Ashtanga primary series and Iyengar alignment, plus Yin, sound healing and Ayurveda sessions</td></tr>
@@ -201,7 +201,7 @@ export default function BenefitsYttcBaliContent() {
       <p>After completing a 200 hour course with a Yoga Alliance registered school, you receive a certificate and are eligible to register with Yoga Alliance as an RYT 200, the standard entry-level credential for teaching yoga.</p>
 
       <h3>How long is yoga teacher training in Bali?</h3>
-      <p>Most 200 hour trainings in Bali run for three to four weeks. Ours lasts 24 days (23 nights) and starts on the 1st of every month.</p>
+      <p>Most 200 hour trainings in Bali run for three to four weeks. Ours lasts 24 days (23 nights) and starts on the 1st of every month from May 2027.</p>
 
       <h3>How much does yoga teacher training in Bali cost?</h3>
       <p>It varies by school and room type. At YogaGarhi the early-bird price is {tuitionFrom} for tuition only, and residential packages with accommodation and meals start from {tripleFrom}. Flights, visa and insurance are extra.</p>
@@ -210,7 +210,7 @@ export default function BenefitsYttcBaliContent() {
       <p>No. Many students join only to deepen their own practice and understanding of yoga. The teaching skills are there if you decide to use them later.</p>
 
       <h3>When is the best time for yoga teacher training in Bali?</h3>
-      <p>Bali is warm all year. The drier months, roughly April to October, are the most popular, while November to March is greener and wetter. Our 200 hour course runs every month, so you can choose the dates that suit you.</p>
+      <p>Bali is warm all year. The drier months, roughly April to October, are the most popular, while November to March is greener and wetter. Our 200 hour course runs every month from May 2027, so you can choose the dates that suit you.</p>
 
       <h3>Should I train in Bali or India?</h3>
       <p>Both are good choices. Bali offers a tropical, nature-focused setting near Ubud, while India, for example <Link href="/200-hour-yoga-teacher-training-in-rishikesh">Rishikesh</Link>, offers yoga&apos;s traditional roots, usually at a lower price. We run trainings in both.</p>

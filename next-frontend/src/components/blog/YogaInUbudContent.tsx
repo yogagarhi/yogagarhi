@@ -187,7 +187,7 @@ export default function YogaInUbudContent() {
       </p>
       <p>At YogaGarhi, a Yoga Alliance registered school (RYS 200 and RYS 300), we keep batches small, at 8 to 10 students:</p>
       <ul>
-        <li><Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>: 24 days, from the 1st to the 24th of every month, tuition from $999 and residential packages from $1,750</li>
+        <li><Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>: 24 days, from the 1st to the 24th of every month from May 2027, tuition from $999 and residential packages from $1,750</li>
         <li><Link href="/300-hour-yoga-teacher-training-in-bali">300 hour yoga teacher training in Bali</Link>: 28 days of advanced study, from $2,499</li>
         <li><Link href="/100-hour-yoga-teacher-training-in-bali">100 hour yoga teacher training in Bali</Link>: a shorter course if you cannot take a full month</li>
       </ul>

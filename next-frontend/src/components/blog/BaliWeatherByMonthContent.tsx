@@ -296,7 +296,7 @@ export default function BaliWeatherByMonthContent() {
       <p>
         The truth is that there is no bad month to train. Our{" "}
         <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour Bali teacher training</Link>{" "}
-        runs from the 1st to the 24th of every month (24 days, 23 nights) in a small group of 8 to 10 students, so you can choose the month that fits your calendar and your preference for weather. Tuition starts from $999, and residential packages start from $1,750.
+        runs from the 1st to the 24th of every month from May 2027 (24 days, 23 nights) in a small group of 8 to 10 students, so you can choose the month that fits your calendar and your preference for weather. Tuition starts from $999, and residential packages start from $1,750.
       </p>
       <p>A March batch includes Nyepi, which many students say is one of the most powerful days of their training. A July or August batch gives you the sunniest days for excursions such as rice field treks and waterfalls.</p>
       <p>
@@ -376,7 +376,7 @@ export default function BaliWeatherByMonthContent() {
       <p>Nyepi falls in early March 2027; published sources list 8 or 9 March. Confirm the exact date close to your trip, because the whole island, including the airport, closes for 24 hours.</p>
 
       <h3>What is the best time for yoga teacher training in Bali?</h3>
-      <p>April to June and September are comfortable and less crowded, while July and August are driest but busiest. Training is possible all year; at Yogagarhi our 200 hour course starts on the 1st of every month.</p>
+      <p>April to June and September are comfortable and less crowded, while July and August are driest but busiest. Training is possible all year; at Yogagarhi our 200 hour course starts on the 1st of every month from May 2027.</p>
 
       <h3>When is the best time for a yoga retreat in Bali?</h3>
       <p>Any month works. The dry season (about May to September) is best if you want excursions as well, while the wet season is quieter and greener. Yogagarhi runs <Link href="/retreat/bali/3-days">3</Link>, <Link href="/retreat/bali/7-days">7</Link> and <Link href="/retreat/bali/14-days">14-day Bali retreats</Link> all year.</p>

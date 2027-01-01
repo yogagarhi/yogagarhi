@@ -265,7 +265,7 @@ export default function BaliYogaRetreatCostContent() {
       <h2>Thinking beyond a retreat?</h2>
       <p>
         Some guests come for a week and leave wanting to go deeper. If that is you, a teacher training is the next step, even if you never plan to teach. Our{" "}
-        <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link> runs every month, and the{" "}
+        <Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link> runs every month from May 2027, and the{" "}
         <Link href="/100-hour-yoga-teacher-training-in-bali">100 hour course</Link> takes about two weeks. For a full price breakdown, see our{" "}
         <Link href="/blogs/yoga-teacher-training-cost-bali">Bali yoga teacher training cost guide</Link>.
       </p>

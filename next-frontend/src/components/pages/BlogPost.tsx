@@ -1067,7 +1067,7 @@ const blogPosts = [
         "name": "What is the best time for yoga teacher training in Bali?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "April to June and September are comfortable and less crowded, while July and August are driest but busiest. Training is possible all year; at Yogagarhi our 200 hour course starts on the 1st of every month."
+          "text": "April to June and September are comfortable and less crowded, while July and August are driest but busiest. Training is possible all year; at Yogagarhi our 200 hour course starts on the 1st of every month from May 2027."
         }
       },
       {
@@ -2241,7 +2241,7 @@ Both are excellent. Bali offers a tropical, nature-focused setting. India (for e
         "name": "How long is yoga teacher training in Bali?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Most 200 hour trainings in Bali run for three to four weeks. Ours lasts 24 days (23 nights) and starts on the 1st of every month."
+          "text": "Most 200 hour trainings in Bali run for three to four weeks. Ours lasts 24 days (23 nights) and starts on the 1st of every month from May 2027."
         }
       },
       {
@@ -2265,7 +2265,7 @@ Both are excellent. Bali offers a tropical, nature-focused setting. India (for e
         "name": "When is the best time for yoga teacher training in Bali?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Bali is warm all year. The drier months, roughly April to October, are the most popular, while November to March is greener and wetter. Our 200 hour course runs every month, so you can choose the dates that suit you."
+          "text": "Bali is warm all year. The drier months, roughly April to October, are the most popular, while November to March is greener and wetter. Our 200 hour course runs every month from May 2027, so you can choose the dates that suit you."
         }
       },
       {

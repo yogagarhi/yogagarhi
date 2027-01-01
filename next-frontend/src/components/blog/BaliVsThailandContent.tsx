@@ -133,7 +133,7 @@ export default function BaliVsThailandContent() {
       <h2 id="yogagarhi">Training with YogaGarhi in Bali</h2>
       <p>Our ashram is in Gianyar, about 15 km from Ubud, surrounded by greenery and away from the busy town centre.</p>
       <ul>
-      <li><strong><Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>:</strong> 24 days, starting on the 1st of every month, in small groups of 8 to 10 students. Yoga Alliance registered school (RYS 200). Residential packages include your room, three vegetarian meals a day and airport pickup.</li>
+      <li><strong><Link href="/200-hour-yoga-teacher-training-in-bali">200 hour yoga teacher training in Bali</Link>:</strong> 24 days, starting on the 1st of every month from May 2027, in small groups of 8 to 10 students. Yoga Alliance registered school (RYS 200). Residential packages include your room, three vegetarian meals a day and airport pickup.</li>
       <li><strong>Shorter or deeper:</strong> try the <Link href="/100-hour-yoga-teacher-training-in-bali">100 hour course in Bali</Link> first, or continue with the <Link href="/300-hour-yoga-teacher-training-in-bali">300 hour advanced training</Link>.</li>
       <li><strong>Not ready for a training?</strong> Our <Link href="/retreat/bali">Bali yoga retreats</Link> run for 3, 7 or 14 days. The <Link href="/retreat/bali/7-days">7-day retreat</Link> is the most popular first step, and our <Link href="/blogs/meditation-retreat-bali">meditation retreat guide</Link> explains the quieter options.</li>
       </ul>
