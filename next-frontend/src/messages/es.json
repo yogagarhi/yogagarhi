@@ -80,9 +80,9 @@
     "contactUs": "Contáctanos",
     "heroSpecialOfferPrefix": "Reserva tu formación para las próximas fechas y obtén una sesión de fotos profesional, tour por templos sagrados, traslado desde el aeropuerto y actividades culturales –",
     "heroSpecialOfferHighlight": "todo incluido gratis.",
-    "courseSpecialOfferPrefix": "Reserva tu formación de mayo a diciembre de 2027 y obtén una sesión de fotos profesional, tour por templos sagrados, traslado desde el aeropuerto y actividades culturales –",
+    "courseSpecialOfferPrefix": "Reserva tu formación de mayo a diciembre de 2027 y obtén una sesión de fotos profesional, tour por templos sagrados, traslado desde el aeropuerto (paquetes con alojamiento) y actividades culturales –",
     "courseSpecialOfferHighlight": "todo incluido gratis.",
-    "specialOfferPrefix": "Reserva tu formación de mayo a diciembre de 2027 y obtén una sesión de fotos profesional, tour por templos sagrados, traslado desde el aeropuerto y actividades culturales –",
+    "specialOfferPrefix": "Reserva tu formación de mayo a diciembre de 2027 y obtén una sesión de fotos profesional, tour por templos sagrados, traslado desde el aeropuerto (paquetes con alojamiento) y actividades culturales –",
     "specialOfferHighlight": "todo incluido gratis."
   },
   "stickyContact": {
@@ -614,7 +614,7 @@
       "level": "Nivel",
       "levelVal": "Principiante a intermedio",
       "certification": "Certificación",
-      "certificationVal": "Yoga Alliance Registered School (RYS 200)",
+      "certificationVal": "Certificado de 200 horas (apto para RYT 200)",
       "startingFrom": "Desde",
       "startingFromVal": "$999 USD",
       "save": "Ahorra",
@@ -928,9 +928,9 @@
     },
     "pricing": {
       "heading": "Habitaciones y precios",
-      "sub": "Precios claros y todo incluido, sin sorpresas ni costes ocultos.",
+      "sub": "Precios claros para las cuatro opciones. Los paquetes con alojamiento incluyen tu habitación y tres comidas al día. La opción de solo matrícula cubre el curso, y tú organizas tu alojamiento y tus comidas.",
       "tuitionOnly": "Paquete solo formación",
-      "tuitionOnlyDesc": "Matrícula del curso, materiales de estudio oficiales y certificación de Yoga Alliance. El alojamiento y las comidas no están incluidos.",
+      "tuitionOnlyDesc": "Matrícula del curso, materiales de estudio oficiales y tu certificado de 200 horas. El alojamiento y las comidas no están incluidos.",
       "triple": "Habitación triple compartida",
       "tripleDesc": "Habitación amplia con aire acondicionado compartida con dos compañeros, baño privado y balcón.",
       "double": "Habitación doble compartida",
@@ -951,7 +951,7 @@
     },
     "accommodation": {
       "heading": "Alojamiento y tarifas",
-      "sub": "Tarifas transparentes, todo incluido sin gastos imprevistos.",
+      "sub": "Precios claros para las cuatro opciones. Los paquetes con alojamiento incluyen tu habitación y tres comidas al día. La opción de solo matrícula cubre el curso, y tú organizas tu alojamiento y tus comidas.",
       "tuitionOnly": "Paquete solo formación",
       "tuitionOnlyDesc": "Docencia, comidas completas, manuales y título. Alojamiento exterior.",
       "triple": "Habitación triple compartida",
@@ -984,6 +984,10 @@
       {
         "question": "¿Qué estilos de yoga se imparten en este TTC de 200 horas?",
         "answer": "Estudiarás yoga multi-style basado en la tradición genuina del Himalaya: Hatha Yoga clásico, Vinyasa Flow dinámico, serie Ashtanga Primary (según K. Pattabhi Jois) y alineación minuciosa inspirada en Iyengar."
+      },
+      {
+        "question": "¿El yin yoga forma parte del curso de 200 horas?",
+        "answer": "Sí, como clase adicional y como taller extra. La formación principal abarca Hatha, Vinyasa, Ashtanga y alineación basada en Iyengar, además de anatomía, filosofía, pranayama y práctica docente."
       },
       {
         "question": "¿Cuál es el horario típico de un día de formación?",
@@ -1040,7 +1044,7 @@
       "careerImpactTitle": "Impacto profesional:",
       "careerImpactDesc": "Al completar el curso de profesor de yoga de 200 horas, puedes empezar a dar clases en cualquier parte del mundo: en estudios, online, retiros o en tu propio proyecto independiente.",
       "card1Title": "Certificación global",
-      "card1Desc": "Yoga Alliance RYT-200 para comenzar tu carrera donde tú elijas.",
+      "card1Desc": "Empieza tu carrera como docente en tu país o en el extranjero.",
       "card2Title": "Dominio de la práctica",
       "card2Desc": "Instrucción experta en Hatha, Vinyasa, Ashtanga e Iyengar.",
       "card3Title": "Seguridad y anatomía",
@@ -1142,7 +1146,7 @@
       "Excursiones al aire libre y salidas de fin de semana",
       "Recogida en el aeropuerto a la llegada (aeropuerto más cercano)",
       "Equipo de asistencia en el campus las 24 horas",
-      "Certificación oficial al completar el curso",
+      "Certificado de finalización de 200 horas de YogaGarhi",
       "Masaje balinés tradicional",
       "Espectáculo de danza tradicional balinesa",
       "Caminata guiada entre arrozales",
@@ -1165,8 +1169,8 @@
         "description": "Aprende el yoga en su forma tradicional y probada. Nuestros profesores preservan la sabiduría de la tradición yóguica."
       },
       {
-        "title": "Certificado por Yoga Alliance",
-        "description": "Obtenga una certificación Yoga Alliance RYT 200 reconocida internacionalmente para enseñar en todo el mundo."
+        "title": "Certificado de 200 horas (apto para RYT 200)",
+        "description": "Tu certificado de 200 horas de YogaGarhi, que recibes al completar todas las horas lectivas y aprobar las evaluaciones prácticas."
       },
       {
         "title": "Entorno sereno en Bali",
@@ -10429,7 +10433,7 @@
       "beachYogaAndMeditationAt_1x4cz": "Yoga y meditación en la playa de Papanasam",
       "beginnersSeekers_1ddzy": "Principiantes y buscadores",
       "bestSeason_1com4": "Mejor temporada",
-      "bookYourMayToDecember_r6j5m": "Reserva tu YTT de mayo a diciembre de 2027 y obtén una sesión de fotos profesional, tour por templos sagrados, recogida en el aeropuerto y actividades culturales –",
+      "bookYourMayToDecember_1oxi7": "Reserva tu YTT de mayo a diciembre de 2027 y obtén una sesión de fotos profesional, tour por templos sagrados, recogida en el aeropuerto (paquetes con alojamiento) y actividades culturales –",
       "bookingOpen_b8772": "Reservas abiertas",
       "canIAttendFutureCourses_mplns": "¿Puedo asistir a futuros cursos con la política de reasistencia de por vida?",
       "canIConvertMy100_1gpfl": "¿Puedo convertir mi formación de 100 horas en un RYT de 200 horas más adelante?",

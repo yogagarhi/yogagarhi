@@ -95,6 +95,10 @@ export const COURSE_200_FAQS: FAQItem[] = [
     "answer": "You learn four styles of traditional Himalayan yoga. They are Classical Hatha, energetic Vinyasa Flow, the Ashtanga Primary Series, and Iyengar alignment with props."
   },
   {
+    "question": "Is yin yoga part of the 200-hour course?",
+    "answer": "Yes, as an additional class and a bonus workshop. The main training covers Hatha, Vinyasa, Ashtanga and Iyengar-based alignment, together with anatomy, philosophy, pranayama and teaching practice."
+  },
+  {
     "question": "What is the daily schedule during the training?",
     "answer": "A typical training day runs from 6:00 AM to 9:00 PM:\n• 6:00 AM – Wake Up & Morning Cleansing\n• 6:30 AM – Pranayama & Meditation\n• 7:30 AM – Hatha & Vinyasa\n• 9:00 AM – Breakfast\n• 10:00 AM – Yoga Philosophy\n• 12:00 PM – Lunch & Rest\n• 3:00 PM – Applied Anatomy & Bio Mechanics\n• 4:30 PM – Alignment, Adjustments & Teaching Methodology\n• 6:00 PM – Ashtanga & Iyengar with Yoga Therapy\n• 7:30 PM – Dinner\n• 9:00 PM – Self-Study / Lights Off"
   },

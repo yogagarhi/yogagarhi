@@ -69,9 +69,9 @@
     "contactUs": "Contact Us",
     "heroSpecialOfferPrefix": "Book your upcoming YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities -",
     "heroSpecialOfferHighlight": "all included for free.",
-    "courseSpecialOfferPrefix": "Book your May to December 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities –",
+    "courseSpecialOfferPrefix": "Book your May to December 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up (residential packages), and Cultural Activities –",
     "courseSpecialOfferHighlight": "all included for free.",
-    "specialOfferPrefix": "Book your May to December 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up, and Cultural Activities –",
+    "specialOfferPrefix": "Book your May to December 2027 YTT and get a Professional Photoshoot, Sacred Temple Tour, Airport Pick-up (residential packages), and Cultural Activities –",
     "specialOfferHighlight": "all included for free."
   },
   "stickyContact": {
@@ -584,7 +584,7 @@
       "level": "Level",
       "levelVal": "Beginner to Intermediate",
       "certification": "Certification",
-      "certificationVal": "Yoga Alliance Registered Yoga School (RYS 200)",
+      "certificationVal": "200-Hour Certificate (RYT 200 eligible)",
       "startingFrom": "Starting From",
       "startingFromVal": "$999 USD",
       "save": "Save",
@@ -617,7 +617,7 @@
       "p2Desc": "Get free online prep classes before you arrive in Bali. This helps you build strength and learn the basics early.",
       "p3Title": "1-Year Post-Graduation Mentorship",
       "p3Highlight": "Lifelong Community",
-      "p3Desc": "Graduate with a certificate of completion from a Yoga Alliance Registered Yoga School (RYS 200). You can then register with Yoga Alliance as RYT 200. You also get full career coaching for a whole year.",
+      "p3Desc": "Graduate with your 200-hour certificate, then get career coaching for a whole year.",
       "p4Title": "Lifetime Free Course Repeat",
       "p4Highlight": "Tuition-Free Return",
       "p4Desc": "Re-attend any future 200-hour training at zero tuition cost. When you return to refresh your practice, you only pay for your food and accommodation.",
@@ -759,9 +759,9 @@
     },
     "pricing": {
       "heading": "Accommodation & Pricing Packages",
-      "sub": "Transparent, all-inclusive pricing with zero hidden charges.",
+      "sub": "Clear prices for all four options. Residential packages include your room and three meals a day. Tuition-only covers the course, and you arrange your own room and meals.",
       "tuitionOnly": "Tuition Only Package",
-      "tuitionOnlyDesc": "Course tuition, official study materials, and YogaGarhi RYS 200 certification (eligible to register with Yoga Alliance as RYT 200). Accommodation and meals are not included.",
+      "tuitionOnlyDesc": "Course tuition, official study materials and your 200-hour certificate. Accommodation and meals are not included.",
       "triple": "Triple Sharing Room",
       "tripleDesc": "Spacious air-conditioned room shared with two fellow students, ensuite bathroom, private balcony.",
       "double": "Double Sharing Room",
@@ -801,6 +801,10 @@
       {
         "question": "What styles of yoga are taught in this 200-Hour TTC?",
         "answer": "You learn four styles of traditional Himalayan yoga. They are Classical Hatha, energetic Vinyasa Flow, the Ashtanga Primary Series, and Iyengar alignment with props."
+      },
+      {
+        "question": "Is yin yoga part of the 200-hour course?",
+        "answer": "Yes, as an additional class and a bonus workshop. The main training covers Hatha, Vinyasa, Ashtanga and Iyengar-based alignment, together with anatomy, philosophy, pranayama and teaching practice."
       },
       {
         "question": "What is the daily schedule during the training?",
@@ -1001,7 +1005,7 @@
     },
     "accommodation": {
       "heading": "Accommodation & Pricing Packages",
-      "sub": "Transparent, all-inclusive pricing with zero hidden charges.",
+      "sub": "Clear prices for all four options. Residential packages include your room and three meals a day. Tuition-only covers the course, and you arrange your own room and meals.",
       "tuitionOnly": "Tuition Only Package",
       "tuitionOnlyDesc": "Course tuition, all meals, study materials, and certification. Accommodation off-campus.",
       "triple": "Triple Sharing Room",
@@ -1027,7 +1031,7 @@
       "careerImpactTitle": "Career Impact:",
       "careerImpactDesc": "With your 200-Hour certification, you can teach yoga worldwide. Lead classes in yoga studios, offer private lessons, host retreats, or teach online.",
       "card1Title": "Global Certification",
-      "card1Desc": "Graduates are eligible to register with Yoga Alliance as RYT 200 to start your career anywhere.",
+      "card1Desc": "Start your teaching career at home or abroad.",
       "card2Title": "Master the Practice",
       "card2Desc": "Expert guidance in Hatha, Vinyasa, Ashtanga & Iyengar.",
       "card3Title": "Safety & Anatomy",
@@ -1129,7 +1133,7 @@
       "Outdoor excursions / weekend trips",
       "Airport pickup (nearest airport)",
       "24/7 campus support team",
-      "Certificate of Completion from YogaGarhi (RYS 200), eligible to register with Yoga Alliance as RYT 200",
+      "200-Hour Certificate of Completion from YogaGarhi",
       "Balinese massage",
       "Balinese dance show",
       "Rice field trek",
@@ -1153,7 +1157,7 @@
       },
       {
         "title": "200-Hour Certificate (RYT 200 Eligible)",
-        "description": "Receive a certificate from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 200), making graduates eligible to register with Yoga Alliance as RYT 200 to teach worldwide."
+        "description": "Your 200-hour certificate from YogaGarhi, awarded when you complete all contact hours and pass the practical assessments."
       },
       {
         "title": "Peaceful Bali Surroundings",

@@ -80,9 +80,9 @@
     "contactUs": "문의하기",
     "heroSpecialOfferPrefix": "다가오는 YTT 예약 시 전문가 사진 촬영, 성스러운 사원 투어, 공항 픽업, 전통 문화 체험이 –",
     "heroSpecialOfferHighlight": "모두 무료로 포함됩니다.",
-    "courseSpecialOfferPrefix": "2027년 5월~12월 YTT 예약 시 전문가 사진 촬영, 성스러운 사원 투어, 공항 픽업, 전통 문화 체험이 –",
+    "courseSpecialOfferPrefix": "2027년 5월~12월 YTT 예약 시 전문가 사진 촬영, 성스러운 사원 투어, 공항 픽업(숙박 포함 패키지), 전통 문화 체험이 –",
     "courseSpecialOfferHighlight": "모두 무료로 포함됩니다.",
-    "specialOfferPrefix": "2027년 5월~12월 YTT 예약 시 전문가 사진 촬영, 성스러운 사원 투어, 공항 픽업, 전통 문화 체험이 –",
+    "specialOfferPrefix": "2027년 5월~12월 YTT 예약 시 전문가 사진 촬영, 성스러운 사원 투어, 공항 픽업(숙박 포함 패키지), 전통 문화 체험이 –",
     "specialOfferHighlight": "모두 무료로 포함됩니다."
   },
   "stickyContact": {
@@ -614,7 +614,7 @@
       "level": "대상 레벨",
       "levelVal": "초급~중급",
       "certification": "취득 자격",
-      "certificationVal": "Yoga Alliance Registered School (RYS 200)",
+      "certificationVal": "200시간 수료증 (RYT 200 등록 가능)",
       "startingFrom": "수강료",
       "startingFromVal": "$999 USD부터",
       "save": "할인",
@@ -928,9 +928,9 @@
     },
     "pricing": {
       "heading": "객실 유형 및 수강료 안내",
-      "sub": "숨겨진 추가 비용이 없는 투명한 올인원 요금제입니다.",
+      "sub": "네 가지 옵션 모두 요금이 명확합니다. 숙박 포함 패키지에는 객실과 하루 세 끼 식사가 포함됩니다. 수업료 전용 옵션은 교육 과정만 포함하며, 숙소와 식사는 직접 준비하셔야 합니다.",
       "tuitionOnly": "수업만 등록 플랜",
-      "tuitionOnlyDesc": "수업료, 공식 학습 교재 및 Yoga Alliance 수료증 포함. 숙박 및 식사는 포함되지 않습니다.",
+      "tuitionOnlyDesc": "수업료, 공식 학습 교재 및 200시간 수료증 포함. 숙박 및 식사는 포함되지 않습니다.",
       "triple": "3인 1실 쉐어",
       "tripleDesc": "에어컨과 전용 욕실, 발코니가 구비된 넓고 쾌적한 3인 공유 객실.",
       "double": "2인 1실 쉐어",
@@ -951,7 +951,7 @@
     },
     "accommodation": {
       "heading": "숙박 옵션 및 비용",
-      "sub": "숨겨진 비용 없는 투명한 올인원 패키지 가격입니다.",
+      "sub": "네 가지 옵션 모두 요금이 명확합니다. 숙박 포함 패키지에는 객실과 하루 세 끼 식사가 포함됩니다. 수업료 전용 옵션은 교육 과정만 포함하며, 숙소와 식사는 직접 준비하셔야 합니다.",
       "tuitionOnly": "수업만 등록 플랜",
       "tuitionOnlyDesc": "모든 수업, 식사, 교재, 자격증 포함. 숙박 미포함.",
       "triple": "3인 1실 쉐어",
@@ -984,6 +984,10 @@
       {
         "question": "이 200시간 과정에서는 어떤 요가 스타일을 배우게 되나요?",
         "answer": "고전 Hatha, 역동적인 Vinyasa Flow, Ashtanga 프라이머리 시리즈, 그리고 Iyengar의 정밀한 정렬 기법 등 정통 히말라야 전통에 뿌리를 둔 멀티스타일 요가를 종합적으로 배웁니다."
+      },
+      {
+        "question": "200시간 과정에 인요가가 포함되나요?",
+        "answer": "네, 추가 수업과 보너스 워크숍으로 포함됩니다. 주요 교육 과정에서는 Hatha, Vinyasa, Ashtanga, Iyengar 기반 정렬과 함께 해부학, 철학, 프라나야마, 지도 실습을 배웁니다."
       },
       {
         "question": "훈련 기간 동안의 하루 일과는 어떻게 되나요?",
@@ -1040,7 +1044,7 @@
       "careerImpactTitle": "커리어 영향력:",
       "careerImpactDesc": "200시간 요가 지도자 과정을 마치면 전 세계 스튜디오, 온라인 라이브 클래스, 요가 리트리트, 또는 나만의 독립 수업 등 전 세계 어디서나 수업을 시작할 수 있습니다.",
       "card1Title": "국제 공인 자격",
-      "card1Desc": "전 세계 어디서든 활동할 수 있는 Yoga Alliance RYT-200.",
+      "card1Desc": "국내에서든 해외에서든 요가 지도자로서 커리어를 시작하세요.",
       "card2Title": "수련의 완벽한 숙달",
       "card2Desc": "하타, 빈야사, 아쉬탕가, 아헹가 요가의 전문적 지도.",
       "card3Title": "안전과 기능해부학",
@@ -1142,7 +1146,7 @@
       "야외 자연 탐방 및 주말 문화 투어",
       "도착 당일 공항 픽업 (덴파사르 공항)",
       "캠퍼스 24시간 상주 지원팀 운영",
-      "과정 완료 시 공인 수료증 수여",
+      "YogaGarhi 200시간 과정 수료증",
       "발리 전통 힐링 마사지 1회 제공",
       "발리 전통 무용 공연 관람",
       "우붓 계단식 논길 트레킹",
@@ -1165,8 +1169,8 @@
         "description": "전통적이고 검증된 정통 요가를 배웁니다. 스승들은 요가 전승의 오랜 지혜를 고스란히 전합니다."
       },
       {
-        "title": "Yoga Alliance 국제 공인 인증",
-        "description": "전 세계에서 요가를 가르칠 수 있는 국제 공인 Yoga Alliance RYT 200 자격증을 취득하세요."
+        "title": "200시간 수료증 (RYT 200 등록 가능)",
+        "description": "모든 교육 시간을 이수하고 실기 평가를 통과하면 YogaGarhi의 200시간 수료증을 받습니다."
       },
       {
         "title": "발리의 평화로운 자연환경",
@@ -10429,7 +10433,7 @@
       "beachYogaAndMeditationAt_1x4cz": "파파나삼 해변에서의 비치 요가와 명상",
       "beginnersSeekers_1ddzy": "입문자 & 구도자",
       "bestSeason_1com4": "추천 시기",
-      "bookYourMayToDecember_r6j5m": "2027년 5월~12월 YTT를 예약하시면 전문 사진 촬영, 신성한 사원 투어, 공항 픽업, 문화 체험을 드립니다 –",
+      "bookYourMayToDecember_1oxi7": "2027년 5월~12월 YTT를 예약하시면 전문 사진 촬영, 신성한 사원 투어, 공항 픽업(숙박 포함 패키지), 문화 체험을 드립니다 –",
       "bookingOpen_b8772": "예약 접수 중",
       "canIAttendFutureCourses_mplns": "평생 재수강 정책으로 향후 과정에 참여할 수 있나요?",
       "canIConvertMy100_1gpfl": "100시간 과정을 나중에 200시간 RYT로 전환할 수 있나요?",

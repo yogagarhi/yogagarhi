@@ -80,9 +80,9 @@
     "contactUs": "联系我们",
     "heroSpecialOfferPrefix": "预订即将开课的YTT 课程，免费获赠专业摄影、圣庙参访、机场接机及传统文化体验 –",
     "heroSpecialOfferHighlight": "全部免费包含在内。",
-    "courseSpecialOfferPrefix": "预订2027年5月至12月 YTT 课程，免费获赠专业摄影、圣庙参访、机场接机及传统文化体验 –",
+    "courseSpecialOfferPrefix": "预订2027年5月至12月 YTT 课程，免费获赠专业摄影、圣庙参访、机场接机（含住宿套餐）及传统文化体验 –",
     "courseSpecialOfferHighlight": "全部免费包含在内。",
-    "specialOfferPrefix": "预订2027年5月至12月 YTT 课程，免费获赠专业摄影、圣庙参访、机场接机及传统文化体验 –",
+    "specialOfferPrefix": "预订2027年5月至12月 YTT 课程，免费获赠专业摄影、圣庙参访、机场接机（含住宿套餐）及传统文化体验 –",
     "specialOfferHighlight": "全部免费包含在内。"
   },
   "stickyContact": {
@@ -614,7 +614,7 @@
       "level": "适合级别",
       "levelVal": "初级至中级",
       "certification": "国际认证",
-      "certificationVal": "Yoga Alliance Registered School (RYS 200)",
+      "certificationVal": "200小时结业证书（可注册 RYT 200）",
       "startingFrom": "起步学费",
       "startingFromVal": "$999 USD 起",
       "save": "立省",
@@ -928,9 +928,9 @@
     },
     "pricing": {
       "heading": "房型选择与学费标准",
-      "sub": "公开透明的全包式定价，绝无任何隐藏附加费用。",
+      "sub": "四种方案价格清晰明了。含住宿套餐包括房间和每日三餐。仅学费方案只涵盖课程，住宿和餐食需自行安排。",
       "tuitionOnly": "仅限学费方案",
-      "tuitionOnlyDesc": "课程学费、官方学习教材和瑜伽联盟认证。不含住宿与餐食。",
+      "tuitionOnlyDesc": "课程学费、官方学习教材和您的200小时结业证书。不含住宿与餐食。",
       "triple": "三人间拼房",
       "tripleDesc": "宽敞舒适的三人间，配有独立卫浴、空调与观景阳台。",
       "double": "双人间拼房",
@@ -951,7 +951,7 @@
     },
     "accommodation": {
       "heading": "住宿房型与价格详情",
-      "sub": "明晰透明的一站式全包费用体系。",
+      "sub": "四种方案价格清晰明了。含住宿套餐包括房间和每日三餐。仅学费方案只涵盖课程，住宿和餐食需自行安排。",
       "tuitionOnly": "仅限学费方案",
       "tuitionOnlyDesc": "包含全部课时授课、教材与认证执照。不含食宿。",
       "triple": "三人间拼房",
@@ -984,6 +984,10 @@
       {
         "question": "在这项200小时培训中主要教授哪些流派？",
         "answer": "我们采用多流派综合教学体系，深入研习传统古典 Hatha、富有流动韵律的 Vinyasa Flow、精准正位的 Iyengar 对齐法则以及 Ashtanga 初级序列，全部传承自正统喜马拉雅体系。"
+      },
+      {
+        "question": "200小时课程包含阴瑜伽吗？",
+        "answer": "包含，以附加课程和额外赠送的工作坊形式提供。主要培训内容为 Hatha、Vinyasa、Ashtanga 和基于 Iyengar 的正位，以及解剖学、哲学、呼吸法（Pranayama）和教学实践。"
       },
       {
         "question": "培训期间一天的具体作息时间是怎样的？",
@@ -1040,7 +1044,7 @@
       "careerImpactTitle": "职业前景与发展：",
       "careerImpactDesc": "完成200小时瑜伽导师培训后，您便具备了在全球任何国家任教的资质，可在瑜伽馆授课、开展线上教学、组织静修营，或创建自己的独立瑜伽事业。",
       "card1Title": "国际权威认证",
-      "card1Desc": "全美瑜伽联盟认证 RYT-200，开启全球执教生涯。",
+      "card1Desc": "无论在国内还是海外，开启您的瑜伽教学生涯。",
       "card2Title": "扎实功底掌握",
       "card2Desc": "哈他（Hatha）、流瑜伽（Vinyasa）、阿斯汤加（Ashtanga）与艾扬格（Iyengar）深度指导。",
       "card3Title": "解剖学与安全",
@@ -1142,7 +1146,7 @@
       "户外文化采风与周末短途游",
       "开课当日接机服务（最近的登巴萨机场）",
       "校园全天候管家服务团队",
-      "考核通过后颁发国际认证证书",
+      "YogaGarhi 200小时课程结业证书",
       "巴厘岛传统经典疗愈按摩",
       "传统巴厘岛祈福舞蹈表演",
       "乌布田园梯田自然徒步",
@@ -1165,8 +1169,8 @@
         "description": "沿袭纯正传统的传承之法研习瑜伽，导师忠实守护着千百年来的古印度身心智慧。"
       },
       {
-        "title": "全美瑜伽联盟权威认证",
-        "description": "获得全球公认的瑜伽联盟 RYT 200 国际认证，具备在世界各地教授瑜伽的资格。"
+        "title": "200小时结业证书（可注册 RYT 200）",
+        "description": "完成全部课时并通过实践考核后，您将获得 YogaGarhi 颁发的200小时结业证书。"
       },
       {
         "title": "巴厘岛世外桃源秘境",
@@ -10429,7 +10433,7 @@
       "beachYogaAndMeditationAt_1x4cz": "帕帕纳萨姆海滩（Papanasam）海滩瑜伽与冥想",
       "beginnersSeekers_1ddzy": "初学者与求道者",
       "bestSeason_1com4": "最佳季节",
-      "bookYourMayToDecember_r6j5m": "预订2027年5月至12月班期的 YTT，即可获赠专业摄影、圣殿之旅、机场接机及文化活动 –",
+      "bookYourMayToDecember_1oxi7": "预订2027年5月至12月班期的 YTT，即可获赠专业摄影、圣殿之旅、机场接机（含住宿套餐）及文化活动 –",
       "bookingOpen_b8772": "开放预订中",
       "canIAttendFutureCourses_mplns": "我可以根据终身重修政策参加未来的课程吗？",
       "canIConvertMy100_1gpfl": "我以后可以将100小时培训转为200小时 RYT 吗？",

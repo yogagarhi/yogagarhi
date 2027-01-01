@@ -80,9 +80,9 @@
     "contactUs": "Kontaktiere uns",
     "heroSpecialOfferPrefix": "Buche deine bevorstehende YTT und erhalte ein professionelles Fotoshooting, eine Tour zu heiligen Tempeln, Flughafentransfer und Kulturaktivitäten –",
     "heroSpecialOfferHighlight": "alles kostenlos inklusive.",
-    "courseSpecialOfferPrefix": "Buche deine YTT von Mai bis Dezember 2027 und erhalte ein professionelles Fotoshooting, eine Tour zu heiligen Tempeln, Flughafentransfer und Kulturaktivitäten –",
+    "courseSpecialOfferPrefix": "Buche deine YTT von Mai bis Dezember 2027 und erhalte ein professionelles Fotoshooting, eine Tour zu heiligen Tempeln, Flughafentransfer (Pakete mit Unterkunft) und Kulturaktivitäten –",
     "courseSpecialOfferHighlight": "alles kostenlos inklusive.",
-    "specialOfferPrefix": "Buche deine YTT von Mai bis Dezember 2027 und erhalte ein professionelles Fotoshooting, eine Tour zu heiligen Tempeln, Flughafentransfer und Kulturaktivitäten –",
+    "specialOfferPrefix": "Buche deine YTT von Mai bis Dezember 2027 und erhalte ein professionelles Fotoshooting, eine Tour zu heiligen Tempeln, Flughafentransfer (Pakete mit Unterkunft) und Kulturaktivitäten –",
     "specialOfferHighlight": "alles kostenlos inklusive."
   },
   "stickyContact": {
@@ -614,7 +614,7 @@
       "level": "Niveau",
       "levelVal": "Anfänger bis Mittelstufe",
       "certification": "Zertifizierung",
-      "certificationVal": "Yoga Alliance Registered School (RYS 200)",
+      "certificationVal": "200-Stunden-Zertifikat (berechtigt zu RYT 200)",
       "startingFrom": "Ab",
       "startingFromVal": "$999 USD",
       "save": "Sparen",
@@ -928,9 +928,9 @@
     },
     "pricing": {
       "heading": "Zimmerkategorien & Preise",
-      "sub": "Transparente Komplettpreise ohne versteckte Kosten.",
+      "sub": "Klare Preise für alle vier Optionen. Pakete mit Unterkunft enthalten dein Zimmer und drei Mahlzeiten am Tag. Die Option „nur Kurs“ umfasst die Ausbildung; Zimmer und Mahlzeiten organisierst du selbst.",
       "tuitionOnly": "Nur Unterricht (ohne Zimmer)",
-      "tuitionOnlyDesc": "Kursunterricht, offizielle Studienmaterialien und Yoga Alliance-Zertifizierung. Unterkunft und Mahlzeiten sind nicht inbegriffen.",
+      "tuitionOnlyDesc": "Kursunterricht, offizielle Studienmaterialien und dein 200-Stunden-Zertifikat. Unterkunft und Mahlzeiten sind nicht inbegriffen.",
       "triple": "Dreibettzimmer",
       "tripleDesc": "Geräumiges, klimatisiertes Zimmer geteilt mit zwei Mitreisenden, eigenes Bad, Balkon.",
       "double": "Doppelzimmer",
@@ -951,7 +951,7 @@
     },
     "accommodation": {
       "heading": "Unterkunft & Preise",
-      "sub": "Transparente Komplettpreise ohne versteckte Kosten.",
+      "sub": "Klare Preise für alle vier Optionen. Pakete mit Unterkunft enthalten dein Zimmer und drei Mahlzeiten am Tag. Die Option „nur Kurs“ umfasst die Ausbildung; Zimmer und Mahlzeiten organisierst du selbst.",
       "tuitionOnly": "Paket nur Unterricht",
       "tuitionOnlyDesc": "Kursunterricht, alle Mahlzeiten, Studienmaterialien und Zertifikat. Unterkunft außerhalb.",
       "triple": "Dreibettzimmer",
@@ -984,6 +984,10 @@
       {
         "question": "Welche Yogastile werden in diesem 200-Stunden YTTC unterrichtet?",
         "answer": "Du erlernst Multi-Style-Yoga in authentischer Himalaya-Tradition: klassisches Hatha Yoga, dynamischen Vinyasa Flow, die Ashtanga Primary Series (nach K. Pattabhi Jois) und präzise Ausrichtungsprinzipien nach Iyengar."
+      },
+      {
+        "question": "Ist Yin Yoga Teil des 200-Stunden-Kurses?",
+        "answer": "Ja, als zusätzliche Klasse und als Bonus-Workshop. Die Hauptausbildung umfasst Hatha, Vinyasa, Ashtanga und Ausrichtung nach Iyengar sowie Anatomie, Philosophie, Pranayama und Unterrichtspraxis."
       },
       {
         "question": "Wie sieht der Tagesablauf während der Ausbildung aus?",
@@ -1040,7 +1044,7 @@
       "careerImpactTitle": "Berufliche Perspektive:",
       "careerImpactDesc": "Nach Abschluss der 200-Stunden-Yogalehrerausbildung kannst du weltweit in Studios, Online-Live-Klassen, Yoga-Retreats oder in deiner eigenen selbstständigen Praxis unterrichten.",
       "card1Title": "Weltweites Zertifikat",
-      "card1Desc": "Yoga Alliance RYT-200, um deine Karriere überall zu starten.",
+      "card1Desc": "Starte deine Karriere als Yogalehrer*in zu Hause oder im Ausland.",
       "card2Title": "Praxis meistern",
       "card2Desc": "Fundierte Anleitung in Hatha, Vinyasa, Ashtanga & Iyengar.",
       "card3Title": "Sicherheit & Anatomie",
@@ -1142,7 +1146,7 @@
       "Ausflüge in die Natur / Wochenendtrips",
       "Flughafentransfer bei Ankunft (nächstgelegener Flughafen)",
       "Campus-Support rund um die Uhr",
-      "Zertifikat nach erfolgreichem Abschluss",
+      "200-Stunden-Abschlusszertifikat von YogaGarhi",
       "Traditionelle balinesische Massage",
       "Balinesische Tanzaufführung",
       "Wanderung durch Reisterrassen",
@@ -1165,8 +1169,8 @@
         "description": "Lerne Yoga auf authentische, bewährte Weise. Unsere Lehrer bewahren das traditionelle Wissen."
       },
       {
-        "title": "Yoga Alliance Zertifizierung",
-        "description": "Erhalten Sie ein weltweit anerkanntes Yoga Alliance RYT 200-Zertifikat, um weltweit professionell zu unterrichten."
+        "title": "200-Stunden-Zertifikat (berechtigt zu RYT 200)",
+        "description": "Dein 200-Stunden-Zertifikat von YogaGarhi erhältst du, wenn du alle Unterrichtsstunden absolvierst und die praktischen Prüfungen bestehst."
       },
       {
         "title": "Friedvolle Umgebung auf Bali",
@@ -10425,7 +10429,7 @@
       "beachYogaAndMeditationAt_1x4cz": "Strand-Yoga und Meditation am Papanasam Beach",
       "beginnersSeekers_1ddzy": "Anfänger & Suchende",
       "bestSeason_1com4": "Beste Reisezeit",
-      "bookYourMayToDecember_r6j5m": "Buche deine YTT von Mai bis Dezember 2027 und erhalte ein professionelles Fotoshooting, eine Tour zu heiligen Tempeln, Flughafenabholung und Kulturaktivitäten –",
+      "bookYourMayToDecember_1oxi7": "Buche deine YTT von Mai bis Dezember 2027 und erhalte ein professionelles Fotoshooting, eine Tour zu heiligen Tempeln, Flughafenabholung (Pakete mit Unterkunft) und Kulturaktivitäten –",
       "bookingOpen_b8772": "Buchung geöffnet",
       "canIAttendFutureCourses_mplns": "Kann ich im Rahmen der lebenslangen Wiederholungsregelung künftige Kurse besuchen?",
       "canIConvertMy100_1gpfl": "Kann ich meine 100-Stunden-Ausbildung später in ein 200-Stunden-RYT umwandeln?",

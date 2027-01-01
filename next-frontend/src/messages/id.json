@@ -80,9 +80,9 @@
     "contactUs": "Hubungi Kami",
     "heroSpecialOfferPrefix": "Pesan YTT mendatang Anda dan dapatkan sesi foto profesional, tur pura suci, penjemputan bandara, dan kegiatan budaya –",
     "heroSpecialOfferHighlight": "semuanya termasuk gratis.",
-    "courseSpecialOfferPrefix": "Daftar YTT Anda untuk bulan Mei hingga Desember 2027 dan dapatkan sesi foto profesional, tur pura suci, penjemputan bandara, dan kegiatan budaya –",
+    "courseSpecialOfferPrefix": "Daftar YTT Anda untuk bulan Mei hingga Desember 2027 dan dapatkan sesi foto profesional, tur pura suci, penjemputan bandara (paket residensial), dan kegiatan budaya –",
     "courseSpecialOfferHighlight": "semuanya termasuk gratis.",
-    "specialOfferPrefix": "Daftar YTT Anda untuk bulan Mei hingga Desember 2027 dan dapatkan sesi foto profesional, tur pura suci, penjemputan bandara, dan kegiatan budaya –",
+    "specialOfferPrefix": "Daftar YTT Anda untuk bulan Mei hingga Desember 2027 dan dapatkan sesi foto profesional, tur pura suci, penjemputan bandara (paket residensial), dan kegiatan budaya –",
     "specialOfferHighlight": "semuanya termasuk gratis."
   },
   "stickyContact": {
@@ -616,7 +616,7 @@
       "level": "Tingkat",
       "levelVal": "Pemula hingga Menengah",
       "certification": "Sertifikasi",
-      "certificationVal": "Sekolah Yoga Terdaftar Yoga Alliance (RYS 200)",
+      "certificationVal": "Sertifikat 200 Jam (Memenuhi Syarat RYT 200)",
       "startingFrom": "Mulai dari",
       "startingFromVal": "$999 USD",
       "save": "Hemat",
@@ -649,7 +649,7 @@
       "p2Desc": "Kursus persiapan cuma-cuma sebelum tiba di Bali untuk membangun kekuatan fisik dan wawasan dasar.",
       "p3Title": "Mentoring 1 Tahun Pasca Kelulusan",
       "p3Highlight": "Komunitas Berkelanjutan",
-      "p3Desc": "Lulus dengan sertifikat penyelesaian dari Sekolah Yoga Terdaftar di Yoga Alliance (RYS 200), memenuhi syarat untuk mendaftar di Yoga Alliance sebagai RYT 200. Anda juga mendapatkan bimbingan karier penuh selama satu tahun.",
+      "p3Desc": "Lulus dengan sertifikat 200 jam Anda, lalu dapatkan bimbingan karier selama satu tahun penuh.",
       "p4Title": "Mengulang Kursus Gratis Seumur Hidup",
       "p4Highlight": "Kembali Tanpa Biaya",
       "p4Desc": "Kembalilah ke pelatihan guru YogaGarhi mendatang kapan saja tanpa biaya kursus untuk menyegarkan ilmu atau menjadi asisten.",
@@ -930,9 +930,9 @@
     },
     "pricing": {
       "heading": "Paket Akomodasi & Harga",
-      "sub": "Harga transparan dan all-inclusive tanpa ada biaya tersembunyi.",
+      "sub": "Harga yang jelas untuk keempat pilihan. Paket residensial mencakup kamar dan tiga kali makan sehari. Pilihan khusus kursus hanya mencakup pelatihan, sedangkan kamar dan makan Anda atur sendiri.",
       "tuitionOnly": "Paket Hanya Biaya Kursus",
-      "tuitionOnlyDesc": "Biaya kursus, materi belajar resmi, dan sertifikasi YogaGarhi RYS 200 (memenuhi syarat untuk mendaftar di Yoga Alliance sebagai RYT 200). Akomodasi dan makanan tidak termasuk.",
+      "tuitionOnlyDesc": "Biaya kursus, materi belajar resmi, dan sertifikat 200 jam Anda. Akomodasi dan makanan tidak termasuk.",
       "triple": "Kamar Bertiga (Triple)",
       "tripleDesc": "Kamar ber-AC luas dibagi bersama dua rekan siswa, kamar mandi dalam, balkon pribadi.",
       "double": "Kamar Berdua (Double)",
@@ -953,7 +953,7 @@
     },
     "accommodation": {
       "heading": "Akomodasi & Pilihan Paket",
-      "sub": "Tarif transparan tanpa biaya tambahan tak terduga.",
+      "sub": "Harga yang jelas untuk keempat pilihan. Paket residensial mencakup kamar dan tiga kali makan sehari. Pilihan khusus kursus hanya mencakup pelatihan, sedangkan kamar dan makan Anda atur sendiri.",
       "tuitionOnly": "Paket Hanya Biaya Kursus",
       "tuitionOnlyDesc": "Pengajaran, makanan, materi studi, dan ijazah. Akomodasi di luar.",
       "triple": "Kamar Bertiga (Triple)",
@@ -986,6 +986,10 @@
       {
         "question": "Gaya yoga apa saja yang dipelajari dalam TTC 200 Jam ini?",
         "answer": "Anda akan mempelajari yoga multi-style yang bersumber dari tradisi autentik Himalaya: Hatha Yoga klasik, Vinyasa Flow dinamis, Ashtanga Primary Series (menurut K. Pattabhi Jois), dan penjajaran mendetail yang terinspirasi oleh Iyengar Yoga."
+      },
+      {
+        "question": "Apakah yin yoga termasuk dalam kursus 200 jam?",
+        "answer": "Ya, sebagai kelas tambahan dan workshop bonus. Pelatihan utama mencakup Hatha, Vinyasa, Ashtanga, dan penjajaran berbasis Iyengar, beserta anatomi, filsafat, pranayama, dan praktik mengajar."
       },
       {
         "question": "Bagaimana jadwal harian selama pelatihan berlangsung?",
@@ -1042,7 +1046,7 @@
       "careerImpactTitle": "Peluang Karier:",
       "careerImpactDesc": "Setelah menyelesaikan Pelatihan Guru Yoga 200 Jam, Anda dapat mulai mengajar yoga di mana saja di dunia: studio, kelas privat daring, retret yoga, atau membangun komunitas mandiri.",
       "card1Title": "Sertifikasi Global",
-      "card1Desc": "Lulusan memenuhi syarat untuk mendaftar di Yoga Alliance sebagai RYT 200 untuk memulai karier di mana saja.",
+      "card1Desc": "Mulai karier mengajar Anda di dalam atau luar negeri.",
       "card2Title": "Penguasaan Praktik",
       "card2Desc": "Bimbingan mendalam dalam Hatha, Vinyasa, Ashtanga, dan Iyengar.",
       "card3Title": "Keselamatan & Anatomi",
@@ -1144,7 +1148,7 @@
       "Kunjungan alam dan kegiatan akhir pekan",
       "Penjemputan bandara pada hari kedatangan (bandara terdekat)",
       "Staf pendampingan kampus siaga 24 jam",
-      "Sertifikat Penyelesaian dari YogaGarhi (RYS 200), memenuhi syarat untuk mendaftar di Yoga Alliance sebagai RYT 200",
+      "Sertifikat Penyelesaian 200 Jam dari YogaGarhi",
       "Pijat relaksasi khas Bali tradisional",
       "Pertunjukan tarian tradisional Bali",
       "Trekking menyusuri sawah Ubud",
@@ -1168,7 +1172,7 @@
       },
       {
         "title": "Sertifikat 200 Jam (Memenuhi Syarat RYT 200)",
-        "description": "Terima sertifikat dari YogaGarhi, Sekolah Yoga Terdaftar di Yoga Alliance (RYS 200), yang membuat lulusan memenuhi syarat untuk mendaftar di Yoga Alliance sebagai RYT 200 untuk mengajar di seluruh dunia."
+        "description": "Sertifikat 200 jam Anda dari YogaGarhi, diberikan setelah Anda menyelesaikan semua jam tatap muka dan lulus penilaian praktik."
       },
       {
         "title": "Suasana damai di Bali",
@@ -10445,7 +10449,7 @@
       "beginnerToIntermediate_fmlhm": "Pemula hingga Menengah",
       "beginnersSeekers_1ddzy": "Pemula & Pencari Makna",
       "bestSeason_1com4": "Musim Terbaik",
-      "bookYourMayToDecember_r6j5m": "Pesan YTT Mei hingga Desember 2027 Anda dan dapatkan Sesi Foto Profesional, Tur Pura Suci, Penjemputan Bandara, dan Kegiatan Budaya –",
+      "bookYourMayToDecember_1oxi7": "Pesan YTT Mei hingga Desember 2027 Anda dan dapatkan Sesi Foto Profesional, Tur Pura Suci, Penjemputan Bandara (paket residensial), dan Kegiatan Budaya –",
       "bookingOpen_b8772": "Pemesanan dibuka",
       "canIAttendFutureCourses_mplns": "Bisakah saya mengikuti kursus berikutnya melalui kebijakan Pengulangan Seumur Hidup?",
       "canIConvertMy100_1gpfl": "Bisakah pelatihan 100 Jam saya dikonversi menjadi RYT 200 Jam nanti?",

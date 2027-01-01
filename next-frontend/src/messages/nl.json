@@ -80,9 +80,9 @@
     "contactUs": "Neem contact op",
     "heroSpecialOfferPrefix": "Boek je YTT voor de komende data en ontvang een professionele fotoshoot, een tour langs heilige tempels, luchthaventransfers en culturele activiteiten –",
     "heroSpecialOfferHighlight": "allemaal gratis inbegrepen.",
-    "courseSpecialOfferPrefix": "Boek je YTT van mei t/m december 2027 en ontvang een professionele fotoshoot, een tour langs heilige tempels, luchthaventransfers en culturele activiteiten –",
+    "courseSpecialOfferPrefix": "Boek je YTT van mei t/m december 2027 en ontvang een professionele fotoshoot, een tour langs heilige tempels, ophalen van de luchthaven (pakketten met verblijf) en culturele activiteiten –",
     "courseSpecialOfferHighlight": "allemaal gratis inbegrepen.",
-    "specialOfferPrefix": "Boek je YTT van mei t/m december 2027 en ontvang een professionele fotoshoot, een tour langs heilige tempels, luchthaventransfers en culturele activiteiten –",
+    "specialOfferPrefix": "Boek je YTT van mei t/m december 2027 en ontvang een professionele fotoshoot, een tour langs heilige tempels, ophalen van de luchthaven (pakketten met verblijf) en culturele activiteiten –",
     "specialOfferHighlight": "allemaal gratis inbegrepen."
   },
   "stickyContact": {
@@ -614,7 +614,7 @@
       "level": "Niveau",
       "levelVal": "Beginner tot gevorderd",
       "certification": "Certificering",
-      "certificationVal": "Yoga Alliance Registered School (RYS 200)",
+      "certificationVal": "200-uurs certificaat (geschikt voor RYT 200)",
       "startingFrom": "Vanaf",
       "startingFromVal": "$999 USD",
       "save": "Bespaar",
@@ -928,9 +928,9 @@
     },
     "pricing": {
       "heading": "Kamers & Prijzen",
-      "sub": "Volledig transparante all-in tarieven zonder verborgen kosten.",
+      "sub": "Duidelijke prijzen voor alle vier de opties. Pakketten met verblijf omvatten je kamer en drie maaltijden per dag. De optie met alleen lesgeld dekt de opleiding; je regelt zelf je kamer en maaltijden.",
       "tuitionOnly": "Alleen lesgeld",
-      "tuitionOnlyDesc": "Cursusgeld, officiële studiematerialen en Yoga Alliance-certificering. Accommodatie en maaltijden zijn niet inbegrepen.",
+      "tuitionOnlyDesc": "Cursusgeld, officiële studiematerialen en je 200-uurs certificaat. Accommodatie en maaltijden zijn niet inbegrepen.",
       "triple": "Gedeelde driepersoonskamer",
       "tripleDesc": "Ruime kamer met airco gedeeld met twee medestudenten, eigen badkamer en balkon.",
       "double": "Gedeelde tweepersoonskamer",
@@ -951,7 +951,7 @@
     },
     "accommodation": {
       "heading": "Accommodatie & Tarieven",
-      "sub": "Duidelijke all-inclusive tarieven zonder onverwachte kosten.",
+      "sub": "Duidelijke prijzen voor alle vier de opties. Pakketten met verblijf omvatten je kamer en drie maaltijden per dag. De optie met alleen lesgeld dekt de opleiding; je regelt zelf je kamer en maaltijden.",
       "tuitionOnly": "Alleen lesgeld pakket",
       "tuitionOnlyDesc": "Lessen, maaltijden, studiemateriaal en certificering. Zonder verblijf.",
       "triple": "Gedeelde driepersoonskamer",
@@ -984,6 +984,10 @@
       {
         "question": "Welke yogastijlen komen aan bod tijdens deze 200 uur TTC?",
         "answer": "Je leert multi-style yoga vanuit de authentieke Himalaya-traditie: klassieke Hatha Yoga, dynamische Vinyasa Flow, de Ashtanga Primary Series (volgens K. Pattabhi Jois) en doordachte uitlijning geïnspireerd door Iyengar Yoga."
+      },
+      {
+        "question": "Maakt yin yoga deel uit van de 200-uurs opleiding?",
+        "answer": "Ja, als extra les en als bonusworkshop. De hoofdopleiding omvat Hatha, Vinyasa, Ashtanga en uitlijning gebaseerd op Iyengar, samen met anatomie, filosofie, pranayama en lespraktijk."
       },
       {
         "question": "Hoe ziet een gemiddelde opleidingsdag eruit?",
@@ -1040,7 +1044,7 @@
       "careerImpactTitle": "Carrièreperspectief:",
       "careerImpactDesc": "Na afronding van de 200-urige yogadocentenopleiding kun je wereldwijd lesgeven in studio's, online live-lessen verzorgen, retreats leiden of je eigen zelfstandige praktijk starten.",
       "card1Title": "Wereldwijde certificering",
-      "card1Desc": "Yoga Alliance RYT-200 om overal jouw carrière te starten.",
+      "card1Desc": "Begin je carrière als yogadocent in eigen land of in het buitenland.",
       "card2Title": "Beheers de beoefening",
       "card2Desc": "Gedegen begeleiding in Hatha, Vinyasa, Ashtanga en Iyengar.",
       "card3Title": "Veiligheid & anatomie",
@@ -1142,7 +1146,7 @@
       "Buitengeheven excursies en weekendtrips",
       "Luchthaventransfer bij aankomst (dichtstbijzijnde luchthaven)",
       "24/7 ondersteuningsteam op de campus",
-      "Officieel certificaat na succesvolle afronding",
+      "200-uurs certificaat van voltooiing van YogaGarhi",
       "Traditionele Balinese massage",
       "Balinese culturele dansvoorstelling",
       "Wandeling door de rijstvelden",
@@ -1165,8 +1169,8 @@
         "description": "Leer yoga op een authentieke, beproefde wijze. Onze docenten dragen eeuwenoude wijsheid over."
       },
       {
-        "title": "Yoga Alliance gecertificeerd",
-        "description": "Behaal een wereldwijd erkend Yoga Alliance RYT 200-certificaat om overal ter wereld les te geven."
+        "title": "200-uurs certificaat (geschikt voor RYT 200)",
+        "description": "Je 200-uurs certificaat van YogaGarhi, dat je ontvangt als je alle lesuren hebt gevolgd en de praktijktoetsen hebt gehaald."
       },
       {
         "title": "Vreedzame omgeving op Bali",
@@ -10418,7 +10422,7 @@
       "beachYogaAndMeditationAt_1x4cz": "Strandyoga en meditatie op Papanasam Beach",
       "beginnersSeekers_1ddzy": "Beginners & zoekers",
       "bestSeason_1com4": "Beste seizoen",
-      "bookYourMayToDecember_r6j5m": "Boek je YTT van mei t/m december 2027 en ontvang een professionele fotoshoot, een tour langs heilige tempels, luchthaventransfers en culturele activiteiten –",
+      "bookYourMayToDecember_1oxi7": "Boek je YTT van mei t/m december 2027 en ontvang een professionele fotoshoot, een tour langs heilige tempels, ophalen van de luchthaven (pakketten met verblijf) en culturele activiteiten –",
       "bookingOpen_b8772": "Boeking geopend",
       "canIAttendFutureCourses_mplns": "Kan ik toekomstige opleidingen volgen onder het beleid voor levenslange herhaling?",
       "canIConvertMy100_1gpfl": "Kan ik mijn 100 uur opleiding later omzetten naar een 200 uur RYT?",
