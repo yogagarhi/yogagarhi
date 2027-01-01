@@ -4771,7 +4771,7 @@
     "breadcrumbRetreats": "리트릿",
     "heroTitle": "{loc} 요가 리트릿",
     "heroSub": "열대의 평화로운 자연 속에서 매일의 요가 수련, 힐링 마사지, 사운드 배스, 건강한 채식 식단으로 몸과 마음을 정화하세요.",
-    "whatsappInquiry": "WhatsApp 상담: +91 8279705844",
+    "whatsappInquiry": "WhatsApp 상담: {phone}",
     "selectDuration": "원하는 기간 선택",
     "packagesTitle": "{loc} 요가 리트릿 패키지",
     "packagesSub": "연중 상시 유연한 체크인으로 운영됩니다. 3일, 7일, 14일 중 선택하세요.",

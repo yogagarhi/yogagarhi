@@ -4771,7 +4771,7 @@
     "breadcrumbRetreats": "リトリート",
     "heroTitle": "{loc}ヨガリトリート",
     "heroSub": "熱帯の豊かな自然の中で、日々の本格ヨガ、バリ式マッサージ、サウンドヒーリング、プラントベースの食事で心身を調律しましょう。",
-    "whatsappInquiry": "WhatsApp相談: +91 8279705844",
+    "whatsappInquiry": "WhatsApp相談: {phone}",
     "selectDuration": "期間を選択",
     "packagesTitle": "{loc}ヨガリトリートプラン",
     "packagesSub": "年間を通じて柔軟な日程で開催。3日間、7日間、14日間からお選びいただけます。",

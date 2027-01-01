@@ -4771,7 +4771,7 @@
     "breadcrumbRetreats": "静修营",
     "heroTitle": "{loc}瑜伽静修营",
     "heroSub": "置身静谧自然，通过每日多流派瑜伽、巴厘岛古法按摩、颂钵声音疗愈与纯净植系饮食唤醒身心。",
-    "whatsappInquiry": "WhatsApp咨询: +91 8279705844",
+    "whatsappInquiry": "WhatsApp咨询: {phone}",
     "selectDuration": "选择静修天数",
     "packagesTitle": "{loc}瑜伽静修方案",
     "packagesSub": "全年开放，支持灵活入住。可选3天、7天或14天焕新之旅。",

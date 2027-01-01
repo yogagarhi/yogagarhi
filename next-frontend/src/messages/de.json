@@ -4771,7 +4771,7 @@
     "breadcrumbRetreats": "Retreats",
     "heroTitle": "Yoga-Retreat in {loc}",
     "heroSub": "Finden Sie Ihre innere Ruhe inmitten tropischer Natur mit täglichem Yoga, regenerierenden Massagen, Klangheilung und pflanzlicher Ahimsa-Ernährung.",
-    "whatsappInquiry": "WhatsApp-Anfrage: +91 8279705844",
+    "whatsappInquiry": "WhatsApp-Anfrage: {phone}",
     "selectDuration": "Wählen Sie Ihre Dauer",
     "packagesTitle": "{loc} Yoga-Retreat-Pakete",
     "packagesSub": "Ganzjährig verfügbar mit flexiblen Anreisetagen. Wählen Sie zwischen 3, 7 oder 14 Tagen Erholung.",

@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { RETREAT_LOCATIONS, RETREATS_DATA } from "@/constants/retreats";
 import { RETREAT_LOCATION_METADATA } from "@/constants/retreatMetadataTranslations";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
+import { WHATSAPP_DISPLAY, whatsappLink } from "@/config/contactConfig";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getLocalizedLocationName } from "../page";
@@ -156,9 +157,7 @@ export default async function RetreatLocationPage({ params }: Props) {
     ? t("whatsappPrefill", { loc: loc.name })
     : `Hello YogaGarhi! I am interested in exploring yoga retreats in ${loc.name}. Please share available dates and seasonal offers.`;
 
-  const whatsappUrl = `https://wa.me/918279705844?text=${encodeURIComponent(
-    whatsappPrefillTemplate
-  )}`;
+  const whatsappUrl = whatsappLink(whatsappPrefillTemplate);
 
   const limitedOfferAriaLabel = (!isEn && t.has("limitedOfferAriaLabel"))
     ? t("limitedOfferAriaLabel")
@@ -281,7 +280,7 @@ export default async function RetreatLocationPage({ params }: Props) {
               className="inline-flex items-center gap-2 bg-[#25d366] hover:bg-[#128c7e] text-white font-bold px-5 py-3 rounded-xl text-sm shadow-sm transition-colors"
             >
               <Phone className="w-4 h-4" />
-              {isEn ? "WhatsApp Inquiry: +91 8279705844" : t("whatsappInquiry")}
+              {isEn ? `WhatsApp Inquiry: ${WHATSAPP_DISPLAY}` : t("whatsappInquiry", { phone: WHATSAPP_DISPLAY })}
             </a>
           </div>
         </div>

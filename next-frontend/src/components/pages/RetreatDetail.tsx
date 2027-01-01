@@ -36,6 +36,7 @@ import { getCloudinaryUrl } from "@/utils/cloudinary";
 import { RETREAT_EXTRA_UI } from "@/constants/courseSectionsTranslations";
 import { getRetreatUI, getLocalizedRoomFeature, getLocalizedRoomType, getLocalizedScheduleActivity } from "@/constants/retreatUiTranslations";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
+import { whatsappLink } from "@/config/contactConfig";
 import { idText } from "#id-text";
 
 interface RetreatDetailProps {
@@ -170,7 +171,7 @@ export default function RetreatDetail({ retreat, locale = "en", messages = {} }:
     : `Hello YogaGarhi! I am interested in booking the ${retreat.title}. Please share availability and current discounts.`;
 
   // WhatsApp prefilled booking message
-  const whatsappUrl = `https://wa.me/918279705844?text=${encodeURIComponent(whatsappPrefill)}`;
+  const whatsappUrl = whatsappLink(whatsappPrefill);
 
   // Schema.org Structured Data
   const jsonLd = {

@@ -4757,7 +4757,7 @@
     "breadcrumbRetreats": "Retreats",
     "heroTitle": "Yoga Retreat in {loc}",
     "heroSub": "Step into your zen zone amidst tranquil nature and immerse in daily multi-style yoga, restorative Balinese massages, sound healing, and Ahimsa plant-based dining.",
-    "whatsappInquiry": "WhatsApp Inquiry: +91 8279705844",
+    "whatsappInquiry": "WhatsApp Inquiry: {phone}",
     "selectDuration": "Select Your Duration",
     "packagesTitle": "{loc} Yoga Retreat Packages",
     "packagesSub": "Available year-round with flexible arrival dates. Choose between 3 days, 7 days, or 14 days of rejuvenation.",

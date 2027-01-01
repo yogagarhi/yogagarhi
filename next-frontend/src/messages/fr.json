@@ -4771,7 +4771,7 @@
     "breadcrumbRetreats": "Retraites",
     "heroTitle": "Retraite de Yoga à {loc}",
     "heroSub": "Trouvez votre sérénité au cœur d'une nature luxuriante avec yoga quotidien, massages thérapeutiques, bains sonores et cuisine saine à base de plantes.",
-    "whatsappInquiry": "Renseignements WhatsApp : +91 8279705844",
+    "whatsappInquiry": "Renseignements WhatsApp : {phone}",
     "selectDuration": "Choisissez votre durée",
     "packagesTitle": "Formules de Retraite de Yoga à {loc}",
     "packagesSub": "Disponible toute l'année avec dates d'arrivée flexibles. Choisissez entre 3, 7 ou 14 jours de ressourcement.",

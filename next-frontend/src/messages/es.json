@@ -4771,7 +4771,7 @@
     "breadcrumbRetreats": "Retiros",
     "heroTitle": "Retiro de Yoga en {loc}",
     "heroSub": "Encuentra tu paz interior rodeado de naturaleza con yoga diario, masajes reconfortantes, baños de sonido y alimentación consciente a base de plantas.",
-    "whatsappInquiry": "Consultas por WhatsApp: +91 8279705844",
+    "whatsappInquiry": "Consultas por WhatsApp: {phone}",
     "selectDuration": "Elige tu duración",
     "packagesTitle": "Paquetes de Retiro de Yoga en {loc}",
     "packagesSub": "Disponible todo el año con fechas de llegada flexibles. Elige entre 3, 7 o 14 días de renovación.",

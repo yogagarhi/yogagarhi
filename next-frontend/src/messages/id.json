@@ -4775,7 +4775,7 @@
     "breadcrumbRetreats": "Retret",
     "heroTitle": "Retret Yoga di {loc}",
     "heroSub": "Temukan kedamaian batin di tengah keasrian alam tropis dengan yoga harian, pijat tradisional, sound healing, dan hidangan sehat berbasis nabati.",
-    "whatsappInquiry": "Tanya via WhatsApp: +91 8279705844",
+    "whatsappInquiry": "Tanya via WhatsApp: {phone}",
     "selectDuration": "Pilih Durasi Anda",
     "packagesTitle": "Paket Retret Yoga di {loc}",
     "packagesSub": "Tersedia sepanjang tahun dengan tanggal kedatangan fleksibel. Pilih 3, 7, atau 14 hari penyegaran jiwa raga.",

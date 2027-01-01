@@ -4770,7 +4770,7 @@
     "breadcrumbRetreats": "Retraites",
     "heroTitle": "Yoga Retraite in {loc}",
     "heroSub": "Vind rust in de weelderige natuur met dagelijkse yoga, herstellende massages, klankheling en gezonde plantaardige maaltijden.",
-    "whatsappInquiry": "WhatsApp vraag: +91 8279705844",
+    "whatsappInquiry": "WhatsApp vraag: {phone}",
     "selectDuration": "Kies je verblijfsduur",
     "packagesTitle": "{loc} Yoga Retreat Pakketten",
     "packagesSub": "Het hele jaar door beschikbaar met flexibele aankomstdata. Kies uit 3, 7 of 14 dagen ontspanning.",
