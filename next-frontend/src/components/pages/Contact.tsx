@@ -149,6 +149,11 @@ export default function Contact() {
               <p className="text-xs text-muted-foreground mt-1">{t("hoursLabel")}</p>
             </div>
           </div>
+          {locale === "en" && (
+            <p className="mt-6 text-center">
+              <a href="https://yoga.org/@yogagarhi" className="text-sm font-bold text-primary hover:underline">Find us on yoga.org</a>
+            </p>
+          )}
         </div>
       </section>
 
