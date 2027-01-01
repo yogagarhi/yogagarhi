@@ -5,6 +5,7 @@ import { ArrowRight, Check } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import { RETREAT_LOCATIONS, RETREATS_DATA } from "@/constants/retreats";
+import { withRishikeshEn } from "@/constants/retreatRishikeshEn";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -264,11 +265,13 @@ export default async function RetreatsHubPage({ params }: Props) {
                 {retreats.map((retreat) => {
                   const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
                   const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
-                  const cardTitle = (!isEn && pkg?.title) ? pkg.title : retreat.title;
+                  // The 14-day card shows the same English text as its page.
+                  const cardRetreat = retreat.slug === "14-days" ? withRishikeshEn(retreat, locale) : retreat;
+                  const cardTitle = (!isEn && pkg?.title) ? pkg.title : cardRetreat.title;
                   const cardBadge = (!isEn && pkg?.badge) ? pkg.badge : retreat.badge;
-                  const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : retreat.tagline;
-                  const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : retreat.heroImageAlt;
-                  const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 3) : retreat.highlights.slice(0, 3);
+                  const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : cardRetreat.tagline;
+                  const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : cardRetreat.heroImageAlt;
+                  const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 3) : cardRetreat.highlights.slice(0, 3);
                   return (
                   <div
                     key={retreat.slug}

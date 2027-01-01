@@ -6,7 +6,7 @@ import { MapPin, Clock, ArrowRight, Sparkles, Check, Phone, CheckCircle2 } from 
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import { RETREAT_LOCATIONS, RETREATS_DATA } from "@/constants/retreats";
-import { RISHIKESH_RETREAT_START_DATES, withRishikesh14En } from "@/constants/retreatRishikesh14En";
+import { RISHIKESH_RETREAT_START_DATES, withRishikeshEn } from "@/constants/retreatRishikeshEn";
 import { RETREAT_LOCATION_METADATA } from "@/constants/retreatMetadataTranslations";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import { WHATSAPP_DISPLAY, whatsappLink } from "@/config/contactConfig";
@@ -327,11 +327,13 @@ export default async function RetreatLocationPage({ params }: Props) {
             {locationRetreats.map((retreat) => {
               const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
               const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
-              const cardTitle = (!isEn && pkg?.title) ? pkg.title : withRishikesh14En(retreat, locale).title;
+              // The 14-day card shows the same English title and highlights as its page.
+              const cardRetreat = retreat.slug === "14-days" ? withRishikeshEn(retreat, locale) : retreat;
+              const cardTitle = (!isEn && pkg?.title) ? pkg.title : cardRetreat.title;
               const cardBadge = (!isEn && pkg?.badge) ? pkg.badge : retreat.badge;
               const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : retreat.tagline;
               const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : retreat.heroImageAlt;
-              const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 4) : withRishikesh14En(retreat, locale).highlights.slice(0, 4);
+              const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 4) : cardRetreat.highlights.slice(0, 4);
 
               return (
               <div
@@ -395,7 +397,7 @@ export default async function RetreatLocationPage({ params }: Props) {
                       </div>
                     </div>
                     <div className="text-right">
-                      <span className="text-[11px] text-stone-500 uppercase">{isEn ? "Private Villa" : tHub("privateVilla")}</span>
+                      <span className="text-[11px] text-stone-500 uppercase">{isEn ? (loc.key === "rishikesh" ? "Private Room" : "Private Villa") : tHub("privateVilla")}</span>
                       <div className="text-base font-bold text-stone-800">
                         {retreat.pricePrivate} {currencyCode}
                       </div>

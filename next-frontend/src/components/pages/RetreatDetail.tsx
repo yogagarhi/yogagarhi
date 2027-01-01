@@ -29,7 +29,7 @@ import {
 } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import { RetreatPackage, RETREAT_LOCATIONS, DEFAULT_RESCHEDULE_POLICY } from "@/constants/retreats";
-import { RISHIKESH_14_EN, isRishikesh14En, withRishikesh14En } from "@/constants/retreatRishikesh14En";
+import { rishikeshPageEn, withRishikeshEn } from "@/constants/retreatRishikeshEn";
 import RetreatActionButton from "@/components/retreat/RetreatActionButton";
 import RetreatScheduleTabs from "@/components/retreat/RetreatScheduleTabs";
 import RetreatFAQAccordion from "@/components/retreat/RetreatFAQAccordion";
@@ -132,9 +132,9 @@ const CAMPUS_GALLERY = [
 export default function RetreatDetail({ retreat: baseRetreat, locale = "en", messages = {} }: RetreatDetailProps) {
   const currentLocale = locale || "en";
   const isEn = currentLocale === "en";
-  // The English Rishikesh 14-day page has its own text; null on every other retreat page.
-  const r14 = isRishikesh14En(baseRetreat, currentLocale) ? RISHIKESH_14_EN : null;
-  const retreat = withRishikesh14En(baseRetreat, currentLocale);
+  // The English Rishikesh pages have their own text; null on every other retreat page.
+  const rishikeshEn = rishikeshPageEn(baseRetreat, currentLocale);
+  const retreat = withRishikeshEn(baseRetreat, currentLocale);
   // Locale-specific retreat texts: used when the locale's messages have them, English otherwise.
   const isId = !isEn;
   const displayName = getLocalizedLocName(retreat.locationKey, retreat.locationName, currentLocale);
@@ -193,7 +193,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
           "url": "https://www.yogagarhi.com",
           "logo": "https://www.yogagarhi.com/yogagarhi-logo-hd-preview.png"
         },
-        "offers": r14 ? [["Shared room", retreat.priceShared], ["Private room", retreat.pricePrivate]].map(([name, price]) => ({
+        "offers": rishikeshEn ? [["Shared room", retreat.priceShared], ["Private room", retreat.pricePrivate]].map(([name, price]) => ({
           "@type": "Offer",
           "name": name,
           "price": price.replace("$", "").replace(",", ""),
@@ -340,7 +340,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
               ✦ {isBali
                   ? (isId && messages?.heroBadgeBali ? messages.heroBadgeBali : "AUTHENTIC YOGIC JOURNEY NEAR UBUD, BALI")
                   : (retreat.locationKey === "rishikesh"
-                      ? (isId && messages?.heroBadgeRishikesh ? messages.heroBadgeRishikesh : (r14 ? r14.datesBadge : "First Batch: March 2027"))
+                      ? (isId && messages?.heroBadgeRishikesh ? messages.heroBadgeRishikesh : (rishikeshEn ? rishikeshEn.datesBadge : "First Batch: March 2027"))
                       : (retreat.locationKey === "varkala"
                           ? (isId && messages?.heroBadgeVarkala ? messages.heroBadgeVarkala : "First Batch: July 2027")
                           : displayBadge))}
@@ -362,7 +362,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
 
           {/* Zen Zone Statement / Tagline */}
           <p className="text-base sm:text-lg md:text-xl text-stone-700 leading-relaxed max-w-3xl mb-8 font-serif italic">
-            {r14 ? displayTagline : <>"{displayTagline}"</>}
+            {rishikeshEn ? displayTagline : <>"{displayTagline}"</>}
           </p>
 
           {/* Quick Metrics Bar */}
@@ -435,15 +435,15 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
             />
             <div className="absolute inset-0 bg-gradient-to-t from-stone-950/70 via-transparent to-transparent" />
             <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-white flex-wrap gap-2">
-              {/* The 14-day photo was not taken in Rishikesh, so it carries no place name. */}
-              {!r14 && (
+              {/* These photos were not taken in Rishikesh, so they carry no place name. */}
+              {!rishikeshEn && (
               <span className="text-sm font-medium flex items-center gap-1.5 bg-black/40 backdrop-blur-md px-3 py-1.5 rounded-lg">
                 <MapPin className="w-4 h-4 text-amber-300" />
                 {displayLocationFullName}
               </span>
               )}
               <span className="bg-amber-500 text-stone-950 font-bold px-3 py-1.5 rounded-lg text-xs uppercase tracking-wider shadow-sm">
-                {isId && messages?.yearRoundAvailability ? messages.yearRoundAvailability : (r14 ? r14.startDates : "Year-Round Availability • Start Any Date")}
+                {isId && messages?.yearRoundAvailability ? messages.yearRoundAvailability : (rishikeshEn ? rishikeshEn.startDates : "Year-Round Availability • Start Any Date")}
               </span>
             </div>
           </div>
@@ -468,7 +468,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
               </span>
               <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mt-1">
                 {isEn
-                  ? (r14 ? r14.overviewHeading : `${retreat.durationDays} Days & ${retreat.durationNights} Nights Yoga Retreat in ${retreat.locationName}`)
+                  ? (rishikeshEn ? rishikeshEn.overviewHeading : `${retreat.durationDays} Days & ${retreat.durationNights} Nights Yoga Retreat in ${retreat.locationName}`)
                   : (currentLocale === 'nl'
                       ? `${retreat.durationDays} Dagen & ${retreat.durationNights} Nachten Yoga Retraite in ${displayName}`
                       : currentLocale === 'de'
@@ -535,14 +535,14 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
             </div>
           </section>
 
-          {r14 && (
+          {rishikeshEn && (
             <>
               <section id="who-is-it-for" className="max-w-4xl">
                 <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mb-6">
-                  {r14.audience.heading}
+                  {rishikeshEn.audience.heading}
                 </h2>
                 <ul className="space-y-3.5 text-stone-700 text-base md:text-lg">
-                  {r14.audience.items.map((item) => (
+                  {rishikeshEn.audience.items.map((item) => (
                     <li key={item} className="flex items-start gap-3">
                       <CheckCircle2 className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
                       <span>{item}</span>
@@ -553,10 +553,10 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
 
               <section id="how-it-works" className="max-w-4xl">
                 <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mb-6">
-                  {r14.rhythm.heading}
+                  {rishikeshEn.rhythm.heading}
                 </h2>
                 <div className="space-y-6">
-                  {r14.rhythm.parts.map((part) => (
+                  {rishikeshEn.rhythm.parts.map((part) => (
                     <div key={part.title}>
                       <h3 className="font-heading font-bold text-lg text-amber-950 mb-1.5">{part.title}</h3>
                       <p className="text-stone-700 text-base md:text-lg leading-[1.85]">{part.text}</p>
@@ -596,10 +596,10 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                     {card.icon}
                   </div>
                   <h3 className="font-heading font-bold text-lg text-amber-950 mb-2 uppercase">
-                    {r14?.offerCards[idx]?.title || card.title}
+                    {rishikeshEn?.offerCards[idx]?.title || card.title}
                   </h3>
                   <p className="text-stone-600 text-sm leading-relaxed">
-                    {r14?.offerCards[idx]?.desc || card.desc}
+                    {rishikeshEn?.offerCards[idx]?.desc || card.desc}
                   </p>
                 </div>
               ))}
@@ -634,11 +634,11 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                 <Calendar className="w-5 h-5 text-amber-800 flex-shrink-0 mt-0.5" />
                 <div>
                   <h3 className="font-bold text-amber-950 text-sm sm:text-base">
-                    {isEn ? (r14 ? "Retreat Dates" : "Retreat Dates – Year-Round Availability") : retreatUI.datesTitle}
+                    {isEn ? (rishikeshEn ? "Retreat Dates" : "Retreat Dates – Year-Round Availability") : retreatUI.datesTitle}
                   </h3>
                   <p className="text-stone-700 text-xs sm:text-sm">
                     {isEn
-                      ? r14 ? r14.startDates : (<>We offer yoga retreats year-round. You can start on any day of the week based on your travel schedule.{isBali && <>{" "}Planning your dates? Read our{" "}<Link href="/blogs/bali-weather-by-month" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali weather by month</Link>{" "}guide.</>}</>)
+                      ? rishikeshEn ? rishikeshEn.startDates : (<>We offer yoga retreats year-round. You can start on any day of the week based on your travel schedule.{isBali && <>{" "}Planning your dates? Read our{" "}<Link href="/blogs/bali-weather-by-month" className="text-amber-900 font-semibold underline underline-offset-2 hover:text-amber-700">Bali weather by month</Link>{" "}guide.</>}</>)
                       : retreatUI.datesSub}
                   </p>
                 </div>
@@ -765,10 +765,10 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                 </div>
                 <div className="p-7 rounded-3xl bg-white border border-amber-800 shadow-md flex flex-col justify-between">
                   <div>
-                    <span className="text-xs uppercase font-bold text-amber-800">{isId && messages?.fallbackPrivateVilla ? messages.fallbackPrivateVilla : (r14 ? r14.privateRoom.label : "Private Villa")}</span>
+                    <span className="text-xs uppercase font-bold text-amber-800">{isId && messages?.fallbackPrivateVilla ? messages.fallbackPrivateVilla : (rishikeshEn ? rishikeshEn.privateRoom.label : "Private Villa")}</span>
                     <h3 className="font-heading text-xl font-bold text-amber-950 mb-2">{isId && messages?.fallbackPrivateRoom ? messages.fallbackPrivateRoom : "Private Room"}</h3>
                     <div className="text-2xl font-bold text-amber-900 mb-4">{retreat.pricePrivate} {displayCurrency}</div>
-                    <p className="text-sm text-stone-600">{isId && messages?.fallbackPrivateDesc ? messages.fallbackPrivateDesc : (r14 ? r14.privateRoom.desc : "Complete privacy with king bed and private terrace.")}</p>
+                    <p className="text-sm text-stone-600">{isId && messages?.fallbackPrivateDesc ? messages.fallbackPrivateDesc : (rishikeshEn ? rishikeshEn.privateRoom.desc : "Complete privacy with king bed and private terrace.")}</p>
                   </div>
                   <RetreatActionButton action="enroll" className="mt-6 bg-amber-800 text-white">
                     {isEn ? "Book Private" : (isId && messages?.fallbackBookPrivate ? messages.fallbackBookPrivate : (messages?.reserveMat || "Book Private"))}
@@ -778,18 +778,18 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
             )}
           </section>
 
-          {r14 && (
+          {rishikeshEn && (
             <section id="compare" className="max-w-4xl">
               <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-amber-950 uppercase tracking-tight mb-4">
-                {r14.compare.heading}
+                {rishikeshEn.compare.heading}
               </h2>
-              <p className="text-stone-700 text-base md:text-lg leading-[1.85] mb-6">{r14.compare.intro}</p>
+              <p className="text-stone-700 text-base md:text-lg leading-[1.85] mb-6">{rishikeshEn.compare.intro}</p>
               <div className="overflow-x-auto rounded-2xl border border-stone-200 shadow-sm">
                 <table className="w-full text-left text-xs sm:text-base border-collapse bg-white">
                   <thead>
                     <tr className="bg-[#FAF6F0] text-amber-950">
                       <th scope="col" className="p-2.5 sm:p-4 font-bold align-top">Length</th>
-                      {r14.compare.columns.map((col) => (
+                      {rishikeshEn.compare.columns.map((col) => (
                         <th key={col.key} scope="col" className="p-2.5 sm:p-4 font-bold align-top">
                           {col.href ? (
                             <Link href={col.href} prefetch={false} className="text-amber-900 underline underline-offset-2 hover:text-amber-700">{col.length}</Link>
@@ -799,10 +799,10 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                     </tr>
                   </thead>
                   <tbody>
-                    {r14.compare.rows.map((row, rowIdx) => (
+                    {rishikeshEn.compare.rows.map((row, rowIdx) => (
                       <tr key={row} className="border-t border-stone-200 text-stone-700">
                         <th scope="row" className="p-2.5 sm:p-4 font-semibold text-stone-900 align-top">{row}</th>
-                        {r14.compare.columns.map((col) => (
+                        {rishikeshEn.compare.columns.map((col) => (
                           <td key={col.key} className="p-2.5 sm:p-4 align-top">{col.values[rowIdx]}</td>
                         ))}
                       </tr>
@@ -900,7 +900,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                     retreatUI.mealsFallback.map((m, idx) => (
                       <div key={idx} className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                         <span className="font-bold text-amber-950 text-base">{m.meal}</span>
-                        <span className="font-mono text-sm font-semibold text-amber-800">{(m.meal === "Dinner" && r14?.dinnerTime) || m.time}</span>
+                        <span className="font-mono text-sm font-semibold text-amber-800">{rishikeshEn?.mealTimes[m.meal] || m.time}</span>
                         <span className="text-xs sm:text-sm text-stone-600">{m.notes}</span>
                       </div>
                     ))
@@ -932,10 +932,10 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                   {isEn ? "Daily Itinerary" : (currentLocale === 'nl' ? "Dagprogramma" : (isId && messages?.scheduleEyebrow ? messages.scheduleEyebrow : "Daily Itinerary"))}
                 </span>
                 <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 uppercase tracking-tight mt-1">
-                  {isEn ? (r14 ? r14.schedule.heading : "Day-by-Day Schedule") : (messages?.dailyRhythm || (currentLocale === 'nl' ? "Dagelijks Programma" : "Day-by-Day Schedule"))}
+                  {isEn ? (rishikeshEn ? rishikeshEn.schedule.heading : "Day-by-Day Schedule") : (messages?.dailyRhythm || (currentLocale === 'nl' ? "Dagelijks Programma" : "Day-by-Day Schedule"))}
                 </h2>
                 <p className="text-stone-600 text-sm sm:text-base mt-1">
-                  {isEn ? (r14 ? r14.schedule.sub : "Click on each day below to see the precise schedule from morning awakening to evening silence.") : retreatUI.scheduleSub}
+                  {isEn ? (rishikeshEn ? rishikeshEn.schedule.sub : "Click on each day below to see the precise schedule from morning awakening to evening silence.") : retreatUI.scheduleSub}
                 </p>
                 {isEn && isBali && (
                   <p className="text-stone-600 text-sm sm:text-base mt-1">
@@ -994,11 +994,11 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
               </h2>
             </div>
 
-            {r14 ? (
+            {rishikeshEn ? (
               <>
-                <p className="text-stone-700 text-base sm:text-lg leading-relaxed mb-6">{r14.stay.text}</p>
+                <p className="text-stone-700 text-base sm:text-lg leading-relaxed mb-6">{rishikeshEn.stay.text}</p>
                 <div className="grid sm:grid-cols-2 gap-6 mb-6">
-                  {r14.stay.rooms.map((room) => (
+                  {rishikeshEn.stay.rooms.map((room) => (
                     <div key={room.title} className="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm">
                       <h3 className="font-heading font-bold text-lg text-amber-950 mb-2">{room.title}</h3>
                       <p className="text-sm sm:text-base text-stone-600">{room.text}</p>
@@ -1007,7 +1007,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                 </div>
                 <p className="flex items-start gap-2 text-sm sm:text-base text-stone-700">
                   <MapPin className="w-4 h-4 text-amber-700 flex-shrink-0 mt-1" />
-                  <span>{r14.stay.address}</span>
+                  <span>{rishikeshEn.stay.address}</span>
                 </p>
               </>
             ) : !isBali ? (
@@ -1161,7 +1161,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
           {/* ========================================================
               SECTION 9: CAMPUS PHOTO GALLERY
           ======================================================== */}
-          {!r14 && (
+          {!rishikeshEn && (
           <section id="gallery" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 650px" }}>
             <div className="text-center max-w-3xl mx-auto mb-10">
               <span className="text-xs uppercase font-bold tracking-widest text-amber-800">
@@ -1275,7 +1275,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                 .
               </p>
             )}
-            <RetreatFAQAccordion displayFaqs={displayFaqs} keepClosedInHtml={!!r14} />
+            <RetreatFAQAccordion displayFaqs={displayFaqs} keepClosedInHtml={!!rishikeshEn} />
           </section>
 
           {/* ========================================================

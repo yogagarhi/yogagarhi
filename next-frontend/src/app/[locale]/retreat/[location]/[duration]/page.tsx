@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getRetreat, RETREATS_DATA } from "@/constants/retreats";
 import { RETREAT_DETAIL_METADATA } from "@/constants/retreatMetadataTranslations";
-import { withRishikesh14En } from "@/constants/retreatRishikesh14En";
+import { withRishikeshEn } from "@/constants/retreatRishikeshEn";
 import RetreatDetail from "@/components/pages/RetreatDetail";
 import { applyQualityGate, getReviewedHreflang } from "@/utils/seoQualityGate";
 import { setRequestLocale } from "next-intl/server";
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const retreat = withRishikesh14En(baseRetreat, locale);
+  const retreat = withRishikeshEn(baseRetreat, locale);
   const isEn = !locale || locale === "en";
   const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
   const metaItem = (isEn || !RETREAT_DETAIL_METADATA[locale || "en"]?.[retreatKey])
