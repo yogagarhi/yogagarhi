@@ -8,7 +8,7 @@ const ext = { target: "_blank", rel: "noopener" } as const;
 export default function HowMuchDoYogaTeachersMakeContent() {
   return (
     <>
-      <p><strong>Most yoga teachers are paid per class or per hour, not a fixed salary.</strong> In the United States, job postings average about <strong>$35 an hour</strong>, and the official median for fitness trainers and instructors (the group that includes yoga teachers) is about <strong>$46,000 a year</strong>. In Australia, city averages run from roughly <strong>A$40 to A$59 an hour</strong>. In the UK the average base salary is about <strong>£24,000</strong>, and in India most yoga teachers earn between <strong>₹0.4 lakh and ₹8.4 lakh a year</strong>. What you actually take home depends far more on how many classes you teach, and what else you offer, than on the hourly rate.</p>
+      <p><strong>Most yoga teachers are paid per class or per hour, not a fixed salary.</strong> In the United States, job postings average about <strong>$35 an hour</strong>, and the official median for fitness trainers and instructors (the group that includes yoga teachers) is about <strong>$46,000 a year</strong>. In Australia, city averages run from roughly <strong>A$40 to A$59 an hour</strong>. In the UK the average base salary is about <strong>£24,000</strong>, and in India yoga teachers typically earn <strong>₹3.8 lakh to ₹4.2 lakh a year</strong>. What you actually take home depends far more on how many classes you teach, and what else you offer, than on the hourly rate.</p>
 
       <p>We <Link href="/200-hour-yoga-teacher-training-in-bali">train yoga teachers in Bali</Link> every month, and &quot;can I make a living from this?&quot; is one of the first questions students ask us. This guide gives you honest numbers from published salary data, explains how yoga teachers are really paid, and shows the ways experienced teachers build a full income. Every figure is linked to its source at the end of the article.</p>
 
@@ -16,13 +16,14 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       <li><strong>United States:</strong> about $28 to $36 an hour on average; most job postings are part-time.</li>
       <li><strong>Australia:</strong> about A$40 (Melbourne) to A$59 (Sydney) an hour for an average instructor.</li>
       <li><strong>United Kingdom:</strong> about £24,000 a year average base salary; £16 to £60 for a one-hour session.</li>
-      <li><strong>India:</strong> about ₹0.4 lakh to ₹8.4 lakh a year, depending on experience and employer.</li>
+      <li><strong>India:</strong> typically ₹3.8 lakh to ₹4.2 lakh a year.</li>
       <li><strong>How you are paid:</strong> usually per class or per hour, with private sessions, workshops and retreats paying more.</li>
       <li><strong>Can you make a living?</strong> Yes, but most full-time teachers combine several income streams rather than relying on studio classes alone.</li>
       </ul></div>
 
       <nav className="toc"><p><strong>In this guide</strong></p><ol>
       <li><a href="#by-country">Yoga teacher salary by country</a></li>
+      <li><a href="#india">Yoga teacher salary in India</a></li>
       <li><a href="#how-paid">How yoga teachers are actually paid</a></li>
       <li><a href="#real-income">What a realistic income looks like</a></li>
       <li><a href="#factors">What affects how much you earn</a></li>
@@ -47,11 +48,15 @@ export default function HowMuchDoYogaTeachersMakeContent() {
         <tr><td>Australia (Melbourne)</td><td>A$40 an hour (early career: A$27.50)</td><td>Median yoga instructor hourly rate (2026)</td><td>Payscale</td></tr>
         <tr><td>United Kingdom</td><td>£24,306 a year</td><td>Average base salary for a yoga instructor (2026)</td><td>Payscale</td></tr>
         <tr><td>United Kingdom</td><td>£16 to £60 per one-hour session</td><td>Typical session rates</td><td>Success at School</td></tr>
-        <tr><td>India</td><td>₹0.4 lakh to ₹8.4 lakh a year</td><td>Range from 912 yoga instructor salaries (Feb 2025)</td><td>AmbitionBox</td></tr>
+        <tr><td>India</td><td>₹3.8 lakh to ₹4.2 lakh a year</td><td>Typical range from 827 yoga teacher salaries (Dec 2026)</td><td>AmbitionBox</td></tr>
        </tbody>
       </table>
       </div>
       <p>In the US, city matters a lot. Indeed lists New York (about $44 an hour), Miami and Los Angeles (about $40 to $41 an hour) as the highest-paying cities. In Australia, early-career rates in smaller yoga towns can be much lower than city averages.</p>
+
+      <h2 id="india">Yoga teacher salary in India</h2>
+      <p>A yoga teacher salary in India is typically ₹3.8 lakh to ₹4.2 lakh a year, or about ₹33,000 a month on average. That figure comes from AmbitionBox, based on 827 salaries (December 2026).</p>
+      <p>Your own income can be higher or lower. It depends on your city, your experience, whether you work full-time, and how many private clients you teach. If you plan to teach in India, compare our guide to <Link href="/blogs/yoga-teacher-training-in-india">yoga teacher training in India</Link> before you choose a course.</p>
 
       <h2 id="how-paid">How yoga teachers are actually paid</h2>
       <p>Very few yoga teachers have a single salaried job. Most are paid in one or more of these ways:</p>
@@ -210,8 +215,8 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       <h3>Do yoga teachers earn more with a 300-hour certificate?</h3>
       <p>Often, yes, because it deepens your skills and can open doors to workshops, private clients and teacher-training roles. The certificate alone does not guarantee higher pay; experience and reputation matter most.</p>
 
-      <h3>How much do yoga teachers make in India?</h3>
-      <p>AmbitionBox data puts most yoga instructor salaries in India between ₹0.4 lakh and ₹8.4 lakh a year, depending on experience, city and employer.</p>
+      <h3>What is the yoga teacher salary in India?</h3>
+      <p>AmbitionBox puts typical yoga teacher pay in India at ₹3.8 lakh to ₹4.2 lakh a year, based on 827 salaries (December 2026). City, experience and private clients all make a difference.</p>
 
       <h3>Where do yoga teachers earn the most?</h3>
       <p>In absolute terms, large cities in the US and Australia pay the highest rates, such as New York, Miami, Los Angeles and Sydney. Higher pay usually comes with a higher cost of living.</p>
@@ -226,7 +231,7 @@ export default function HowMuchDoYogaTeachersMakeContent() {
       <li>Payscale, <a href="https://www.payscale.com/research/UK/Job=Yoga_Instructor/Hourly_Rate/92f757f3/Early-Career" {...ext}>Yoga Instructor salary in the UK</a> (2026)</li>
       <li>Success at School, <a href="https://successatschool.org/advice/jobs-a-z/yoga-teacher/1352" {...ext}>Yoga teacher job profile</a></li>
       <li>National Careers Service, <a href="https://nationalcareers.service.gov.uk/job-profiles/yoga-teacher" {...ext}>Yoga teacher job profile</a></li>
-      <li>AmbitionBox, <a href="https://ambitionbox.com/profile/yoga-instructor-salary?page=19" {...ext}>Yoga Instructor salary in India</a> (February 2025)</li>
+      <li>AmbitionBox, <a href="https://www.ambitionbox.com/profile/yoga-teacher-salary" {...ext}>Yoga Teacher salary in India</a> (827 salaries, December 2026)</li>
       </ul>
     </>
   );

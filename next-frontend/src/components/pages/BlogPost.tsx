@@ -99,7 +99,7 @@ const blogPosts = [
     author: "Rahul Singh Kotiyal",
     date: "December 17, 2026",
     datePublished: "2026-12-17",
-    dateModified: "2026-12-17",
+    dateModified: "2027-01-01",
     image: "/images/blogs/how-much-do-yoga-teachers-make-banner.webp",
     // 1200x630 house-style banner; the .jpg is also the OG and BlogPosting schema image.
     schemaImage: "https://www.yogagarhi.com/images/blogs/how-much-do-yoga-teachers-make-banner.jpg",
@@ -157,10 +157,10 @@ const blogPosts = [
       },
       {
         "@type": "Question",
-        "name": "How much do yoga teachers make in India?",
+        "name": "What is the yoga teacher salary in India?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "AmbitionBox data puts most yoga instructor salaries in India between ₹0.4 lakh and ₹8.4 lakh a year, depending on experience, city and employer."
+          "text": "AmbitionBox puts typical yoga teacher pay in India at ₹3.8 lakh to ₹4.2 lakh a year, based on 827 salaries (December 2026). City, experience and private clients all make a difference."
         }
       },
       {
