@@ -120,7 +120,7 @@ export default function YogaRetreatsForBeginnersContent() {
         </table>
       </div>
       <p>
-        For most beginners, <strong>a week is the sweet spot</strong>. The first two days are about adjusting to the schedule and food; by day four, most people notice they are sleeping better and feel calmer. A 3-day retreat is great if you are short on time, and a 14-day retreat is ideal if you want lasting change.
+        For most beginners, <strong>a week is the sweet spot</strong>. The first two days are about adjusting to the schedule and food; by day four, most people notice they are sleeping better and feel calmer. A 3-day retreat is great if you are short on time, and a 14-day retreat is ideal if you want lasting change. Our <Link href="/retreat/rishikesh/14-days">two-week retreat in Rishikesh</Link> is open to beginners too.
       </p>
       <p>We offer all three lengths:</p>
       <ul>

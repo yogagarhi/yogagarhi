@@ -171,7 +171,7 @@ export default function BestTimeToVisitRishikeshContent() {
       </table>
       </div>
       <p>Our Rishikesh programs: the 200 hour training (linked above) for new teachers, the <Link href="/100-hour-yoga-teacher-training-in-rishikesh">100 hour yoga teacher training in Rishikesh</Link> if you have less time, and the <Link href="/300-hour-yoga-teacher-training-in-rishikesh">300 hour advanced training</Link> for certified teachers. Curious what the days look like? See our <Link href="/blogs/yoga-teacher-training-schedule">sample training schedule</Link>.</p>
-      <p>Prefer something shorter? A <Link href="/retreat/rishikesh/3-days">3 day retreat</Link>, a <Link href="/retreat/rishikesh/7-days">7 day yoga retreat in Rishikesh</Link> or a deeper <Link href="/retreat/rishikesh/14-days">14 day retreat</Link> lets you experience Rishikesh in any season. New to yoga? Read our guide to <Link href="/blogs/yoga-retreats-for-beginners">yoga retreats for beginners</Link> first. All options are on our <Link href="/retreat/rishikesh">Rishikesh yoga retreats</Link> page.</p>
+      <p>Prefer something shorter? A <Link href="/retreat/rishikesh/3-days">3 day retreat</Link>, a <Link href="/retreat/rishikesh/7-days">7 day yoga retreat in Rishikesh</Link> or our <Link href="/retreat/rishikesh/14-days">14 days yoga retreat in Rishikesh</Link> lets you experience Rishikesh in any season. New to yoga? Read our guide to <Link href="/blogs/yoga-retreats-for-beginners">yoga retreats for beginners</Link> first. All options are on our <Link href="/retreat/rishikesh">Rishikesh yoga retreats</Link> page.</p>
 
       <h2 id="avoid">When to think twice</h2>
       <ul>

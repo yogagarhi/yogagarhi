@@ -35,7 +35,8 @@ export function withRishikesh14En(retreat: RetreatPackage, locale?: string): Ret
     },
     {
       question: "When can I start?",
-      answer: START_DATES,
+      answer: `${START_DATES} For weather and crowds in each month, read our guide to the best time to visit Rishikesh.`,
+      link: { text: "best time to visit Rishikesh", href: "/blogs/best-time-to-visit-rishikesh" },
     },
     {
       question: "What food do you serve?",
