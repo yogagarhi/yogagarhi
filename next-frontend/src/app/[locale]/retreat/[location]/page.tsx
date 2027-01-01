@@ -6,6 +6,7 @@ import { MapPin, Clock, ArrowRight, Sparkles, Check, Phone, CheckCircle2 } from 
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import { RETREAT_LOCATIONS, RETREATS_DATA } from "@/constants/retreats";
+import { RISHIKESH_RETREAT_START_DATES, withRishikesh14En } from "@/constants/retreatRishikesh14En";
 import { RETREAT_LOCATION_METADATA } from "@/constants/retreatMetadataTranslations";
 import { SHOW_COMPARE_PRICE } from "@/config/pricingConfig";
 import { WHATSAPP_DISPLAY, whatsappLink } from "@/config/contactConfig";
@@ -297,7 +298,7 @@ export default async function RetreatLocationPage({ params }: Props) {
             </h2>
             <p className="text-stone-600 text-sm sm:text-base mt-2">
               {isEn 
-                ? "Available year-round with flexible arrival dates. Choose between 3 days, 7 days, or 14 days of rejuvenation."
+                ? `${loc.key === "rishikesh" ? RISHIKESH_RETREAT_START_DATES : "Available year-round with flexible arrival dates."} Choose between 3 days, 7 days, or 14 days of rejuvenation.`
                 : t("packagesSub")
               }
             </p>
@@ -326,11 +327,11 @@ export default async function RetreatLocationPage({ params }: Props) {
             {locationRetreats.map((retreat) => {
               const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
               const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
-              const cardTitle = (!isEn && pkg?.title) ? pkg.title : retreat.title;
+              const cardTitle = (!isEn && pkg?.title) ? pkg.title : withRishikesh14En(retreat, locale).title;
               const cardBadge = (!isEn && pkg?.badge) ? pkg.badge : retreat.badge;
               const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : retreat.tagline;
               const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : retreat.heroImageAlt;
-              const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 4) : retreat.highlights.slice(0, 4);
+              const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 4) : withRishikesh14En(retreat, locale).highlights.slice(0, 4);
 
               return (
               <div

@@ -10,7 +10,7 @@ export interface RetreatFaq {
   link?: { text: string; href: string };
 }
 
-const START_DATES = "First retreats: March 2027. Message us for start dates.";
+export const RISHIKESH_RETREAT_START_DATES = "First retreats: March 2027. Message us for start dates.";
 
 export const isRishikesh14En = (retreat: RetreatPackage, locale?: string) =>
   (!locale || locale === "en") && retreat.locationKey === "rishikesh" && retreat.slug === "14-days";
@@ -19,24 +19,29 @@ export const isRishikesh14En = (retreat: RetreatPackage, locale?: string) =>
 export function withRishikesh14En(retreat: RetreatPackage, locale?: string): RetreatPackage {
   if (!isRishikesh14En(retreat, locale)) return retreat;
   const { priceShared, pricePrivate } = retreat;
+  const [vashisthaGuha, practiceAtHome] = retreat.faqs;
   const faqs: RetreatFaq[] = [
-    ...retreat.faqs,
     {
       question: "How much does a 14 day yoga retreat in Rishikesh cost?",
       answer: `A shared room is ${priceShared} and a private room is ${pricePrivate} per person. This covers 13 nights, meals, classes, four Ayurvedic therapies, guided visits and Dehradun airport transfers.`,
     },
     {
-      question: "What is not included?",
-      answer: "International flights, Indian visa fees, personal expenses and shopping.",
+      question: "When can I start?",
+      answer: `${RISHIKESH_RETREAT_START_DATES} For weather and crowds in each month, read our guide to the best time to visit Rishikesh.`,
+      link: { text: "best time to visit Rishikesh", href: "/blogs/best-time-to-visit-rishikesh" },
     },
     {
       question: "Can beginners join?",
       answer: "Yes. The retreat is open to all levels. Tell us about any injury or health condition before you book.",
     },
     {
-      question: "When can I start?",
-      answer: `${START_DATES} For weather and crowds in each month, read our guide to the best time to visit Rishikesh.`,
-      link: { text: "best time to visit Rishikesh", href: "/blogs/best-time-to-visit-rishikesh" },
+      question: "Is this a yoga teacher training?",
+      answer: "No. This retreat is for your own practice. If you want to start teacher training, see our 100-hour course in Rishikesh.",
+      link: { text: "100-hour course in Rishikesh", href: "/100-hour-yoga-teacher-training-in-rishikesh" },
+    },
+    {
+      question: "What is not included?",
+      answer: "International flights, Indian visa fees, personal expenses and shopping.",
     },
     {
       question: "What food do you serve?",
@@ -50,11 +55,8 @@ export function withRishikesh14En(retreat: RetreatPackage, locale?: string): Ret
       question: "What is the deposit and cancellation policy?",
       answer: DEFAULT_RESCHEDULE_POLICY,
     },
-    {
-      question: "Is this a yoga teacher training?",
-      answer: "No. This retreat is for your own practice. If you want to start teacher training, see our 100-hour course in Rishikesh.",
-      link: { text: "100-hour course in Rishikesh", href: "/100-hour-yoga-teacher-training-in-rishikesh" },
-    },
+    practiceAtHome,
+    vashisthaGuha,
   ];
   return {
     ...retreat,
@@ -70,7 +72,15 @@ export function withRishikesh14En(retreat: RetreatPackage, locale?: string): Ret
     meals: {
       ...retreat.meals,
       description: "Seasonal, freshly cooked organic meals, made by trained ashram chefs in the traditional way.",
+      types: retreat.meals.types.map((type) => type.replace("Therapeutic digestive herbal teas", "Herbal teas")),
     },
+    highlights: retreat.highlights.map((item) =>
+      item.startsWith("4x Ayurvedic therapies") ? "Four full-body Ayurvedic therapies" : item
+    ),
+    schedule: retreat.schedule.map((item) => ({
+      ...item,
+      description: item.description.replace("therapeutic massages", "massages"),
+    })),
     faqs,
   };
 }
@@ -97,7 +107,7 @@ const compareColumn = (key: "3-days" | "7-days" | "14-days", transfer: string, b
 
 export const RISHIKESH_14_EN = {
   datesBadge: "First retreats: March 2027",
-  startDates: START_DATES,
+  startDates: RISHIKESH_RETREAT_START_DATES,
   overviewHeading: "What to expect in two weeks",
   audience: {
     heading: "Who is this retreat for?",
@@ -117,7 +127,7 @@ export const RISHIKESH_14_EN = {
       },
       {
         title: "Four Ayurvedic therapies",
-        text: "You receive four full-body therapies during your stay. They are traditional and relaxing, and include Abhyanga, Shirodhara and herbal potli massage.",
+        text: "You receive four full-body Ayurvedic therapies during your stay. They are traditional and relaxing.",
       },
       {
         title: "Guided visits",
@@ -146,7 +156,10 @@ export const RISHIKESH_14_EN = {
       desc: "Traditional yogic breathing techniques (Kapalabhati, Nadi Shodhana, Bhastrika), practised every day.",
     },
   } as Record<number, { title: string; desc: string }>,
-  privateRoom: { label: "Private Room", desc: "Complete privacy with king bed." },
+  // Same time as the dinner entry of the daily schedule
+  dinnerTime: RETREATS_DATA["rishikesh-14-days"].schedule.find((item) => item.activity.startsWith("Dinner"))?.time,
+  schedule: { heading: "Daily Schedule", sub: "This is a typical day at the retreat." },
+  privateRoom: { label: "Single Occupancy", desc: "Complete privacy with king bed." },
   stay: {
     text: "You stay for 13 nights in Tapovan, Rishikesh.",
     rooms: [

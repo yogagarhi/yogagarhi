@@ -435,10 +435,13 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
             />
             <div className="absolute inset-0 bg-gradient-to-t from-stone-950/70 via-transparent to-transparent" />
             <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-white flex-wrap gap-2">
+              {/* The 14-day photo was not taken in Rishikesh, so it carries no place name. */}
+              {!r14 && (
               <span className="text-sm font-medium flex items-center gap-1.5 bg-black/40 backdrop-blur-md px-3 py-1.5 rounded-lg">
                 <MapPin className="w-4 h-4 text-amber-300" />
                 {displayLocationFullName}
               </span>
+              )}
               <span className="bg-amber-500 text-stone-950 font-bold px-3 py-1.5 rounded-lg text-xs uppercase tracking-wider shadow-sm">
                 {isId && messages?.yearRoundAvailability ? messages.yearRoundAvailability : (r14 ? r14.startDates : "Year-Round Availability • Start Any Date")}
               </span>
@@ -897,7 +900,7 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                     retreatUI.mealsFallback.map((m, idx) => (
                       <div key={idx} className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                         <span className="font-bold text-amber-950 text-base">{m.meal}</span>
-                        <span className="font-mono text-sm font-semibold text-amber-800">{m.time}</span>
+                        <span className="font-mono text-sm font-semibold text-amber-800">{(m.meal === "Dinner" && r14?.dinnerTime) || m.time}</span>
                         <span className="text-xs sm:text-sm text-stone-600">{m.notes}</span>
                       </div>
                     ))
@@ -929,10 +932,10 @@ export default function RetreatDetail({ retreat: baseRetreat, locale = "en", mes
                   {isEn ? "Daily Itinerary" : (currentLocale === 'nl' ? "Dagprogramma" : (isId && messages?.scheduleEyebrow ? messages.scheduleEyebrow : "Daily Itinerary"))}
                 </span>
                 <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 uppercase tracking-tight mt-1">
-                  {isEn ? "Day-by-Day Schedule" : (messages?.dailyRhythm || (currentLocale === 'nl' ? "Dagelijks Programma" : "Day-by-Day Schedule"))}
+                  {isEn ? (r14 ? r14.schedule.heading : "Day-by-Day Schedule") : (messages?.dailyRhythm || (currentLocale === 'nl' ? "Dagelijks Programma" : "Day-by-Day Schedule"))}
                 </h2>
                 <p className="text-stone-600 text-sm sm:text-base mt-1">
-                  {isEn ? "Click on each day below to see the precise schedule from morning awakening to evening silence." : retreatUI.scheduleSub}
+                  {isEn ? (r14 ? r14.schedule.sub : "Click on each day below to see the precise schedule from morning awakening to evening silence.") : retreatUI.scheduleSub}
                 </p>
                 {isEn && isBali && (
                   <p className="text-stone-600 text-sm sm:text-base mt-1">
