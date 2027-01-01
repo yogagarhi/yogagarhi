@@ -139,7 +139,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: 'https://www.yogagarhi.com/blogs/yoga-teacher-training-in-india',
-            lastModified: new Date('2026-12-06'),
+            lastModified: new Date('2027-01-01'),
             changeFrequency: 'weekly',
             priority: 0.8,
             images: ['https://www.yogagarhi.com/images/blogs/yoga-teacher-training-in-india-banner.jpg']

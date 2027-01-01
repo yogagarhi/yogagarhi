@@ -97,7 +97,7 @@ const blogPosts = [
     imageAlt: "Beginner yoga class on the banks of the Ganges in Rishikesh"
   },
   {
-    title: "Yoga Teacher Training in India: 2027 Guide (Where & Cost)",
+    title: "Yoga Teacher Training in India 2027: Cost, Places & Dates",
     excerpt: "Planning a yoga teacher training in India? Compare Rishikesh, Kerala and Goa, see costs, the best time to go, visas, certification and how to choose a school.",
     date: "December 4, 2026",
     image: "/images/blogs/yoga-teacher-training-in-india-banner.webp",

@@ -99,8 +99,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             imageAlt: "Beginner yoga class on the banks of the Ganges in Rishikesh",
         },
         "yoga-teacher-training-in-india": {
-            title: "Yoga Teacher Training in India: 2027 Guide (Where & Cost)",
-            description: "Planning a yoga teacher training in India? Compare Rishikesh, Kerala and Goa, see costs, the best time to go, visas, certification and how to choose a school.",
+            title: "Yoga Teacher Training in India 2027: Cost, Places & Dates",
+            description: "Compare yoga teacher training in India for 2027: real prices, Rishikesh vs Kerala vs Goa, 100, 200 and 300-hour courses, Yoga Alliance registration and visa rules.",
             image: "https://www.yogagarhi.com/images/blogs/yoga-teacher-training-in-india-banner.jpg",
             imageAlt: "Yoga teacher giving an adjustment by the Ganges in Rishikesh",
         },
@@ -188,6 +188,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             absolute: finalTitle,
         },
         description: meta.description,
+        // The site-wide default keywords are about Bali and Ubud, so drop them on the India guide.
+        ...(slug === "yoga-teacher-training-in-india" ? { keywords: null } : {}),
         robots: {
             index: true,
             follow: true,
