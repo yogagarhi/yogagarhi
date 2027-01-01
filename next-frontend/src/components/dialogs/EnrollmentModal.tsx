@@ -52,7 +52,6 @@ const courseGroups = [
 export default function EnrollmentModal() {
   const t = useTranslations("dialogs");
   const tCommon = useTranslations("common");
-  const tPricing = useTranslations("course200.pricing");
   const locale = useLocale();
   const tx = useIdText();
   const { showEnrollDialog, setShowEnrollDialog } = useEnrollment();
@@ -328,7 +327,7 @@ export default function EnrollmentModal() {
                       className="w-full h-12 px-4 rounded-xl border-2 border-border bg-background text-foreground focus:outline-none focus:border-primary transition-colors appearance-none cursor-pointer text-sm"
                       required
                     >
-                      <option value="">{t("select")} {t("course")}</option>
+                      <option value="">{t("course")}</option>
                       {courseGroups.map((g) => (
                         <optgroup key={g.id} label={tx("forms", g.label)}>
                           {courses.filter((c) => c.group === g.id).map((course) => (
@@ -376,9 +375,9 @@ export default function EnrollmentModal() {
                       required
                     >
                       <option value="">{t("select")}</option>
-                      <option value="Triple Sharing">{tx.has("forms", "Triple Sharing") ? tx("forms", "Triple Sharing") : tPricing("tripleSharing") || "Triple Sharing"}</option>
-                      <option value="Double Sharing">{tx.has("forms", "Double Sharing") ? tx("forms", "Double Sharing") : tPricing("doubleSharing") || "Double Sharing"}</option>
-                      <option value="Private Room">{tx.has("forms", "Private Room") ? tx("forms", "Private Room") : tPricing("privateRoom") || "Private Room"}</option>
+                      <option value="Triple Sharing">{tx("forms", "Triple Sharing")}</option>
+                      <option value="Double Sharing">{tx("forms", "Double Sharing")}</option>
+                      <option value="Private Room">{tx("forms", "Private Room")}</option>
                     </select>
                     <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                   </div>
