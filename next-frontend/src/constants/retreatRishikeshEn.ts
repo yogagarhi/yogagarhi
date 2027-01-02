@@ -72,6 +72,7 @@ function threeDays(retreat: RetreatPackage): RetreatPackage {
       `Our 3 days yoga retreat in Rishikesh is a short stay in Tapovan. You get 2 nights, three vegetarian meals a day, daily yoga and meditation, one 60-minute Ayurvedic massage and a guided visit to the Ganga Aarti. The price is ${priceShared} in a shared room and ${pricePrivate} in a private room.`,
       "Choose this retreat if you have little time. You can try yoga, breathing practice and simple yoga philosophy without booking a full week. You do not need any experience to join.",
     ],
+    highlights: retreat.highlights.map((item) => item.replace("Ayurvedic Abhyanga warm oil massage", "Ayurvedic warm oil massage")),
     included: retreat.included.map((item) => item.replace("Ayurvedic Abhyanga massage", "Ayurvedic massage")),
     schedule: retreat.schedule.map((item) => ({
       ...item,
@@ -140,6 +141,9 @@ function sevenDays(retreat: RetreatPackage): RetreatPackage {
       `Our 7 days yoga retreat in Rishikesh gives you one full week in Tapovan, with 6 nights, daily yoga and meditation, and three vegetarian meals a day. Two Ayurvedic therapies, a sunrise trip to Kunjapuri Temple and the airport transfer from Dehradun are part of the price. You pay ${priceShared} for a shared room or ${pricePrivate} for a private room.`,
       "One week is long enough to find a rhythm and short enough for a normal holiday. Mornings are for breathing practice and yoga. Afternoons are slower, with time for a therapy, rest and meditation by the river.",
     ],
+    highlights: retreat.highlights.map((item) =>
+      item.replace("2x Authentic Ayurvedic treatments (Abhyanga & Shirodhara)", "Two Ayurvedic therapies")
+    ),
     included: retreat.included.map((item) =>
       item.replace("2x Ayurvedic spa therapies (Abhyanga massage & Shirodhara)", "2x Ayurvedic therapies")
     ),

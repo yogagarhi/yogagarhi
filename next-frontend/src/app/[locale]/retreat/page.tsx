@@ -265,8 +265,8 @@ export default async function RetreatsHubPage({ params }: Props) {
                 {retreats.map((retreat) => {
                   const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
                   const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
-                  // The 14-day card shows the same English text as its page.
-                  const cardRetreat = retreat.slug === "14-days" ? withRishikeshEn(retreat, locale) : retreat;
+                  // Rishikesh cards show the same English text as their pages.
+                  const cardRetreat = withRishikeshEn(retreat, locale);
                   const cardTitle = (!isEn && pkg?.title) ? pkg.title : cardRetreat.title;
                   const cardBadge = (!isEn && pkg?.badge) ? pkg.badge : retreat.badge;
                   const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : cardRetreat.tagline;

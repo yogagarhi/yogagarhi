@@ -327,12 +327,12 @@ export default async function RetreatLocationPage({ params }: Props) {
             {locationRetreats.map((retreat) => {
               const retreatKey = `${retreat.locationKey}-${retreat.slug}`;
               const pkg = !isEn && messages?.retreatDetail?.packages ? messages.retreatDetail.packages[retreatKey] : null;
-              // The 14-day card shows the same English title and highlights as its page.
-              const cardRetreat = retreat.slug === "14-days" ? withRishikeshEn(retreat, locale) : retreat;
+              // Rishikesh cards show the same English text as their pages.
+              const cardRetreat = withRishikeshEn(retreat, locale);
               const cardTitle = (!isEn && pkg?.title) ? pkg.title : cardRetreat.title;
               const cardBadge = (!isEn && pkg?.badge) ? pkg.badge : retreat.badge;
-              const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : retreat.tagline;
-              const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : retreat.heroImageAlt;
+              const cardTagline = (!isEn && pkg?.tagline) ? pkg.tagline : cardRetreat.tagline;
+              const cardHeroAlt = (!isEn && pkg?.heroImageAlt) ? pkg.heroImageAlt : cardRetreat.heroImageAlt;
               const cardHighlights = (!isEn && pkg?.included && pkg.included.length > 0) ? pkg.included.slice(0, 4) : cardRetreat.highlights.slice(0, 4);
 
               return (
