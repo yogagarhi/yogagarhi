@@ -411,7 +411,7 @@
       "readAll": "모든 수강생 후기 및 리뷰 보기",
       "heading": "Google 수강생 리뷰",
       "sub": "요가 지도자 과정 수료생들의 솔직한 후기",
-      "viewAllGoogle": "Google에서 모든 리뷰 보기"
+      "viewAllGoogle": "Google에서 읽어보기"
     },
     "studentStories": {
       "badge": "생생한 후기",
@@ -1121,8 +1121,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -1885,8 +1884,8 @@
     "timeline": {
       "prepTitle": "신청 즉시 시작되는 체계적 준비",
       "prepDesc": "온라인 사전 학습 자료와 멘토링으로 설레는 첫걸음을 시작합니다.",
-      "datesTitle": "교육 기간: 매월 1일 ~ 24일",
-      "datesDesc": "발리에서 매월 진행되는 24일간의 몰입형 교육 과정.",
+      "datesTitle": "교육 기간: 2027년 5월 ~ 12월, 매월 1일 ~ 12일",
+      "datesDesc": "발리에서 진행되는 12일간의 몰입형 교육 과정 (2027년 5월 ~ 12월).",
       "supportTitle": "YogaGarhi 평생 동문 커뮤니티 지원",
       "supportDesc": "수료 후에도 전 세계 요가 가족들과 변함없이 함께합니다."
     },
@@ -1947,8 +1946,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -2581,8 +2579,8 @@
     "timeline": {
       "prepTitle": "신청 즉시 시작되는 체계적 준비",
       "prepDesc": "온라인 사전 학습 자료와 멘토링으로 설레는 첫걸음을 시작합니다.",
-      "datesTitle": "교육 기간: 매월 1일 ~ 24일",
-      "datesDesc": "발리에서 매월 진행되는 24일간의 몰입형 교육 과정.",
+      "datesTitle": "교육 기간: 2027년 5월 ~ 12월, 매월 1일 ~ 28일",
+      "datesDesc": "발리에서 진행되는 28일간의 몰입형 교육 과정 (2027년 5월 ~ 12월).",
       "supportTitle": "YogaGarhi 평생 동문 커뮤니티 지원",
       "supportDesc": "수료 후에도 전 세계 요가 가족들과 변함없이 함께합니다."
     },
@@ -2643,8 +2641,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -3356,8 +3353,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -4138,8 +4134,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -4555,7 +4550,7 @@
     "featuredStory": "추천 스토리",
     "readMore": "더 보기",
     "readLess": "접기",
-    "viewAllGoogle": "Google에서 100개 이상의 전원 후기 보기"
+    "viewAllGoogle": "Google에서 읽어보기"
   },
   "gallery": {
     "metaTitle": "갤러리 - 요가 지도자 과정 수련 사진 | YogaGarhi",
@@ -7647,8 +7642,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -8366,8 +8360,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -9148,8 +9141,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -9580,7 +9572,7 @@
       "earlyBird": "얼리버드 프로모션",
       "save300": "$300 USD 할인",
       "earlyBirdPrice": "얼리버드 특별가",
-      "tuitionFees": "수강료 및 숙소 안내 (바르칼라 200시간)",
+      "tuitionFees": "수강료 및 숙소 안내 (바르칼라 300시간)",
       "tripleSharing": "3인실 ($1,399)",
       "doubleSharing": "2인실 ($1,699)",
       "privateRoom": "1인실 ($1,999)",
@@ -9686,9 +9678,9 @@
     },
     "overview": {
       "heading": "YogaGarhi 바르칼라에 오신 것을 환영합니다",
-      "story": "발리 200시간 요가 지도자 과정은 전문 강사를 꿈꾸는 분뿐만 아니라 자신의 수련과 삶을 깊이 변화시키고자 하는 초급~중급 수련자를 위한 집중 과정입니다. 우붓 인근 기안야르의 평화로운 아쉬람에서 매일 아사나를 수련하고, 바른 정렬, 호흡법, 명상, 요가 철학, 해부학, 티칭 기법을 체계적으로 익힙니다.",
-      "p1": "YogaGarhi 바르칼라 200시간 과정은 인도 고전 요가 전통에 깊이 뿌리내린 종합 교육을 제공합니다.",
-      "p2": "히말라야 마스터 스승님들이 하타 요가, 아쉬탕가 빈야사, 파탄잘리 요가 수트라, 해부학 및 실전 티칭 방법론을 열정적으로 지도합니다."
+      "story": "바르칼라 300시간 요가 지도자 과정은 200시간 수료증을 보유한 지도자를 위한 28일간의 거주형 심화 프로그램입니다. 아라비아해가 내려다보이는 케랄라 바르칼라 절벽에서 고급 아사나, 프라나야마, 명상, 요가 테라피, 전통 철학을 깊이 있게 수련합니다.",
+      "p1": "YogaGarhi 바르칼라 300시간 과정은 인도 고전 요가 전통과 아유르베다에 뿌리를 둔 심화 교육을 제공합니다.",
+      "p2": "고급 하타와 아쉬탕가 빈야사, 미세 신체 해부학, 고급 어저스트먼트, 파탄잘리 요가 수트라, 테라피 시퀀싱을 지도합니다."
     },
     "curriculum": {
       "badge": "커리큘럼 요약",
@@ -9815,10 +9807,10 @@
           ]
         },
         {
-          "title": "특별 워크숍 및 발리 문화 체험",
+          "title": "특별 워크숍",
           "items": [
             "사운드 힐링 (싱잉볼 소리 치유)",
-            "발리 해변 야외 요가 체험",
+            "바르칼라 해변 야외 요가 체험",
             "인요가 & 아크로 요가 워크숍",
             "아유르베다 체질학 기초",
             "전통 아그니 호트라 불 의식"
@@ -9860,9 +9852,9 @@
       "headingItalic": "얻게 되는 것들",
       "sub": "단순한 수료증을 넘어, 새로워진 시야와 깊은 자기 연결감, 그리고 다른 이를 올바르게 지도할 수 있는 실질적인 역량을 얻고 돌아가게 됩니다.",
       "careerImpactTitle": "커리어 영향력:",
-      "careerImpactDesc": "200시간 요가 지도자 과정을 마치면 전 세계 스튜디오, 온라인 라이브 클래스, 요가 리트리트, 또는 나만의 독립 수업 등 전 세계 어디서나 수업을 시작할 수 있습니다.",
+      "careerImpactDesc": "300시간 요가 트레이닝은 여러분의 수련을 자신감 있는 전문 지도로 발전시킵니다. 정렬, 시퀀싱, 요가에 대한 이해를 다듬고 전체 수업, 워크숍, 리트리트를 이끌 수 있도록 준비시켜 줍니다.",
       "card1Title": "국제 공인 자격",
-      "card1Desc": "전 세계 어디서든 활동할 수 있는 Yoga Alliance RYT-200.",
+      "card1Desc": "기존 200시간 과정과 수료 후 100시간의 지도 경력을 합쳐 Yoga Alliance에 RYT 500을 신청할 수 있습니다.",
       "card2Title": "수련의 완벽한 숙달",
       "card2Desc": "하타, 빈야사, 아쉬탕가, 아헹가 요가의 전문적 지도.",
       "card3Title": "안전과 기능해부학",
@@ -9939,8 +9931,7 @@
       "refund4": "코스 시작 후 환불 불가",
       "refund5": "학교 사정으로 취소 시 전액 환불",
       "reviewsHeading": "수료생들의 생생한 후기",
-      "viewAllGoogle": "Google에서 전체 리뷰 보기",
-      "basedOnReviews": "기준 리뷰",
+      "viewAllGoogle": "Google에서 읽어보기",
       "openGoogleMaps": "Google 지도에서 열기",
       "open24Hours": "24시간 운영"
     },
@@ -9988,8 +9979,8 @@
         "description": "히말라야 정통 계보에 뿌리를 둔 클래식 하타, 아쉬탕가 빈야사, 인 요가를 종합적으로 마스터합니다."
       },
       {
-        "title": "Yoga Alliance RYT 국제 자격 취득",
-        "description": "전 세계에서 공인받는 요가 지도자 자격을 획득하여 국내외 어디서든 자신감 있게 티칭을 시작하세요."
+        "title": "Yoga Alliance 등록 학교 (RYS 200 & RYS 300)",
+        "description": "Yoga Alliance 등록 요가 학교(RYS 300)인 YogaGarhi의 300시간 수료증을 받습니다. 전 세계에서 자신 있게 요가를 지도하세요."
       },
       {
         "title": "바르칼라 붉은 절벽 아쉬람의 고요함",
@@ -10167,7 +10158,8 @@
     "howToReachTitle": "YogaGarhi 바르칼라 오시는 길",
     "bestTimeTitle": "바르칼라 요가 수련을 위한 최적의 시기",
     "compareCoursesTitle": "바르칼라 요가 지도자 교육 과정 비교",
-    "exploreMoreTitle": "더 많은 요가 지도자 과정 살펴보기"
+    "exploreMoreTitle": "더 많은 요가 지도자 과정 살펴보기",
+    "repeatCardDesc": "수료한 300시간 과정의 이후 기수에 언제든지 수강료 없이 다시 참여해 배운 내용을 새롭게 다질 수 있습니다."
   },
   "yogaGarhiDifference": {
     "badge": "독보적인 우수성",
@@ -10636,7 +10628,8 @@
       "yogagarhiLocationGianyarBali_1hta5": "YogaGarhi 위치 - 발리 기안야르",
       "yogicDiet_1b3vy": "요가 식단",
       "whenYouCombineYourExisting_1n114": "기존 200시간 자격증과 Yoga Alliance 등록 300시간 과정, 그리고 100시간 이상의 지도 경력을 결합하면, 미국 Yoga Alliance에 전문 요가 지도자 자격 중 국제 최고 기준인 RYT 500(Registered Yoga Teacher 500)으로 등록할 수 있습니다.",
-      "yesWhenYouCombineYour_5sn9u": "네. 기존 200시간 수료증과 Yoga Alliance 등록 300시간 과정, 그리고 100시간 이상의 지도 경력을 결합하면, 전문 요가 교육에서 가장 높이 인정받는 기준인 Yoga Alliance 500시간 등록 요가 지도자(RYT 500)로 등록할 수 있습니다."
+      "yesWhenYouCombineYour_5sn9u": "네. 기존 200시간 수료증과 Yoga Alliance 등록 300시간 과정, 그리고 100시간 이상의 지도 경력을 결합하면, 전문 요가 교육에서 가장 높이 인정받는 기준인 Yoga Alliance 500시간 등록 요가 지도자(RYT 500)로 등록할 수 있습니다.",
+      "tuitionOnlyWithRoomFrom_13uem": "수강료만 포함. 숙소 포함 시 $1,399부터"
     },
     "forms": {
       "otherFlexibleDates_1d9ch": "기타 / 날짜 유연",
@@ -11637,7 +11630,6 @@
       "namasteIWouldLikeTo_lopd7": "나마스테! 케랄라 바르칼라 공항 픽업 정보를 요청드립니다."
     },
     "reviews": {
-      "100Reviews_dbtwa": "100개 이상의 후기",
       "1WeekAgo_1cs86": "1주 전",
       "200HourTtcGraduate_ccvdj": "200시간 TTC 수료생",
       "200HourYttcGraduate_ovc6s": "200시간 YTTC 수료생",
@@ -11685,7 +11677,9 @@
       "yogaPractitioner_1ot5o": "요가 수련자",
       "yogaStudent_11tan": "요가 수강생",
       "yogaghariIsTrulyAuthenticAnd_1bulh": "YogaGarhi는 정말 진정성 있고 요가의 참된 본질에 깊이 뿌리내린 곳이에요. 처음부터 저는 그룹 속 숫자 하나가 아니라 한 사람으로서 존중받고 지지받는다고 느꼈어요. 학교는 과정 전, 과정 중, 그리고 그 이후까지 놀라울 만큼 많은 지원을 해 줘요. 선생님들은 수련자로서뿐 아니라 특히 요가 지도자로서의 성장을 진심으로 아껴 주세요. 시간을 들여 이끌어 주고, 격려해 주며, 나만의 목소리와 티칭 스타일에 자신감을 갖도록 도와주세요.",
-      "yogaghariIsTrulyAuthenticAnd_pside": "YogaGarhi는 정말 진정성 있고 요가의 참된 본질에 깊이 뿌리내린 곳이에요. 처음부터 저는 그룹 속 숫자 하나가 아니라 한 사람으로서 존중받고 지지받는다고 느꼈어요. 학교는 과정 전, 과정 중, 그리고 그 이후까지 놀라울 만큼 많은 지원을 해 줘요. 선생님들은 수련자로서뿐 아니라 특히 요가 지도자로서의 성장을 진심으로 아껴 주세요. 시간을 들여 이끌어 주고, 격려해 주며, 나만의 목소리와 티칭 스타일에 자신감을 갖도록 도와주세요. YogaGarhi가 특별한 이유는 과정을 마친 후에도 지속적인 지원과 계속 교육을 제공한다는 점이에요. 절대 혼자 남겨지지 않아요. 강한 공동체 의식과 멘토링, 끊임없는 배움이 있어요. 저와 제 수련에 진정한 영감을 주시는 나의 구루 Sachin ji께 특별히 감사드려요. 선생님의 지혜와 겸손, 가르치는 방식은 기술을 훨씬 넘어 훨씬 더 깊은 무언가에 닿아요. 선생님께 배운 것은 삶을 바꾸는 경험이었어요. 이 여정에 깊이 감사하며, 발리에서 진정성 있고 든든하며 인생을 바꾸는 요가 지도자 과정을 찾는 모든 분께 이 학교를 진심으로 추천해요."
+      "yogaghariIsTrulyAuthenticAnd_pside": "YogaGarhi는 정말 진정성 있고 요가의 참된 본질에 깊이 뿌리내린 곳이에요. 처음부터 저는 그룹 속 숫자 하나가 아니라 한 사람으로서 존중받고 지지받는다고 느꼈어요. 학교는 과정 전, 과정 중, 그리고 그 이후까지 놀라울 만큼 많은 지원을 해 줘요. 선생님들은 수련자로서뿐 아니라 특히 요가 지도자로서의 성장을 진심으로 아껴 주세요. 시간을 들여 이끌어 주고, 격려해 주며, 나만의 목소리와 티칭 스타일에 자신감을 갖도록 도와주세요. YogaGarhi가 특별한 이유는 과정을 마친 후에도 지속적인 지원과 계속 교육을 제공한다는 점이에요. 절대 혼자 남겨지지 않아요. 강한 공동체 의식과 멘토링, 끊임없는 배움이 있어요. 저와 제 수련에 진정한 영감을 주시는 나의 구루 Sachin ji께 특별히 감사드려요. 선생님의 지혜와 겸손, 가르치는 방식은 기술을 훨씬 넘어 훨씬 더 깊은 무언가에 닿아요. 선생님께 배운 것은 삶을 바꾸는 경험이었어요. 이 여정에 깊이 감사하며, 발리에서 진정성 있고 든든하며 인생을 바꾸는 요가 지도자 과정을 찾는 모든 분께 이 학교를 진심으로 추천해요.",
+      "ratingOnGoogle_1m6z6": "Google 평점 {rating}",
+      "everyReviewIs5Stars_12pka": "모든 리뷰가 별 5개입니다"
     },
     "masterclass": {
       "razorpayPaymentGatewayFailedTo_f14u3": "Razorpay 결제 게이트웨이를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.",

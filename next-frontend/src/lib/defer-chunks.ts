@@ -10,9 +10,9 @@
  * How: on the server, every chunk <script> Next would emit is pointed at a tiny
  * loader instead:
  *
- *     <script src="/chunks-v1.js#/_next/static/chunks/abc.js" async></script>
+ *     <script src="/chunks-v2.js#/_next/static/chunks/abc.js" async></script>
  *
- * The loader (public/chunks-v1.js) reads the chunk URL from the fragment and injects the
+ * The loader (public/chunks-v2.js) reads the chunk URL from the fragment and injects the
  * real <script> tags once the largest paint has happened, or on the first
  * tap / scroll / key press / mouse move, whichever comes first (hard cap 5 s).
  * Crawlers and background tabs get the scripts immediately.
@@ -52,11 +52,13 @@
 
 /**
  * Must match the file name in /public. Browsers cache that file for a year, so a
- * deployed loader is never edited: copy it to chunks-v2.js, change the copy and
+ * deployed loader is never edited: copy it to chunks-v3.js, change the copy and
  * this constant, and keep the old file in /public (HTML cached earlier still
  * asks for it). scripts/check-defer-chunks.cjs enforces this at build time.
+ *
+ * v2 is v1 minified, nothing else: public/chunks-v1.js is the readable source.
  */
-const LOADER_PATH = '/chunks-v1.js';
+const LOADER_PATH = '/chunks-v2.js';
 
 /** A Next JS chunk URL (optionally with an asset prefix and a ?dpl= query). */
 const CHUNK_URL = /^[^#]*\/_next\/static\/chunks\/[^?#]+\.js(?:\?[^#]*)?$/;

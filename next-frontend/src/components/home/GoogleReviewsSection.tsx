@@ -1,5 +1,6 @@
 import { Link } from "@/i18n/routing";
 import { googleReviews } from "@/constants/googleReviews";
+import { GOOGLE_REVIEWS_CONFIG } from "@/constants/reviews";
 import { GoogleReviewCard } from "./GoogleReviewCard";
 import { useTranslations } from "next-intl";
 import { useIdText } from "#id-text";
@@ -24,11 +25,11 @@ export default function GoogleReviewsSection() {
             <svg className="w-6 h-6" viewBox="0 0 24 24">
               <use href="#icon-google" />
             </svg>
-            <span className="text-xl font-bold text-foreground">5.0</span>
+            <span className="text-xl font-bold text-foreground">{tx("reviews", "{rating} on Google", { rating: GOOGLE_REVIEWS_CONFIG.rating })}</span>
             <svg className="h-4 w-[92px]" viewBox="0 0 116 20">
               <use href="#icon-5-stars" />
             </svg>
-            <span className="text-muted-foreground text-xs border-l border-border pl-2">{tx("reviews", "100+ Reviews")}</span>
+            <span className="text-muted-foreground text-xs border-l border-border pl-2">{tx("reviews", "Every review is 5 stars")}</span>
           </div>
 
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-3">

@@ -202,7 +202,7 @@ export default async function Page({
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "duration": "P22D",
-        ...(isEn ? { "courseWorkload": "PT200H" } : {}),
+        "courseWorkload": "PT200H",
         "location": {
             "@type": "Place",
             "name": "YogaGarhi Ashram",
@@ -255,6 +255,7 @@ export default async function Page({
               }))
             : {
                   "@type": "Offer",
+                  "category": "Paid",
                   "price": "1550",
                   "priceCurrency": "EUR",
                   "availability": "https://schema.org/PreOrder",

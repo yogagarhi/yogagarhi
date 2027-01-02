@@ -42,7 +42,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: "https://res.cloudinary.com/dphocpt generic/image/upload/himalayan-lineage.jpg",
+          url: "https://res.cloudinary.com/dngsqdwbb/image/upload/yogagarhi/assets/himalayan-lineage.jpg",
           width: 1200,
           height: 630,
           alt: "100 Hour Yoga Teacher Training in Dharamshala - YogaGarhi Himalayan Sanctuary",

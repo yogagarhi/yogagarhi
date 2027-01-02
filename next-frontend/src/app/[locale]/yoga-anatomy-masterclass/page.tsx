@@ -35,14 +35,21 @@ export async function generateMetadata({
   };
 }
 
+// The next Sunday is part of the HTML and of the Event schema: render again every hour.
+export const revalidate = 3600;
+
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const tx = idText(locale);
+  const sunday = getUpcomingSunday();
   const eventSchema = {
     "@context": "https://schema.org",
     "@type": "Event",
     "name": tx("jsonld", "Applied Functional Yoga Anatomy & Biomechanics Masterclass"),
     "description": tx("jsonld", "2-Hour intensive live masterclass on joint biomechanics, pelvic mechanics, spinal protection, and hands-on adjustments in asana practice."),
+    // Google requires startDate. Live every Sunday, 11:00 AM - 1:00 PM IST.
+    "startDate": `${sunday.isoDate}T11:00:00+05:30`,
+    "endDate": `${sunday.isoDate}T13:00:00+05:30`,
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
     "location": {
@@ -83,7 +90,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           render shows the same text as this HTML (see the component's props). */}
       <NextIntlClientProvider locale={locale} messages={withIdText({}, locale, ["masterclass"])}>
         <YogaAnatomyMasterclass
-          initialSunday={getUpcomingSunday()}
+          initialSunday={sunday}
           initialYear={new Date().getFullYear()}
         />
       </NextIntlClientProvider>

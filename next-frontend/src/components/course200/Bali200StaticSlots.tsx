@@ -18,6 +18,7 @@ import { getCloudinaryImage } from "@/utils/cloudinary";
 import CourseHoursStructureSection from "@/components/course200/CourseHoursStructureSection";
 import MeetYourTeachersSection from "@/components/course200/MeetYourTeachersSection";
 import FounderSection from "@/components/home/FounderSection";
+import GoogleRatingSummary from "@/components/GoogleRatingSummary";
 import StudentStoriesSection from "@/components/home/StudentStoriesSection";
 import HomeGallerySection from "@/components/home/HomeGallerySectionServer";
 import HowToReachSection from "@/components/course200/HowToReachSection";
@@ -1159,19 +1160,7 @@ export async function BaliLowerStaticSlot({ locale = "en" }: { locale?: string }
               )}
 
               {/* Overall Rating */}
-              <div className="flex items-center justify-center gap-4 mb-2">
-                <span className="font-heading text-5xl font-bold text-foreground">{GOOGLE_REVIEWS_CONFIG.rating}</span>
-                <div className="text-left">
-                  <div className="flex gap-0.5 mb-1">
-                    {[1, 2, 3, 4, 5].map((i) => (
-                      <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                  {GOOGLE_REVIEWS_CONFIG.displayCount && !GOOGLE_REVIEWS_CONFIG.displayCount.includes("[CONFIRM]") && (
-                    <p className="text-sm text-muted-foreground">{t("ethicsExtra.basedOnReviews")} {GOOGLE_REVIEWS_CONFIG.displayCount}</p>
-                  )}
-                </div>
-              </div>
+              <GoogleRatingSummary />
             </div>
 
             {/* Reviews Grid */}

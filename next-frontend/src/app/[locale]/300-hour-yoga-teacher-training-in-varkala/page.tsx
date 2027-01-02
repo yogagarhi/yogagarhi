@@ -143,12 +143,22 @@ export default async function Page({
         readArticle: messages.course200.readArticle,
     } : undefined;
 
+    // Lifetime re-attendance: the shared card names the 200-hour batches in Bali; here it names this course.
+    const whyChooseSource = messages.home?.whyChoose || messages.whyChoose;
+    const whyChoose = whyChooseSource && messages.course300Varkala?.repeatCardDesc
+        ? { ...whyChooseSource, repeatCardDesc: messages.course300Varkala.repeatCardDesc }
+        : whyChooseSource;
+
+    // Texts the page does not show (they still describe the 200-hour course) stay out of the page payload.
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+    const { heroSub, whyYogaGarhiBox, hoursStructure, faqs, repeatCardDesc, ...course300Varkala } = messages.course300Varkala ?? {};
+
     const homeTrimmed = messages.home ? {
         ready: messages.home.ready,
         dosha: messages.home.dosha,
         webinar: messages.home.webinar,
         support: messages.home.support,
-        whyChoose: messages.home.whyChoose,
+        whyChoose,
         founder: messages.home.founder,
         gallery: messages.home.gallery,
         videoGallery: messages.home.videoGallery,
@@ -157,11 +167,11 @@ export default async function Page({
 
     const courseClientMessages = {
         [LOCALE_RECORDS_KEY]: pickLocaleRecords(locale),
-        course300Varkala: messages.course300Varkala,
+        course300Varkala,
         course200: course200Shared,
         common: messages.common,
         dialogs: messages.dialogs,
-        whyChoose: messages.home?.whyChoose || messages.whyChoose,
+        whyChoose,
         promo: messages.promo,
         faq: messages.faq,
         reviews: messages.reviews,
@@ -185,6 +195,8 @@ export default async function Page({
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "duration": "P28D",
+        // Google's course info needs a workload or a schedule for each instance.
+        "courseWorkload": "PT300H",
         "location": {
             "@type": "Place",
             "name": "YogaGarhi Ashram",
@@ -213,14 +225,16 @@ export default async function Page({
         },
         "audience": {
             "@type": "Audience",
-            "audienceType": tx("jsonld", "Beginner to advanced yoga practitioners")
+            "audienceType": tx("jsonld", "Certified 200-Hour Yoga Teachers")
         },
-        "coursePrerequisites": tx("jsonld", "Basic yoga practice recommended but not mandatory"),
+        "coursePrerequisites": tx("jsonld", "200-Hour Yoga Teacher Training (RYT 200) certification required"),
         ...(courseInstances.length > 0 ? { "hasCourseInstance": courseInstances } : {}),
         "offers": {
             "@type": "Offer",
             "price": course.price.replace("$", "").replace(",", ""),
             "priceCurrency": "USD",
+            // Google accepts Free, Partially Free, Subscription or Paid here.
+            "category": "Paid",
             "availability": "https://schema.org/PreOrder",
             "url": pageUrl
         }

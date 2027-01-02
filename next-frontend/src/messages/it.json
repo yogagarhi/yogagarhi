@@ -411,7 +411,7 @@
       "readAll": "Leggi tutte le recensioni e le storie degli allievi",
       "heading": "Cosa dicono i nostri studenti su Google",
       "sub": "Esperienze autentiche dei diplomati ai nostri corsi di yoga",
-      "viewAllGoogle": "Vedi tutte le recensioni su Google"
+      "viewAllGoogle": "Leggile su Google"
     },
     "studentStories": {
       "badge": "Voci autentiche",
@@ -1121,8 +1121,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -1895,8 +1894,8 @@
     "timeline": {
       "prepTitle": "La preparazione inizia con l'iscrizione",
       "prepDesc": "Inizia il tuo percorso con materiali preparatori e guida personalizzata.",
-      "datesTitle": "Formazione: dall'1 al 24 di ogni mese",
-      "datesDesc": "Programma intensivo di 24 giorni ogni mese a Bali.",
+      "datesTitle": "Formazione: dall'1 al 12 del mese, da maggio a dicembre 2027",
+      "datesDesc": "Programma intensivo di 12 giorni a Bali, da maggio a dicembre 2027.",
       "supportTitle": "Supporto comunitario YogaGarhi a vita",
       "supportDesc": "Sempre in contatto con la nostra famiglia globale di yoga."
     },
@@ -1957,8 +1956,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -2591,8 +2589,8 @@
     "timeline": {
       "prepTitle": "La preparazione inizia con l'iscrizione",
       "prepDesc": "Inizia il tuo percorso con materiali preparatori e guida personalizzata.",
-      "datesTitle": "Formazione: dall'1 al 24 di ogni mese",
-      "datesDesc": "Programma intensivo di 24 giorni ogni mese a Bali.",
+      "datesTitle": "Formazione: dall'1 al 28 del mese, da maggio a dicembre 2027",
+      "datesDesc": "Programma intensivo di 28 giorni a Bali, da maggio a dicembre 2027.",
       "supportTitle": "Supporto comunitario YogaGarhi a vita",
       "supportDesc": "Sempre in contatto con la nostra famiglia globale di yoga."
     },
@@ -2653,8 +2651,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -3366,8 +3363,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -4148,8 +4144,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -4565,7 +4560,7 @@
     "featuredStory": "Storia in primo piano",
     "readMore": "Leggi di più",
     "readLess": "Mostra meno",
-    "viewAllGoogle": "Guarda tutte le oltre 100 recensioni su Google"
+    "viewAllGoogle": "Leggile su Google"
   },
   "gallery": {
     "metaTitle": "Galleria - Foto della formazione insegnanti yoga | YogaGarhi",
@@ -6235,8 +6230,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -6954,8 +6948,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -7736,8 +7729,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -8168,7 +8160,7 @@
       "earlyBird": "Sconto iscrizione anticipata",
       "save300": "Risparmia $300 USD",
       "earlyBirdPrice": "Tariffa anticipata",
-      "tuitionFees": "Tariffe & Camere (200 Ore Varkala)",
+      "tuitionFees": "Tariffe & Camere (300 Ore Varkala)",
       "tripleSharing": "Camera Tripla ($1.399)",
       "doubleSharing": "Camera Doppia ($1.699)",
       "privateRoom": "Camera Singola ($1.999)",
@@ -8274,9 +8266,9 @@
     },
     "overview": {
       "heading": "Benvenuti a YogaGarhi Varkala",
-      "story": "Il nostro corso per insegnanti di yoga di 200 ore a Bali è un programma completo adatto a principianti e intermedi che desiderano diventare insegnanti qualificati o comprendere lo yoga per la vita di tutti i giorni. YogaGarhi si trova a Gianyar, a circa 15 km da Ubud, in un contesto naturale e tranquillo. Durante il percorso praticherai asana ogni giorno, approfondirai l'allineamento e studierai pranayama, meditazione, filosofia e metodologia didattica.",
-      "p1": "Il nostro corso di 200 ore a Varkala offre una formazione approfondita radicata nella tradizione yogica classica indiana.",
-      "p2": "I nostri maestri ti guideranno attraverso Hatha, Ashtanga Vinyasa, Yoga Sutra di Patanjali, anatomia e metodologia didattica."
+      "story": "Il nostro corso per insegnanti di yoga di 300 ore a Varkala è un programma residenziale avanzato di 28 giorni per insegnanti già in possesso di un certificato di 200 ore. Lungo le scogliere di Varkala, in Kerala, affacciate sul Mare Arabico, approfondirai asana avanzate, pranayama, meditazione, yoga terapeutico e filosofia tradizionale.",
+      "p1": "Il nostro corso di 300 ore a Varkala offre una formazione avanzata radicata nella tradizione yogica classica indiana e nella scienza ayurvedica.",
+      "p2": "I nostri maestri ti guideranno attraverso Hatha e Ashtanga Vinyasa avanzati, anatomia sottile, aggiustamenti avanzati, Yoga Sutra di Patanjali e sequenze terapeutiche."
     },
     "curriculum": {
       "badge": "Moduli didattici",
@@ -8406,7 +8398,7 @@
           "title": "Lezioni ed Esperienze Speciali",
           "items": [
             "Sessioni di Sound Healing con campane tibetane",
-            "Yoga sulla spiaggia a Bali",
+            "Yoga sulla spiaggia di Varkala",
             "Yin Yoga e Acro Yoga",
             "Fondamenti di Ayurveda",
             "Cerimonia del fuoco sacra Agni Hotra"
@@ -8448,9 +8440,9 @@
       "headingItalic": "a casa con te",
       "sub": "Oltre al certificato cartaceo, tornerai con una visione rinnovata, una connessione autentica con te stesso e solide capacità per guidare gli altri.",
       "careerImpactTitle": "Sbocchi professionali:",
-      "careerImpactDesc": "Dopo aver completato il corso insegnanti yoga da 200 ore, potrai insegnare ovunque nel mondo: in studi, a distanza, ritiri o avviando la tua attività autonoma.",
+      "careerImpactDesc": "Una formazione yoga di 300 ore porta la tua pratica verso un insegnamento sicuro e professionale. Affina allineamento, costruzione delle sequenze e comprensione dello yoga, e ti prepara a condurre lezioni complete, workshop e ritiri.",
       "card1Title": "Certificazione globale",
-      "card1Desc": "Yoga Alliance RYT-200 per iniziare la tua carriera ovunque.",
+      "card1Desc": "Insieme alla tua formazione di 200 ore e a 100 ore di insegnamento dopo la formazione, puoi richiedere il titolo RYT 500 presso Yoga Alliance.",
       "card2Title": "Padronanza della pratica",
       "card2Desc": "Guida esperta in Hatha, Vinyasa, Ashtanga e Iyengar.",
       "card3Title": "Sicurezza e anatomia",
@@ -8527,8 +8519,7 @@
       "refund4": "Nessun rimborso dopo l'inizio del corso",
       "refund5": "Rimborso totale se la scuola cancella",
       "reviewsHeading": "Cosa dicono i nostri studenti",
-      "viewAllGoogle": "Visualizza tutte le recensioni su Google",
-      "basedOnReviews": "Basato su",
+      "viewAllGoogle": "Leggile su Google",
       "openGoogleMaps": "Apri in Google Maps",
       "open24Hours": "Aperto 24 ore su 24"
     },
@@ -8576,8 +8567,8 @@
         "description": "Padroneggia Hatha classico, Ashtanga Vinyasa e Yin Yoga radicati nell'autentico lignaggio himalayano."
       },
       {
-        "title": "Certificazione Internazionale Yoga Alliance RYT",
-        "description": "Ricevi un diploma RYT riconosciuto in tutto il mondo per insegnare con autorevolezza e serenità ovunque."
+        "title": "Scuola registrata presso Yoga Alliance (RYS 200 e RYS 300)",
+        "description": "Ricevi un certificato di 300 ore da YogaGarhi, scuola di yoga registrata presso Yoga Alliance (RYS 300). Insegna yoga con sicurezza in tutto il mondo."
       },
       {
         "title": "Serenità sulle Scogliere di Varkala",
@@ -8755,7 +8746,8 @@
     "howToReachTitle": "Come raggiungere YogaGarhi a Varkala",
     "bestTimeTitle": "Miglior periodo per praticare yoga a Varkala",
     "compareCoursesTitle": "Confronta i corsi yoga a Varkala",
-    "exploreMoreTitle": "Scopri altri corsi di formazione insegnanti yoga"
+    "exploreMoreTitle": "Scopri altri corsi di formazione insegnanti yoga",
+    "repeatCardDesc": "Torna quando vuoi alle future edizioni del tuo corso di 300 ore per rinfrescare le tue conoscenze, senza pagare la quota del corso."
   },
   "yogaGarhiDifference": {
     "badge": "Eccellenza Distintiva",
@@ -10998,7 +10990,8 @@
       "yogagarhiLocationGianyarBali_1hta5": "Sede di Yogagarhi - Gianyar, Bali",
       "yogicDiet_1b3vy": "Dieta yogica",
       "whenYouCombineYourExisting_1n114": "Unendo la tua certificazione di 200 ore alla nostra formazione di 300 ore registrata presso Yoga Alliance e ad almeno 100 ore di esperienza di insegnamento, potrai registrarti presso Yoga Alliance USA come Registered Yoga Teacher 500 (RYT 500), il più alto standard internazionale di qualifica professionale per l'insegnamento dello yoga.",
-      "yesWhenYouCombineYour_5sn9u": "Sì. Unendo il tuo certificato di 200 ore alla nostra formazione di 300 ore registrata presso Yoga Alliance e ad almeno 100 ore di esperienza di insegnamento, puoi registrarti come Registered Yoga Teacher di 500 ore (RYT 500) presso Yoga Alliance, il più alto riferimento riconosciuto nella formazione professionale dello yoga."
+      "yesWhenYouCombineYour_5sn9u": "Sì. Unendo il tuo certificato di 200 ore alla nostra formazione di 300 ore registrata presso Yoga Alliance e ad almeno 100 ore di esperienza di insegnamento, puoi registrarti come Registered Yoga Teacher di 500 ore (RYT 500) presso Yoga Alliance, il più alto riferimento riconosciuto nella formazione professionale dello yoga.",
+      "tuitionOnlyWithRoomFrom_13uem": "Solo il corso. Con camera da $1,399"
     },
     "forms": {
       "otherFlexibleDates_1d9ch": "Altre date / flessibili",
@@ -11957,7 +11950,6 @@
       "namasteIWouldLikeTo_lopd7": "Namaste! Vorrei ricevere informazioni sul prelievo in aeroporto per Varkala, Kerala."
     },
     "reviews": {
-      "100Reviews_dbtwa": "Oltre 100 recensioni",
       "1WeekAgo_1cs86": "1 settimana fa",
       "200HourTtcGraduate_ccvdj": "Diplomata TTC di 200 ore",
       "200HourYttcGraduate_ovc6s": "Diplomata YTTC di 200 ore",
@@ -12001,7 +11993,9 @@
       "yogaPractitioner_1ot5o": "Praticante di yoga",
       "yogaStudent_11tan": "Studentessa di yoga",
       "yogaghariIsTrulyAuthenticAnd_1bulh": "YogaGhari è davvero autentica e profondamente radicata nella vera essenza dello yoga. Fin dall'inizio mi sono sentita vista e sostenuta come persona, non trattata come un numero qualsiasi in un gruppo. La scuola offre un supporto incredibile prima della formazione, durante e anche dopo. Gli insegnanti tengono sinceramente alla tua crescita, non solo come praticante ma soprattutto come insegnante di yoga. Si prendono il tempo di guidarti, incoraggiarti e aiutarti a costruire fiducia nella tua voce e nel tuo stile di insegnamento.",
-      "yogaghariIsTrulyAuthenticAnd_pside": "YogaGhari è davvero autentica e profondamente radicata nella vera essenza dello yoga. Fin dall'inizio mi sono sentita vista e sostenuta come persona, non trattata come un numero qualsiasi in un gruppo. La scuola offre un supporto incredibile prima della formazione, durante e anche dopo. Gli insegnanti tengono sinceramente alla tua crescita, non solo come praticante ma soprattutto come insegnante di yoga. Si prendono il tempo di guidarti, incoraggiarti e aiutarti a costruire fiducia nella tua voce e nel tuo stile di insegnamento. Ciò che distingue YogaGhari è il supporto costante e la formazione continua che offre anche dopo la fine del corso. Non sei mai lasciata sola: c'è un forte senso di comunità, mentoring e apprendimento continuo. Un ringraziamento speciale al mio guru, Sachin ji, una vera ispirazione per me e per la mia pratica. La sua saggezza, la sua umiltà e il suo modo di insegnare vanno ben oltre la tecnica: toccano qualcosa di molto più profondo. Imparare da lui è stata un'esperienza trasformativa. Sono profondamente grata per questo percorso e consiglio con tutto il cuore questa scuola a chiunque cerchi un'esperienza di formazione insegnanti yoga a Bali autentica, accogliente e capace di cambiare la vita."
+      "yogaghariIsTrulyAuthenticAnd_pside": "YogaGhari è davvero autentica e profondamente radicata nella vera essenza dello yoga. Fin dall'inizio mi sono sentita vista e sostenuta come persona, non trattata come un numero qualsiasi in un gruppo. La scuola offre un supporto incredibile prima della formazione, durante e anche dopo. Gli insegnanti tengono sinceramente alla tua crescita, non solo come praticante ma soprattutto come insegnante di yoga. Si prendono il tempo di guidarti, incoraggiarti e aiutarti a costruire fiducia nella tua voce e nel tuo stile di insegnamento. Ciò che distingue YogaGhari è il supporto costante e la formazione continua che offre anche dopo la fine del corso. Non sei mai lasciata sola: c'è un forte senso di comunità, mentoring e apprendimento continuo. Un ringraziamento speciale al mio guru, Sachin ji, una vera ispirazione per me e per la mia pratica. La sua saggezza, la sua umiltà e il suo modo di insegnare vanno ben oltre la tecnica: toccano qualcosa di molto più profondo. Imparare da lui è stata un'esperienza trasformativa. Sono profondamente grata per questo percorso e consiglio con tutto il cuore questa scuola a chiunque cerchi un'esperienza di formazione insegnanti yoga a Bali autentica, accogliente e capace di cambiare la vita.",
+      "ratingOnGoogle_1m6z6": "{rating} su Google",
+      "everyReviewIs5Stars_12pka": "Ogni recensione è a 5 stelle"
     },
     "masterclass": {
       "razorpayPaymentGatewayFailedTo_f14u3": "Impossibile caricare il gateway di pagamento Razorpay. Controlla la tua connessione internet.",

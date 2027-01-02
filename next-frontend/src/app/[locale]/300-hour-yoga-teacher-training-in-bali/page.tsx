@@ -272,18 +272,15 @@ export default async function Page({
                 "@type": "Offer",
                 "price": course.price.replace("$", "").replace(",", ""),
                 "priceCurrency": "USD",
+                "category": "Paid",
                 "availability": "https://schema.org/InStock",
                 "url": pageUrl
             },
         "educationalCredentialAwarded": isEn
             ? "300-Hour Yoga Teacher Training Certificate (Yoga Alliance RYS 300)"
             : tx("jsonld", "300-Hour Certificate of Completion from YogaGarhi"),
-        "coursePrerequisites": [
-            {
-                "@type": "Course",
-                "name": isEn ? "200-Hour Yoga Teacher Training" : tx("jsonld", "RYT-200 Certification")
-            }
-        ]
+        // Plain text on purpose: a nested Course would need its own description, provider and offers.
+        "coursePrerequisites": tx("jsonld", "200-Hour Yoga Teacher Training (RYT 200) certification required")
     };
 
     const breadcrumbSchema = {

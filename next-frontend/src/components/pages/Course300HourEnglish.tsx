@@ -75,6 +75,7 @@ const healthyMeals = getCloudinaryImage("healthy-meals.jpg");
 const yaRys200 = getCloudinaryImage("ya-rys-200.jpg");
 import WhyFeatureItem from "@/components/home/WhyFeatureItem";
 import HomeVideoGallerySection from "@/components/home/HomeVideoGallerySection";
+import GoogleRatingSummary from "@/components/GoogleRatingSummary";
 import StudentStoriesSection from "@/components/home/StudentStoriesSection";
 import { googleReviews } from "@/constants/googleReviews";
 
@@ -1237,7 +1238,7 @@ export default function Course300Hour({ initialBatches, syllabusSlot }: { initia
 
                 {/* Intro: the first body text of the page */}
                 <p className="text-base sm:text-lg text-foreground/80 leading-relaxed mb-6 text-left">
-                  Our 300 hour yoga teacher training in Bali is an advanced, 28-day residential course for teachers who have already completed a 200-hour training. You will study at our quiet ashram in Gianyar, near Ubud, in a small group, and go deeper into advanced asana, pranayama, yoga philosophy, therapeutic alignment and the art of teaching. Residential packages start from $2,499 and include accommodation, three Sattvic meals a day, course materials and excursions. Trainings run from the 1st to the 28th of every month in 2027.
+                  Our 300 hour yoga teacher training in Bali is an advanced, 28-day residential course for teachers who have already completed a 200-hour training. You will study at our quiet ashram in Gianyar, near Ubud, in a small group, and go deeper into advanced asana, pranayama, yoga philosophy, therapeutic alignment and the art of teaching. Residential packages start from $2,499 and include accommodation, three Sattvic meals a day, course materials and excursions. Trainings run from the 1st to the 28th of each month, May to December 2027.
                 </p>
 
                 {/* YouTube Video - Shows here on mobile, hidden on desktop */}
@@ -3594,17 +3595,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
               </h2>
 
               {/* Overall Rating */}
-              <div className="flex items-center justify-center gap-4 mb-2">
-                <span className="font-heading text-5xl font-bold text-foreground">5.0</span>
-                <div className="text-left">
-                  <div className="flex gap-0.5 mb-1">
-                    {[1, 2, 3, 4, 5].map((i) => (
-                      <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                  <p className="text-sm text-muted-foreground">Based on 127 reviews</p>
-                </div>
-              </div>
+              <GoogleRatingSummary />
             </div>
 
             {/* Reviews Grid */}
@@ -3622,7 +3613,7 @@ This is not a transactional relationship — it is a lifelong connection.`}
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium transition-colors"
               >
-                View all reviews on Google
+                Read them on Google
                 <ChevronDown className="w-4 h-4 -rotate-90" />
               </a>
             </div>

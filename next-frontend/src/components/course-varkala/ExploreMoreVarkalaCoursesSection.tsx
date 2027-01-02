@@ -8,9 +8,10 @@ import { useLocale } from "next-intl";
 import { useLocaleRecords } from "#locale-records";
 import { useIdText } from "#id-text";
 
-const varkalaCliffShala = getCloudinaryImage("varkala-cliff-shala.jpg");
-const varkalaBeachYoga = getCloudinaryImage("varkala-beach-yoga.jpg");
-const varkalaAyurvedaHerbs = getCloudinaryImage("varkala-ayurveda-herbs.jpg");
+// Stock photos that the Varkala pages already show (self-hosted under /_opt/images/stock).
+const stockPhoto = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&q=80`;
+const sunsetMeditation = stockPhoto("1506126613408-eca07ce68773");
+const beachYoga = stockPhoto("1545205597-3d9d02c29597");
 const heroBali = getCloudinaryImage("hero-yoga-bali.jpg");
 
 interface ExploreMoreVarkalaCoursesSectionProps {
@@ -38,7 +39,7 @@ export default function ExploreMoreVarkalaCoursesSection({ currentCourse = "200-
       duration: "12 Days (11 Nights)",
       price: "$599",
       certification: "Foundation Immersion",
-      image: varkalaCliffShala,
+      image: sunsetMeditation,
       href: "/100-hour-yoga-teacher-training-in-varkala",
       description: "Foundational seaside training combining classical Hatha alignment with introductory Kerala Ayurveda on the Arabian Sea cliffs."
     },
@@ -49,7 +50,7 @@ export default function ExploreMoreVarkalaCoursesSection({ currentCourse = "200-
       duration: "24 Days (23 Nights)",
       price: "$999",
       certification: "Yoga Alliance RYT 200",
-      image: varkalaBeachYoga,
+      image: beachYoga,
       href: "/200-hour-yoga-teacher-training-in-varkala",
       description: "Our flagship Yoga Alliance registered teacher training. Master multi-style asana, Kerala Ayurveda, anatomy, and oceanfront teaching practice."
     },
@@ -60,7 +61,7 @@ export default function ExploreMoreVarkalaCoursesSection({ currentCourse = "200-
       duration: "28 Days (27 Nights)",
       price: "$1,099",
       certification: "300-Hour Certificate",
-      image: varkalaAyurvedaHerbs,
+      image: currentCourse === "100-varkala" ? sunsetMeditation : beachYoga,
       href: "/300-hour-yoga-teacher-training-in-varkala",
       description: "Advanced master-level immersion for 200-hour certified teachers. Deepen into therapeutic sequencing, Panchakarma, and advanced sadhana."
     },

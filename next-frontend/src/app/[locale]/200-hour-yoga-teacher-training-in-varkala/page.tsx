@@ -185,6 +185,8 @@ export default async function Page({
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "duration": "P24D",
+        // Google's course info needs a workload or a schedule for each instance.
+        "courseWorkload": "PT200H",
         "location": {
             "@type": "Place",
             "name": "YogaGarhi Ashram",
@@ -221,6 +223,8 @@ export default async function Page({
             "@type": "Offer",
             "price": course.price.replace("$", "").replace(",", ""),
             "priceCurrency": "USD",
+            // Google accepts Free, Partially Free, Subscription or Paid here.
+            "category": "Paid",
             "availability": "https://schema.org/PreOrder",
             "url": pageUrl
         }

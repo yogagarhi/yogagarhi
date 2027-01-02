@@ -103,6 +103,7 @@ const healthyMeals = getCloudinaryImage("healthy-meals.jpg");
 const yaRyt200 = getCloudinaryImage("ya-ryt-200.png");
 const yaRys200 = getCloudinaryImage("ya-rys-200.jpg");
 import WhyFeatureItem from "@/components/home/WhyFeatureItem";
+import GoogleRatingSummary from "@/components/GoogleRatingSummary";
 import StudentStoriesSection from "@/components/home/StudentStoriesSection";
 import HomeVideoGallerySection from "@/components/home/HomeVideoGallerySection";
 import { googleReviews } from "@/constants/googleReviews";
@@ -641,6 +642,8 @@ export default function CoursePageTemplate({
   const yaUI = (YOGA_ALLIANCE_UI[locale || "en"] || YOGA_ALLIANCE_UI.en);
   const startingPrice = pricingConfig.heroStartingPrice || pricingConfig.tuition || pricingConfig.triple;
   const datesPricing = pricingConfig.datesCard || pricingConfig;
+  // The 300-hour Varkala price shown first is tuition without a room.
+  const tuitionNote = courseKey === "300-hour-varkala" ? tx("course", "Tuition only. With room from $1,399") : null;
   const isRishikesh = courseKey?.includes("rishikesh") || namespace?.includes("rishikesh");
   const isVarkala = courseKey?.includes("varkala") || namespace?.includes("varkala");
 
@@ -1346,6 +1349,7 @@ export default function CoursePageTemplate({
                           <div className="absolute -inset-1 bg-primary/20 blur-lg rounded-full opacity-0 group-hover:opacity-100 transition-opacity -z-10" />
                         </div>
                       </div>
+                      {tuitionNote && <p className="mt-1 text-xs text-muted-foreground">{tuitionNote}</p>}
                       {SHOW_COMPARE_PRICE && t("quickInfo.earlyBirdDiscount") && (<div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 text-sm font-bold bg-green-500 text-white rounded-full shadow-lg shadow-green-500/20 transform hover:scale-105 transition-transform max-w-full break-words"><Sparkles className="w-4 h-4 shrink-0" /><span>{t("quickInfo.earlyBirdDiscount")}</span></div>)}
                     </div>
                   </div>
@@ -2219,6 +2223,7 @@ export default function CoursePageTemplate({
                           <p className="font-heading text-2xl font-bold text-foreground">
                             {datesPricing.tuition.price}
                           </p>
+                          {tuitionNote && <p className="mt-1 text-xs text-muted-foreground">{tuitionNote}</p>}
                           {SHOW_COMPARE_PRICE && (<p className="text-muted-foreground text-sm">
                             {SHOW_COMPARE_PRICE && datesPricing.tuition.originalPrice && datesPricing.tuition.originalPrice !== datesPricing.tuition.price && (<span className="line-through">{datesPricing.tuition.originalPrice}</span>)}
                             <span className="ml-2 text-green-600 font-semibold">({t("pricing.saveUSD")})</span>
@@ -3311,19 +3316,7 @@ export default function CoursePageTemplate({
               )}
 
               {/* Overall Rating */}
-              <div className="flex items-center justify-center gap-4 mb-2">
-                <span className="font-heading text-5xl font-bold text-foreground">{GOOGLE_REVIEWS_CONFIG.rating}</span>
-                <div className="text-left">
-                  <div className="flex gap-0.5 mb-1">
-                    {[1, 2, 3, 4, 5].map((i) => (
-                      <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                  {GOOGLE_REVIEWS_CONFIG.displayCount && !GOOGLE_REVIEWS_CONFIG.displayCount.includes("[CONFIRM]") && (
-                    <p className="text-sm text-muted-foreground">{t("ethicsExtra.basedOnReviews")} {GOOGLE_REVIEWS_CONFIG.displayCount}</p>
-                  )}
-                </div>
-              </div>
+              <GoogleRatingSummary />
             </div>
 
             {/* Reviews Grid */}

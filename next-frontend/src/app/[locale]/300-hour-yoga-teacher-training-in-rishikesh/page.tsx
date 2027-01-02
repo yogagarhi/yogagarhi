@@ -195,7 +195,7 @@ export default async function Page({
         "startDate": batch.startDate,
         "endDate": batch.endDate,
         "duration": "P28D",
-        ...(isEn ? { "courseWorkload": "PT300H" } : {}),
+        "courseWorkload": "PT300H",
         "location": {
             "@type": "Place",
             "name": "YogaGarhi Ashram",
@@ -245,6 +245,7 @@ export default async function Page({
               }))
             : {
                   "@type": "Offer",
+                  "category": "Paid",
                   "price": String(COURSE_300_HOUR_RISHIKESH_PRICING.shared.numericPrice),
                   "priceCurrency": "EUR",
                   "availability": "https://schema.org/PreOrder",

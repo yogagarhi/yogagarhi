@@ -159,7 +159,7 @@ export default function Course300HourDharamshala() {
               <div className="relative rounded-2xl overflow-hidden border border-border bg-card shadow-lg p-2 sm:p-3">
                 <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-muted">
                   <Image
-                    src="https://res.cloudinary.com/dphocpt generic/image/upload/himalayan-lineage.jpg"
+                    src="https://res.cloudinary.com/dngsqdwbb/image/upload/yogagarhi/assets/himalayan-lineage.jpg"
                     alt="300 Hour Yoga Teacher Training in Dharamshala Himalayas - YogaGarhi"
                     fill
                     sizes="(max-width: 768px) 100vw, 500px"
@@ -652,7 +652,7 @@ export default function Course300HourDharamshala() {
               <div className="relative rounded-2xl overflow-hidden border border-border bg-card p-3 shadow-md">
                 <div className="relative aspect-[16/10] rounded-xl overflow-hidden bg-muted">
                   <Image
-                    src="https://res.cloudinary.com/dphocpt generic/image/upload/himalayan-lineage.jpg"
+                    src="https://res.cloudinary.com/dngsqdwbb/image/upload/yogagarhi/assets/himalayan-lineage.jpg"
                     alt="Dhauladhar Mountain Range near Dharamshala, Himachal Pradesh - YogaGarhi"
                     fill
                     sizes="(max-width: 768px) 100vw, 600px"

@@ -249,6 +249,8 @@ export default async function Page({
             "courseMode": "onsite",
             "startDate": batch.startDate,
             "endDate": batch.endDate,
+            // Google's course info needs a workload or a schedule for each instance.
+            "courseWorkload": "PT100H",
             "duration": "P12D",
             "location": {
                 "@type": "Place",
@@ -272,6 +274,8 @@ export default async function Page({
             "@type": "Offer",
             "price": course.price.replace("$", ""),
             "priceCurrency": "USD",
+            // Google accepts Free, Partially Free, Subscription or Paid here.
+            "category": "Paid",
             "availability": "https://schema.org/InStock",
             "url": pageUrl
         }

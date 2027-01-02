@@ -79,6 +79,7 @@ const healthyMeals = getCloudinaryImage("healthy-meals.jpg");
 const yaRyt200 = getCloudinaryImage("ya-ryt-200.png");
 const yaRys200 = getCloudinaryImage("ya-rys-200.jpg");
 import WhyFeatureItem from "@/components/home/WhyFeatureItem";
+import GoogleRatingSummary from "@/components/GoogleRatingSummary";
 import StudentStoriesSection from "@/components/home/StudentStoriesSection";
 import HomeVideoGallerySection from "@/components/home/HomeVideoGallerySection";
 import { googleReviews } from "@/constants/googleReviews";
@@ -2996,17 +2997,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
               </p>
 
               {/* Overall Rating */}
-              <div className="flex items-center justify-center gap-4 mb-2">
-                <span className="font-heading text-5xl font-bold text-foreground">5.0</span>
-                <div className="text-left">
-                  <div className="flex gap-0.5 mb-1">
-                    {[1, 2, 3, 4, 5].map((i) => (
-                      <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                  <p className="text-sm text-muted-foreground">Based on 127 reviews</p>
-                </div>
-              </div>
+              <GoogleRatingSummary />
             </div>
 
             {/* Reviews Grid */}
@@ -3024,7 +3015,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium transition-colors"
               >
-                View all reviews on Google
+                Read them on Google
                 <ChevronDown className="w-4 h-4 -rotate-90" />
               </a>
             </div>

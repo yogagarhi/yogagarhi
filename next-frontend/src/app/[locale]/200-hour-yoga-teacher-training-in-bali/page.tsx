@@ -271,6 +271,8 @@ export default async function Page({
             "name": tx("jsonld", `${pkg.name} Package`),
             "price": (isSaleLive() ? pkg.sale : pkg.original).toString(),
             "priceCurrency": "USD",
+            // Google accepts Free, Partially Free, Subscription or Paid here.
+            "category": "Paid",
             "availability": "https://schema.org/InStock",
             "url": pageUrl
         }))

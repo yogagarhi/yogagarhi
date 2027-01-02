@@ -979,9 +979,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "Inbegrepen Luchthaventransfer",
     "airportPickupText": "Je retraite begint zorgeloos. Wij zorgen voor een vriendelijke privéchauffeur die je opwacht bij aankomst op de luchthaven.",
     "durationButtons": {
-      "3days": "3 Dagen Retraite",
-      "7days": "7 Dagen Retraite",
-      "14days": "14 Dagen Retraite"
+      "3-days": "3 Dagen Retraite",
+      "7-days": "7 Dagen Retraite",
+      "14-days": "14 Dagen Retraite"
     },
     "gallery": [
       {
@@ -1238,9 +1238,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "Transfert Aéroport Inclus",
     "airportPickupText": "Votre voyage commence l'esprit serein : notre chauffeur privé vous accueille personnellement à la sortie de l'aéroport.",
     "durationButtons": {
-      "3days": "Retraite de 3 Jours",
-      "7days": "Retraite de 7 Jours",
-      "14days": "Retraite de 14 Jours"
+      "3-days": "Retraite de 3 Jours",
+      "7-days": "Retraite de 7 Jours",
+      "14-days": "Retraite de 14 Jours"
     },
     "gallery": [
       {
@@ -1497,9 +1497,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "Traslado desde el Aeropuerto Incluido",
     "airportPickupText": "Inicia tu retiro sin preocupaciones: un conductor privado te esperará en la terminal a tu llegada.",
     "durationButtons": {
-      "3days": "Retiro de 3 Días",
-      "7days": "Retiro de 7 Días",
-      "14days": "Retiro de 14 Días"
+      "3-days": "Retiro de 3 Días",
+      "7-days": "Retiro de 7 Días",
+      "14-days": "Retiro de 14 Días"
     },
     "gallery": [
       {
@@ -1756,9 +1756,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "Transfer Aeroportuale Incluso",
     "airportPickupText": "Inizia la tua esperienza in tutta tranquillità: un autista privato ti attenderà all'uscita del terminal.",
     "durationButtons": {
-      "3days": "Ritiro di 3 Giorni",
-      "7days": "Ritiro di 7 Giorni",
-      "14days": "Ritiro di 14 Giorni"
+      "3-days": "Ritiro di 3 Giorni",
+      "7-days": "Ritiro di 7 Giorni",
+      "14-days": "Ritiro di 14 Giorni"
     },
     "gallery": [
       {
@@ -2015,9 +2015,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "Трансфер из Аэропорта Включен",
     "airportPickupText": "Ваш отдых начнется без лишних забот: персональный водитель встретит вас с табличкой в зоне прилета.",
     "durationButtons": {
-      "3days": "Ретрит 3 Дня",
-      "7days": "Ретрит 7 Дней",
-      "14days": "Ретрит 14 Дней"
+      "3-days": "Ретрит 3 Дня",
+      "7-days": "Ретрит 7 Дней",
+      "14-days": "Ретрит 14 Дней"
     },
     "gallery": [
       {
@@ -2274,9 +2274,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "空港送迎サービス完備",
     "airportPickupText": "ご到着時からリラックスしていただけるよう、空港出口にて専用ドライバーがお出迎えいたします。",
     "durationButtons": {
-      "3days": "3日間リトリート",
-      "7days": "7日間リトリート",
-      "14days": "14日間リトリート"
+      "3-days": "3日間リトリート",
+      "7-days": "7日間リトリート",
+      "14-days": "14日間リトリート"
     },
     "gallery": [
       {
@@ -2533,9 +2533,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "공항 픽업 서비스 무료 포함",
     "airportPickupText": "도착하시는 순간부터 안심하실 수 있도록 전용 기사가 공항 출구에서 직접 마중을 나갑니다.",
     "durationButtons": {
-      "3days": "3일 리트릿",
-      "7days": "7일 리트릿",
-      "14days": "14일 리트릿"
+      "3-days": "3일 리트릿",
+      "7-days": "7일 리트릿",
+      "14-days": "14일 리트릿"
     },
     "gallery": [
       {
@@ -2792,9 +2792,9 @@ export const RETREAT_DETAIL_UI: Record<string, RetreatUIData> = {
     "airportPickupTitle": "全流程贴心免费机场接送",
     "airportPickupText": "从抵埗之刻起便安心无忧：专属私家车司机将在机场出口举牌恭候，安全送达校区。",
     "durationButtons": {
-      "3days": "3天短途静修",
-      "7days": "7天深度静修",
-      "14days": "14天焕新蜕变"
+      "3-days": "3天短途静修",
+      "7-days": "7天深度静修",
+      "14-days": "14天焕新蜕变"
     },
     "gallery": [
       {

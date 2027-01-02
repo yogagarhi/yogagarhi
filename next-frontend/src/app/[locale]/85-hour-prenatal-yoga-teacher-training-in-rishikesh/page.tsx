@@ -42,7 +42,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: "https://res.cloudinary.com/dphocpt generic/image/upload/prenatal-anatomy.jpg",
+          url: "https://res.cloudinary.com/dngsqdwbb/image/upload/yogagarhi/assets/activity-ayurveda.jpg",
           width: 1200,
           height: 630,
           alt: "85 Hour Prenatal Yoga Teacher Training in Rishikesh - YogaGarhi Ashram",

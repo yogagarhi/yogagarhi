@@ -20,7 +20,7 @@ export const FAQ_300_BALI: CourseFaq[] = [
   },
   {
     question: "How long is the 300 hour training?",
-    answer: "The course runs for 28 days (27 nights), from the 1st to the 28th of each month.",
+    answer: "The course runs for 28 days (27 nights), from the 1st to the 28th of each month, May to December 2027.",
   },
   {
     question: "How much does the 300 hour yoga teacher training in Bali cost?",

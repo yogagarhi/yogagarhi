@@ -43,7 +43,9 @@ export function getUpcomingSunday(): UpcomingSunday {
   const ordinalDate = `Sunday, ${dayNum}${suffix} ${monthName}`;
   const fullDate = `Sunday, ${dayNum}${suffix} ${monthFullName} ${year}`;
   const shortDate = `${dayNum} ${monthName} ${year}`;
-  const isoDate = targetDate.toISOString().split("T")[0];
+  // Local getters, like every other value above: toISOString() gives the day before on a machine set to IST.
+  const pad = (n: number) => String(n).padStart(2, "0");
+  const isoDate = `${year}-${pad(targetDate.getMonth() + 1)}-${pad(dayNum)}`;
 
   return { fullDate, shortDate, ordinalDate, isoDate };
 }

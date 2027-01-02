@@ -1,11 +1,8 @@
-// Centralized Google Business Profile and Review statistics
-// [CONFIRM]: Update reviewCount / displayCount with the live count from your Google Business Profile dashboard
+// Centralized Google Business Profile details.
+// No review count here on purpose: the site never shows how many reviews there are.
 
 export const GOOGLE_REVIEWS_CONFIG = {
   rating: "5.0",
-  // [CONFIRM]: Actual live count to be confirmed from Google Business Profile
-  reviewCount: 127,
-  displayCount: "[CONFIRM] reviews",
   mapsUrl:
     "https://maps.app.goo.gl/VSRyCTgeJJBCBPrU7",
 };

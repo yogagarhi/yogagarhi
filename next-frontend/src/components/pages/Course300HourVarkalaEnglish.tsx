@@ -79,6 +79,7 @@ const healthyMeals = getCloudinaryImage("healthy-meals.jpg");
 const yaRyt200 = getCloudinaryImage("ya-ryt-200.png");
 const yaRys200 = getCloudinaryImage("ya-rys-200.jpg");
 import WhyFeatureItem from "@/components/home/WhyFeatureItem";
+import GoogleRatingSummary from "@/components/GoogleRatingSummary";
 import StudentStoriesSection from "@/components/home/StudentStoriesSection";
 import HomeVideoGallerySection from "@/components/home/HomeVideoGallerySection";
 import { googleReviews } from "@/constants/googleReviews";
@@ -234,12 +235,12 @@ function ReviewCard({ review }: { review: { name: string; location: string; avat
 
 // Icon Highlights Section
 const iconHighlights = [
-  { icon: Award, title: "Yoga Alliance Registered School (RYS 200)", subtitle: "RYS 200" },
+  { icon: Award, title: "Yoga Alliance Registered School (RYS 200 & RYS 300)", subtitle: "YogaGarhi" },
   { icon: Leaf, title: "Multi-Style Yoga", subtitle: "Authentic Teaching" },
   { icon: Heart, title: "Prakriti-Based", subtitle: "Personalized Learning" },
   { icon: Users, title: "Small Batch", subtitle: "8-10 Students" },
   { icon: BookOpen, title: "Traditional + Practical", subtitle: "Complete System" },
-  { icon: MapPin, title: "Varkala Immersion", subtitle: "24-Day Retreat" },
+  { icon: MapPin, title: "Varkala Immersion", subtitle: "28-Day Retreat" },
 ];
 
 // What Sets Apart Data
@@ -373,8 +374,8 @@ const whatYouWillReceive = [
     image: apartGroupClass
   },
   {
-    title: "Yoga Alliance Registered School (RYS 200)",
-    description: "Receive globally recognized certification. Begin teaching yoga with confidence worldwide.",
+    title: "Yoga Alliance Registered School (RYS 200 & RYS 300)",
+    description: "Receive a 300-hour certificate from YogaGarhi, a Yoga Alliance Registered Yoga School (RYS 300). Teach yoga with confidence worldwide.",
     icon: Award,
     image: apartYogaAllianceGraduates
   },
@@ -590,7 +591,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
   const [showSyllabusThankYou, setShowSyllabusThankYou] = useState(false);
   const [syllabusEmail, setSyllabusEmail] = useState("");
   const [syllabusEmailError, setSyllabusEmailError] = useState("");
-  const [selectedSyllabusCourse, setSelectedSyllabusCourse] = useState("200");
+  const [selectedSyllabusCourse, setSelectedSyllabusCourse] = useState("300");
   const [showWebinarThankYou, setShowWebinarThankYou] = useState(false);
   const [showPreYTTCDialog, setShowPreYTTCDialog] = useState(false);
   const [showPreYTTCThankYou, setShowPreYTTCThankYou] = useState(false);
@@ -935,7 +936,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
       await submitToFormSubmit({
         name: manualForm.name,
         email: manualForm.email,
-        _subject: "New Free 200-Hour Manual Request",
+        _subject: "New Free 300-Hour Manual Request",
         _template: "table",
         _captcha: "false",
         _next: `${window.location.origin}/thank-you?type=manual`,
@@ -1092,7 +1093,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
 
               <div className="mb-12">
                 <p className="text-lg md:text-2xl font-light max-w-4xl mx-auto leading-relaxed text-white/95">
-                  A 200-hour journey that deepens your personal practice first, so teaching becomes a natural extension of it not a separate skill you're memorizing.
+                  A 300-hour journey that deepens your personal practice first, so teaching becomes a natural extension of it not a separate skill you're memorizing.
                 </p>
               </div>
 
@@ -1155,7 +1156,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                   {/* Course Duration */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Course</p>
-                    <p className="font-heading font-semibold text-foreground">200 Hour YTTC</p>
+                    <p className="font-heading font-semibold text-foreground">300 Hour YTTC</p>
                   </div>
 
                   {/* Course Length */}
@@ -1173,13 +1174,13 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                   {/* Level */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Level</p>
-                    <p className="font-heading font-semibold text-foreground">Beginner - Intermediate</p>
+                    <p className="font-heading font-semibold text-foreground">Intermediate - Advanced</p>
                   </div>
 
                   {/* Certification */}
                   <div className="text-center lg:text-left border-r border-border/30 pr-4 last:border-r-0">
                     <p className="text-xs uppercase tracking-wider text-muted-foreground mb-1">Certification</p>
-                    <p className="font-heading font-semibold text-foreground">Yoga Alliance RYT 200</p>
+                    <p className="font-heading font-semibold text-foreground">Yoga Alliance 300-Hour</p>
                   </div>
 
                   {/* Price */}
@@ -1195,6 +1196,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                           <div className="absolute -inset-1 bg-primary/20 blur-lg rounded-full opacity-0 group-hover:opacity-100 transition-opacity -z-10" />
                         </div>
                       </div>
+                      <p className="mt-1 text-xs text-muted-foreground">Tuition only. With room from $1,399</p>
                       <div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 text-sm font-bold bg-green-500 text-white rounded-full shadow-lg shadow-green-500/20 transform hover:scale-105 transition-transform">
                         <Zap className="w-3.5 h-3.5 fill-current" />
                         Save $200 Now
@@ -1421,17 +1423,16 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                 </div>
 
                 <div className="space-y-6 text-muted-foreground leading-relaxed mb-8 text-left">
-                  {/* First 2 paragraphs - always visible */}
+                  {/* First 2 paragraphs - always visible (same Yoga Alliance wording as the 300-hour Bali page) */}
                   <p className="text-base sm:text-lg text-foreground/80 font-medium">
-                    Become a Yoga Alliance Registered Yoga Teacher (RYT 200) through Yogagarhi's
-                    200-Hour Yoga Teacher Training in Varkala and join a life-changing journey
-                    of yoga and self-realization.
+                    Deepen your teaching credentials with a 300-hour certificate from YogaGarhi, a Yoga Alliance
+                    Registered Yoga School (RYS 300), and join a life-changing journey
+                    of yoga and self-realization in Varkala.
                   </p>
 
                   <p>
-                    Our professional course is made for both beginners and intermediate practitioners.
-                    This course covers all essential aspects of yoga, including asanas, pranayama,
-                    anatomy, and teaching methodology.
+                    This advanced training is designed specifically for graduates of a 200-hour Yoga Alliance registered training (RYT 200) seeking master-level teaching credentials, advanced pranayama, and therapeutic alignment.
+                    Together with your 200-hour training and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance.
                   </p>
 
                   {/* Expandable content */}
@@ -1441,8 +1442,8 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                   >
                     <p className="pt-6">
                       Become a part of this transformative once in a lifetime experience in the
-                      mesmerizing beauty of Varkala. This holistic program prepares you to become a
-                      professional yoga teacher having expertise, skills, and confidence.
+                      mesmerizing beauty of Varkala. This holistic program is for teachers who
+                      already hold a 200-hour certificate and want more expertise, skills, and confidence.
                     </p>
                   </div>
 
@@ -2186,6 +2187,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                         <p className="font-heading text-2xl font-bold text-foreground">
                           $1,099
                         </p>
+                        <p className="mt-1 text-xs text-muted-foreground">Tuition only. With room from $1,399</p>
                         {SHOW_COMPARE_PRICE && (<p className="text-muted-foreground text-sm">
                           {SHOW_COMPARE_PRICE && (<span className="line-through">$1,299</span>)}
                           <span className="ml-2 text-green-600 font-semibold">($200 OFF)</span>
@@ -2419,7 +2421,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                 <div className="mt-6 p-4 rounded-xl bg-primary/5 border border-primary/20 relative overflow-hidden group/box">
                   <div className="absolute top-0 left-0 w-1 h-full bg-primary" />
                   <p className="text-xs md:text-sm text-foreground font-medium leading-relaxed relative z-10">
-                    <span className="text-primary font-bold">Career Impact:</span> After completing the 200-Hour Yoga Teacher Training, you can start teaching yoga <strong className="text-foreground">anywhere in the world</strong> in studios, online live classes, yoga retreats, or through your own independent practice.
+                    <span className="text-primary font-bold">Career Impact:</span> A 300-Hour Yoga Training advances your practice into confident, professional teaching. It refines alignment, sequencing, and yogic understanding while preparing you to lead complete classes, workshops, and retreats. This training supports long-term growth within global yoga, wellness, and conscious living spaces.
                   </p>
                   <Globe className="absolute -bottom-2 -right-2 w-12 h-12 text-primary/10 group-hover/box:text-primary/20 transition-colors duration-500" />
                 </div>
@@ -2433,7 +2435,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                 {[
                   {
                     title: "Global Certification",
-                    desc: "Yoga Alliance RYT-200 to start your career anywhere.",
+                    desc: "Together with your 200-hour training and 100 hours of teaching after your training, you can apply for RYT 500 with Yoga Alliance.",
                     icon: Award
                   },
                   {
@@ -2878,20 +2880,21 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
             <div className="max-w-4xl mx-auto text-center">
               {/* Subtitle */}
               <p className="text-white/90 text-lg mb-2 font-medium">
-                "YOGAGARHI – 200 Hour YTTC"
+                "YOGAGARHI – 300 Hour YTTC"
               </p>
 
               {/* Main Title */}
               <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-amber-500 mb-6">
-                Yoga Alliance USA Registered School (RYS 200)
+                Yoga Alliance USA Registered School (RYS 200 & RYS 300)
               </h2>
 
               {/* Description */}
               <p className="text-white/90 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
-                Our school, YogaGarhi, is registered with Yoga Alliance USA. Upon completing this course,
-                you will receive an internationally recognized certification, allowing you to become a
-                <span className="text-white font-medium"> Registered Yoga Teacher (RYT)</span>.
-                This certification opens doors for you to teach yoga anywhere in the world.
+                Our school, YogaGarhi, is registered with Yoga Alliance USA at both the 200-hour and 300-hour levels.
+                Upon completing this course, you will receive a 300-hour certificate from YogaGarhi, a Yoga Alliance
+                Registered Yoga School (RYS 300), recognizing advanced mastery in asana, pranayama, and philosophy.
+                Together with your 200-hour training and 100 hours of teaching after your training, you can{" "}
+                <span className="text-white font-medium">apply for RYT 500 with Yoga Alliance</span>.
               </p>
 
               {/* Certification Badges - Real Images */}
@@ -3000,17 +3003,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
               </p>
 
               {/* Overall Rating */}
-              <div className="flex items-center justify-center gap-4 mb-2">
-                <span className="font-heading text-5xl font-bold text-foreground">5.0</span>
-                <div className="text-left">
-                  <div className="flex gap-0.5 mb-1">
-                    {[1, 2, 3, 4, 5].map((i) => (
-                      <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                  <p className="text-sm text-muted-foreground">Based on 127 reviews</p>
-                </div>
-              </div>
+              <GoogleRatingSummary />
             </div>
 
             {/* Reviews Grid */}
@@ -3028,7 +3021,7 @@ export default function Course200HourVarkala({ initialBatches, syllabusSlot }: {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium transition-colors"
               >
-                View all reviews on Google
+                Read them on Google
                 <ChevronDown className="w-4 h-4 -rotate-90" />
               </a>
             </div>
